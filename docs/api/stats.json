@@ -1,0 +1,89 @@
+{
+  "generated_at": "2026-12-05T10:42:19Z",
+  "duration_seconds": 624.5,
+  "companies_total": 5984,
+  "companies_by_source": {
+    "greenhouse": 1331,
+    "lever": 504,
+    "smartrecruiters": 898,
+    "workable": 257,
+    "ashby": 966,
+    "recruitee": 2,
+    "workday": 1692,
+    "oracle": 155,
+    "rippling": 114,
+    "amazon": 1,
+    "bloomberg": 1,
+    "bytedance": 1,
+    "breezy": 11,
+    "google": 1,
+    "indeed": 9,
+    "instahyre": 1,
+    "linkedin": 12,
+    "custom": 5,
+    "naukri": 9,
+    "eightfold": 1,
+    "uber": 1,
+    "unstop": 9,
+    "wellfound": 3
+  },
+  "quarantined": 454,
+  "fetched_ok": 5404,
+  "fetch_errors": 126,
+  "errors_by_source": {
+    "workable": 102,
+    "indeed": 9,
+    "oracle": 1,
+    "linkedin": 2,
+    "naukri": 9,
+    "wellfound": 3
+  },
+  "fetch_success_rate": 0.977,
+  "roles_matched": 175,
+  "roles_cycle_inferred": 157,
+  "dropped_no_year_in_title": 0,
+  "dropped_offcycle_by_text": 79,
+  "roles_by_source": {
+    "greenhouse": 2,
+    "ashby": 2,
+    "smartrecruiters": 4,
+    "lever": 6,
+    "workday": 9,
+    "linkedin": 121,
+    "oracle": 1,
+    "unstop": 30
+  },
+  "roles_by_cycle": {
+    "Summer 2027": 160,
+    "Rolling / Live Project": 13,
+    "Winter 2026": 2
+  },
+  "roles_by_category": {
+    "HR & People": 14,
+    "Sales & Growth": 32,
+    "Product Management": 15,
+    "Finance & Markets": 28,
+    "Operations & Supply Chain": 8,
+    "Business Analytics": 15,
+    "Consulting & Strategy": 23,
+    "General Management": 10,
+    "Marketing & Brand": 30
+  },
+  "roles_by_region": {
+    "India": 175
+  },
+  "posted_date_coverage": 0.829,
+  "enriched_this_run": 179,
+  "enrichment_detail_fetches": 20,
+  "purged_this_run": 0,
+  "dates_repaired": 0,
+  "links_checked": 0,
+  "removed_dead_links": 0,
+  "new_this_run": 175,
+  "open_total": 175,
+  "detection_latency": {
+    "median_minutes": 3522.3,
+    "sample_size": 59,
+    "window_days": 7
+  }
+}
