@@ -1,10 +1,17 @@
-"""Generate a self-contained PlaceCom dashboard for Netlify / GitHub Pages.
+"""Generate an Editorial Financial Terminal dashboard for docs/index.html.
 
-Writes docs/index.html with:
-  - Two tabs: Hiring Companies (default PlaceCom view) and All Roles
-  - Instant search + clickable filter chips (Source, Domain, City, Cycle, Status)
-  - Lightweight localStorage outreach status toggle (Pending / Contacted / Skip)
-  - 1-click filtered CSV export + direct links to docs/data/*.csv
+Warm alabaster canvas (#F7F6F2), crisp white surfaces (#FFFFFF), hairline
+borders (#E6E4DD), charcoal ink (#161614), Deep Forest accent (#124534),
+Newsreader masthead serif + Inter body + tabular-nums/JetBrains Mono figures.
+
+Features:
+  - Executive masthead ("India MBA SIP Desk") with live status pill & Export menu
+  - Unified 4-metric horizontal ribbon (Companies, Direct ATS, Active Roles, New Today)
+  - Single-row command bar with "/" search shortcut & multi-select filter popovers
+  - Removable active filter chips (shown only when filters are active)
+  - Two tabs: Hiring Companies (default) and All Roles
+  - Company monograms, normalized City +N hover badge, 2-tier Stipend/CTC, "05 Dec" dates
+  - Interactive OUTREACH status dropdown (Pending / Contacted / Skip) saved in localStorage
 """
 
 from __future__ import annotations
@@ -21,37 +28,6 @@ from . import config, paths, readme
 
 def _sort_key(r: dict):
     return ((r.get("posted_at") or "")[:10], (r.get("first_seen_at") or ""))
-
-
-def _cards(stats: dict, company_count: int, direct_count: int) -> str:
-    items = [
-        ("Hiring Companies", company_count),
-        ("Direct ATS Companies", direct_count),
-        ("Active MBA Roles", stats.get("open_total", 0)),
-        ("Boards Polled", f"{stats.get('companies_total', 0):,}"),
-        ("Fetch Success", f"{int(stats.get('fetch_success_rate', 0) * 100)}%"),
-        ("New This Run", stats.get("new_this_run", 0)),
-    ]
-    return "".join(
-        f'<div class="card"><div class="num">{escape(str(v))}</div>'
-        f'<div class="lbl">{escape(label)}</div></div>'
-        for label, v in items
-    )
-
-
-def _bars(counter: dict) -> str:
-    if not counter:
-        return "<p class='muted'>none</p>"
-    top = max(counter.values())
-    rows = []
-    for name, n in sorted(counter.items(), key=lambda kv: -kv[1]):
-        pct = int(n / top * 100) if top else 0
-        rows.append(
-            f'<div class="bar"><span class="bname">{escape(str(name))}</span>'
-            f'<span class="btrack"><span class="bfill" style="width:{pct}%"></span></span>'
-            f'<span class="bval">{n}</span></div>'
-        )
-    return "".join(rows)
 
 
 def _city_bucket(loc: str) -> list[str]:
@@ -73,6 +49,59 @@ def _city_bucket(loc: str) -> list[str]:
     if not buckets and "india" in low:
         buckets.append("Pan-India")
     return buckets
+
+
+_NOISE_CITY_RE = re.compile(
+    r"\b(general\s+office|metropolitan\s+region|division|district|india|remote[- ]?first)\b",
+    re.I,
+)
+_STATE_TAIL_RE = re.compile(
+    r",?\s*\b(maharashtra|karnataka|telangana|tamil\s+nadu|haryana|uttar\s+pradesh|"
+    r"delhi|rajasthan|gujarat|odisha|west\s+bengal|kerala|punjab|madhya\s+pradesh|"
+    r"chhattisgarh|jharkhand|bihar|ka|mh|ts|tn|dl|hr|gj|up|wb|ap|pb)\b",
+    re.I,
+)
+
+
+def _clean_city(raw: str) -> str:
+    """Turn 'MUMBAI GENERAL OFFICE' or 'Pune Division, Maharashtra, India' -> 'Mumbai'/'Pune'."""
+    s = (raw or "").strip()
+    if not s or s == "—":
+        return "India"
+    # Strip leading "India - " prefix
+    s = re.sub(r"^india\s*[-–/]\s*", "", s, flags=re.I)
+    s = _STATE_TAIL_RE.sub("", s)
+    s = _NOISE_CITY_RE.sub("", s)
+    s = re.sub(r"[\s,/-]+$", "", re.sub(r"^[\s,/-]+", "", s))
+    s = re.sub(r"\s{2,}", " ", s).strip(" ,;-")
+    if not s:
+        return "India"
+    # Title-case shouting uppercase strings; normalize Bangalore -> Bengaluru, Gurgaon -> Gurugram
+    if s.isupper() or s.islower():
+        s = s.title()
+    s = re.sub(r"\bBangalore\b", "Bengaluru", s, flags=re.I)
+    s = re.sub(r"\bGurgaon\b", "Gurugram", s, flags=re.I)
+    return s
+
+
+def _monogram(name: str) -> str:
+    words = [w for w in re.findall(r"[A-Za-z0-9]+", name or "") if w.lower() not in ("the", "pvt", "ltd", "inc", "india")]
+    if not words:
+        return "CO"
+    if len(words) == 1:
+        return words[0][:2].upper()
+    return (words[0][0] + words[1][0]).upper()
+
+
+def _split_pay(pay: str) -> tuple[str, str]:
+    """Split '~₹1.25L–1.75L/mo (CTC 28–34 LPA)' into ('~₹1.25L–1.75L/mo', 'CTC 28–34 LPA')."""
+    s = (pay or "").strip()
+    if not s:
+        return "", ""
+    m = re.match(r"^(.*?)\s*\((CTC[^)]+)\)\s*$", s, re.I)
+    if m:
+        return m.group(1).strip(), m.group(2).strip()
+    return s, ""
 
 
 def _safe_json(obj) -> str:
@@ -97,28 +126,41 @@ def generate(store_data: dict, stats: dict) -> None:
 
     companies = readme.build_hiring_companies(open_jobs)
     direct_count = sum(1 for c in companies if c.get("is_direct"))
-    updated = datetime.now(UTC).strftime("%b %d, %Y at %H:%M UTC")
+    updated = datetime.now(UTC).strftime("%b %d, %H:%M UTC")
     repo = config.repo_slug()
+    boards_total = f"{stats.get('companies_total', 0):,}"
+    fetch_pct = f"{int(stats.get('fetch_success_rate', 0) * 100)}%"
+    new_today = stats.get("new_this_run", 0)
 
-    # Prepare compact client-side JSON payloads
     company_payload = []
     city_counts: Counter = Counter()
     for c in companies:
         city_tags = sorted({b for loc in c["cities"] for b in _city_bucket(loc)})
         for b in city_tags:
             city_counts[b] += 1
-        cities_str = "; ".join(c["cities"][:6]) + (" (+more)" if len(c["cities"]) > 6 else "")
+        cleaned_cities: list[str] = []
+        for loc in c["cities"]:
+            cc = _clean_city(loc)
+            if cc and cc not in cleaned_cities:
+                cleaned_cities.append(cc)
+        if not cleaned_cities:
+            cleaned_cities = ["India"]
+        pay_main, pay_sub = _split_pay(c["stipend"])
         company_payload.append(
             {
                 "key": c["company_key"],
                 "company": c["company"],
+                "mono": _monogram(c["company"]),
                 "source_type": c["source_type"],
                 "src_kind": "Direct ATS" if c["is_direct"] else "Job Portal",
                 "active_roles": c["active_roles"],
                 "domains": c["domains"],
                 "cycles": c["cycles"],
-                "cities": cities_str or "India",
+                "primary_city": cleaned_cities[0],
+                "all_cities": cleaned_cities,
                 "city_tags": city_tags,
+                "pay_main": pay_main,
+                "pay_sub": pay_sub,
                 "stipend": c["stipend"],
                 "sample_url": c["sample_url"],
                 "first_seen": c["first_seen"],
@@ -137,22 +179,35 @@ def generate(store_data: dict, stats: dict) -> None:
             or r.get("estimated_ctc")
             or ""
         )
+        pay_main, pay_sub = _split_pay(str(salary))
         src_kind = "Job Portal" if config.is_portal_source(r.get("source")) else "Direct ATS"
-        loc = (r.get("location") or "").strip() or "India"
+        raw_loc = (r.get("location") or "").strip() or "India"
+        clean_locs = []
+        for part in re.split(r"[;|/]", raw_loc):
+            cc = _clean_city(part)
+            if cc and cc not in clean_locs:
+                clean_locs.append(cc)
+        if not clean_locs:
+            clean_locs = ["India"]
         roles_payload.append(
             {
                 "company": r.get("company") or "",
+                "mono": _monogram(r.get("company") or ""),
                 "source_type": config.source_type_label(r.get("source")),
                 "src_kind": src_kind,
                 "title": r.get("title") or "",
                 "cycle": r.get("season") or "",
                 "inferred": bool(r.get("season_inferred")),
                 "domain": cat,
-                "location": loc,
-                "city_tags": _city_bucket(loc),
+                "primary_city": clean_locs[0],
+                "all_cities": clean_locs,
+                "location": raw_loc,
+                "city_tags": _city_bucket(raw_loc),
+                "pay_main": pay_main,
+                "pay_sub": pay_sub,
                 "pay": str(salary),
-                "skills": [str(s) for s in (r.get("skills") or [])[:5]],
-                "posted": (r.get("posted_at") or "")[:10] or "—",
+                "skills": [str(s) for s in (r.get("skills") or [])[:4]],
+                "posted": (r.get("posted_at") or "")[:10],
                 "first_seen": (r.get("first_seen_at") or "")[:10],
                 "url": r.get("url") or "",
             }
@@ -165,195 +220,804 @@ def generate(store_data: dict, stats: dict) -> None:
     html_doc = f"""<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IIM Raipur PlaceCom — India MBA Summer Internships</title>
-<meta name="description" content="India MBA summer internships, Management Trainees & Live Projects — IIM Raipur PlaceCom.">
+<title>India MBA SIP Desk — Summer Internship Radar</title>
+<meta name="description" content="India MBA summer internships, Management Trainees & Live Projects intelligence desk.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
 <style>
-  :root {{ --bg:#090b10; --card:#111521; --card2:#161b2a; --line:#23293d; --txt:#e8ecf5;
-           --muted:#8b93ab; --accent:#6366f1; --accent2:#818cf8; --green:#22c55e;
-           --amber:#f59e0b; --slate:#64748b; }}
-  * {{ box-sizing:border-box; }}
-  body {{ margin:0; background:var(--bg); color:var(--txt);
-          font:14px/1.55 'Inter',-apple-system,BlinkMacSystemFont,sans-serif; }}
-  .wrap {{ max-width:1240px; margin:0 auto; padding:28px 20px 72px; }}
-  header {{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-start; gap:16px; margin-bottom:22px; }}
-  h1 {{ font-size:26px; margin:0 0 4px; background:linear-gradient(135deg,#818cf8,#c084fc);
-        -webkit-background-clip:text; -webkit-text-fill-color:transparent; }}
-  .sub {{ color:var(--muted); margin:0; font-size:13px; }}
-  .sub a {{ color:var(--accent2); text-decoration:none; }}
-  .sub a:hover {{ text-decoration:underline; }}
-  .actions {{ display:flex; flex-wrap:wrap; gap:8px; align-items:center; }}
-  .btn {{ background:var(--card); color:var(--txt); border:1px solid var(--line); border-radius:9px;
-          padding:8px 13px; font-size:12.5px; font-weight:600; cursor:pointer; text-decoration:none;
-          display:inline-flex; align-items:center; gap:6px; transition:border-color .15s, background .15s; }}
-  .btn:hover {{ border-color:var(--accent); background:var(--card2); }}
-  .btn.primary {{ background:var(--accent); border-color:var(--accent); color:#fff; }}
-  .btn.primary:hover {{ background:#5558e6; }}
-  .grid {{ display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:10px; margin-bottom:20px; }}
-  .card {{ background:var(--card); border:1px solid var(--line); border-radius:11px; padding:14px 16px; }}
-  .num {{ font-size:24px; font-weight:700; letter-spacing:-.3px; }}
-  .lbl {{ color:var(--muted); font-size:11px; margin-top:2px; text-transform:uppercase; letter-spacing:.5px; }}
-  .tabs {{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;
-           border-bottom:1px solid var(--line); margin:18px 0 14px; padding-bottom:10px; }}
-  .tab-group {{ display:flex; gap:8px; }}
-  .tab {{ background:transparent; color:var(--muted); border:1px solid transparent; border-radius:9px;
-          padding:8px 14px; font-size:13.5px; font-weight:600; cursor:pointer; }}
-  .tab.active {{ background:var(--card2); color:var(--txt); border-color:var(--line); }}
-  .status-summary {{ display:flex; gap:12px; font-size:12px; color:var(--muted); align-items:center; }}
-  .dot {{ display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:5px; }}
-  .dot.pending {{ background:var(--amber); }}
-  .dot.contacted {{ background:var(--green); }}
-  .dot.skip {{ background:var(--slate); }}
-  .controls {{ background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px; margin-bottom:14px; }}
-  .search-row {{ display:flex; flex-wrap:wrap; gap:10px; margin-bottom:10px; }}
-  .search-row input {{ flex:1; min-width:240px; background:var(--bg); color:var(--txt); border:1px solid var(--line);
-                       border-radius:9px; padding:9px 12px; font-size:13.5px; font-family:inherit; }}
-  .search-row input:focus {{ outline:none; border-color:var(--accent); }}
-  .chip-row {{ display:flex; flex-wrap:wrap; gap:6px; align-items:center; margin-top:7px; }}
-  .chip-lbl {{ color:var(--muted); font-size:11px; font-weight:600; text-transform:uppercase; letter-spacing:.4px;
-               min-width:58px; }}
-  .chip {{ background:var(--bg); color:var(--muted); border:1px solid var(--line); border-radius:999px;
-           padding:4px 10px; font-size:12px; cursor:pointer; font-family:inherit; transition:all .12s; }}
-  .chip:hover {{ color:var(--txt); border-color:#3a4364; }}
-  .chip.active {{ background:rgba(99,102,241,.18); color:#c7d2fe; border-color:var(--accent); font-weight:600; }}
-  .meta-bar {{ display:flex; justify-content:space-between; align-items:center; margin:10px 0 8px; font-size:12.5px; color:var(--muted); }}
-  .table-wrap {{ overflow-x:auto; background:var(--card); border:1px solid var(--line); border-radius:12px; }}
-  table {{ width:100%; border-collapse:collapse; font-size:13px; }}
-  th,td {{ text-align:left; padding:10px 12px; border-bottom:1px solid var(--line); vertical-align:top; }}
-  th {{ color:var(--muted); font-weight:600; font-size:11px; text-transform:uppercase; letter-spacing:.5px;
-        background:var(--card2); white-space:nowrap; }}
-  tr:last-child td {{ border-bottom:none; }}
-  tr.row-skip {{ opacity:.52; }}
-  a.ext {{ color:var(--accent2); text-decoration:none; font-weight:600; white-space:nowrap; }}
-  a.ext:hover {{ text-decoration:underline; }}
-  .badge {{ display:inline-block; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:500;
-            white-space:nowrap; margin:2px 3px 2px 0; }}
-  .badge.direct {{ background:rgba(34,197,94,.14); color:#86efac; border:1px solid rgba(34,197,94,.3); }}
-  .badge.portal {{ background:rgba(99,102,241,.14); color:#c7d2fe; border:1px solid rgba(99,102,241,.28); }}
-  .badge.domain {{ background:var(--bg); color:var(--txt); border:1px solid var(--line); }}
-  .badge.sk {{ background:var(--bg); color:#a5b4fc; border:1px solid var(--line); font-size:10.5px; }}
-  .st-group {{ display:inline-flex; border:1px solid var(--line); border-radius:8px; overflow:hidden; background:var(--bg); }}
-  .st-btn {{ background:transparent; color:var(--muted); border:none; padding:4px 8px; font-size:11px; font-weight:600;
-             cursor:pointer; font-family:inherit; }}
-  .st-btn + .st-btn {{ border-left:1px solid var(--line); }}
-  .st-btn.active-pending {{ background:rgba(245,158,11,.18); color:#fcd34d; }}
-  .st-btn.active-contacted {{ background:rgba(34,197,94,.2); color:#86efac; }}
-  .st-btn.active-skip {{ background:rgba(100,116,139,.28); color:#cbd5e1; }}
-  details.analytics {{ margin-top:24px; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 16px; }}
-  details.analytics summary {{ cursor:pointer; font-weight:600; font-size:13.5px; }}
-  .panels {{ display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:12px; }}
-  @media(max-width:720px) {{ .panels {{ grid-template-columns:1fr; }} }}
-  .bar {{ display:flex; align-items:center; gap:10px; margin:5px 0; font-size:12.5px; }}
-  .bname {{ width:155px; color:var(--muted); }}
-  .btrack {{ flex:1; height:6px; background:#1c2236; border-radius:6px; overflow:hidden; }}
-  .bfill {{ display:block; height:100%; background:linear-gradient(90deg,#6366f1,#a855f7); border-radius:6px; }}
-  .bval {{ width:34px; text-align:right; }}
-  .muted {{ color:var(--muted); }}
-  .empty {{ padding:28px; text-align:center; color:var(--muted); }}
-  footer {{ color:var(--muted); font-size:12px; margin-top:28px; padding-top:16px; border-top:1px solid var(--line); }}
+  :root {{
+    --bg: #F7F6F2;
+    --surface: #FFFFFF;
+    --surface-hover: #FAF9F5;
+    --surface-muted: #F2F0EA;
+    --line: #E6E4DD;
+    --line-strong: #D6D3C9;
+    --ink: #161614;
+    --stone: #66645E;
+    --stone-light: #949188;
+    --forest: #124534;
+    --forest-hover: #0C3125;
+    --forest-bg: #ECF5F0;
+    --gold: #9A6700;
+    --gold-bg: #FDF6E7;
+    --gold-dot: #C98A12;
+    --skip-bg: #F2F1EC;
+    --skip-dot: #9C9A92;
+  }}
+  * {{ box-sizing: border-box; }}
+  body {{
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 13.5px/1.5 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }}
+  .num, .mono {{
+    font-variant-numeric: tabular-nums;
+  }}
+  .mono {{
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+    font-size: 12px;
+  }}
+  .wrap {{
+    max-width: 1260px;
+    margin: 0 auto;
+    padding: 24px 24px 64px;
+  }}
+
+  /* Masthead */
+  .masthead {{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 16px;
+  }}
+  .mast-left {{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 12px;
+  }}
+  h1 {{
+    margin: 0;
+    font-family: 'Newsreader', Georgia, serif;
+    font-weight: 500;
+    font-size: 28px;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+    color: var(--ink);
+  }}
+  .live-pill {{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    color: var(--stone);
+    font-size: 11.5px;
+    font-weight: 500;
+    cursor: default;
+  }}
+  .live-dot {{
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--forest);
+  }}
+
+  /* Export Dropdown */
+  .dropdown-wrap {{
+    position: relative;
+    display: inline-block;
+  }}
+  .btn {{
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    padding: 7px 13px;
+    font-size: 12.5px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: border-color .15s, background .15s;
+  }}
+  .btn:hover {{
+    background: var(--surface-hover);
+    border-color: var(--stone);
+  }}
+  .btn-primary {{
+    background: var(--forest);
+    color: #FFFFFF;
+    border-color: var(--forest);
+  }}
+  .btn-primary:hover {{
+    background: var(--forest-hover);
+    border-color: var(--forest-hover);
+  }}
+  .menu-pop {{
+    position: absolute;
+    right: 0;
+    top: calc(100% + 6px);
+    min-width: 230px;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    box-shadow: 0 10px 28px rgba(22, 22, 20, 0.08);
+    padding: 5px;
+    z-index: 40;
+    display: none;
+  }}
+  .menu-pop.open {{ display: block; }}
+  .menu-item {{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 10px;
+    font-size: 12.5px;
+    font-weight: 500;
+    font-family: inherit;
+    color: var(--ink);
+    text-decoration: none;
+    text-align: left;
+    cursor: pointer;
+  }}
+  .menu-item:hover {{
+    background: var(--surface-hover);
+    color: var(--forest);
+  }}
+  .menu-sub {{
+    color: var(--stone-light);
+    font-size: 11px;
+  }}
+
+  /* Unified Metric Ribbon */
+  .ribbon {{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    margin-bottom: 16px;
+    overflow: hidden;
+  }}
+  .rib-cell {{
+    padding: 13px 18px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 10px;
+  }}
+  .rib-cell + .rib-cell {{
+    border-left: 1px solid var(--line);
+  }}
+  .rib-lbl {{
+    color: var(--stone);
+    font-size: 12px;
+    font-weight: 500;
+  }}
+  .rib-val {{
+    font-size: 20px;
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }}
+  @media (max-width: 780px) {{
+    .ribbon {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
+    .rib-cell:nth-child(3) {{ border-left: none; border-top: 1px solid var(--line); }}
+    .rib-cell:nth-child(4) {{ border-top: 1px solid var(--line); }}
+  }}
+
+  /* Tabs & Outreach Summary */
+  .nav-bar {{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+  }}
+  .tabs {{
+    display: inline-flex;
+    gap: 4px;
+    background: var(--surface-muted);
+    padding: 3px;
+    border-radius: 9px;
+    border: 1px solid var(--line);
+  }}
+  .tab {{
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    font-family: inherit;
+    color: var(--stone);
+    cursor: pointer;
+    transition: all .12s;
+  }}
+  .tab:hover {{ color: var(--ink); }}
+  .tab.active {{
+    background: var(--surface);
+    color: var(--forest);
+    box-shadow: 0 1px 2px rgba(22, 22, 20, 0.05);
+  }}
+  .outreach-meta {{
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 12px;
+    color: var(--stone);
+  }}
+  .dot-lbl {{
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }}
+  .sdot {{
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    display: inline-block;
+  }}
+  .sdot.pending {{ background: var(--gold-dot); }}
+  .sdot.contacted {{ background: var(--forest); }}
+  .sdot.skip {{ background: var(--skip-dot); }}
+
+  /* Single-Row Command Bar */
+  .cmd-bar {{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 7px 10px;
+    margin-bottom: 10px;
+  }}
+  .search-box {{
+    position: relative;
+    flex: 1;
+    min-width: 220px;
+    display: flex;
+    align-items: center;
+  }}
+  .search-box input {{
+    width: 100%;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--ink);
+    font-size: 13px;
+    font-family: inherit;
+    padding: 6px 34px 6px 8px;
+    border-radius: 6px;
+  }}
+  .search-box input::placeholder {{ color: var(--stone-light); }}
+  .search-box input:focus {{
+    outline: none;
+    background: var(--surface-hover);
+    border-color: var(--forest);
+  }}
+  .kbd-hint {{
+    position: absolute;
+    right: 8px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--stone-light);
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 1px 6px;
+    border-radius: 4px;
+    pointer-events: none;
+  }}
+  .filter-group {{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }}
+  .ms-wrap {{
+    position: relative;
+  }}
+  .ms-btn {{
+    background: var(--bg);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 5px 10px;
+    font-size: 12.5px;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    white-space: nowrap;
+  }}
+  .ms-btn:hover {{
+    border-color: var(--line-strong);
+    background: var(--surface-hover);
+  }}
+  .ms-btn.has-val {{
+    background: var(--forest-bg);
+    border-color: rgba(18, 69, 52, 0.25);
+    color: var(--forest);
+    font-weight: 600;
+  }}
+  .ms-cnt {{
+    font-variant-numeric: tabular-nums;
+    font-size: 11px;
+    font-weight: 600;
+  }}
+  .ms-pop {{
+    position: absolute;
+    right: 0;
+    top: calc(100% + 6px);
+    min-width: 225px;
+    max-height: 280px;
+    overflow-y: auto;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    box-shadow: 0 10px 28px rgba(22, 22, 20, 0.09);
+    padding: 6px;
+    z-index: 35;
+    display: none;
+  }}
+  .ms-pop.open {{ display: block; }}
+  .ms-opt {{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 8px;
+    border-radius: 6px;
+    font-size: 12.5px;
+    color: var(--ink);
+    cursor: pointer;
+    user-select: none;
+  }}
+  .ms-opt:hover {{ background: var(--surface-hover); }}
+  .ms-opt input {{ accent-color: var(--forest); margin: 0; cursor: pointer; }}
+
+  /* Active Removable Chips Strip (hidden when empty) */
+  .active-chips {{
+    display: none;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+  }}
+  .active-chips.show {{ display: flex; }}
+  .achip {{
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    border-radius: 999px;
+    padding: 3px 9px;
+    font-size: 11.5px;
+    color: var(--ink);
+  }}
+  .achip button {{
+    background: none;
+    border: none;
+    color: var(--stone);
+    cursor: pointer;
+    font-size: 13px;
+    line-height: 1;
+    padding: 0 1px;
+  }}
+  .achip button:hover {{ color: var(--ink); }}
+  .clear-all {{
+    background: none;
+    border: none;
+    color: var(--forest);
+    font-size: 11.5px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 3px 6px;
+    font-family: inherit;
+  }}
+  .clear-all:hover {{ text-decoration: underline; }}
+
+  /* Data Table */
+  .table-shell {{
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    overflow: hidden;
+  }}
+  .table-scroll {{
+    overflow-x: auto;
+    max-height: 74vh;
+    overflow-y: auto;
+  }}
+  table {{
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }}
+  thead th {{
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: #FAF9F5;
+    border-bottom: 1px solid var(--line);
+    color: var(--stone);
+    font-weight: 600;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    text-align: left;
+    padding: 10px 12px;
+    white-space: nowrap;
+  }}
+  tbody td {{
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--line);
+    vertical-align: middle;
+  }}
+  tbody tr:last-child td {{ border-bottom: none; }}
+  tbody tr:hover {{ background: var(--surface-hover); }}
+  tbody tr.row-skip {{ opacity: 0.55; }}
+
+  .comp-cell {{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 180px;
+  }}
+  .mono-avatar {{
+    width: 28px;
+    height: 28px;
+    border-radius: 7px;
+    background: var(--surface-muted);
+    border: 1px solid var(--line);
+    color: #4A4842;
+    font-size: 11px;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    letter-spacing: 0.02em;
+  }}
+  .comp-name {{
+    font-weight: 600;
+    color: var(--ink);
+    line-height: 1.3;
+  }}
+  .comp-sub {{
+    font-size: 11px;
+    color: var(--stone);
+  }}
+
+  .badge {{
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 500;
+    white-space: nowrap;
+  }}
+  .badge-ats {{
+    background: var(--forest-bg);
+    color: var(--forest);
+  }}
+  .badge-portal {{
+    background: var(--surface-muted);
+    color: var(--stone);
+    border: 1px solid var(--line);
+  }}
+  .badge-domain {{
+    background: var(--bg);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    margin: 2px 4px 2px 0;
+  }}
+  .badge-plus {{
+    background: var(--surface-muted);
+    color: var(--stone);
+    border: 1px solid var(--line);
+    font-size: 10.5px;
+    padding: 1px 6px;
+    margin-left: 5px;
+    cursor: help;
+  }}
+
+  .pay-main {{
+    font-weight: 600;
+    color: var(--ink);
+    white-space: nowrap;
+  }}
+  .pay-sub {{
+    font-size: 11px;
+    color: var(--stone);
+    white-space: nowrap;
+  }}
+  .date-cell {{
+    white-space: nowrap;
+    color: var(--stone);
+  }}
+  .ext-icon {{
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    color: var(--stone);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background .12s, color .12s;
+  }}
+  .ext-icon:hover {{
+    background: var(--forest-bg);
+    color: var(--forest);
+  }}
+
+  /* Outreach Status Dropdown Pill */
+  .outreach-wrap {{
+    position: relative;
+    display: inline-block;
+  }}
+  .status-pill {{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid transparent;
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 11.5px;
+    font-weight: 600;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+  }}
+  .status-pill.pending {{
+    background: var(--gold-bg);
+    color: var(--gold);
+    border-color: rgba(154, 103, 0, 0.18);
+  }}
+  .status-pill.contacted {{
+    background: var(--forest-bg);
+    color: var(--forest);
+    border-color: rgba(18, 69, 52, 0.2);
+  }}
+  .status-pill.skip {{
+    background: var(--skip-bg);
+    color: var(--stone);
+    border-color: var(--line-strong);
+  }}
+  .status-menu {{
+    position: absolute;
+    right: 0;
+    top: calc(100% + 4px);
+    min-width: 132px;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    box-shadow: 0 8px 22px rgba(22, 22, 20, 0.1);
+    padding: 4px;
+    z-index: 30;
+    display: none;
+  }}
+  .status-menu.open {{ display: block; }}
+  .status-opt {{
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+    padding: 6px 8px;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: inherit;
+    color: var(--ink);
+    cursor: pointer;
+    text-align: left;
+  }}
+  .status-opt:hover {{ background: var(--surface-hover); }}
+
+  .empty {{
+    padding: 36px 20px;
+    text-align: center;
+    color: var(--stone);
+  }}
+
+  /* Quiet Footer */
+  footer {{
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: var(--stone);
+  }}
+  footer a {{
+    color: var(--stone);
+    text-decoration: none;
+  }}
+  footer a:hover {{
+    color: var(--forest);
+    text-decoration: underline;
+  }}
 </style></head><body><div class="wrap">
-  <header>
-    <div>
-      <h1>🇮🇳 IIM Raipur PlaceCom — MBA Summer Internships</h1>
-      <p class="sub">Strictly India-located MBA SIP, Management Trainees &amp; Live Projects · Refreshed {escape(updated)} ·
-        <a href="api/hiring_companies.json">Companies JSON</a> ·
-        <a href="api/jobs.json">Jobs JSON</a> ·
-        <a href="feed.xml">RSS</a> ·
-        <a href="https://github.com/{escape(repo)}" target="_blank" rel="noopener">GitHub</a>
-      </p>
+
+  <header class="masthead">
+    <div class="mast-left">
+      <h1>India MBA SIP Desk</h1>
+      <span class="live-pill" title="{escape(boards_total)} boards polled · {escape(fetch_pct)} fetch success · Strictly India-located MBA roles">
+        <span class="live-dot"></span>Updated {escape(updated)}
+      </span>
     </div>
-    <div class="actions">
-      <a class="btn" href="data/hiring_companies.csv" download="hiring_companies.csv">⬇ Calling DB CSV</a>
-      <a class="btn" href="data/internships.csv" download="internships.csv">⬇ All Roles CSV</a>
-      <button class="btn primary" id="exportBtn" type="button">⬇ Export Filtered CSV</button>
+    <div class="dropdown-wrap" id="exportWrap">
+      <button class="btn btn-primary" id="exportToggle" type="button">Export ▾</button>
+      <div class="menu-pop" id="exportMenu">
+        <button class="menu-item" id="exportFilteredBtn" type="button">
+          <span>Export filtered view</span><span class="menu-sub">CSV</span>
+        </button>
+        <a class="menu-item" href="data/hiring_companies.csv" download="hiring_companies.csv">
+          <span>Hiring companies (full)</span><span class="menu-sub">CSV</span>
+        </a>
+        <a class="menu-item" href="data/internships.csv" download="internships.csv">
+          <span>All active roles (full)</span><span class="menu-sub">CSV</span>
+        </a>
+      </div>
     </div>
   </header>
 
-  <div class="grid">{_cards(stats, len(companies), direct_count)}</div>
-
-  <div class="tabs">
-    <div class="tab-group">
-      <button class="tab active" id="tabCompanies" type="button">Hiring Companies ({len(companies)})</button>
-      <button class="tab" id="tabRoles" type="button">All Roles ({len(roles_payload)})</button>
+  <section class="ribbon" aria-label="Key metrics">
+    <div class="rib-cell">
+      <span class="rib-lbl">Hiring Companies</span>
+      <span class="rib-val num">{len(companies)}</span>
     </div>
-    <div class="status-summary" id="statusSummary"></div>
-  </div>
-
-  <div class="controls">
-    <div class="search-row">
-      <input id="q" type="search" placeholder="Instant search: company, role title, domain, city, stipend, or skill…" autocomplete="off">
-      <button class="btn" id="resetFilters" type="button">Reset Filters</button>
+    <div class="rib-cell">
+      <span class="rib-lbl">Direct ATS</span>
+      <span class="rib-val num">{direct_count}</span>
     </div>
-    <div class="chip-row" id="chipsSource"></div>
-    <div class="chip-row" id="chipsDomain"></div>
-    <div class="chip-row" id="chipsCity"></div>
-    <div class="chip-row" id="chipsCycle"></div>
-    <div class="chip-row" id="chipsStatus"></div>
-  </div>
-
-  <div class="meta-bar">
-    <span id="resultCount"></span>
-    <span class="muted">Outreach statuses are saved locally in your browser (localStorage).</span>
-  </div>
-
-  <div class="table-wrap" id="companiesWrap">
-    <table>
-      <thead>
-        <tr>
-          <th>Company</th>
-          <th>Source / ATS</th>
-          <th>Roles</th>
-          <th>Domains</th>
-          <th>Cities</th>
-          <th>Stipend / Benchmark</th>
-          <th>First Seen</th>
-          <th>Link</th>
-          <th>PlaceCom Status</th>
-        </tr>
-      </thead>
-      <tbody id="companiesBody"></tbody>
-    </table>
-  </div>
-
-  <div class="table-wrap" id="rolesWrap" style="display:none">
-    <table>
-      <thead>
-        <tr>
-          <th>Company</th>
-          <th>Role</th>
-          <th>Domain</th>
-          <th>Cycle</th>
-          <th>City / Location</th>
-          <th>Stipend / Benchmark</th>
-          <th>Posted</th>
-          <th>Apply</th>
-        </tr>
-      </thead>
-      <tbody id="rolesBody"></tbody>
-    </table>
-  </div>
-
-  <details class="analytics">
-    <summary>Pipeline breakdown (by domain, source, cycle, region)</summary>
-    <div class="panels">
-      <div><h3>By MBA Domain</h3>{_bars(by_category)}</div>
-      <div><h3>By Source</h3>{_bars(stats.get("roles_by_source", {}))}</div>
-      <div><h3>By Cycle</h3>{_bars(stats.get("roles_by_cycle", {}))}</div>
-      <div><h3>By Region</h3>{_bars(stats.get("roles_by_region", {}))}</div>
+    <div class="rib-cell">
+      <span class="rib-lbl">Active Roles</span>
+      <span class="rib-val num">{len(roles_payload)}</span>
     </div>
-  </details>
+    <div class="rib-cell">
+      <span class="rib-lbl">New Today</span>
+      <span class="rib-val num">{new_today}</span>
+    </div>
+  </section>
 
-  <footer>IIM Raipur PlaceCom Intern Engine · Strictly India-located MBA roles · Auto-updated every 6 hours via GitHub Actions.</footer>
+  <div class="nav-bar">
+    <div class="tabs">
+      <button class="tab active" id="tabCompanies" type="button">Hiring Companies <span class="num">({len(companies)})</span></button>
+      <button class="tab" id="tabRoles" type="button">All Roles <span class="num">({len(roles_payload)})</span></button>
+    </div>
+    <div class="outreach-meta">
+      <span id="visibleCount" class="num"></span>
+      <span id="outreachCounts"></span>
+    </div>
+  </div>
+
+  <div class="cmd-bar">
+    <div class="search-box">
+      <input id="q" type="search" placeholder="Search company, role, domain, city, or stipend…" autocomplete="off">
+      <span class="kbd-hint">/</span>
+    </div>
+    <div class="filter-group" id="filterGroup">
+      <div class="ms-wrap" data-filter="domain">
+        <button class="ms-btn" type="button">Domain <span class="ms-cnt"></span> ▾</button>
+        <div class="ms-pop"></div>
+      </div>
+      <div class="ms-wrap" data-filter="city">
+        <button class="ms-btn" type="button">City <span class="ms-cnt"></span> ▾</button>
+        <div class="ms-pop"></div>
+      </div>
+      <div class="ms-wrap" data-filter="source">
+        <button class="ms-btn" type="button">Source <span class="ms-cnt"></span> ▾</button>
+        <div class="ms-pop"></div>
+      </div>
+      <div class="ms-wrap" data-filter="cycle">
+        <button class="ms-btn" type="button">Cycle <span class="ms-cnt"></span> ▾</button>
+        <div class="ms-pop"></div>
+      </div>
+      <div class="ms-wrap" data-filter="status" id="statusFilterWrap">
+        <button class="ms-btn" type="button">Status <span class="ms-cnt"></span> ▾</button>
+        <div class="ms-pop"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="active-chips" id="activeChips"></div>
+
+  <div class="table-shell" id="companiesWrap">
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Source</th>
+            <th>Roles</th>
+            <th>Domains</th>
+            <th>City</th>
+            <th>Stipend / Benchmark</th>
+            <th>First Seen</th>
+            <th>Link</th>
+            <th>Outreach</th>
+          </tr>
+        </thead>
+        <tbody id="companiesBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="table-shell" id="rolesWrap" style="display:none">
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>Company</th>
+            <th>Role</th>
+            <th>Domain</th>
+            <th>Cycle</th>
+            <th>City</th>
+            <th>Stipend / Benchmark</th>
+            <th>Posted</th>
+            <th>Apply</th>
+          </tr>
+        </thead>
+        <tbody id="rolesBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <footer>
+    <span>India MBA SIP Desk · Updated every 6 hours · {escape(boards_total)} boards monitored ({escape(fetch_pct)} OK)</span>
+    <span>
+      <a href="api/hiring_companies.json">Companies JSON</a> ·
+      <a href="api/jobs.json">Jobs JSON</a> ·
+      <a href="feed.xml">RSS</a> ·
+      <a href="https://github.com/{escape(repo)}" target="_blank" rel="noopener">GitHub</a>
+    </span>
+  </footer>
+
 </div>
 
 <script>
 (function () {{
   var COMPANIES = {_safe_json(company_payload)};
   var ROLES = {_safe_json(roles_payload)};
-  var DOMAINS = {_safe_json(domains)};
-  var CITIES = {_safe_json(top_cities)};
-  var CYCLES = {_safe_json(cycles)};
+  var OPTIONS = {{
+    domain: {_safe_json(domains)},
+    city: {_safe_json(top_cities)},
+    source: ['Direct ATS', 'Job Portal'],
+    cycle: {_safe_json(cycles)},
+    status: ['Pending', 'Contacted', 'Skip']
+  }};
+  var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
   var STORAGE_KEY = 'iimr_placecom_status_v1';
 
   var statusMap = {{}};
@@ -372,11 +1036,11 @@ def generate(store_data: dict, stats: dict) -> None:
   var state = {{
     tab: 'companies',
     q: '',
-    source: 'All',
-    domain: 'All',
-    city: 'All',
-    cycle: 'All',
-    status: 'All'
+    domain: [],
+    city: [],
+    source: [],
+    cycle: [],
+    status: []
   }};
 
   function esc(s) {{
@@ -387,49 +1051,94 @@ def generate(store_data: dict, stats: dict) -> None:
       .replace(/"/g, '&quot;');
   }}
 
-  function renderChipRow(elId, label, values, stateKey) {{
-    var el = document.getElementById(elId);
-    var html = '<span class="chip-lbl">' + esc(label) + '</span>';
-    ['All'].concat(values).forEach(function (val) {{
-      var active = state[stateKey] === val ? ' active' : '';
-      html += '<button type="button" class="chip' + active + '" data-k="' + stateKey + '" data-v="' + esc(val) + '">' + esc(val) + '</button>';
-    }});
-    el.innerHTML = html;
+  function fmtDate(iso) {{
+    if (!iso || iso.length < 10) return '—';
+    var parts = iso.slice(0, 10).split('-');
+    var m = parseInt(parts[1], 10);
+    if (!m || m < 1 || m > 12) return iso.slice(0, 10);
+    return parts[2] + ' ' + MONTHS[m - 1];
   }}
 
-  function renderAllChips() {{
-    renderChipRow('chipsSource', 'Source', ['Direct ATS', 'Job Portal'], 'source');
-    renderChipRow('chipsDomain', 'Domain', DOMAINS, 'domain');
-    renderChipRow('chipsCity', 'City', CITIES, 'city');
-    renderChipRow('chipsCycle', 'Cycle', CYCLES, 'cycle');
-    var statusRow = document.getElementById('chipsStatus');
-    if (state.tab === 'companies') {{
-      statusRow.style.display = 'flex';
-      renderChipRow('chipsStatus', 'Status', ['Pending', 'Contacted', 'Skip'], 'status');
-    }} else {{
-      statusRow.style.display = 'none';
+  function renderCityCell(primary, allCities) {{
+    var extra = allCities.length > 1 ? allCities.length - 1 : 0;
+    var badge = extra ? '<span class="badge badge-plus" title="' + esc(allCities.join('; ')) + '">+' + extra + '</span>' : '';
+    return '<span>' + esc(primary) + '</span>' + badge;
+  }}
+
+  function renderPayCell(main, sub) {{
+    if (!main && !sub) return '<span class="pay-sub">—</span>';
+    var out = '<div class="pay-main mono">' + esc(main || '—') + '</div>';
+    if (sub) out += '<div class="pay-sub mono">' + esc(sub) + '</div>';
+    return out;
+  }}
+
+  function buildFilterPopovers() {{
+    document.querySelectorAll('.ms-wrap').forEach(function (wrap) {{
+      var key = wrap.dataset.filter;
+      var pop = wrap.querySelector('.ms-pop');
+      var opts = OPTIONS[key] || [];
+      pop.innerHTML = opts.map(function (val) {{
+        var checked = state[key].indexOf(val) !== -1 ? ' checked' : '';
+        return '<label class="ms-opt"><input type="checkbox" data-k="' + key + '" value="' + esc(val) + '"' + checked + '><span>' + esc(val) + '</span></label>';
+      }}).join('');
+      var btn = wrap.querySelector('.ms-btn');
+      var cntEl = wrap.querySelector('.ms-cnt');
+      var n = state[key].length;
+      btn.className = 'ms-btn' + (n ? ' has-val' : '');
+      cntEl.textContent = n ? '· ' + n : '';
+    }});
+    document.getElementById('statusFilterWrap').style.display = state.tab === 'companies' ? '' : 'none';
+  }}
+
+  function renderActiveChips() {{
+    var el = document.getElementById('activeChips');
+    var chips = [];
+    if (state.q) {{
+      chips.push({{ k: 'q', v: state.q, label: 'Search: "' + state.q + '"' }});
     }}
+    ['domain', 'city', 'source', 'cycle', 'status'].forEach(function (k) {{
+      if (k === 'status' && state.tab !== 'companies') return;
+      state[k].forEach(function (v) {{
+        chips.push({{ k: k, v: v, label: k.charAt(0).toUpperCase() + k.slice(1) + ': ' + v }});
+      }});
+    }});
+    if (!chips.length) {{
+      el.className = 'active-chips';
+      el.innerHTML = '';
+      return;
+    }}
+    el.className = 'active-chips show';
+    el.innerHTML = chips.map(function (c) {{
+      return '<span class="achip">' + esc(c.label) + '<button type="button" data-rk="' + esc(c.k) + '" data-rv="' + esc(c.v) + '" aria-label="Remove">×</button></span>';
+    }}).join('') + '<button type="button" class="clear-all" id="clearAllBtn">Clear all</button>';
+  }}
+
+  function anyMatch(selected, values) {{
+    if (!selected.length) return true;
+    for (var i = 0; i < selected.length; i++) {{
+      if (values.indexOf(selected[i]) !== -1) return true;
+    }}
+    return false;
   }}
 
   function matchesCompany(c) {{
-    if (state.source !== 'All' && c.src_kind !== state.source) return false;
-    if (state.domain !== 'All' && c.domains.indexOf(state.domain) === -1) return false;
-    if (state.city !== 'All' && c.city_tags.indexOf(state.city) === -1) return false;
-    if (state.cycle !== 'All' && c.cycles.indexOf(state.cycle) === -1) return false;
-    var st = getStatus(c.key);
-    if (state.status !== 'All' && st !== state.status) return false;
+    if (state.source.length && state.source.indexOf(c.src_kind) === -1) return false;
+    if (!anyMatch(state.domain, c.domains)) return false;
+    if (!anyMatch(state.city, c.city_tags)) return false;
+    if (!anyMatch(state.cycle, c.cycles)) return false;
+    if (state.status.length && state.status.indexOf(getStatus(c.key)) === -1) return false;
     if (state.q) {{
-      var hay = (c.company + ' ' + c.source_type + ' ' + c.domains.join(' ') + ' ' + c.cities + ' ' + c.stipend).toLowerCase();
+      var hay = (c.company + ' ' + c.source_type + ' ' + c.domains.join(' ') + ' ' + c.all_cities.join(' ') + ' ' + c.stipend).toLowerCase();
       if (hay.indexOf(state.q) === -1) return false;
     }}
     return true;
   }}
 
   function matchesRole(r) {{
-    if (state.source !== 'All' && r.src_kind !== state.source) return false;
-    if (state.domain !== 'All' && r.domain !== state.domain) return false;
-    if (state.city !== 'All' && r.city_tags.indexOf(state.city) === -1) return false;
-    if (state.cycle !== 'All' && r.cycle !== state.cycle) return false;
+    if (state.source.length && state.source.indexOf(r.src_kind) === -1) return false;
+    if (state.domain.length && state.domain.indexOf(r.domain) === -1) return false;
+    if (!anyMatch(state.city, r.city_tags)) return false;
+    if (state.cycle.length && state.cycle.indexOf(r.cycle) === -1) return false;
     if (state.q) {{
       var hay = (r.company + ' ' + r.title + ' ' + r.domain + ' ' + r.location + ' ' + r.pay + ' ' + r.skills.join(' ') + ' ' + r.source_type).toLowerCase();
       if (hay.indexOf(state.q) === -1) return false;
@@ -437,83 +1146,89 @@ def generate(store_data: dict, stats: dict) -> None:
     return true;
   }}
 
-  function updateStatusSummary() {{
+  function updateOutreachSummary() {{
     var counts = {{ Pending: 0, Contacted: 0, Skip: 0 }};
     COMPANIES.forEach(function (c) {{
       var s = getStatus(c.key);
       counts[s] = (counts[s] || 0) + 1;
     }});
-    document.getElementById('statusSummary').innerHTML =
-      '<span><i class="dot pending"></i>Pending: <strong>' + counts.Pending + '</strong></span>' +
-      '<span><i class="dot contacted"></i>Contacted: <strong>' + counts.Contacted + '</strong></span>' +
-      '<span><i class="dot skip"></i>Skip: <strong>' + counts.Skip + '</strong></span>';
+    document.getElementById('outreachCounts').innerHTML =
+      state.tab === 'companies'
+        ? '<span class="dot-lbl"><i class="sdot pending"></i>Pending <strong class="num">' + counts.Pending + '</strong></span> ' +
+          '<span class="dot-lbl"><i class="sdot contacted"></i>Contacted <strong class="num">' + counts.Contacted + '</strong></span> ' +
+          '<span class="dot-lbl"><i class="sdot skip"></i>Skip <strong class="num">' + counts.Skip + '</strong></span>'
+        : '';
   }}
 
   function renderCompanies() {{
     var list = COMPANIES.filter(matchesCompany);
+    document.getElementById('visibleCount').textContent = list.length + ' of ' + COMPANIES.length + ' companies';
     var body = document.getElementById('companiesBody');
-    document.getElementById('resultCount').textContent = 'Showing ' + list.length + ' of ' + COMPANIES.length + ' hiring companies';
     if (!list.length) {{
-      body.innerHTML = '<tr><td colspan="9" class="empty">No hiring companies match these filters.</td></tr>';
-      return list;
+      body.innerHTML = '<tr><td colspan="9" class="empty">No hiring companies match your filters.</td></tr>';
+      return;
     }}
     body.innerHTML = list.map(function (c) {{
       var st = getStatus(c.key);
+      var stLow = st.toLowerCase();
       var rowCls = st === 'Skip' ? ' class="row-skip"' : '';
-      var srcCls = c.src_kind === 'Direct ATS' ? 'direct' : 'portal';
-      var domainHtml = c.domains.map(function (d) {{ return '<span class="badge domain">' + esc(d) + '</span>'; }}).join('');
-      var linkHtml = c.sample_url ? '<a class="ext" href="' + esc(c.sample_url) + '" target="_blank" rel="noopener">Open ↗</a>' : '—';
-      var toggleHtml = '<div class="st-group" data-key="' + esc(c.key) + '">' +
-        ['Pending', 'Contacted', 'Skip'].map(function (opt) {{
-          var cls = st === opt ? ' active-' + opt.toLowerCase() : '';
-          return '<button type="button" class="st-btn' + cls + '" data-st="' + opt + '">' + opt + '</button>';
-        }}).join('') +
-      '</div>';
+      var srcCls = c.src_kind === 'Direct ATS' ? 'badge-ats' : 'badge-portal';
+      var domainHtml = c.domains.map(function (d) {{ return '<span class="badge badge-domain">' + esc(d) + '</span>'; }}).join('');
+      var linkHtml = c.sample_url ? '<a class="ext-icon" href="' + esc(c.sample_url) + '" target="_blank" rel="noopener" title="Open career page">↗</a>' : '—';
+      var outreachHtml =
+        '<div class="outreach-wrap" data-key="' + esc(c.key) + '">' +
+          '<button type="button" class="status-pill ' + stLow + '">' +
+            '<i class="sdot ' + stLow + '"></i>' + esc(st) + ' ▾' +
+          '</button>' +
+          '<div class="status-menu">' +
+            ['Pending', 'Contacted', 'Skip'].map(function (opt) {{
+              return '<button type="button" class="status-opt" data-st="' + opt + '"><i class="sdot ' + opt.toLowerCase() + '"></i>' + opt + '</button>';
+            }}).join('') +
+          '</div>' +
+        '</div>';
       return '<tr' + rowCls + '>' +
-        '<td><strong>' + esc(c.company) + '</strong></td>' +
+        '<td><div class="comp-cell"><span class="mono-avatar">' + esc(c.mono) + '</span><span class="comp-name">' + esc(c.company) + '</span></div></td>' +
         '<td><span class="badge ' + srcCls + '">' + esc(c.source_type) + '</span></td>' +
-        '<td><strong>' + c.active_roles + '</strong></td>' +
+        '<td class="num"><strong>' + c.active_roles + '</strong></td>' +
         '<td>' + domainHtml + '</td>' +
-        '<td>' + esc(c.cities) + '</td>' +
-        '<td class="muted">' + esc(c.stipend || '—') + '</td>' +
-        '<td class="muted">' + esc(c.first_seen || '—') + '</td>' +
+        '<td>' + renderCityCell(c.primary_city, c.all_cities) + '</td>' +
+        '<td>' + renderPayCell(c.pay_main, c.pay_sub) + '</td>' +
+        '<td class="date-cell mono">' + esc(fmtDate(c.first_seen)) + '</td>' +
         '<td>' + linkHtml + '</td>' +
-        '<td>' + toggleHtml + '</td>' +
+        '<td>' + outreachHtml + '</td>' +
       '</tr>';
     }}).join('');
-    return list;
   }}
 
   function renderRoles() {{
     var list = ROLES.filter(matchesRole);
+    document.getElementById('visibleCount').textContent = list.length + ' of ' + ROLES.length + ' roles';
     var body = document.getElementById('rolesBody');
-    document.getElementById('resultCount').textContent = 'Showing ' + list.length + ' of ' + ROLES.length + ' active roles';
     if (!list.length) {{
-      body.innerHTML = '<tr><td colspan="8" class="empty">No roles match these filters.</td></tr>';
-      return list;
+      body.innerHTML = '<tr><td colspan="8" class="empty">No roles match your filters.</td></tr>';
+      return;
     }}
     body.innerHTML = list.map(function (r) {{
-      var srcCls = r.src_kind === 'Direct ATS' ? 'direct' : 'portal';
-      var skHtml = r.skills.length ? '<div>' + r.skills.map(function (s) {{ return '<span class="badge sk">' + esc(s) + '</span>'; }}).join('') + '</div>' : '';
+      var srcCls = r.src_kind === 'Direct ATS' ? 'badge-ats' : 'badge-portal';
       var cyc = r.cycle + (r.inferred ? ' ~' : '');
-      var linkHtml = r.url ? '<a class="ext" href="' + esc(r.url) + '" target="_blank" rel="noopener">Apply ↗</a>' : '—';
+      var linkHtml = r.url ? '<a class="ext-icon" href="' + esc(r.url) + '" target="_blank" rel="noopener" title="Apply">↗</a>' : '—';
       return '<tr>' +
-        '<td><strong>' + esc(r.company) + '</strong><div><span class="badge ' + srcCls + '">' + esc(r.source_type) + '</span></div></td>' +
-        '<td>' + esc(r.title) + skHtml + '</td>' +
-        '<td><span class="badge domain">' + esc(r.domain) + '</span></td>' +
-        '<td><span class="badge portal">' + esc(cyc) + '</span></td>' +
-        '<td>' + esc(r.location) + '</td>' +
-        '<td class="muted">' + esc(r.pay || '—') + '</td>' +
-        '<td class="muted">' + esc(r.posted) + '</td>' +
+        '<td><div class="comp-cell"><span class="mono-avatar">' + esc(r.mono) + '</span><div><div class="comp-name">' + esc(r.company) + '</div><span class="badge ' + srcCls + '">' + esc(r.source_type) + '</span></div></div></td>' +
+        '<td><strong>' + esc(r.title) + '</strong>' + (r.skills.length ? '<div class="comp-sub">' + esc(r.skills.join(' · ')) + '</div>' : '') + '</td>' +
+        '<td><span class="badge badge-domain">' + esc(r.domain) + '</span></td>' +
+        '<td class="mono">' + esc(cyc) + '</td>' +
+        '<td>' + renderCityCell(r.primary_city, r.all_cities) + '</td>' +
+        '<td>' + renderPayCell(r.pay_main, r.pay_sub) + '</td>' +
+        '<td class="date-cell mono">' + esc(fmtDate(r.posted)) + '</td>' +
         '<td>' + linkHtml + '</td>' +
       '</tr>';
     }}).join('');
-    return list;
   }}
 
   function render() {{
-    renderAllChips();
-    updateStatusSummary();
+    buildFilterPopovers();
+    renderActiveChips();
+    updateOutreachSummary();
     document.getElementById('tabCompanies').className = 'tab' + (state.tab === 'companies' ? ' active' : '');
     document.getElementById('tabRoles').className = 'tab' + (state.tab === 'roles' ? ' active' : '');
     document.getElementById('companiesWrap').style.display = state.tab === 'companies' ? '' : 'none';
@@ -534,18 +1249,18 @@ def generate(store_data: dict, stats: dict) -> None:
     var rows, filename;
     if (state.tab === 'companies') {{
       var list = COMPANIES.filter(matchesCompany);
-      rows = [['Company', 'Source/ATS Type', 'Active MBA Roles Count', 'Domains', 'Cities', 'Stipend/Benchmark', 'Sample Role URL', 'First Seen Date', 'PlaceCom Status']];
+      rows = [['Company', 'Source/ATS Type', 'Active MBA Roles Count', 'Domains', 'Cities', 'Stipend/Benchmark', 'Sample Role URL', 'First Seen Date', 'Outreach Status']];
       list.forEach(function (c) {{
-        rows.push([c.company, c.source_type, c.active_roles, c.domains.join('; '), c.cities, c.stipend, c.sample_url, c.first_seen, getStatus(c.key)]);
+        rows.push([c.company, c.source_type, c.active_roles, c.domains.join('; '), c.all_cities.join('; '), c.stipend, c.sample_url, c.first_seen, getStatus(c.key)]);
       }});
-      filename = 'placecom-hiring-companies.csv';
+      filename = 'mba-sip-hiring-companies-filtered.csv';
     }} else {{
       var rlist = ROLES.filter(matchesRole);
       rows = [['Company', 'Source/ATS Type', 'Title', 'Domain', 'Cycle', 'Location', 'Stipend/Benchmark', 'Skills', 'Posted', 'URL']];
       rlist.forEach(function (r) {{
         rows.push([r.company, r.source_type, r.title, r.domain, r.cycle, r.location, r.pay, r.skills.join('; '), r.posted, r.url]);
       }});
-      filename = 'placecom-all-roles.csv';
+      filename = 'mba-sip-all-roles-filtered.csv';
     }}
     var csv = rows.map(function (row) {{ return row.map(csvCell).join(','); }}).join('\\n');
     var blob = new Blob([csv], {{ type: 'text/csv;charset=utf-8;' }});
@@ -557,10 +1272,17 @@ def generate(store_data: dict, stats: dict) -> None:
     document.body.removeChild(a);
   }}
 
+  function closeAllMenus() {{
+    document.querySelectorAll('.ms-pop.open, .menu-pop.open, .status-menu.open').forEach(function (el) {{
+      el.classList.remove('open');
+    }});
+  }}
+
   document.getElementById('q').addEventListener('input', function (e) {{
     state.q = e.target.value.trim().toLowerCase();
     render();
   }});
+
   document.getElementById('tabCompanies').addEventListener('click', function () {{
     state.tab = 'companies';
     render();
@@ -569,33 +1291,101 @@ def generate(store_data: dict, stats: dict) -> None:
     state.tab = 'roles';
     render();
   }});
-  document.getElementById('resetFilters').addEventListener('click', function () {{
-    state.q = '';
-    state.source = 'All';
-    state.domain = 'All';
-    state.city = 'All';
-    state.cycle = 'All';
-    state.status = 'All';
-    document.getElementById('q').value = '';
+
+  document.getElementById('exportToggle').addEventListener('click', function (e) {{
+    e.stopPropagation();
+    var menu = document.getElementById('exportMenu');
+    var wasOpen = menu.classList.contains('open');
+    closeAllMenus();
+    if (!wasOpen) menu.classList.add('open');
+  }});
+  document.getElementById('exportFilteredBtn').addEventListener('click', function () {{
+    closeAllMenus();
+    exportFilteredCSV();
+  }});
+
+  document.getElementById('filterGroup').addEventListener('click', function (e) {{
+    var btn = e.target.closest('.ms-btn');
+    if (btn) {{
+      e.stopPropagation();
+      var pop = btn.parentElement.querySelector('.ms-pop');
+      var wasOpen = pop.classList.contains('open');
+      closeAllMenus();
+      if (!wasOpen) pop.classList.add('open');
+      return;
+    }}
+    if (e.target.closest('.ms-pop')) e.stopPropagation();
+  }});
+
+  document.getElementById('filterGroup').addEventListener('change', function (e) {{
+    var cb = e.target;
+    if (!cb || cb.type !== 'checkbox') return;
+    var k = cb.dataset.k;
+    var v = cb.value;
+    var arr = state[k];
+    var idx = arr.indexOf(v);
+    if (cb.checked && idx === -1) arr.push(v);
+    else if (!cb.checked && idx !== -1) arr.splice(idx, 1);
     render();
   }});
-  document.getElementById('exportBtn').addEventListener('click', exportFilteredCSV);
 
-  document.querySelector('.controls').addEventListener('click', function (e) {{
-    var btn = e.target.closest('.chip');
+  document.getElementById('activeChips').addEventListener('click', function (e) {{
+    if (e.target.id === 'clearAllBtn') {{
+      state.q = '';
+      state.domain = [];
+      state.city = [];
+      state.source = [];
+      state.cycle = [];
+      state.status = [];
+      document.getElementById('q').value = '';
+      render();
+      return;
+    }}
+    var btn = e.target.closest('button[data-rk]');
     if (!btn) return;
-    state[btn.dataset.k] = btn.dataset.v;
+    var k = btn.dataset.rk;
+    var v = btn.dataset.rv;
+    if (k === 'q') {{
+      state.q = '';
+      document.getElementById('q').value = '';
+    }} else {{
+      state[k] = state[k].filter(function (item) {{ return item !== v; }});
+    }}
     render();
   }});
 
   document.getElementById('companiesBody').addEventListener('click', function (e) {{
-    var btn = e.target.closest('.st-btn');
-    if (!btn) return;
-    var grp = btn.closest('.st-group');
-    if (!grp) return;
-    statusMap[grp.dataset.key] = btn.dataset.st;
-    saveStatus();
-    render();
+    var pill = e.target.closest('.status-pill');
+    if (pill) {{
+      e.stopPropagation();
+      var menu = pill.parentElement.querySelector('.status-menu');
+      var wasOpen = menu.classList.contains('open');
+      closeAllMenus();
+      if (!wasOpen) menu.classList.add('open');
+      return;
+    }}
+    var opt = e.target.closest('.status-opt');
+    if (opt) {{
+      e.stopPropagation();
+      var wrap = opt.closest('.outreach-wrap');
+      statusMap[wrap.dataset.key] = opt.dataset.st;
+      saveStatus();
+      closeAllMenus();
+      render();
+    }}
+  }});
+
+  document.addEventListener('click', closeAllMenus);
+  document.addEventListener('keydown', function (e) {{
+    if (e.key === '/' && document.activeElement.tagName !== 'INPUT') {{
+      e.preventDefault();
+      document.getElementById('q').focus();
+    }} else if (e.key === 'Escape') {{
+      closeAllMenus();
+      if (document.activeElement === document.getElementById('q')) {{
+        document.getElementById('q').blur();
+      }}
+    }}
   }});
 
   render();
