@@ -15,16 +15,19 @@ DEFAULTS = {
     "cycles": ["Summer 2027", "Spring 2027", "Winter 2026"],
     "default_cycle": "Summer 2027",
     "rolling_label": "Rolling / Live Project",
-    "regions": ["India", "Remote"],
+    "regions": ["India"],
     "role_scope": "mba",
-    "portal_min_stipend_inr": 20000,
-    "portal_min_total_stipend_inr": 40000,
-    "internshala_enabled": True,
+    "min_monthly_stipend_inr": 25000,
+    "portal_min_stipend_inr": 25000,
+    "portal_min_total_stipend_inr": 50000,
+    "internshala_enabled": False,
     "include_ypatodkar": False,
     "include_yc_waas": False,
+    "dashboard_url": "https://mba-sip-daily-update.netlify.app/",
+    "repo_slug": "saxenasahilas/mba-sip-radar",
 }
 
-_FALLBACK_REPO = "saxenasahilas/mba-sip-rada"
+_FALLBACK_REPO = "saxenasahilas/mba-sip-radar"
 
 _INDIA_TOKENS = {"india", "in", "bharat"}
 _REMOTE_TOKENS = {"remote", "wfh", "work from home", "anywhere"}
@@ -34,7 +37,10 @@ _GLOBAL_TOKENS = {"global", "international", "worldwide", "any", "all"}
 
 
 def repo_slug() -> str:
-    """'owner/name' for this repo: from Actions env, else the git remote."""
+    """'owner/name' for public links: config override, Actions env, else git remote."""
+    cfg_slug = (load_config().get("repo_slug") or "").strip()
+    if cfg_slug and "/" in cfg_slug:
+        return cfg_slug
     env = os.environ.get("GITHUB_REPOSITORY")
     if env and "/" in env:
         return env
@@ -46,6 +52,11 @@ def repo_slug() -> str:
     except OSError:
         pass
     return _FALLBACK_REPO
+
+
+def dashboard_url(cfg: dict | None = None) -> str:
+    cfg = cfg if cfg is not None else load_config()
+    return str(cfg.get("dashboard_url") or DEFAULTS["dashboard_url"])
 
 
 def pages_base() -> str:
@@ -187,12 +198,12 @@ def rolling_label(cfg: dict) -> str:
 
 def portal_min_stipend_inr(cfg: dict) -> int:
     """Minimum monthly INR stipend required for job portals (Unstop/Internshala)."""
-    return int(cfg.get("portal_min_stipend_inr", 20000))
+    return int(cfg.get("min_monthly_stipend_inr") or cfg.get("portal_min_stipend_inr", 25000))
 
 
 def portal_min_total_stipend_inr(cfg: dict) -> int:
     """Minimum lump-sum/2-month INR stipend required for job portals."""
-    return int(cfg.get("portal_min_total_stipend_inr", 40000))
+    return int(cfg.get("portal_min_total_stipend_inr") or portal_min_stipend_inr(cfg) * 2)
 
 
 PORTAL_SOURCES = frozenset(
@@ -204,10 +215,15 @@ def is_portal_source(source: str | None) -> bool:
     return (source or "").lower() in PORTAL_SOURCES
 
 
+def source_bucket(source: str | None) -> str:
+    """Coarse outreach source classification: 'ATS Direct' or 'Portal'."""
+    return "Portal" if is_portal_source(source) else "ATS Direct"
+
+
 def source_type_label(source: str | None) -> str:
-    """Human-readable outreach tag: Direct ATS vs Job Portal."""
+    """Human-readable outreach tag: ATS Direct vs Portal."""
     src = (source or "unknown").lower()
-    return f"Job Portal ({src})" if src in PORTAL_SOURCES else f"Direct ATS ({src})"
+    return f"Portal ({src})" if src in PORTAL_SOURCES else f"ATS Direct ({src})"
 
 
 def list_sort(cfg: dict) -> str:

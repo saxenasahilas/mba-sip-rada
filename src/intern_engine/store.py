@@ -50,6 +50,9 @@ _REFRESH_FIELDS = (
     "source",
     "company_slug",
     "scope",
+    "source_type",
+    "signal_tier",
+    "duration",
 )
 
 # Fields enrichment fills in. These only ever move from null to a value, so a

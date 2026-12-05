@@ -1,3 +1,3 @@
-"""Intern Engine India — auto-updating tech internship aggregator for India."""
+"""MBA SIP Radar India — auto-updating MBA summer internship tracker for India."""
 
-__version__ = "1.0.0"
+__version__ = "2.0.0"

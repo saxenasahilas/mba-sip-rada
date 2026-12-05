@@ -7,10 +7,11 @@ import io
 import json
 import os
 import re
+import urllib.parse
 from datetime import UTC, datetime, timedelta
-from html import escape
+from html import unescape
 
-from . import compensation, config, filters, paths, priority
+from . import compensation, config, filters, paths, priority, quality
 
 # "Infosys Ltd." / "Infosys Limited" / "Infosys" should all match one line in
 # companies.txt. Everything that is not a letter or digit is noise for that
@@ -29,13 +30,12 @@ def _norm(name: str) -> str:
 
 
 def _cell(value) -> str:
-    """Escape one value for a Markdown table cell.
+    """Clean and escape one value for a Markdown table cell.
 
-    A raw `|` ends the cell, and ATS location strings carry them freely
-    ("United States | Remote"). Unescaped, one such role silently reflows the
-    rest of its row into the wrong columns. Newlines break the row outright.
+    Unescapes HTML entities ('&amp;', '&#x27;') so company names and titles
+    render cleanly, while still escaping literal '|' pipes and newlines.
     """
-    text = escape(str(value if value is not None else ""))
+    text = unescape(str(value if value is not None else ""))
     return text.replace("|", "\\|").replace("\n", " ").replace("\r", " ")
 
 
@@ -162,13 +162,13 @@ def _select(records: list[dict], cfg: dict, label: str) -> list[dict]:
     per_company = config.max_per_company(cfg)
 
     if per_company > 0:
-        # Newest first inside each company, then keep the cap, so the roles
-        # that survive for a big tenant are its freshest.
         ranked = sorted(records, key=_sort_key, reverse=True)
+        if config.list_sort(cfg) == "priority":
+            ranked.sort(key=priority.sort_tuple)
         seen: dict[str, int] = {}
         kept: list[dict] = []
         for job in ranked:
-            key = (job.get("company") or "").lower().strip()
+            key = quality.canonical_company_key(job.get("company") or "") or (job.get("company") or "").lower().strip()
             if seen.get(key, 0) >= per_company:
                 continue
             seen[key] = seen.get(key, 0) + 1
@@ -180,29 +180,22 @@ def _select(records: list[dict], cfg: dict, label: str) -> list[dict]:
         or config.section_limit(cfg, cycle)
         or config.section_limit(cfg, "default")
     )
-    if not limit:
-        return records
-
-    # Strictly newest posted date first, undated rows below dated ones.
-    # This used to re-sort by company prestige on top of recency, which meant
-    # a two-week-old Google role could sit above today's — a live list read
-    # that way is not sorted by date at all. The curated order is still
-    # available via `list_sort: "priority"` for anyone who wants it.
     scored = sorted(records, key=_sort_key, reverse=True)
     if config.list_sort(cfg) == "priority":
-        # Stable sort, so recency still orders the rows inside each band.
-        scored.sort(key=lambda r: priority.rank(r.get("company", "")))
-    return scored[:limit]
+        scored.sort(key=priority.sort_tuple)
+    return scored[:limit] if limit else scored
 
 
-def _group(records: list[dict], cycles: list[str], rolling_label: str = "Rolling / Live Project") -> dict[str, list[dict]]:
-    """Bucket roles by cycle and whether they are remote."""
+def _group(records: list[dict], cycles: list[str], rolling_label: str = "Rolling / Live Project", split_remote: bool = False) -> dict[str, list[dict]]:
+    """Bucket roles by cycle (folding India Remote-First into <cycle> (India) when India-only)."""
     sections: dict[str, list[dict]] = {}
     for cycle in cycles:
         sections[f"{cycle} (India)"] = []
-        sections[f"{cycle} (Remote)"] = []
+        if split_remote:
+            sections[f"{cycle} (Remote)"] = []
     sections[f"{rolling_label} (India)"] = []
-    sections[f"{rolling_label} (Remote)"] = []
+    if split_remote:
+        sections[f"{rolling_label} (Remote)"] = []
     sections[GLOBAL_SECTION] = []
 
     for job in records:
@@ -210,11 +203,9 @@ def _group(records: list[dict], cycles: list[str], rolling_label: str = "Rolling
             sections[GLOBAL_SECTION].append(job)
             continue
         season = job.get("season") or rolling_label
-        label = (
-            f"{season} (Remote)"
-            if filters.is_remote_or_hybrid(job.get("location", ""))
-            else f"{season} (India)"
-        )
+        loc = job.get("location", "")
+        is_rem = split_remote and filters.is_remote_or_hybrid(loc) and not filters.is_india(loc)
+        label = f"{season} (Remote)" if is_rem else f"{season} (India)"
         sections.setdefault(label, []).append(job)
 
     for label in sections:
@@ -248,17 +239,23 @@ def generate(store_data: dict, stats: dict | None = None) -> dict:
             f"company_filter: {len(open_jobs)}/{before} roles match companies.txt"
         )
 
-    sections = _group(open_jobs, cycle_list, rolling_label=rolling_label)
+    sections = _group(
+        open_jobs,
+        cycle_list,
+        rolling_label=rolling_label,
+        split_remote=config.want_remote(cfg),
+    )
     sections[GLOBAL_SECTION] = sections.pop(GLOBAL_SECTION)
+    dash_url = config.dashboard_url(cfg)
 
     lines = [
         '<div align="center">',
-        "  <h1>\U0001f1ee\U0001f1f3 India MBA Summer Internships — IIM Raipur PlaceCom</h1>",
+        "  <h1>\U0001f1ee\U0001f1f3 India MBA Summer Internships</h1>",
         "  <p><strong>Self-updating engine tracking MBA Summer Internships (SIP), "
         "Management Trainee roles, and Live Projects across India.</strong></p>",
         "  <p>",
-        f'    <a href="https://{owner.lower()}.github.io/{name}/">',
-        '      <img src="https://img.shields.io/badge/Live_Dashboard-000000?style=for-the-badge&logo=github&logoColor=white" alt="Live Dashboard" />',
+        f'    <a href="{dash_url}">',
+        '      <img src="https://img.shields.io/badge/Live_Dashboard-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Dashboard" />',
         "    </a>",
         f'    <a href="https://github.com/{repo}/blob/main/data/hiring_companies.csv">',
         '      <img src="https://img.shields.io/badge/PlaceCom_Calling_DB-16a34a?style=for-the-badge" alt="Hiring Companies CSV" />',
@@ -316,10 +313,15 @@ def generate(store_data: dict, stats: dict | None = None) -> dict:
                 inferred_count += 1
             specs = _specs(job) or "—"
             skills = _skill_tags(job)
+            src_tag = config.source_bucket(job.get("source"))
+            dur = job.get("duration") or filters.detect_duration(
+                job.get("title", ""), job.get("season", "")
+            )
+            dur_note = f" `{dur}`" if dur and dur != "Summer SIP" else ""
             lines.append(
                 f"| **{_cell(job.get('company', ''))}** "
-                f"| {_cell(job.get('title', ''))}{tilde}{flag} "
-                f"| `{_cell(job.get('category', ''))}` "
+                f"| {_cell(job.get('title', ''))}{tilde}{flag}{dur_note} "
+                f"| `{_cell(job.get('category', ''))}` · _{src_tag}_ "
                 f"| {specs} | {_cell(_short_location(job.get('location', '')))} "
                 f"| {_pretty_date(job)} | {apply_link} |"
             )
@@ -411,9 +413,8 @@ def generate(store_data: dict, stats: dict | None = None) -> dict:
             "to click. The full source is in this repo.",
             "",
             "Companies are found two ways: dataset mining for ATS tokens, and "
-            "InternDoer's public feed used purely as a list of which employers are "
-            "hiring in India. Either way the roles come from each employer's own "
-            "careers system.",
+            "InternDoor's public seed list plus Indian MBA recruiter lists in `companies.txt`. "
+            "Direct ATS roles come straight from each employer's careers system.",
             "",
             "## Scope",
             "",
@@ -480,7 +481,7 @@ def _engine_line(stats: dict, open_jobs: list[dict]) -> str:
     return (
         "_Engine (last run): "
         + " · ".join(bits)
-        + ". One async pass an hour, with retry/backoff, per-host rate "
+        + ". One async pass every 6 hours, with retry/backoff, per-host rate "
         "limits and a circuit breaker that quarantines dead endpoints._"
     )
 
@@ -531,7 +532,9 @@ def _company_count() -> int:
 _CSV_FIELDS = [
     "company",
     "source_type",
+    "signal_tier",
     "title",
+    "duration",
     "season",
     "season_inferred",
     "category",
@@ -557,7 +560,9 @@ def _write_csv(jobs: list[dict]) -> None:
         [
             "Company",
             "Source/ATS Type",
+            "Signal Tier",
             "Title",
+            "Duration",
             "Cycle",
             "Cycle Inferred",
             "Domain",
@@ -580,6 +585,14 @@ def _write_csv(jobs: list[dict]) -> None:
         for field in _CSV_FIELDS:
             if field == "source_type":
                 value = config.source_type_label(job.get("source"))
+            elif field == "duration":
+                value = job.get("duration") or filters.detect_duration(
+                    job.get("title", ""), job.get("season", "")
+                )
+            elif field == "signal_tier":
+                value = job.get("signal_tier") or priority.signal_tier(
+                    job.get("company", ""), job.get("source")
+                )
             else:
                 value = job.get(field)
             if field == "skills" and isinstance(value, list):
@@ -595,8 +608,17 @@ def _write_csv(jobs: list[dict]) -> None:
 
 def _company_group_key(name: str) -> str:
     """Fold company names for deduplicating PlaceCom calling-DB rows."""
-    norm = compensation.normalize_company(name)
-    return norm or _norm(name) or (name or "").strip().lower()
+    key = quality.canonical_company_key(name)
+    return key or _norm(name) or (name or "").strip().lower()
+
+
+def linkedin_hr_search_url(company: str) -> str:
+    """One-click LinkedIn People search for Campus Recruiting / Talent Acquisition in India."""
+    encoded = urllib.parse.quote_plus((company or "").strip())
+    return (
+        f"https://www.linkedin.com/search/results/people/"
+        f"?keywords={encoded}+Campus+Recruiting+OR+Talent+Acquisition+India"
+    )
 
 
 def _best_benchmark(company: str, jobs: list[dict]) -> str:
@@ -620,7 +642,7 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
     """Deduplicate active jobs into one structured outreach record per company."""
     grouped: dict[str, list[dict]] = {}
     for job in jobs:
-        comp = (job.get("company") or "").strip()
+        comp = unescape((job.get("company") or "").strip())
         if not comp:
             continue
         grouped.setdefault(_company_group_key(comp), []).append(job)
@@ -628,12 +650,21 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
     entries: list[tuple[tuple, dict]] = []
     for key, group in grouped.items():
         direct_jobs = [j for j in group if not config.is_portal_source(j.get("source"))]
+        portal_jobs = [j for j in group if config.is_portal_source(j.get("source"))]
         name_pool = direct_jobs or group
-        display_name = min(
-            (str(j.get("company") or "").strip() for j in name_pool if j.get("company")),
+        raw_display = min(
+            (unescape(str(j.get("company") or "")).strip() for j in name_pool if j.get("company")),
             key=lambda n: (len(n), n.lower()),
             default="",
         )
+        display_name = quality.preferred_company_name(raw_display, is_direct=bool(direct_jobs))
+
+        if direct_jobs and portal_jobs:
+            coarse_type = "Mixed"
+        elif direct_jobs:
+            coarse_type = "ATS Direct"
+        else:
+            coarse_type = "Portal"
 
         src_labels: list[str] = []
         for j in sorted(group, key=lambda r: config.is_portal_source(r.get("source"))):
@@ -641,11 +672,11 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
             if lbl not in src_labels:
                 src_labels.append(lbl)
 
-        domains = sorted({str(j.get("category") or "").strip() for j in group if j.get("category")})
+        domains = sorted({unescape(str(j.get("category") or "")).strip() for j in group if j.get("category")})
         cycles = sorted({str(j.get("season") or "").strip() for j in group if j.get("season")})
         cities: list[str] = []
         for j in group:
-            raw_loc = (j.get("location") or "").strip()
+            raw_loc = unescape((j.get("location") or "").strip())
             for part in re.split(r"[;|/]", raw_loc):
                 c = part.strip()
                 if c and c != "—" and c not in cities:
@@ -661,6 +692,7 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
             ),
         )
         sample_url = next((j.get("url") or "" for j in ordered if j.get("url")), "")
+        hr_url = linkedin_hr_search_url(display_name)
 
         first_seen_dates = [
             (j.get("first_seen_at") or "")[:10]
@@ -681,7 +713,8 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
                 {
                     "company": display_name,
                     "company_key": key,
-                    "source_type": "; ".join(src_labels),
+                    "source_type": coarse_type,
+                    "source_detail": "; ".join(src_labels),
                     "is_direct": bool(direct_jobs),
                     "active_roles": len(group),
                     "domains": domains,
@@ -689,6 +722,7 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
                     "cities": cities or ["India"],
                     "stipend": stipend,
                     "sample_url": sample_url,
+                    "linkedin_hr_search_url": hr_url,
                     "first_seen": first_seen,
                 },
             )
@@ -707,12 +741,14 @@ def _write_hiring_companies_csv(jobs: list[dict]) -> int:
     writer.writerow(
         [
             "Company",
-            "Source/ATS Type",
+            "source_type",
+            "Source/ATS Detail",
             "Active MBA Roles Count",
             "Domains",
             "Cities",
             "Stipend/Benchmark",
             "Sample Role URL",
+            "linkedin_hr_search_url",
             "First Seen Date",
         ]
     )
@@ -723,11 +759,13 @@ def _write_hiring_companies_csv(jobs: list[dict]) -> int:
             [
                 c["company"],
                 c["source_type"],
+                c["source_detail"],
                 c["active_roles"],
                 "; ".join(c["domains"]),
                 cities_str or "India",
                 c["stipend"],
                 c["sample_url"],
+                c["linkedin_hr_search_url"],
                 c["first_seen"],
             ]
         )

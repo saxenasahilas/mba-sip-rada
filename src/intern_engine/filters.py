@@ -193,6 +193,78 @@ _ROLLING_TITLE_RE = re.compile(
     r"\b(live\s+project|management\s+trainee|rolling|off[\s-]?cycle)\b",
     re.IGNORECASE,
 )
+_LONG_DURATION_RE = re.compile(
+    r"\b("
+    r"6[\s-]*months?|six[\s-]+months?|"
+    r"jan(?:uary)?\s*[-–—to]+\s*jun(?:e)?|"
+    r"immediate\s+join(?:er|ing)s?|"
+    r"full[\s-]?time\s+intern(?:ship)?s?"
+    r")\b",
+    re.IGNORECASE,
+)
+_STIPEND_NUM_RE = re.compile(r"(\d[\d,]*(?:\.\d+)?)")
+
+
+def detect_duration(title: str, season: str = "", description: str = "") -> str:
+    """Tag role duration: '6-Mo / Immediate', 'Rolling / Live Project', or 'Summer SIP'."""
+    if title and _LONG_DURATION_RE.search(title):
+        return "6-Mo / Immediate"
+    if description and re.search(
+        r"\b(duration\s*[:\-]?\s*6\s*months?|6[\s-]*month\s+(?:internship|co-op)|jan(?:uary)?\s*[-–—to]+\s*jun(?:e)?\s*20\d\d)\b",
+        description,
+        re.I,
+    ):
+        return "6-Mo / Immediate"
+    if season == "Rolling / Live Project" or is_rolling_title(title):
+        return "Rolling / Live Project"
+    return "Summer SIP"
+
+
+def stipend_meets_floor(stipend_text: str | None, min_monthly_inr: int = 25000) -> bool:
+    """Drop portal listings that explicitly state an INR stipend below min_monthly_inr.
+
+    Roles with unstated pay (None / empty / non-INR) return True so unstated
+    MNC / ATS Direct postings are always preserved.
+    """
+    if not stipend_text:
+        return True
+    s = str(stipend_text).strip()
+    if not s:
+        return True
+    low = s.lower()
+    if any(bad in low for bad in ("unpaid", "no stipend", "zero stipend")):
+        return False
+    # Only judge explicit INR amounts (₹ / rs / inr / lpa / k/mo)
+    if not any(tok in low for tok in ("₹", "rs", "inr", "lpa", "/mo", "month", "annual", "total", "lump")):
+        return True
+    if "$" in s or "usd" in low:
+        return True
+
+    raw_nums = _STIPEND_NUM_RE.findall(s)
+    if not raw_nums:
+        return True
+    vals = []
+    for n in raw_nums:
+        val = float(n.replace(",", ""))
+        # Handle "25k" / "1.2L"
+        if re.search(rf"{re.escape(n)}\s*k\b", low):
+            val *= 1000
+        elif re.search(rf"{re.escape(n)}\s*(?:l|lac|lakh|lakhs)\b", low):
+            val *= 100000
+        vals.append(val)
+    hi = max(vals)
+    lo = min(vals)
+
+    if "lpa" in low:
+        return hi * 100000 >= min_monthly_inr * 12
+    if any(tok in low for tok in ("annual", "year", "yr")):
+        return hi >= min_monthly_inr * 12
+    if "week" in low:
+        return hi >= (min_monthly_inr / 4)
+    if any(tok in low for tok in ("total", "lump", "fixed", "project")):
+        return hi >= min_monthly_inr * 2
+    # Monthly
+    return hi >= min_monthly_inr and (len(vals) == 1 or lo >= min_monthly_inr * 0.6)
 
 
 def is_noise(title: str, description: str = "", stipend: str | None = None) -> bool:

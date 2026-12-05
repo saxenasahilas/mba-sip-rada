@@ -1,14 +1,15 @@
 ---
-name: intern-engine-india
-description: Architecture and maintenance notes for the India tech internship tracking engine. Use when adding an ATS connector, changing filters or region handling, editing the job store schema, or debugging why roles are missing or miscategorised.
+name: mba-sip-radar
+description: Architecture and maintenance notes for MBA SIP Radar India. Use when adding an ATS connector, changing MBA filters or region handling, editing the job store schema, or debugging why roles are missing or miscategorised.
 ---
 
-# Intern Engine India
+# MBA SIP Radar India
 
-A GitHub-Actions engine that polls company ATS hiring feeds, keeps India-based
-tech internships, and regenerates README.md, docs/index.html, docs/feed.xml and
-docs/api/*.json on every run. Python 3.11, no database — all state is JSON under
-`data/`.
+A GitHub-Actions engine that polls company ATS hiring feeds and Indian job
+portals every 6 hours, keeps India-based MBA internships (SIP, Management
+Trainees, Live Projects), and regenerates README.md, data/hiring_companies.csv,
+docs/index.html, docs/feed.xml and docs/api/*.json on every run. Python 3.11,
+no database — all state is JSON under `data/`, hosted on Netlify via `docs/`.
 
 ## The shape of a run
 

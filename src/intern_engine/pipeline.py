@@ -15,6 +15,7 @@ renderer can never take down a scrape.
 from __future__ import annotations
 
 import asyncio
+import html
 import json
 import os
 import re
@@ -35,6 +36,7 @@ from . import (
     linkcheck,
     models,
     paths,
+    priority,
     quality,
     store,
 )
@@ -180,22 +182,43 @@ async def _fetch_all(companies: list[dict], enrich_after):
 
 
 def _dedup(jobs: list) -> list:
-    """Collapse the same role seen more than once (e.g. via two ATS).
+    """Collapse the same role seen more than once across ATS / portals.
 
-    Keyed by company + normalized title; a posting carrying a real date wins
-    over one without.
+    1) Normalizes company names via quality.canonical_company_key() (strips
+       legal/regional suffixes and maps aliases like 'G-P' -> 'Globalization
+       Partners', 'Motorola' -> 'Motorola Solutions').
+    2) ATS Direct always beats Portal; dated beats undated; higher tier wins.
+    3) Drops Portal duplicates whenever the same (canonical_company, category)
+       already exists on an ATS Direct board.
     """
-    jobs = sorted(jobs, key=lambda j: (j.posted_at is None,))
-    seen: set[tuple[str, str]] = set()
+    jobs = sorted(
+        jobs,
+        key=lambda j: (
+            0 if not config.is_portal_source(j.source) else 1,
+            j.posted_at is None,
+            getattr(j, "signal_tier", 2),
+            priority.rank(j.company),
+        ),
+    )
+    seen_titles: set[tuple[str, str]] = set()
+    direct_categories: set[tuple[str, str]] = set()
     unique = []
     for job in jobs:
-        key = (
-            job.company.lower().strip(),
-            re.sub(r"[^a-z0-9]+", "", job.title.lower()),
-        )
-        if key in seen:
+        ckey = quality.canonical_company_key(job.company)
+        title_norm = re.sub(r"[^a-z0-9]+", "", html.unescape(job.title).lower())
+        tkey = (ckey, title_norm)
+        if tkey in seen_titles:
             continue
-        seen.add(key)
+
+        is_direct = not config.is_portal_source(job.source)
+        cat_key = (ckey, (job.category or "").lower())
+        if is_direct:
+            direct_categories.add(cat_key)
+        elif cat_key in direct_categories:
+            # Drop portal duplicate when ATS Direct already covers (company, domain)
+            continue
+
+        seen_titles.add(tkey)
         unique.append(job)
     return unique
 
@@ -215,6 +238,7 @@ def _keep_matching(results, cfg, blocklist, existing=None):
     infer = config.infer_undated(cfg)
     infer_age = config.infer_max_age_days(cfg)
     max_age = config.max_age_days(cfg)
+    min_stipend = config.portal_min_stipend_inr(cfg)
     cutoff = (
         (datetime.now(UTC) - timedelta(days=max_age)).strftime("%Y-%m-%d")
         if max_age
@@ -240,6 +264,10 @@ def _keep_matching(results, cfg, blocklist, existing=None):
         if allowlist and not quality.is_recognized(company["name"]):
             continue
         for job in jobs:
+            job.company = quality.preferred_company_name(
+                job.company, is_direct=not config.is_portal_source(job.source)
+            )
+            job.title = html.unescape(job.title or "").strip()
             if quality.is_blocked(job.company, blocklist):
                 continue
             if not filters.is_internship(job.title):
@@ -250,6 +278,10 @@ def _keep_matching(results, cfg, blocklist, existing=None):
             else:
                 if not filters.is_mba(
                     job.title, job.description or "", job.stipend or job.salary
+                ):
+                    continue
+                if config.is_portal_source(job.source) and not filters.stipend_meets_floor(
+                    job.stipend or job.salary, min_stipend
                 ):
                     continue
 
@@ -303,6 +335,9 @@ def _keep_matching(results, cfg, blocklist, existing=None):
             job.season = season
             job.season_inferred = inferred
             job.category = filters.categorize(job.title, role_scope=scope)
+            job.source_type = config.source_bucket(job.source)
+            job.signal_tier = priority.signal_tier(job.company, job.source)
+            job.duration = filters.detect_duration(job.title, season, job.description or "")
             kept.append(job)
 
     return kept, succeeded, errors, errors_by_ats, dropped_no_year, dropped_offcycle
@@ -353,22 +388,24 @@ async def _enrich_stage(results, net: Net, workday_net: Net):
                 job.season_inferred = False
 
     # Post-enrichment anti-noise check (catches unpaid/telecalling/field-sales
-    # revealed only inside the full JD or extracted stipend) and US-only USD
-    # hourly remote postings that lack an India location.
+    # revealed only inside the full JD or extracted stipend), portal stipend
+    # floor enforcement, duration backfill, and US-only USD hourly remote drop.
     if config.role_scope(cfg) == "mba":
         wants_us = config.want_us(cfg)
-        kept = [
-            job
-            for job in kept
-            if not filters.is_noise(
-                job.title, job.description or "", job.stipend or job.salary
-            )
-            and (
-                wants_us
-                or filters.is_india(job.location)
-                or not (job.salary and "/hr" in job.salary and "$" in job.salary)
-            )
-        ]
+        min_stipend = config.portal_min_stipend_inr(cfg)
+        filtered_kept = []
+        for job in kept:
+            if filters.is_noise(job.title, job.description or "", job.stipend or job.salary):
+                continue
+            if config.is_portal_source(job.source) and not filters.stipend_meets_floor(
+                job.stipend or job.salary, min_stipend
+            ):
+                continue
+            if not wants_us and not filters.is_india(job.location) and job.salary and "/hr" in job.salary and "$" in job.salary:
+                continue
+            job.duration = filters.detect_duration(job.title, job.season, job.description or "")
+            filtered_kept.append(job)
+        kept = filtered_kept
 
     # Re-apply the age cutoff after enrichment.
     #

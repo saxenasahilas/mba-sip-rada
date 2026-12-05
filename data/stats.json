@@ -39,38 +39,38 @@
     "wellfound": 3
   },
   "fetch_success_rate": 0.977,
-  "roles_matched": 175,
+  "roles_matched": 158,
   "roles_cycle_inferred": 157,
   "dropped_no_year_in_title": 0,
   "dropped_offcycle_by_text": 79,
   "roles_by_source": {
+    "linkedin": 118,
+    "smartrecruiters": 4,
+    "workday": 9,
+    "unstop": 16,
+    "lever": 6,
     "greenhouse": 2,
     "ashby": 2,
-    "smartrecruiters": 4,
-    "lever": 6,
-    "workday": 9,
-    "linkedin": 121,
-    "oracle": 1,
-    "unstop": 30
+    "oracle": 1
   },
   "roles_by_cycle": {
-    "Summer 2027": 160,
     "Rolling / Live Project": 13,
+    "Summer 2027": 143,
     "Winter 2026": 2
   },
   "roles_by_category": {
-    "HR & People": 14,
-    "Sales & Growth": 32,
-    "Product Management": 15,
-    "Finance & Markets": 28,
-    "Operations & Supply Chain": 8,
-    "Business Analytics": 15,
-    "Consulting & Strategy": 23,
     "General Management": 10,
-    "Marketing & Brand": 30
+    "Sales & Growth": 30,
+    "Business Analytics": 14,
+    "Product Management": 13,
+    "Marketing & Brand": 28,
+    "Finance & Markets": 23,
+    "Consulting & Strategy": 22,
+    "HR & People": 12,
+    "Operations & Supply Chain": 6
   },
   "roles_by_region": {
-    "India": 175
+    "India": 158
   },
   "posted_date_coverage": 0.829,
   "enriched_this_run": 179,
@@ -79,8 +79,8 @@
   "dates_repaired": 0,
   "links_checked": 0,
   "removed_dead_links": 0,
-  "new_this_run": 175,
-  "open_total": 175,
+  "new_this_run": 158,
+  "open_total": 158,
   "detection_latency": {
     "median_minutes": 3522.3,
     "sample_size": 59,

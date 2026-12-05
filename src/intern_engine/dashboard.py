@@ -23,7 +23,7 @@ from collections import Counter
 from datetime import UTC, datetime
 from html import escape
 
-from . import config, paths, readme
+from . import config, filters, paths, priority, readme
 
 
 def _sort_key(r: dict):
@@ -111,18 +111,7 @@ def _safe_json(obj) -> str:
 def generate(store_data: dict, stats: dict) -> None:
     open_jobs = [r for r in store_data.values() if r.get("is_open")]
     open_jobs.sort(key=_sort_key, reverse=True)
-
-    per_company = config.max_per_company(config.load_config())
-    if per_company > 0:
-        seen: dict[str, int] = {}
-        capped: list[dict] = []
-        for r in open_jobs:
-            key = (r.get("company") or "").lower().strip()
-            if seen.get(key, 0) >= per_company:
-                continue
-            seen[key] = seen.get(key, 0) + 1
-            capped.append(r)
-        open_jobs = capped
+    open_jobs.sort(key=priority.sort_tuple)
 
     companies = readme.build_hiring_companies(open_jobs)
     direct_count = sum(1 for c in companies if c.get("is_direct"))
@@ -152,7 +141,8 @@ def generate(store_data: dict, stats: dict) -> None:
                 "company": c["company"],
                 "mono": _monogram(c["company"]),
                 "source_type": c["source_type"],
-                "src_kind": "Direct ATS" if c["is_direct"] else "Job Portal",
+                "source_detail": c.get("source_detail") or c["source_type"],
+                "src_kind": "ATS Direct" if c["is_direct"] else "Portal",
                 "active_roles": c["active_roles"],
                 "domains": c["domains"],
                 "cycles": c["cycles"],
@@ -163,6 +153,7 @@ def generate(store_data: dict, stats: dict) -> None:
                 "pay_sub": pay_sub,
                 "stipend": c["stipend"],
                 "sample_url": c["sample_url"],
+                "linkedin_hr_search_url": c.get("linkedin_hr_search_url") or "",
                 "first_seen": c["first_seen"],
             }
         )
@@ -180,7 +171,10 @@ def generate(store_data: dict, stats: dict) -> None:
             or ""
         )
         pay_main, pay_sub = _split_pay(str(salary))
-        src_kind = "Job Portal" if config.is_portal_source(r.get("source")) else "Direct ATS"
+        src_kind = config.source_bucket(r.get("source"))
+        dur = r.get("duration") or filters.detect_duration(
+            r.get("title") or "", r.get("season") or ""
+        )
         raw_loc = (r.get("location") or "").strip() or "India"
         clean_locs = []
         for part in re.split(r"[;|/]", raw_loc):
@@ -196,6 +190,7 @@ def generate(store_data: dict, stats: dict) -> None:
                 "source_type": config.source_type_label(r.get("source")),
                 "src_kind": src_kind,
                 "title": r.get("title") or "",
+                "duration": dur,
                 "cycle": r.get("season") or "",
                 "inferred": bool(r.get("season_inferred")),
                 "domain": cat,
@@ -816,6 +811,45 @@ def generate(store_data: dict, stats: dict) -> None:
     margin-left: 5px;
     cursor: help;
   }}
+  .badge-dur {{
+    font-size: 10.5px;
+    padding: 1px 7px;
+    margin-left: 6px;
+    vertical-align: middle;
+  }}
+  .badge-dur.sip {{
+    background: var(--forest-bg);
+    color: var(--forest);
+  }}
+  .badge-dur.long {{
+    background: var(--gold-bg);
+    color: var(--gold);
+  }}
+  .badge-dur.roll {{
+    background: var(--surface-muted);
+    color: var(--stone);
+    border: 1px solid var(--line);
+  }}
+  .hr-btn {{
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    padding: 4px 9px;
+    border-radius: 7px;
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    color: var(--ink);
+    font-size: 11.5px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: border-color .12s, background .12s, color .12s;
+  }}
+  .hr-btn:hover {{
+    background: var(--forest-bg);
+    border-color: rgba(18, 69, 52, 0.35);
+    color: var(--forest);
+  }}
 
   .pay-main {{
     font-weight: 600;
@@ -989,7 +1023,7 @@ def generate(store_data: dict, stats: dict) -> None:
       <span class="rib-val num">{len(companies)}</span>
     </div>
     <div class="rib-cell">
-      <span class="rib-lbl">Direct ATS</span>
+      <span class="rib-lbl">ATS Direct</span>
       <span class="rib-val num">{direct_count}</span>
     </div>
     <div class="rib-cell">
@@ -1019,6 +1053,7 @@ def generate(store_data: dict, stats: dict) -> None:
       <span class="kbd-hint">/</span>
     </div>
     <div class="filter-group" id="filterGroup">
+      <button class="ms-btn" id="atsDirectQuick" type="button" title="Toggle ATS Direct companies only">ATS Direct Only</button>
       <div class="ms-wrap" data-filter="domain">
         <button class="ms-btn" type="button">Domain <span class="ms-cnt"></span> ▾</button>
         <div class="ms-pop"></div>
@@ -1056,7 +1091,7 @@ def generate(store_data: dict, stats: dict) -> None:
             <th>City</th>
             <th>Stipend / Benchmark</th>
             <th>First Seen</th>
-            <th>Link</th>
+            <th>Links</th>
             <th>Outreach</th>
           </tr>
         </thead>
@@ -1105,7 +1140,7 @@ def generate(store_data: dict, stats: dict) -> None:
   var OPTIONS = {{
     domain: {_safe_json(domains)},
     city: {_safe_json(top_cities)},
-    source: ['Direct ATS', 'Job Portal'],
+    source: ['ATS Direct', 'Portal'],
     cycle: {_safe_json(cycles)},
     status: ['Pending', 'Contacted', 'Skip']
   }};
@@ -1179,6 +1214,11 @@ def generate(store_data: dict, stats: dict) -> None:
       btn.className = 'ms-btn' + (n ? ' has-val' : '');
       cntEl.textContent = n ? '· ' + n : '';
     }});
+    var quickBtn = document.getElementById('atsDirectQuick');
+    if (quickBtn) {{
+      var atsOn = state.source.length === 1 && state.source[0] === 'ATS Direct';
+      quickBtn.className = 'ms-btn' + (atsOn ? ' has-val' : '');
+    }}
     document.getElementById('statusFilterWrap').style.display = state.tab === 'companies' ? '' : 'none';
   }}
 
@@ -1264,9 +1304,11 @@ def generate(store_data: dict, stats: dict) -> None:
       var st = getStatus(c.key);
       var stLow = st.toLowerCase();
       var rowCls = st === 'Skip' ? ' class="row-skip"' : '';
-      var srcCls = c.src_kind === 'Direct ATS' ? 'badge-ats' : 'badge-portal';
+      var srcCls = c.src_kind === 'ATS Direct' ? 'badge-ats' : 'badge-portal';
       var domainHtml = c.domains.map(function (d) {{ return '<span class="badge badge-domain">' + esc(d) + '</span>'; }}).join('');
-      var linkHtml = c.sample_url ? '<a class="ext-icon" href="' + esc(c.sample_url) + '" target="_blank" rel="noopener" title="Open career page">↗</a>' : '—';
+      var roleLink = c.sample_url ? '<a class="ext-icon" href="' + esc(c.sample_url) + '" target="_blank" rel="noopener" title="Open career posting">↗</a>' : '';
+      var hrLink = c.linkedin_hr_search_url ? '<a class="hr-btn" href="' + esc(c.linkedin_hr_search_url) + '" target="_blank" rel="noopener" title="Search Campus Recruiting / Talent Acquisition in India on LinkedIn">Find HR ↗</a>' : '';
+      var linksCell = '<div style="display:flex;align-items:center;gap:6px;">' + hrLink + roleLink + '</div>';
       var outreachHtml =
         '<div class="outreach-wrap" data-key="' + esc(c.key) + '">' +
           '<button type="button" class="status-pill ' + stLow + '">' +
@@ -1280,13 +1322,13 @@ def generate(store_data: dict, stats: dict) -> None:
         '</div>';
       return '<tr' + rowCls + '>' +
         '<td><div class="comp-cell"><span class="mono-avatar">' + esc(c.mono) + '</span><span class="comp-name">' + esc(c.company) + '</span></div></td>' +
-        '<td><span class="badge ' + srcCls + '">' + esc(c.source_type) + '</span></td>' +
+        '<td><span class="badge ' + srcCls + '" title="' + esc(c.source_detail) + '">' + esc(c.source_type) + '</span></td>' +
         '<td class="num"><strong>' + c.active_roles + '</strong></td>' +
         '<td>' + domainHtml + '</td>' +
         '<td>' + renderCityCell(c.primary_city, c.all_cities) + '</td>' +
         '<td>' + renderPayCell(c.pay_main, c.pay_sub) + '</td>' +
         '<td class="date-cell mono">' + esc(fmtDate(c.first_seen)) + '</td>' +
-        '<td>' + linkHtml + '</td>' +
+        '<td>' + linksCell + '</td>' +
         '<td>' + outreachHtml + '</td>' +
       '</tr>';
     }}).join('');
@@ -1301,12 +1343,14 @@ def generate(store_data: dict, stats: dict) -> None:
       return;
     }}
     body.innerHTML = list.map(function (r) {{
-      var srcCls = r.src_kind === 'Direct ATS' ? 'badge-ats' : 'badge-portal';
+      var srcCls = r.src_kind === 'ATS Direct' ? 'badge-ats' : 'badge-portal';
+      var durCls = r.duration === '6-Mo / Immediate' ? 'long' : (r.duration === 'Rolling / Live Project' ? 'roll' : 'sip');
+      var durHtml = '<span class="badge badge-dur ' + durCls + '">' + esc(r.duration || 'Summer SIP') + '</span>';
       var cyc = r.cycle + (r.inferred ? ' ~' : '');
       var linkHtml = r.url ? '<a class="ext-icon" href="' + esc(r.url) + '" target="_blank" rel="noopener" title="Apply">↗</a>' : '—';
       return '<tr>' +
         '<td><div class="comp-cell"><span class="mono-avatar">' + esc(r.mono) + '</span><div><div class="comp-name">' + esc(r.company) + '</div><span class="badge ' + srcCls + '">' + esc(r.source_type) + '</span></div></div></td>' +
-        '<td><strong>' + esc(r.title) + '</strong>' + (r.skills.length ? '<div class="comp-sub">' + esc(r.skills.join(' · ')) + '</div>' : '') + '</td>' +
+        '<td><strong>' + esc(r.title) + '</strong>' + durHtml + (r.skills.length ? '<div class="comp-sub">' + esc(r.skills.join(' · ')) + '</div>' : '') + '</td>' +
         '<td><span class="badge badge-domain">' + esc(r.domain) + '</span></td>' +
         '<td class="mono">' + esc(cyc) + '</td>' +
         '<td>' + renderCityCell(r.primary_city, r.all_cities) + '</td>' +
@@ -1341,16 +1385,16 @@ def generate(store_data: dict, stats: dict) -> None:
     var rows, filename;
     if (state.tab === 'companies') {{
       var list = COMPANIES.filter(matchesCompany);
-      rows = [['Company', 'Source/ATS Type', 'Active MBA Roles Count', 'Domains', 'Cities', 'Stipend/Benchmark', 'Sample Role URL', 'First Seen Date', 'Outreach Status']];
+      rows = [['Company', 'source_type', 'Source/ATS Detail', 'Active MBA Roles Count', 'Domains', 'Cities', 'Stipend/Benchmark', 'Sample Role URL', 'linkedin_hr_search_url', 'First Seen Date', 'Outreach Status']];
       list.forEach(function (c) {{
-        rows.push([c.company, c.source_type, c.active_roles, c.domains.join('; '), c.all_cities.join('; '), c.stipend, c.sample_url, c.first_seen, getStatus(c.key)]);
+        rows.push([c.company, c.source_type, c.source_detail, c.active_roles, c.domains.join('; '), c.all_cities.join('; '), c.stipend, c.sample_url, c.linkedin_hr_search_url, c.first_seen, getStatus(c.key)]);
       }});
       filename = 'mba-sip-hiring-companies-filtered.csv';
     }} else {{
       var rlist = ROLES.filter(matchesRole);
-      rows = [['Company', 'Source/ATS Type', 'Title', 'Domain', 'Cycle', 'Location', 'Stipend/Benchmark', 'Skills', 'Posted', 'URL']];
+      rows = [['Company', 'Source/ATS Type', 'Title', 'Duration', 'Domain', 'Cycle', 'Location', 'Stipend/Benchmark', 'Skills', 'Posted', 'URL']];
       rlist.forEach(function (r) {{
-        rows.push([r.company, r.source_type, r.title, r.domain, r.cycle, r.location, r.pay, r.skills.join('; '), r.posted, r.url]);
+        rows.push([r.company, r.source_type, r.title, r.duration, r.domain, r.cycle, r.location, r.pay, r.skills.join('; '), r.posted, r.url]);
       }});
       filename = 'mba-sip-all-roles-filtered.csv';
     }}
@@ -1530,6 +1574,12 @@ def generate(store_data: dict, stats: dict) -> None:
   document.getElementById('exportFilteredBtn').addEventListener('click', function () {{
     closeAllMenus();
     exportFilteredCSV();
+  }});
+
+  document.getElementById('atsDirectQuick').addEventListener('click', function () {{
+    var atsOn = state.source.length === 1 && state.source[0] === 'ATS Direct';
+    state.source = atsOn ? [] : ['ATS Direct'];
+    render();
   }});
 
   document.getElementById('filterGroup').addEventListener('click', function (e) {{

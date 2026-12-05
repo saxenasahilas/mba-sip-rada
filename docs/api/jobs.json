@@ -20,8 +20,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Rolling / Live Project",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497385353",
@@ -44,8 +47,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Rolling / Live Project",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497590860",
@@ -68,32 +74,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
-  },
-  {
-    "id": "linkedin:4497716811",
-    "company": "Revvity",
-    "title": "Procurement & Supply Planning - Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Operations & Supply Chain",
-    "region": "India",
-    "location": "Thane, Maharashtra, India",
-    "url": "https://www.linkedin.com/jobs/view/4497716811/",
-    "posted_at": "2026-12-05",
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": null,
-    "source": "linkedin",
-    "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4498881690",
@@ -116,8 +101,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4498882498",
@@ -140,8 +128,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4498893185",
@@ -164,8 +155,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "6-Mo / Immediate",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495485191",
@@ -188,8 +182,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495736957",
@@ -212,8 +209,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495743846",
@@ -236,8 +236,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495746695",
@@ -260,8 +263,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495748556",
@@ -284,8 +290,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495749529",
@@ -308,8 +317,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 2,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495753341",
@@ -332,8 +344,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495760005",
@@ -356,8 +371,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497394972",
@@ -380,8 +398,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497396605",
@@ -404,8 +425,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497504635",
@@ -428,8 +452,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497511269",
@@ -452,8 +479,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Rolling / Live Project",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497515800",
@@ -476,8 +506,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4498540086",
@@ -500,8 +533,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Rolling / Live Project",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4498577014",
@@ -524,8 +560,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Rolling / Live Project",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "oracle:hccz.fa.em3.oraclecloud.com:26049",
@@ -551,8 +590,11 @@
       "PowerPoint"
     ],
     "source": "oracle",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (oracle)"
+    "source_detail": "ATS Direct (oracle)"
   },
   {
     "id": "smartrecruiters:SmithsGroup2:744000165205799",
@@ -579,8 +621,11 @@
       "HR Analytics"
     ],
     "source": "smartrecruiters",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (smartrecruiters)"
+    "source_detail": "ATS Direct (smartrecruiters)"
   },
   {
     "id": "workday:labcorp:/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244",
@@ -608,8 +653,11 @@
       "Azure"
     ],
     "source": "workday",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (workday)"
+    "source_detail": "ATS Direct (workday)"
   },
   {
     "id": "workday:labcorp:/job/Bengaluru-India/Intern-SDS-Operations-_2638092",
@@ -635,8 +683,11 @@
       "SQL"
     ],
     "source": "workday",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (workday)"
+    "source_detail": "ATS Direct (workday)"
   },
   {
     "id": "linkedin:4473221231",
@@ -659,8 +710,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495456259",
@@ -683,8 +737,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495497039",
@@ -707,8 +764,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495732520",
@@ -731,8 +791,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 2,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4496264645",
@@ -755,8 +818,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Rolling / Live Project",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4496270516",
@@ -779,8 +845,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Rolling / Live Project",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497186831",
@@ -803,8 +872,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497306382",
@@ -827,8 +899,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497317014",
@@ -851,8 +926,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497875267",
@@ -875,8 +953,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497876235",
@@ -899,8 +980,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497878156",
@@ -923,8 +1007,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "smartrecruiters:Eurofins:744000165005869",
@@ -949,8 +1036,11 @@
       "Excel"
     ],
     "source": "smartrecruiters",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (smartrecruiters)"
+    "source_detail": "ATS Direct (smartrecruiters)"
   },
   {
     "id": "ashby:atlys:a9ce762e-1c68-4350-bd74-f3a3f536501d",
@@ -973,8 +1063,11 @@
     "experience": null,
     "skills": [],
     "source": "ashby",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (ashby)"
+    "source_detail": "ATS Direct (ashby)"
   },
   {
     "id": "linkedin:4495146948",
@@ -997,8 +1090,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497241923",
@@ -1021,8 +1117,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "workday:guidewire:/job/India---Bangalore/Talent-Attraction-Intern_JR_15361",
@@ -1047,8 +1146,11 @@
       "Digital Marketing"
     ],
     "source": "workday",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (workday)"
+    "source_detail": "ATS Direct (workday)"
   },
   {
     "id": "workday:stryker:/job/Gurugram-India/Sales-Intern_R578240",
@@ -1071,8 +1173,11 @@
     "experience": null,
     "skills": [],
     "source": "workday",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (workday)"
+    "source_detail": "ATS Direct (workday)"
   },
   {
     "id": "linkedin:4494810753",
@@ -1095,8 +1200,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494841080",
@@ -1119,8 +1227,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494843995",
@@ -1143,8 +1254,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494865266",
@@ -1167,8 +1281,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494874206",
@@ -1191,8 +1308,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4496281995",
@@ -1215,8 +1335,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4496550636",
@@ -1239,8 +1362,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4496556254",
@@ -1263,8 +1389,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4496704167",
@@ -1287,8 +1416,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 2,
+    "duration": "Rolling / Live Project",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4497634903",
@@ -1311,8 +1443,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "workday:revvity:/job/Mumbai/Intern-Procurement_JR-046169",
@@ -1341,8 +1476,11 @@
       "Six Sigma"
     ],
     "source": "workday",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (workday)"
+    "source_detail": "ATS Direct (workday)"
   },
   {
     "id": "linkedin:4494501826",
@@ -1365,8 +1503,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495981470",
@@ -1389,8 +1530,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4496321807",
@@ -1413,8 +1557,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4496055422",
@@ -1437,8 +1584,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495078526",
@@ -1461,8 +1611,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495098582",
@@ -1485,8 +1638,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "6-Mo / Immediate",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495555620",
@@ -1509,8 +1665,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495578124",
@@ -1533,8 +1692,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Rolling / Live Project",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495582689",
@@ -1557,8 +1719,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495809335",
@@ -1581,8 +1746,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Rolling / Live Project",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495880563",
@@ -1605,8 +1773,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "lever:paytm:c6b86cd8-7f07-4469-992b-8968ed92739e",
@@ -1632,8 +1803,11 @@
       "HR Analytics"
     ],
     "source": "lever",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (lever)"
+    "source_detail": "ATS Direct (lever)"
   },
   {
     "id": "linkedin:4495097510",
@@ -1656,8 +1830,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4495212930",
@@ -1680,8 +1857,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "workday:oaktree:/job/Hyderabad/Intern--Corporate-Finance_2026-580-1",
@@ -1707,8 +1887,11 @@
       "PowerPoint"
     ],
     "source": "workday",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (workday)"
+    "source_detail": "ATS Direct (workday)"
   },
   {
     "id": "lever:paytm:088a2cf3-101d-4ce8-91a7-880551d9cfd1",
@@ -1734,8 +1917,11 @@
       "HR Analytics"
     ],
     "source": "lever",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (lever)"
+    "source_detail": "ATS Direct (lever)"
   },
   {
     "id": "linkedin:4487267144",
@@ -1758,8 +1944,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 2,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4493400664",
@@ -1782,8 +1971,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Rolling / Live Project",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494437935",
@@ -1806,8 +1998,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494455317",
@@ -1830,8 +2025,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494456273",
@@ -1854,8 +2052,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494617508",
@@ -1878,8 +2079,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494651582",
@@ -1902,8 +2106,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494773768",
@@ -1926,8 +2133,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Rolling / Live Project",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494900168",
@@ -1950,8 +2160,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494948660",
@@ -1974,8 +2187,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4492696453",
@@ -1998,8 +2214,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4493934988",
@@ -2022,8 +2241,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4493953503",
@@ -2046,8 +2268,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494114608",
@@ -2070,8 +2295,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494129437",
@@ -2094,8 +2322,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4494309485",
@@ -2118,8 +2349,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4493387819",
@@ -2142,8 +2376,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4493600236",
@@ -2166,8 +2403,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4483444675",
@@ -2190,8 +2430,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 2,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4492536872",
@@ -2214,8 +2457,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4492571779",
@@ -2238,8 +2484,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4492592193",
@@ -2262,8 +2511,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 2,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4492598075",
@@ -2286,8 +2538,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 2,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4492900207",
@@ -2310,8 +2565,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "greenhouse:globalizationpartners:8207500003",
@@ -2339,8 +2597,11 @@
       "LLMs"
     ],
     "source": "greenhouse",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (greenhouse)"
+    "source_detail": "ATS Direct (greenhouse)"
   },
   {
     "id": "linkedin:4490826518",
@@ -2363,8 +2624,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4491307726",
@@ -2387,32 +2651,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
-  },
-  {
-    "id": "linkedin:4491315252",
-    "company": "G-P",
-    "title": "Product Management Intern – AI & Analytics",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Product Management",
-    "region": "India",
-    "location": "India",
-    "url": "https://www.linkedin.com/jobs/view/4491315252/",
-    "posted_at": "2026-11-18",
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": null,
-    "source": "linkedin",
-    "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4491806637",
@@ -2435,8 +2678,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4491831948",
@@ -2459,8 +2705,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4491851118",
@@ -2483,8 +2732,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4475586064",
@@ -2507,32 +2759,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 2,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
-  },
-  {
-    "id": "linkedin:4484020960",
-    "company": "Motorola Solutions",
-    "title": "Finance Intern",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Finance & Markets",
-    "region": "India",
-    "location": "Bengaluru, Karnataka, India",
-    "url": "https://www.linkedin.com/jobs/view/4484020960/",
-    "posted_at": "2026-11-17",
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": null,
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": null,
-    "source": "linkedin",
-    "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4490159649",
@@ -2555,8 +2786,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4491114744",
@@ -2579,8 +2813,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "smartrecruiters:qadinc:744000161996480",
@@ -2605,8 +2842,11 @@
       "HR Analytics"
     ],
     "source": "smartrecruiters",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (smartrecruiters)"
+    "source_detail": "ATS Direct (smartrecruiters)"
   },
   {
     "id": "smartrecruiters:qadinc:744000161996879",
@@ -2632,8 +2872,11 @@
       "Six Sigma"
     ],
     "source": "smartrecruiters",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (smartrecruiters)"
+    "source_detail": "ATS Direct (smartrecruiters)"
   },
   {
     "id": "linkedin:4489735709",
@@ -2656,8 +2899,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4491501060",
@@ -2680,8 +2926,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4491017438",
@@ -2704,8 +2953,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4491076025",
@@ -2728,8 +2980,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "greenhouse:66degrees:6260964004",
@@ -2754,8 +3009,11 @@
       "HR Analytics"
     ],
     "source": "greenhouse",
+    "source_type": "ATS Direct",
+    "signal_tier": 2,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (greenhouse)"
+    "source_detail": "ATS Direct (greenhouse)"
   },
   {
     "id": "linkedin:4488939341",
@@ -2778,8 +3036,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4489563394",
@@ -2802,8 +3063,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4490541646",
@@ -2826,8 +3090,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4490543465",
@@ -2850,8 +3117,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4490552162",
@@ -2874,8 +3144,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4490307556",
@@ -2898,8 +3171,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4490311185",
@@ -2922,8 +3198,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4487864236",
@@ -2946,8 +3225,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4487867084",
@@ -2970,8 +3252,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4489005001",
@@ -2994,8 +3279,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 2,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "workday:selinc:/job/India---Bengaluru/Finance-Intern_2026-24598",
@@ -3020,8 +3308,11 @@
       "Excel"
     ],
     "source": "workday",
+    "source_type": "ATS Direct",
+    "signal_tier": 2,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (workday)"
+    "source_detail": "ATS Direct (workday)"
   },
   {
     "id": "linkedin:4489175542",
@@ -3044,8 +3335,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4489175543",
@@ -3068,8 +3362,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4489418523",
@@ -3092,8 +3389,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4487736379",
@@ -3116,8 +3416,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4485124989",
@@ -3140,8 +3443,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4485682758",
@@ -3164,8 +3470,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "ashby:composio:cceb9883-7967-45a9-8e37-ed72cec3deff",
@@ -3190,8 +3499,11 @@
       "B2B Sales"
     ],
     "source": "ashby",
+    "source_type": "ATS Direct",
+    "signal_tier": 2,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (ashby)"
+    "source_detail": "ATS Direct (ashby)"
   },
   {
     "id": "linkedin:4484555083",
@@ -3214,8 +3526,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "lever:fampay:213870db-ddfd-4519-9a57-54691d89cca5",
@@ -3240,12 +3555,15 @@
       "Excel"
     ],
     "source": "lever",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (lever)"
+    "source_detail": "ATS Direct (lever)"
   },
   {
     "id": "workday:motorolasolutions:/job/Bangalore-India/Finance-Intern_R69750",
-    "company": "Motorola",
+    "company": "Motorola Solutions",
     "title": "Finance Intern",
     "season": "Summer 2027",
     "season_inferred": true,
@@ -3266,8 +3584,11 @@
       "Six Sigma"
     ],
     "source": "workday",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (workday)"
+    "source_detail": "ATS Direct (workday)"
   },
   {
     "id": "linkedin:4482930575",
@@ -3290,8 +3611,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "lever:paytm:95eadc2b-27bf-40fe-b6e6-93aaeadd08f7",
@@ -3317,8 +3641,11 @@
       "HR Analytics"
     ],
     "source": "lever",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (lever)"
+    "source_detail": "ATS Direct (lever)"
   },
   {
     "id": "lever:paytm:6d7551f7-34c3-46a2-a4e4-18b29f15338c",
@@ -3344,8 +3671,11 @@
       "HR Analytics"
     ],
     "source": "lever",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (lever)"
+    "source_detail": "ATS Direct (lever)"
   },
   {
     "id": "workday:pg:/job/MUMBAI-GENERAL-OFFICE/Internship---Sales_R000160037",
@@ -3368,8 +3698,11 @@
     "experience": null,
     "skills": [],
     "source": "workday",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (workday)"
+    "source_detail": "ATS Direct (workday)"
   },
   {
     "id": "linkedin:4479685915",
@@ -3392,8 +3725,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4477587317",
@@ -3416,8 +3752,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4478079855",
@@ -3440,8 +3779,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4476297218",
@@ -3464,8 +3806,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "linkedin:4477871718",
@@ -3488,8 +3833,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "6-Mo / Immediate",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "lever:paytm:426a6834-1397-4e65-94af-69874c790805",
@@ -3515,8 +3863,11 @@
       "HR Analytics"
     ],
     "source": "lever",
+    "source_type": "ATS Direct",
+    "signal_tier": 1,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Direct ATS (lever)"
+    "source_detail": "ATS Direct (lever)"
   },
   {
     "id": "linkedin:4475129281",
@@ -3539,8 +3890,11 @@
     "experience": null,
     "skills": null,
     "source": "linkedin",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (linkedin)"
+    "source_detail": "Portal (linkedin)"
   },
   {
     "id": "unstop:business-analytics:1809347",
@@ -3563,8 +3917,11 @@
     "experience": "0-1 Yr",
     "skills": [],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:business-analytics:1826208",
@@ -3587,34 +3944,11 @@
     "experience": null,
     "skills": [],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:business-analytics:1831065",
-    "company": "Capital Engineering",
-    "title": "Data Analytics Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Business Analytics",
-    "region": "India",
-    "location": "Bangalore",
-    "url": "https://unstop.com/internships/data-analytics-internship-capital-engineering-1831065",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹23,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "SQL / BI"
-    ],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:business-analytics:1832322",
@@ -3637,32 +3971,11 @@
     "experience": null,
     "skills": [],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:consulting:1681438",
-    "company": "Honeyman Foods Pvt. Ltd",
-    "title": "Franchise Sales Consulting Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Consulting & Strategy",
-    "region": "India",
-    "location": "Gurgaon",
-    "url": "https://unstop.com/internships/franchise-sales-consulting-internship-honeyman-foods-pvt-ltd-1681438",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹20,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "B.Tech/BS",
-    "experience": null,
-    "skills": [],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:consulting:1726627",
@@ -3688,34 +4001,11 @@
       "PowerPoint"
     ],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:finance:1672326",
-    "company": "Autumn Tech Worx",
-    "title": "Finance Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Finance & Markets",
-    "region": "India",
-    "location": "Bangalore",
-    "url": "https://unstop.com/internships/finance-internship-autumn-tech-worx-1672326",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹20,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "M.Tech/MS",
-    "experience": null,
-    "skills": [
-      "Excel"
-    ],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:finance:1715497",
@@ -3740,61 +4030,11 @@
       "Excel"
     ],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:finance:1731858",
-    "company": "Bhanzu",
-    "title": "Finance Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Finance & Markets",
-    "region": "India",
-    "location": "Hyderabad",
-    "url": "https://unstop.com/internships/finance-internship-bhanzu-1731858",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹20,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "Excel",
-      "Market Research"
-    ],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:finance:1750543",
-    "company": "Emversity",
-    "title": "Finance Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Finance & Markets",
-    "region": "India",
-    "location": "India",
-    "url": "https://unstop.com/internships/finance-internship-emversity-1750543",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹20,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "MBA/PGDM",
-    "experience": null,
-    "skills": [
-      "Excel"
-    ],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:finance:1751702",
@@ -3822,8 +4062,11 @@
       "Tableau"
     ],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:finance:1808717",
@@ -3846,134 +4089,11 @@
     "experience": null,
     "skills": [],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:finance:1839684",
-    "company": "Sclaria",
-    "title": "Finance Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Finance & Markets",
-    "region": "India",
-    "location": "India",
-    "url": "https://unstop.com/internships/finance-internship-sclaria-1839684",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹22,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": "0-1 Yr",
-    "skills": [],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:human-resources:1827684",
-    "company": "Vetic",
-    "title": "Human Resources Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "HR & People",
-    "region": "India",
-    "location": "Delhi, Gurgaon",
-    "url": "https://unstop.com/internships/human-resources-internship-vetic-1827684",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹20,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "HR Analytics"
-    ],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:human-resources:1841410",
-    "company": "RSQuare HR Solutions",
-    "title": "Human Resources Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "HR & People",
-    "region": "India",
-    "location": "Ahmedabad",
-    "url": "https://unstop.com/internships/human-resources-internship-rsquare-hr-solutions-1841410",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹20,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": "M.Tech/MS",
-    "experience": "0-1 Yr",
-    "skills": [
-      "Excel"
-    ],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:management:1751109",
-    "company": "WHAYN Lifesciences",
-    "title": "Project Management Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Operations & Supply Chain",
-    "region": "India",
-    "location": "Faridabad",
-    "url": "https://unstop.com/internships/project-management-internship-whayn-lifesciences-1751109",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹20,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": "0-1 Yr",
-    "skills": [
-      "Supply Chain"
-    ],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:management:1768456",
-    "company": "Salesduo",
-    "title": "GTM and Campaign Management Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Sales & Growth",
-    "region": "India",
-    "location": "India",
-    "url": "https://unstop.com/internships/gtm-and-campaign-management-internship-salesduo-1768456",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹20,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": "2+ Yrs",
-    "skills": [],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:management:1769810",
@@ -3998,8 +4118,11 @@
       "Excel"
     ],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:management:1773878",
@@ -4024,61 +4147,11 @@
       "B2B Sales"
     ],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:marketing:1826462",
-    "company": "Creso Technologies",
-    "title": "Sales and Marketing Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Marketing & Brand",
-    "region": "India",
-    "location": "Mumbai",
-    "url": "https://unstop.com/internships/sales-and-marketing-internship-creso-technologies-1826462",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹20,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "GTM Strategy",
-      "B2B Sales"
-    ],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:marketing:1826842",
-    "company": "Airkrit India Pvt. Ltd.",
-    "title": "Digital Marketing Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Marketing & Brand",
-    "region": "India",
-    "location": "India",
-    "url": "https://unstop.com/internships/digital-marketing-internship-airkrit-india-pvt-ltd-1826842",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹20,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "B2B Sales"
-    ],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:marketing:1832106",
@@ -4101,8 +4174,11 @@
     "experience": "0-1 Yr",
     "skills": [],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:marketing:1832286",
@@ -4125,8 +4201,11 @@
     "experience": null,
     "skills": [],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:marketing:1833182",
@@ -4151,8 +4230,11 @@
       "Market Research"
     ],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:marketing:1839944",
@@ -4175,8 +4257,11 @@
     "experience": "0-1 Yr",
     "skills": [],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:marketing:1841147",
@@ -4199,35 +4284,11 @@
     "experience": "0-1 Yr",
     "skills": [],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:mba:1720304",
-    "company": "MIA Solutions",
-    "title": "Business Development Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Sales & Growth",
-    "region": "India",
-    "location": "India",
-    "url": "https://unstop.com/internships/business-development-internship-mia-solutions-1720304",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹20,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "Market Research",
-      "B2B Sales"
-    ],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:product-management:1574590",
@@ -4252,34 +4313,11 @@
       "Product Strategy"
     ],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
-  },
-  {
-    "id": "unstop:product-management:1623542",
-    "company": "The AI Signal",
-    "title": "AI Product Management Internship",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "category": "Product Management",
-    "region": "India",
-    "location": "India",
-    "url": "https://unstop.com/internships/ai-product-management-internship-the-ai-signal-1623542",
-    "posted_at": null,
-    "first_seen_at": "2026-12-05T10:42:19Z",
-    "salary": null,
-    "stipend": "₹20,000/monthly",
-    "estimated_stipend": null,
-    "estimated_ctc": null,
-    "pay_source": null,
-    "degree": null,
-    "experience": null,
-    "skills": [
-      "LLMs"
-    ],
-    "source": "unstop",
-    "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   },
   {
     "id": "unstop:product-management:1662153",
@@ -4306,7 +4344,10 @@
       "LLMs"
     ],
     "source": "unstop",
+    "source_type": "Portal",
+    "signal_tier": 3,
+    "duration": "Summer SIP",
     "scope": "india",
-    "source_type": "Job Portal (unstop)"
+    "source_detail": "Portal (unstop)"
   }
 ]

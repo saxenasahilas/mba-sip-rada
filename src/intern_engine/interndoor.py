@@ -40,7 +40,7 @@ SOFTWARE_CATEGORY = "software"
 
 HEADERS = {
     "User-Agent": (
-        "mba-sip-rada/2.0 (+https://github.com/saxenasahilas/mba-sip-rada) "
+        "mba-sip-radar/2.0 (+https://github.com/saxenasahilas/mba-sip-radar) "
         "discovery-seed-reader"
     ),
     "Accept": "application/json",

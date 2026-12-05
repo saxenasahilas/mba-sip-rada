@@ -32,7 +32,7 @@ PROBES = {
     "workable": "https://apply.workable.com/api/v3/accounts/{slug}/jobs",
 }
 
-HEADERS = {"User-Agent": "mba-sip-rada/2.0 (+https://github.com/saxenasahilas/mba-sip-rada)"}
+HEADERS = {"User-Agent": "mba-sip-radar/2.0 (+https://github.com/saxenasahilas/mba-sip-radar)"}
 
 _MAX_WORKERS = 12
 _TIMEOUT = 12

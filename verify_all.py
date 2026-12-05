@@ -16,7 +16,7 @@ from collections import Counter
 
 import httpx
 
-HEADERS = {"User-Agent": "mba-sip-rada/1.0 (+https://github.com/saxenasahilas/mba-sip-rada)"}
+HEADERS = {"User-Agent": "mba-sip-radar/1.0 (+https://github.com/saxenasahilas/mba-sip-radar)"}
 
 PROBE_URLS = {
     "greenhouse": "https://boards-api.greenhouse.io/v1/boards/{slug}/jobs",

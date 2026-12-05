@@ -74,7 +74,7 @@ _PROBE_URLS = {
     "workable": "https://apply.workable.com/api/v3/accounts/{slug}/jobs",
 }
 
-HEADERS = {"User-Agent": "mba-sip-rada/1.0 (+https://github.com/saxenasahilas/mba-sip-rada)"}
+HEADERS = {"User-Agent": "mba-sip-radar/1.0 (+https://github.com/saxenasahilas/mba-sip-radar)"}
 
 
 def _prettify(slug: str) -> str:

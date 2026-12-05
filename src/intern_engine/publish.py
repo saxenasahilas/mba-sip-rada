@@ -23,6 +23,7 @@ def write_feed(store_data: dict) -> int:
 
     repo = config.repo_slug()
     base = config.pages_base()
+    dash = config.dashboard_url()
     updated = datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     xml_entries = []
@@ -37,12 +38,12 @@ def write_feed(store_data: dict) -> int:
 
     xml = f"""<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>India MBA Summer Internships — IIM Raipur PlaceCom</title>
+  <title>India MBA Summer Internships — MBA SIP Radar</title>
   <link href="{base}/feed.xml" rel="self"/>
-  <link href="{base}/" rel="alternate"/>
+  <link href="{dash}" rel="alternate"/>
   <id>{base}/</id>
   <updated>{updated}</updated>
-  <author><name>IIM Raipur PlaceCom Intern Engine</name></author>
+  <author><name>MBA SIP Radar India</name></author>
 {"".join(xml_entries)}
 </feed>
 """
@@ -81,6 +82,9 @@ _API_FIELDS = (
     "experience",
     "skills",
     "source",
+    "source_type",
+    "signal_tier",
+    "duration",
     # Lets a consumer tell an India-open role from one published out of scope
     # (see readme.GLOBAL_SECTION) without inferring it from the location string.
     "scope",
@@ -95,7 +99,8 @@ def write_api(store_data: dict, stats: dict) -> None:
     api_jobs = [
         {
             **{field: r.get(field) for field in _API_FIELDS},
-            "source_type": config.source_type_label(r.get("source")),
+            "source_type": config.source_bucket(r.get("source")),
+            "source_detail": config.source_type_label(r.get("source")),
         }
         for r in open_jobs
     ]

@@ -1,8 +1,13 @@
-# Intern Engine India
+# MBA SIP Radar India
 
-A self-updating engine that tracks tech internships in India. It reads public
-company hiring feeds directly, keeps the roles that match the scope, and
-regenerates the README, dashboard, RSS feed and JSON API on every run.
+A self-updating engine that tracks MBA Summer Internships (SIP), Management
+Trainees, and Live Projects in India. It reads public company hiring feeds and
+Indian job portals, applies anti-noise and India-only guardrails, and regenerates
+`README.md`, `data/hiring_companies.csv`, `data/internships.csv`, the static
+dashboard (`docs/index.html`), RSS feed (`docs/feed.xml`), and JSON API on every
+6-hour run.
+
+See [ARCHITECTURE.md](ARCHITECTURE.md) for the full pipeline design.
 
 The public-facing page is `README.md` — it is generated, so edit
 `src/intern_engine/readme.py` rather than the file itself.
@@ -15,26 +20,24 @@ src/intern_engine/
   paths.py                 every file path, computed from the repo root
   models.py                the one Job dataclass every connector produces
   net.py                   shared async HTTP: retries, backoff, per-host limits
-  filters.py               is it an internship / tech / which cycle / which region
-  skills.py                pulls stack, pay, stipend, degree out of posting text
-  compensation.py          pay estimates for roles that state none
-  priority.py              company prestige ranking, used to cap sections
-  quality.py               blocklist + allowlist gate
+  filters.py               internship / MBA scope / duration / stipend floor / India region
+  skills.py                pulls MBA skills, pay, stipend, degree out of posting text
+  compensation.py          MBA stipend & CTC estimates for roles that state none
+  priority.py              company prestige & ATS Direct signal-tier ranking
+  quality.py               blocklist + canonical company alias normalization
   slug_variants.py         company name -> candidate ATS slugs
   discover.py              finds new companies and resolves their ATS boards
-  interndoor.py            InternDoor's feed as a company-discovery source
-                           (see also connectors/interndoor.py, which reads the
-                           same feed as a source of roles)
+  interndoor.py            legacy software seed reader (disabled in MBA mode)
   harvester.py             probes candidate slugs to validate a registry entry
-  pipeline.py              the run: fetch -> classify -> enrich -> store
+  pipeline.py              the run: fetch -> filter -> alias dedup -> enrich -> store
   enrich.py                per-role detail fetch that fills in skills and pay
   health.py                circuit breaker that quarantines dead endpoints
   linkcheck.py             re-checks open Apply links, removes 404s
   store.py                 the job store: first-seen, open/closed, retention
   trends.py                postings-per-week chart
-  readme.py                renders README.md + data/internships.csv
-  dashboard.py             renders docs/index.html
-  publish.py               renders docs/feed.xml + docs/api/*.json
+  readme.py                renders README.md, internships.csv, and hiring_companies.csv
+  dashboard.py             renders docs/index.html (Editorial Financial Terminal UI)
+  publish.py               renders docs/feed.xml, docs/api/*.json, and copies docs/data/*.csv
   connectors/              one module per ATS, each exposing fetch(company, net)
 ```
 
@@ -78,27 +81,28 @@ flood the India list.
 
 | key | default | meaning |
 |---|---|---|
-| `cycles` | `["Summer 2027", "Fall 2026"]` | which recruiting cycles to keep |
-| `regions` | `["India", "Remote"]` | `global`/`any` disables region filtering |
-| `role_scope` | `"tech"` | `tech` keeps only technical roles |
-| `max_age_days` | `365` | drop roles older than this |
-| `max_per_company` | `0` | cap roles per company per run (0 = no cap) |
+| `cycles` | `["Summer 2027", "Spring 2027", "Winter 2026"]` | which recruiting cycles to keep |
+| `regions` | `["India"]` | strict India-only location scope |
+| `role_scope` | `"mba"` | `mba` keeps 9 MBA domains; `tech` keeps SWE/ML |
+| `min_monthly_stipend_inr` | `25000` | minimum portal stipend (₹25k/mo); unstated ATS Direct roles stay |
+| `max_age_days` | `60` | drop roles older than this |
+| `max_per_company` | `2` | cap roles per company in README (all roles kept in `hiring_companies.csv`) |
 | `section_limits` | `{}` | cap roles per README section, keyed by cycle |
 | `infer_undated` | `true` | bucket roles whose title states no year |
-| `infer_max_age_days` | `45` | how recent an undated role must be to infer |
+| `infer_max_age_days` | `60` | how recent an undated role must be to infer |
 | `enrich` | `true` | fetch full posting text to extract skills and pay |
 | `pay_lookup` | `false` | look up pay for roles that state none (costs an API call) |
 | `max_enrich_per_run` | `300` | ceiling on detail fetches per run |
 | `allowlist_only` | `false` | keep only companies in the priority list |
 | `include_international` | `false` | keep roles outside the configured regions |
 | `company_filter` | `false` | restrict the README to `companies.txt` |
-| `list_sort` | `"date"` | order of a capped section: `date` (newest posting first) or `priority` (sought-after companies first) |
+| `list_sort` | `"priority"` | order by `priority` (ATS Direct + Tier-1 first) or `date` |
 | `link_check` | `true` | re-request open Apply links and remove the ones that are gone |
 | `link_check_budget` | `60` | Apply links re-requested per run |
 | `link_check_recheck_hours` | `24` | how long a link's verdict is trusted |
 | `link_check_strikes` | `2` | consecutive 404s before a role is removed (minimum 2) |
 | `link_check_confirm_hours` | `1` | delay before re-checking a link that already 404'd once |
-| `include_interndoor` | `true` | refresh InternDoor seeds on each discover. Left on so the seed list tracks new employers daily; the cached `data/interndoor_seeds.json` is still used whenever the feed is unreachable, so a third-party outage cannot break discovery. Unrelated to `connectors/interndoor.py`, which publishes InternDoor roles on every update run. |
+| `include_interndoor` | `false` | software-only feed, disabled in MBA mode |
 
 ## Environment
 

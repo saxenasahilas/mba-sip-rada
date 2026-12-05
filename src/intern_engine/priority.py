@@ -30,6 +30,7 @@ TOP_COMPANIES = [
     # --- Big 4 & Consulting Advisory ---
     "deloitte", "pwc", "ey", "ernst & young", "ernst young", "kpmg", "grant thornton",
     "bdo", "genpact", "wns", "evalueserve", "gartner", "forrester",
+    "cushman & wakefield", "cushman wakefield", "jll", "cbre", "colliers",
     # --- Global Tech PM / Strategy / Finance ---
     "google", "microsoft", "amazon", "adobe", "uber", "atlassian", "salesforce",
     "apple", "meta", "visa", "mastercard", "paypal", "american express", "amex",
@@ -42,10 +43,14 @@ TOP_COMPANIES = [
     "icici bank", "hdfc bank", "kotak mahindra", "axis bank", "yes bank",
     "indusind bank", "dbs bank", "standard chartered", "bnp paribas",
     "societe generale", "bajaj finserv", "sbi capital", "crisil", "icra",
-    # --- Healthcare / Pharma / Industrial ---
+    # --- Healthcare / Pharma / Industrial / Enterprise ---
     "dr. reddy's", "dr reddys", "cipla", "sun pharma", "abbott", "pfizer",
     "novartis", "astrazeneca", "gsk", "sanofi", "johnson & johnson", "philips",
     "siemens", "honeywell", "bosch", "schneider electric", "ge", "cummins",
+    "oaktree", "oaktree capital", "revvity", "motorola", "motorola solutions",
+    "pearson", "eurofins", "stryker", "guidewire", "rubrik", "globalization partners",
+    "g-p", "atlys", "fampay", "zaggle", "shiprocket", "gokwik", "oxford economics",
+    "labcorp", "smiths detection", "qad",
     # --- IT Consulting / Enterprise ---
     "accenture", "tcs", "tata consultancy", "infosys", "wipro", "cognizant",
     "capgemini", "hcltech", "tech mahindra", "ltimindtree",
@@ -65,3 +70,27 @@ def rank(company: str) -> int:
         if pattern.search(c):
             return i
     return UNRANKED
+
+
+def signal_tier(company: str, source: str | None) -> int:
+    """1 = Tier-1 recognized brand on ATS Direct; 2 = ATS Direct or recognized brand; 3 = generic Portal."""
+    from . import config  # local import to avoid cycle
+
+    is_direct = not config.is_portal_source(source)
+    recognized = rank(company) < UNRANKED
+    if is_direct and recognized:
+        return 1
+    if is_direct or recognized:
+        return 2
+    return 3
+
+
+def sort_tuple(record: dict) -> tuple[int, int, int]:
+    """Ranking key: (signal_tier, 0 if ATS Direct else 1, company_rank)."""
+    from . import config  # local import to avoid cycle
+
+    comp = record.get("company", "")
+    src = record.get("source", "")
+    tier = int(record.get("signal_tier") or signal_tier(comp, src))
+    direct_flag = 0 if not config.is_portal_source(src) else 1
+    return (tier, direct_flag, rank(comp))

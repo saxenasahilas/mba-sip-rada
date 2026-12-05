@@ -1,8 +1,9 @@
 [
   {
     "company": "Procter & Gamble (P&G)",
-    "company_key": "proctergamblepg",
-    "source_type": "Direct ATS (workday)",
+    "company_key": "proctergamble",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
     "is_direct": true,
     "active_roles": 1,
     "domains": [
@@ -16,12 +17,14 @@
     ],
     "stipend": "~₹1.25L–1.75L/mo (CTC 28–34 LPA)",
     "sample_url": "https://pg.wd5.myworkdayjobs.com/1000/job/MUMBAI-GENERAL-OFFICE/Internship---Sales_R000160037",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Procter+%26+Gamble+%28P%26G%29+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Paytm",
     "company_key": "paytm",
-    "source_type": "Direct ATS (lever)",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (lever)",
     "is_direct": true,
     "active_roles": 5,
     "domains": [
@@ -36,12 +39,224 @@
     ],
     "stipend": "",
     "sample_url": "https://jobs.lever.co/paytm/c6b86cd8-7f07-4469-992b-8968ed92739e",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Paytm+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Oaktree Capital Management",
+    "company_key": "oaktreecapitalmanagement",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Hyderabad"
+    ],
+    "stipend": "",
+    "sample_url": "https://oaktree.wd1.myworkdayjobs.com/oaktree/job/Hyderabad/Intern--Corporate-Finance_2026-580-1",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Oaktree+Capital+Management+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Revvity",
+    "company_key": "revvity",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Mumbai"
+    ],
+    "stipend": "",
+    "sample_url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern-Procurement_JR-046169",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Revvity+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Motorola Solutions",
+    "company_key": "motorola",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bangalore, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Motorola+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Pearson",
+    "company_key": "pearson",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (oracle)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bangalore, Karnataka, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26049",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Pearson+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Eurofins",
+    "company_key": "eurofins",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (smartrecruiters)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru, KA, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://jobs.smartrecruiters.com/Eurofins/744000165005869",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Eurofins+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Stryker",
+    "company_key": "stryker",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Sales & Growth"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurugram, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578240",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Stryker+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Guidewire",
+    "company_key": "guidewire",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "HR & People"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bangalore"
+    ],
+    "stipend": "",
+    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Guidewire+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Globalization Partners",
+    "company_key": "globalizationpartners",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (greenhouse)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Product Management"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India (Remote-First)"
+    ],
+    "stipend": "",
+    "sample_url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8207500003",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Globalization+Partners+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Atlys",
+    "company_key": "atlys",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (ashby)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Sales & Growth"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "",
+    "sample_url": "https://jobs.ashbyhq.com/atlys/a9ce762e-1c68-4350-bd74-f3a3f536501d",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Atlys+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Fampay",
+    "company_key": "fampay",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (lever)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru"
+    ],
+    "stipend": "",
+    "sample_url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Fampay+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "LabCorp",
     "company_key": "labcorp",
-    "source_type": "Direct ATS (workday)",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
     "is_direct": true,
     "active_roles": 2,
     "domains": [
@@ -56,32 +271,35 @@
     ],
     "stipend": "",
     "sample_url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=LabCorp+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Motorola",
-    "company_key": "motorola",
-    "source_type": "Direct ATS (workday); Job Portal (linkedin)",
+    "company": "Smiths Detection Group",
+    "company_key": "smithsdetection",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (smartrecruiters)",
     "is_direct": true,
-    "active_roles": 2,
+    "active_roles": 1,
     "domains": [
-      "Finance & Markets"
+      "HR & People"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "Bengaluru, Karnataka, India",
-      "Bangalore, India"
+      "Pune, MH, India"
     ],
     "stipend": "",
-    "sample_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750",
+    "sample_url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000165205799",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Smiths+Detection+Group+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Qad",
     "company_key": "qad",
-    "source_type": "Direct ATS (smartrecruiters)",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (smartrecruiters)",
     "is_direct": true,
     "active_roles": 2,
     "domains": [
@@ -97,32 +315,14 @@
     ],
     "stipend": "",
     "sample_url": "https://jobs.smartrecruiters.com/qadinc/744000161996480",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Revvity",
-    "company_key": "revvity",
-    "source_type": "Direct ATS (workday); Job Portal (linkedin)",
-    "is_direct": true,
-    "active_roles": 2,
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Thane, Maharashtra, India",
-      "Mumbai"
-    ],
-    "stipend": "",
-    "sample_url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern-Procurement_JR-046169",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Qad+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "66 Degrees",
     "company_key": "66degrees",
-    "source_type": "Direct ATS (greenhouse)",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (greenhouse)",
     "is_direct": true,
     "active_roles": 1,
     "domains": [
@@ -136,31 +336,14 @@
     ],
     "stipend": "",
     "sample_url": "https://job-boards.greenhouse.io/66degrees/jobs/6260964004",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Atlys",
-    "company_key": "atlys",
-    "source_type": "Direct ATS (ashby)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "",
-    "sample_url": "https://jobs.ashbyhq.com/atlys/a9ce762e-1c68-4350-bd74-f3a3f536501d",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=66+Degrees+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Composio",
     "company_key": "composio",
-    "source_type": "Direct ATS (ashby)",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (ashby)",
     "is_direct": true,
     "active_roles": 1,
     "domains": [
@@ -174,126 +357,14 @@
     ],
     "stipend": "",
     "sample_url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Eurofins",
-    "company_key": "eurofins",
-    "source_type": "Direct ATS (smartrecruiters)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru, KA, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://jobs.smartrecruiters.com/Eurofins/744000165005869",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Fampay",
-    "company_key": "fampay",
-    "source_type": "Direct ATS (lever)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru"
-    ],
-    "stipend": "",
-    "sample_url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Globalization Partners",
-    "company_key": "globalizationpartners",
-    "source_type": "Direct ATS (greenhouse)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Product Management"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India (Remote-First)"
-    ],
-    "stipend": "",
-    "sample_url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8207500003",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Guidewire",
-    "company_key": "guidewire",
-    "source_type": "Direct ATS (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India - Bangalore"
-    ],
-    "stipend": "",
-    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Oaktree Capital Management",
-    "company_key": "oaktreecapitalmanagement",
-    "source_type": "Direct ATS (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Hyderabad"
-    ],
-    "stipend": "",
-    "sample_url": "https://oaktree.wd1.myworkdayjobs.com/oaktree/job/Hyderabad/Intern--Corporate-Finance_2026-580-1",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Pearson",
-    "company_key": "pearson",
-    "source_type": "Direct ATS (oracle)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bangalore, Karnataka, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26049",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Composio+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Schweitzer Engineering Laboratories",
     "company_key": "schweitzerengineeringlaboratories",
-    "source_type": "Direct ATS (workday)",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
     "is_direct": true,
     "active_roles": 1,
     "domains": [
@@ -307,50 +378,14 @@
     ],
     "stipend": "",
     "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Smiths Detection Group",
-    "company_key": "smithsdetectiongroup",
-    "source_type": "Direct ATS (smartrecruiters)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Pune, MH, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000165205799",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Stryker",
-    "company_key": "stryker",
-    "source_type": "Direct ATS (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578240",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Schweitzer+Engineering+Laboratories+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Genpact",
     "company_key": "genpact",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -364,12 +399,35 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496704167/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Genpact+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Cushman & Wakefield",
+    "company_key": "cushmanwakefield",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurugram, Haryana, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4475586064/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Amazon",
     "company_key": "amazon",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -383,33 +441,35 @@
     ],
     "stipend": "~₹1.0L–1.5L/mo (CTC 28–40 LPA)",
     "sample_url": "https://www.linkedin.com/jobs/view/4483444675/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Amazon+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Crossing Infotech",
-    "company_key": "crossinginfotech",
-    "source_type": "Job Portal (linkedin)",
+    "company": "Rubrik",
+    "company_key": "rubrik",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
-    "active_roles": 3,
+    "active_roles": 1,
     "domains": [
-      "Business Analytics",
-      "Finance & Markets",
-      "Sales & Growth"
+      "Product Management"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "India"
+      "Bengaluru, Karnataka, India"
     ],
     "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4497186831/",
+    "sample_url": "https://www.linkedin.com/jobs/view/4487267144/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Rubrik+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Zaggle",
     "company_key": "zaggle",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 3,
     "domains": [
@@ -425,16 +485,39 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4492592193/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Zaggle+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Airkrit India Pvt. Ltd.",
-    "company_key": "airkrit",
-    "source_type": "Job Portal (unstop)",
+    "company": "Shiprocket",
+    "company_key": "shiprocket",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
-    "active_roles": 2,
+    "active_roles": 1,
     "domains": [
-      "Marketing & Brand"
+      "Sales & Growth"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Delhi, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4495749529/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Shiprocket+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Oxford Economics",
+    "company_key": "oxfordeconomics",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Consulting & Strategy"
     ],
     "cycles": [
       "Summer 2027"
@@ -442,14 +525,39 @@
     "cities": [
       "India"
     ],
-    "stipend": "₹20,000/monthly",
-    "sample_url": "https://unstop.com/internships/digital-marketing-internship-airkrit-india-pvt-ltd-1826842",
+    "stipend": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4495732520/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Oxford+Economics+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Crossing Infotech",
+    "company_key": "crossinginfotech",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "active_roles": 3,
+    "domains": [
+      "Business Analytics",
+      "Finance & Markets",
+      "Sales & Growth"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4497186831/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Crossing+Infotech+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Energy Alternatives India",
     "company_key": "energyalternatives",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 2,
     "domains": [
@@ -463,12 +571,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495743846/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Energy+Alternatives+India+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "IMPRESIO STUDIO",
     "company_key": "impresiostudio",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 2,
     "domains": [
@@ -483,12 +593,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4493387819/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=IMPRESIO+STUDIO+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Meridian",
     "company_key": "meridian",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 2,
     "domains": [
@@ -502,12 +614,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496264645/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Meridian+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Myraid Media",
     "company_key": "myraidmedia",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 2,
     "domains": [
@@ -522,12 +636,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497241923/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Myraid+Media+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Osumare",
     "company_key": "osumare",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 2,
     "domains": [
@@ -542,12 +658,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4493934988/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Osumare+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "RChilli Inc.",
     "company_key": "rchilli",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 2,
     "domains": [
@@ -561,12 +679,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4490826518/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=RChilli+Inc.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Zycus",
     "company_key": "zycus",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 2,
     "domains": [
@@ -583,12 +703,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4491114744/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Zycus+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "39Solutions",
     "company_key": "39solutions",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -602,12 +724,35 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496556254/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=39Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Airkrit India Pvt. Ltd.",
+    "company_key": "airkrit",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹25,000/monthly",
+    "sample_url": "https://unstop.com/internships/marketing-internship-airkrit-india-pvt-ltd-1832106",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Airkrit+India+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "AjnaLens",
     "company_key": "ajnalens",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -621,12 +766,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495078526/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=AjnaLens+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Amber",
     "company_key": "amber",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -640,12 +787,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4485682758/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Amber+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Apollo Radiology International",
-    "company_key": "apolloradiologyinternational",
-    "source_type": "Job Portal (linkedin)",
+    "company_key": "apolloradiology",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -659,12 +808,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4489175543/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Apollo+Radiology+International+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "AppSierra",
     "company_key": "appsierra",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -678,12 +829,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4491076025/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=AppSierra+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Aranca",
     "company_key": "aranca",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -697,12 +850,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4490543465/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Aranca+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Arihant Publications India Limited",
     "company_key": "arihantpublications",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -716,12 +871,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4491017438/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Arihant+Publications+India+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Arnifi India Technologies Private Limited",
     "company_key": "arnifi",
-    "source_type": "Job Portal (unstop)",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -735,12 +892,14 @@
     ],
     "stipend": "₹25,000/monthly",
     "sample_url": "https://unstop.com/internships/general-management-internship-arnifi-india-technologies-private-limited-1769810",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Arnifi+India+Technologies+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Attero",
     "company_key": "attero",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -754,12 +913,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4490311185/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Attero+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Aurum PropTech Limited",
     "company_key": "aurumproptech",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -773,31 +934,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495497039/",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Autumn Tech Worx",
-    "company_key": "autumntechworx",
-    "source_type": "Job Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bangalore"
-    ],
-    "stipend": "₹20,000/monthly",
-    "sample_url": "https://unstop.com/internships/finance-internship-autumn-tech-worx-1672326",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Aurum+PropTech+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Bene Kleed",
     "company_key": "benekleed",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -811,31 +955,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495981470/",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Bhanzu",
-    "company_key": "bhanzu",
-    "source_type": "Job Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Hyderabad"
-    ],
-    "stipend": "₹20,000/monthly",
-    "sample_url": "https://unstop.com/internships/finance-internship-bhanzu-1731858",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Bene+Kleed+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Bigul by Bonanza Portfolio Limited",
     "company_key": "bigulbybonanzaportfolio",
-    "source_type": "Job Portal (unstop)",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -849,12 +976,14 @@
     ],
     "stipend": "₹25,000/monthly",
     "sample_url": "https://unstop.com/internships/product-management-internship-bigul-by-bonanza-portfolio-limited-1574590",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Bigul+by+Bonanza+Portfolio+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "BiteSpeed",
     "company_key": "bitespeed",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -868,12 +997,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4492571779/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=BiteSpeed+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "BoxUp Luxury Gifting",
     "company_key": "boxupluxurygifting",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -887,12 +1018,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4490159649/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=BoxUp+Luxury+Gifting+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Brandshark",
     "company_key": "brandshark",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -906,12 +1039,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4490541646/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Brandshark+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Break The Code",
     "company_key": "breakthecode",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -925,12 +1060,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494437935/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Break+The+Code+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "BTW Financial Services & IMF Private Limited",
-    "company_key": "btwfinancialservicesimf",
-    "source_type": "Job Portal (linkedin)",
+    "company_key": "btwfinancialimf",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -944,31 +1081,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495736957/",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Capital Engineering",
-    "company_key": "capitalengineering",
-    "source_type": "Job Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Business Analytics"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bangalore"
-    ],
-    "stipend": "₹23,000/monthly",
-    "sample_url": "https://unstop.com/internships/data-analytics-internship-capital-engineering-1831065",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=BTW+Financial+Services+%26+IMF+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "CBOSIT (Premium Zoho Partner)",
-    "company_key": "cbositpremiumzohopartner",
-    "source_type": "Job Portal (linkedin)",
+    "company_key": "cbosit",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -982,12 +1102,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4489563394/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=CBOSIT+%28Premium+Zoho+Partner%29+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Chain Reaction Co.",
-    "company_key": "chainreactionco",
-    "source_type": "Job Portal (linkedin)",
+    "company_key": "chainreaction",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1001,12 +1123,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497511269/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Chain+Reaction+Co.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "CINQ.IN",
     "company_key": "cinqin",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1020,12 +1144,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4491307726/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=CINQ.IN+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "CITYFURNISH",
     "company_key": "cityfurnish",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1039,12 +1165,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4491851118/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=CITYFURNISH+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Codemonk",
     "company_key": "codemonk",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1058,12 +1186,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4482930575/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Codemonk+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Consivox Solutions Private Limited",
     "company_key": "consivox",
-    "source_type": "Job Portal (unstop)",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1077,50 +1207,14 @@
     ],
     "stipend": "₹50,000/monthly",
     "sample_url": "https://unstop.com/internships/marketing-internship-consivox-solutions-private-limited-1833182",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Creso Technologies",
-    "company_key": "creso",
-    "source_type": "Job Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Mumbai"
-    ],
-    "stipend": "₹20,000/monthly",
-    "sample_url": "https://unstop.com/internships/sales-and-marketing-internship-creso-technologies-1826462",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Cushman & Wakefield",
-    "company_key": "cushmanwakefield",
-    "source_type": "Job Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4475586064/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Consivox+Solutions+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "CyberFrat",
     "company_key": "cyberfrat",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1134,12 +1228,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495746695/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=CyberFrat+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Deconstruct",
     "company_key": "deconstruct",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1153,12 +1249,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494617508/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Deconstruct+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Delphi Consulting",
     "company_key": "delphiconsulting",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1172,12 +1270,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4489735709/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Delphi+Consulting+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Digitals AI",
     "company_key": "digitalsai",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1191,12 +1291,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495578124/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Digitals+AI+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Dr Smart",
     "company_key": "drsmart",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1210,12 +1312,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4493953503/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Dr+Smart+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "EisnerAmper India",
     "company_key": "eisneramper",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1229,12 +1333,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4498577014/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=EisnerAmper+India+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "ElvoraGo Tech Solutions",
     "company_key": "elvoragotech",
-    "source_type": "Job Portal (unstop)",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1248,31 +1354,14 @@
     ],
     "stipend": "₹25,000/monthly",
     "sample_url": "https://unstop.com/internships/business-development-associate-intern-elvorago-tech-solutions-1832322",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Emversity",
-    "company_key": "emversity",
-    "source_type": "Job Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹20,000/monthly",
-    "sample_url": "https://unstop.com/internships/finance-internship-emversity-1750543",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=ElvoraGo+Tech+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Enculture",
     "company_key": "enculture",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1286,12 +1375,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4487736379/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Enculture+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Eternz",
     "company_key": "eternz",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1305,12 +1396,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495146948/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Eternz+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "EvePaper",
     "company_key": "evepaper",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1324,12 +1417,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4498881690/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=EvePaper+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Eximple",
     "company_key": "eximple",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1343,12 +1438,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4484555083/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Eximple+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "FabAlley",
     "company_key": "faballey",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1362,12 +1459,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494456273/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=FabAlley+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "factori.com",
     "company_key": "factoricom",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1381,12 +1480,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4498893185/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=factori.com+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Fairdeal Market",
     "company_key": "fairdealmarket",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1400,12 +1501,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497515800/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Fairdeal+Market+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Fin Maverick",
     "company_key": "finmaverick",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1419,12 +1522,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496055422/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Fin+Maverick+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Finance Matter LLP",
-    "company_key": "financematterllp",
-    "source_type": "Job Portal (unstop)",
+    "company_key": "financematter",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1438,12 +1543,14 @@
     ],
     "stipend": "₹25,000/monthly",
     "sample_url": "https://unstop.com/internships/finance-internship-finance-matter-llp-1715497",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Finance+Matter+LLP+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Fireblaze AI School",
     "company_key": "fireblazeaischool",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1457,12 +1564,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497504635/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Fireblaze+AI+School+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Fykli",
     "company_key": "fykli",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1476,12 +1585,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494948660/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Fykli+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Fyno Digital Marketing",
     "company_key": "fynodigitalmarketing",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1495,12 +1606,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495880563/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Fyno+Digital+Marketing+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "FynTune Solution Private Limited",
     "company_key": "fyntunesolution",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1514,31 +1627,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4490552162/",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "G-P",
-    "company_key": "gp",
-    "source_type": "Job Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Product Management"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4491315252/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=FynTune+Solution+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "GoGreater - Branding & Marketing",
     "company_key": "gogreaterbrandingmarketing",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1552,12 +1648,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4492696453/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=GoGreater+-+Branding+%26+Marketing+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Gradus",
     "company_key": "gradus",
-    "source_type": "Job Portal (unstop)",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1571,12 +1669,14 @@
     ],
     "stipend": "₹25,000/monthly",
     "sample_url": "https://unstop.com/internships/marketing-internship-gradus-1839944",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Gradus+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Gramik®",
     "company_key": "gramik",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1590,12 +1690,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4479685915/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Gramik%C2%AE+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Greendzine Technologies Pvt. Ltd.",
     "company_key": "greendzine",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1609,12 +1711,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4498540086/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Greendzine+Technologies+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "GreyNodes",
     "company_key": "greynodes",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1628,12 +1732,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496550636/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=GreyNodes+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Hancod",
     "company_key": "hancod",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1647,12 +1753,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496281995/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Hancod+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Helios Tech Labs",
     "company_key": "heliostechlabs",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1666,12 +1774,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494455317/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Helios+Tech+Labs+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "HEProAI",
     "company_key": "heproai",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1685,12 +1795,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494843995/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=HEProAI+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Hi-Jas Goodlife Pvt. Ltd.",
     "company_key": "hijasgoodlife",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1704,12 +1816,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494874206/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Hi-Jas+Goodlife+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "HID",
     "company_key": "hid",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1723,12 +1837,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494114608/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=HID+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "HiLITE Group",
-    "company_key": "hilitegroup",
-    "source_type": "Job Portal (linkedin)",
+    "company_key": "hilite",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1742,31 +1858,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495809335/",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Honeyman Foods Pvt. Ltd",
-    "company_key": "honeymanfoods",
-    "source_type": "Job Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurgaon"
-    ],
-    "stipend": "₹20,000/monthly",
-    "sample_url": "https://unstop.com/internships/franchise-sales-consulting-internship-honeyman-foods-pvt-ltd-1681438",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=HiLITE+Group+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Hubode Living",
     "company_key": "hubodeliving",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1780,12 +1879,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4485124989/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Hubode+Living+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "IGEN WORLD - www.igenworld.com",
     "company_key": "igenworldwwwigenworldcom",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1799,12 +1900,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494129437/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=IGEN+WORLD+-+www.igenworld.com+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Immidit",
     "company_key": "immidit",
-    "source_type": "Job Portal (unstop)",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1818,12 +1921,14 @@
     ],
     "stipend": "₹25,000/monthly",
     "sample_url": "https://unstop.com/internships/on-ground-marketing-intern-immidit-1832286",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Immidit+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "INDmoney",
     "company_key": "indmoney",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1837,12 +1942,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495582689/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=INDmoney+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Infintor",
     "company_key": "infintor",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1856,12 +1963,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4477871718/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Infintor+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Inorbvict Healthcare India Pvt. Ltd.",
     "company_key": "inorbvicthealthcare",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1875,12 +1984,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495760005/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Inorbvict+Healthcare+India+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Intas Pharmaceuticals",
     "company_key": "intaspharmaceuticals",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1894,12 +2005,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4492536872/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Intas+Pharmaceuticals+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Kambaa Inc",
     "company_key": "kambaa",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1913,12 +2026,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4491806637/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Kambaa+Inc+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "KrisAtWork",
     "company_key": "krisatwork",
-    "source_type": "Job Portal (unstop)",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1932,12 +2047,14 @@
     ],
     "stipend": "₹50,000/monthly",
     "sample_url": "https://unstop.com/internships/product-management-internship-krisatwork-1662153",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=KrisAtWork+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "KYC Hub",
     "company_key": "kychub",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1951,12 +2068,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494865266/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=KYC+Hub+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Lumenci",
     "company_key": "lumenci",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1970,12 +2089,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497878156/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Lumenci+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Mafle",
     "company_key": "mafle",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -1989,31 +2110,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4487867084/",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "MIA Solutions",
-    "company_key": "mia",
-    "source_type": "Job Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹20,000/monthly",
-    "sample_url": "https://unstop.com/internships/business-development-internship-mia-solutions-1720304",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Mafle+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "MicDrop! Advertising",
     "company_key": "micdropadvertising",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2027,12 +2131,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495485191/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=MicDrop%21+Advertising+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Morpheus",
     "company_key": "morpheus",
-    "source_type": "Job Portal (unstop)",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2046,12 +2152,14 @@
     ],
     "stipend": "₹30,000/monthly",
     "sample_url": "https://unstop.com/internships/consulting-analyst-internship-ai-business-transformation-morpheus-1726627",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Morpheus+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "MyOperator",
     "company_key": "myoperator",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2065,12 +2173,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4492900207/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=MyOperator+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "NEC Software Solutions",
     "company_key": "necsoftware",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2084,12 +2194,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4477587317/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=NEC+Software+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Nexbillz",
     "company_key": "nexbillz",
-    "source_type": "Job Portal (unstop)",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2103,12 +2215,14 @@
     ],
     "stipend": "₹50,000/monthly",
     "sample_url": "https://unstop.com/internships/marketing-internship-nexbillz-1841147",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Nexbillz+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Northstar Academy",
     "company_key": "northstaracademy",
-    "source_type": "Job Portal (unstop)",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2122,12 +2236,14 @@
     ],
     "stipend": "₹25,000/monthly",
     "sample_url": "https://unstop.com/internships/finance-tax-internship-northstar-academy-1808717",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Northstar+Academy+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Novixpert Tech Inc.",
     "company_key": "novixperttech",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2141,12 +2257,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497634903/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Novixpert+Tech+Inc.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Outbox Labs",
     "company_key": "outboxlabs",
-    "source_type": "Job Portal (unstop)",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2160,31 +2278,14 @@
     ],
     "stipend": "₹30,000/monthly",
     "sample_url": "https://unstop.com/internships/account-management-operations-internship-outbox-labs-1773878",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Oxford Economics",
-    "company_key": "oxfordeconomics",
-    "source_type": "Job Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495732520/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Outbox+Labs+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Palladium: Make It Possible",
     "company_key": "palladiummakeitpossible",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2198,12 +2299,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4491501060/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Palladium%3A+Make+It+Possible+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Pepage",
     "company_key": "pepage",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2217,12 +2320,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494501826/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Pepage+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Protrainy",
     "company_key": "protrainy",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2236,12 +2341,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4498882498/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Protrainy+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Quick Clean Laundry Systems",
-    "company_key": "quickcleanlaundrysystems",
-    "source_type": "Job Portal (linkedin)",
+    "company_key": "quickcleanlaundry",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2255,12 +2362,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497590860/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Quick+Clean+Laundry+Systems+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Rajmudra Group",
-    "company_key": "rajmudragroup",
-    "source_type": "Job Portal (unstop)",
+    "company_key": "rajmudra",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2274,12 +2383,14 @@
     ],
     "stipend": "₹25,000/monthly",
     "sample_url": "https://unstop.com/internships/finance-transformation-internship-rajmudra-group-1751702",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Rajmudra+Group+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Red Balloon Aerospace",
     "company_key": "redballoonaerospace",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2293,12 +2404,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495456259/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Red+Balloon+Aerospace+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Reign Sales Group",
-    "company_key": "reignsalesgroup",
-    "source_type": "Job Portal (linkedin)",
+    "company_key": "reignsales",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2312,12 +2425,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497385353/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Reign+Sales+Group+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Remitap",
     "company_key": "remitap",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2331,12 +2446,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4489418523/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Remitap+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Roadside Awareness Private Limited",
     "company_key": "roadsideawareness",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2350,50 +2467,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497396605/",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "RSQuare HR Solutions",
-    "company_key": "rsquarehr",
-    "source_type": "Job Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Ahmedabad"
-    ],
-    "stipend": "₹20,000/monthly",
-    "sample_url": "https://unstop.com/internships/human-resources-internship-rsquare-hr-solutions-1841410",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Rubrik",
-    "company_key": "rubrik",
-    "source_type": "Job Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Product Management"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4487267144/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Roadside+Awareness+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Rylestate",
     "company_key": "rylestate",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2407,12 +2488,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4491831948/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Rylestate+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Safari Industries India Ltd.",
     "company_key": "safariindustries",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2426,31 +2509,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4493400664/",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Salesduo",
-    "company_key": "salesduo",
-    "source_type": "Job Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹20,000/monthly",
-    "sample_url": "https://unstop.com/internships/gtm-and-campaign-management-internship-salesduo-1768456",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Safari+Industries+India+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Sankar Group",
-    "company_key": "sankargroup",
-    "source_type": "Job Portal (linkedin)",
+    "company_key": "sankar",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2464,50 +2530,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497876235/",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Sclaria",
-    "company_key": "sclaria",
-    "source_type": "Job Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹22,000/monthly",
-    "sample_url": "https://unstop.com/internships/finance-internship-sclaria-1839684",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Shiprocket",
-    "company_key": "shiprocket",
-    "source_type": "Job Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Delhi, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495749529/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Sankar+Group+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Softcell Technologies Global Pvt. Ltd.",
-    "company_key": "softcellglobal",
-    "source_type": "Job Portal (linkedin)",
+    "company_key": "softcell",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2521,12 +2551,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497875267/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Softcell+Technologies+Global+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "STRMLY TECHNOLOGIES PRIVATE LIMITED",
     "company_key": "strmly",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2540,12 +2572,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495555620/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=STRMLY+TECHNOLOGIES+PRIVATE+LIMITED+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Sunon Furniture",
     "company_key": "sunonfurniture",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2559,12 +2593,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494773768/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Sunon+Furniture+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Taar",
     "company_key": "taar",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2578,12 +2614,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494810753/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Taar+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Thames & Tiger",
     "company_key": "thamestiger",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2597,31 +2635,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497381472/",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "The AI Signal",
-    "company_key": "theaisignal",
-    "source_type": "Job Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Product Management"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹20,000/monthly",
-    "sample_url": "https://unstop.com/internships/ai-product-management-internship-the-ai-signal-1623542",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Thames+%26+Tiger+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Thommidhi",
     "company_key": "thommidhi",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2635,12 +2656,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4475129281/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Thommidhi+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Tower Research Capital",
     "company_key": "towerresearchcapital",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2654,12 +2677,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4473221231/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Tower+Research+Capital+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Traincape Technology",
-    "company_key": "traincapetechnology",
-    "source_type": "Job Portal (linkedin)",
+    "company_key": "traincape",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2673,12 +2698,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4487864236/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Traincape+Technology+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "TravClan",
     "company_key": "travclan",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2692,12 +2719,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494309485/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=TravClan+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Tsaaro People Consulting",
     "company_key": "tsaaropeopleconsulting",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2711,12 +2740,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495097510/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Tsaaro+People+Consulting+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Urbanscholar Private Limited",
     "company_key": "urbanscholar",
-    "source_type": "Job Portal (unstop)",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2730,31 +2761,14 @@
     ],
     "stipend": "₹33,000/monthly",
     "sample_url": "https://unstop.com/internships/business-development-internship-urbanscholar-private-limited-1826208",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Vetic",
-    "company_key": "vetic",
-    "source_type": "Job Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Delhi, Gurgaon"
-    ],
-    "stipend": "₹20,000/monthly",
-    "sample_url": "https://unstop.com/internships/human-resources-internship-vetic-1827684",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Urbanscholar+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "ViralChilly: Create | Grow | Learn",
     "company_key": "viralchillycreategrowlearn",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2768,12 +2782,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494651582/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=ViralChilly%3A+Create+%7C+Grow+%7C+Learn+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "VISCO India",
     "company_key": "visco",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2787,12 +2803,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497394972/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=VISCO+India+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Vizmo",
     "company_key": "vizmo",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2806,12 +2824,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494900168/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vizmo+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Vortizo AI",
     "company_key": "vortizoai",
-    "source_type": "Job Portal (unstop)",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2825,12 +2845,14 @@
     ],
     "stipend": "₹35,000/monthly",
     "sample_url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1809347",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vortizo+AI+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Voy",
     "company_key": "voy",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2844,12 +2866,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495098582/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Voy+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "WeblineIndia",
     "company_key": "weblineindia",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2863,12 +2887,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4476297218/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=WeblineIndia+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Whatfix",
     "company_key": "whatfix",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2882,31 +2908,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496321807/",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "WHAYN Lifesciences",
-    "company_key": "whaynlifesciences",
-    "source_type": "Job Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Faridabad"
-    ],
-    "stipend": "₹20,000/monthly",
-    "sample_url": "https://unstop.com/internships/project-management-internship-whayn-lifesciences-1751109",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Whatfix+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Zenesis Consulting",
     "company_key": "zenesisconsulting",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2920,12 +2929,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494841080/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Zenesis+Consulting+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Zipped Hospitality",
     "company_key": "zippedhospitality",
-    "source_type": "Job Portal (linkedin)",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2939,12 +2950,14 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495753341/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Zipped+Hospitality+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
     "company": "Zytexa Technology llp",
-    "company_key": "zytexatechnologyllp",
-    "source_type": "Job Portal (linkedin)",
+    "company_key": "zytexa",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
     "is_direct": false,
     "active_roles": 1,
     "domains": [
@@ -2958,6 +2971,7 @@
     ],
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495748556/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Zytexa+Technology+llp+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   }
 ]

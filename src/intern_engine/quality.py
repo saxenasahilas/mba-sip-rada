@@ -1,8 +1,8 @@
-"""Company-level quality gate: keep the list free of junk/no-name companies.
+"""Company-level quality gate and canonical alias normalization.
 
 Two independent controls:
   - blocklist (data/blocklist.json): exact company names + name substrings to drop
-    (e.g. staffing agencies). Always applied.
+    (e.g. staffing agencies). Applied to both registry entries and portal job rows.
   - allowlist_only (config): when true, ONLY show recognizable companies (those in
     the priority list). Stricter, lower coverage; off by default.
 """
@@ -10,10 +10,101 @@ Two independent controls:
 from __future__ import annotations
 
 import json
+import re
+from html import unescape
 
 from . import paths, priority
 
 _DEFAULT_BLOCKLIST = {"companies": [], "name_contains": []}
+
+_TRAILING_PARENS_RE = re.compile(r"\s*\([^)]{1,24}\)\s*$")
+_LEGAL_SUFFIX_RE = re.compile(
+    r"\b(?:private\s+limited|pvt\.?\s*ltd\.?|limited|ltd\.?|llp|inc\.?|llc|"
+    r"corp\.?|corporation|co\.?|india|solutions|technologies|technology|"
+    r"services|systems|global|enterprises|group|international)\b",
+    re.IGNORECASE,
+)
+_NON_ALNUM_RE = re.compile(r"[^a-z0-9]+")
+
+# Known cross-source company aliases (folded lowercase alphanumeric key -> canonical key)
+_COMPANY_ALIASES: dict[str, str] = {
+    "gp": "globalizationpartners",
+    "globalizationpartners": "globalizationpartners",
+    "motorola": "motorola",
+    "motorolasolutions": "motorola",
+    "pg": "proctergamble",
+    "proctergamble": "proctergamble",
+    "proctergamblepg": "proctergamble",
+    "hul": "hindustanunilever",
+    "unilever": "hindustanunilever",
+    "hindustanunilever": "hindustanunilever",
+    "ey": "ernstyoung",
+    "ernstyoung": "ernstyoung",
+    "pwc": "pwc",
+    "pricewaterhousecoopers": "pwc",
+    "jpmorgan": "jpmorgan",
+    "jpmorganchase": "jpmorgan",
+    "bofa": "bankofamerica",
+    "bankofamerica": "bankofamerica",
+    "amex": "americanexpress",
+    "americanexpress": "americanexpress",
+    "citi": "citibank",
+    "citibank": "citibank",
+    "lt": "larsentoubro",
+    "lnt": "larsentoubro",
+    "larsentoubro": "larsentoubro",
+    "bcg": "bostonconsultinggroup",
+    "bostonconsultinggroup": "bostonconsultinggroup",
+    "tas": "tataadministrativeservices",
+    "drreddys": "drreddys",
+    "cushmanwakefield": "cushmanwakefield",
+}
+
+_CANONICAL_DISPLAY: dict[str, str] = {
+    "globalizationpartners": "Globalization Partners",
+    "motorola": "Motorola Solutions",
+    "proctergamble": "Procter & Gamble (P&G)",
+    "hindustanunilever": "Hindustan Unilever (HUL)",
+    "ernstyoung": "EY",
+    "pwc": "PwC",
+    "jpmorgan": "JPMorgan Chase",
+    "bankofamerica": "Bank of America",
+    "americanexpress": "American Express",
+    "citibank": "Citibank",
+    "larsentoubro": "Larsen & Toubro",
+    "bostonconsultinggroup": "Boston Consulting Group (BCG)",
+    "cushmanwakefield": "Cushman & Wakefield",
+}
+
+
+def canonical_company_key(name: str) -> str:
+    """Normalize company names across ATS/portals by stripping legal/regional
+    suffixes and folding known aliases ('G-P' -> 'globalizationpartners',
+    'Motorola Solutions' -> 'motorola').
+    """
+    raw = unescape((name or "").replace("®", "").replace("™", "")).strip()
+    if not raw:
+        return ""
+    raw_alnum = _NON_ALNUM_RE.sub("", raw.lower())
+    if raw_alnum in _COMPANY_ALIASES:
+        return _COMPANY_ALIASES[raw_alnum]
+
+    cleaned = _TRAILING_PARENS_RE.sub("", raw)
+    # Strip trailing/inner legal and regional suffixes, guarding against emptying the name
+    stripped = _LEGAL_SUFFIX_RE.sub(" ", cleaned).strip()
+    key = _NON_ALNUM_RE.sub("", stripped.lower()) if stripped else raw_alnum
+    if not key:
+        key = raw_alnum
+    return _COMPANY_ALIASES.get(key, key)
+
+
+def preferred_company_name(name: str, is_direct: bool = False) -> str:
+    """Human-readable display name, preferring canonical alias names when mapped."""
+    clean = unescape(name or "").strip()
+    key = canonical_company_key(clean)
+    if key in _CANONICAL_DISPLAY:
+        return _CANONICAL_DISPLAY[key]
+    return clean
 
 
 def load_blocklist() -> dict:
