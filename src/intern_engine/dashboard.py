@@ -312,10 +312,84 @@ def generate(store_data: dict, stats: dict) -> None:
     background: var(--forest);
   }}
 
-  /* Export Dropdown */
+  .mast-actions {{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }}
+  /* Export & Action Dropdowns */
   .dropdown-wrap {{
     position: relative;
     display: inline-block;
+  }}
+  .pat-pop {{
+    position: absolute;
+    right: 0;
+    top: calc(100% + 6px);
+    width: 340px;
+    background: var(--surface);
+    border: 1px solid var(--line-strong);
+    border-radius: 10px;
+    box-shadow: 0 12px 32px rgba(22, 22, 20, 0.1);
+    padding: 14px;
+    z-index: 45;
+    display: none;
+  }}
+  .pat-pop.open {{ display: block; }}
+  .pat-pop h3 {{
+    margin: 0 0 6px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+  }}
+  .pat-pop p {{
+    margin: 0 0 10px;
+    font-size: 12px;
+    color: var(--stone);
+    line-height: 1.45;
+  }}
+  .pat-pop input {{
+    width: 100%;
+    border: 1px solid var(--line-strong);
+    border-radius: 7px;
+    padding: 7px 10px;
+    font-size: 12.5px;
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--ink);
+    background: var(--bg);
+    margin-bottom: 10px;
+  }}
+  .pat-pop input:focus {{
+    outline: none;
+    border-color: var(--forest);
+    background: var(--surface);
+  }}
+  .pat-actions {{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }}
+  .pat-link {{
+    font-size: 11.5px;
+    color: var(--forest);
+    text-decoration: none;
+    font-weight: 500;
+  }}
+  .pat-link:hover {{ text-decoration: underline; }}
+  .live-pill a {{
+    color: var(--forest);
+    text-decoration: none;
+    font-weight: 600;
+  }}
+  .live-pill a:hover {{ text-decoration: underline; }}
+  .live-dot.running {{
+    background: var(--gold-dot);
+    animation: pulse 1.4s infinite ease-in-out;
+  }}
+  @keyframes pulse {{
+    0%, 100% {{ opacity: 1; }}
+    50% {{ opacity: 0.35; }}
   }}
   .btn {{
     background: var(--surface);
@@ -872,22 +946,39 @@ def generate(store_data: dict, stats: dict) -> None:
   <header class="masthead">
     <div class="mast-left">
       <h1>India MBA SIP Desk</h1>
-      <span class="live-pill" title="{escape(boards_total)} boards polled · {escape(fetch_pct)} fetch success · Strictly India-located MBA roles">
-        <span class="live-dot"></span>Updated {escape(updated)}
+      <span class="live-pill" id="livePill" title="{escape(boards_total)} boards polled · {escape(fetch_pct)} fetch success · Strictly India-located MBA roles">
+        <span class="live-dot" id="liveDot"></span><span id="liveText">Updated {escape(updated)}</span>
       </span>
     </div>
-    <div class="dropdown-wrap" id="exportWrap">
-      <button class="btn btn-primary" id="exportToggle" type="button">Export ▾</button>
-      <div class="menu-pop" id="exportMenu">
-        <button class="menu-item" id="exportFilteredBtn" type="button">
-          <span>Export filtered view</span><span class="menu-sub">CSV</span>
-        </button>
-        <a class="menu-item" href="data/hiring_companies.csv" download="hiring_companies.csv">
-          <span>Hiring companies (full)</span><span class="menu-sub">CSV</span>
-        </a>
-        <a class="menu-item" href="data/internships.csv" download="internships.csv">
-          <span>All active roles (full)</span><span class="menu-sub">CSV</span>
-        </a>
+    <div class="mast-actions">
+      <div class="dropdown-wrap" id="updateWrap">
+        <button class="btn" id="updateNowBtn" type="button" title="Trigger live GitHub Actions scrape (~8–10 min)">↻ Update Now</button>
+        <div class="pat-pop" id="patPop">
+          <h3>Trigger Live Refresh</h3>
+          <p>Enter a GitHub Fine-Grained PAT with <strong>Actions: Read &amp; write</strong> on <code>{escape(repo)}</code>. Saved only in your browser&rsquo;s <code>localStorage</code>.</p>
+          <input id="patInput" type="password" placeholder="github_pat_..." autocomplete="off">
+          <div class="pat-actions">
+            <a class="pat-link" href="https://github.com/{escape(repo)}/actions/workflows/update.yml" target="_blank" rel="noopener">Open Actions ↗</a>
+            <div style="display:flex;gap:6px;">
+              <button class="btn" id="patClearBtn" type="button" style="display:none">Clear PAT</button>
+              <button class="btn btn-primary" id="patRunBtn" type="button">Save &amp; Run</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="dropdown-wrap" id="exportWrap">
+        <button class="btn btn-primary" id="exportToggle" type="button">Export ▾</button>
+        <div class="menu-pop" id="exportMenu">
+          <button class="menu-item" id="exportFilteredBtn" type="button">
+            <span>Export filtered view</span><span class="menu-sub">CSV</span>
+          </button>
+          <a class="menu-item" href="data/hiring_companies.csv" download="hiring_companies.csv">
+            <span>Hiring companies (full)</span><span class="menu-sub">CSV</span>
+          </a>
+          <a class="menu-item" href="data/internships.csv" download="internships.csv">
+            <span>All active roles (full)</span><span class="menu-sub">CSV</span>
+          </a>
+        </div>
       </div>
     </div>
   </header>
@@ -1010,6 +1101,7 @@ def generate(store_data: dict, stats: dict) -> None:
 (function () {{
   var COMPANIES = {_safe_json(company_payload)};
   var ROLES = {_safe_json(roles_payload)};
+  var REPO_SLUG = {_safe_json(repo)};
   var OPTIONS = {{
     domain: {_safe_json(domains)},
     city: {_safe_json(top_cities)},
@@ -1273,10 +1365,146 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
 
   function closeAllMenus() {{
-    document.querySelectorAll('.ms-pop.open, .menu-pop.open, .status-menu.open').forEach(function (el) {{
+    document.querySelectorAll('.ms-pop.open, .menu-pop.open, .status-menu.open, .pat-pop.open').forEach(function (el) {{
       el.classList.remove('open');
     }});
   }}
+
+  /* --- GitHub Actions Update Now (Option A: browser PAT in localStorage) --- */
+  var PAT_KEY = 'mba_sip_gh_pat_v1';
+  var pollTimer = null;
+
+  function getPat() {{
+    try {{ return localStorage.getItem(PAT_KEY) || ''; }} catch (e) {{ return ''; }}
+  }}
+  function setPat(tok) {{
+    try {{
+      if (tok) localStorage.setItem(PAT_KEY, tok);
+      else localStorage.removeItem(PAT_KEY);
+    }} catch (e) {{}}
+  }}
+
+  function setLiveStatus(html, isRunning) {{
+    document.getElementById('liveText').innerHTML = html;
+    document.getElementById('liveDot').className = 'live-dot' + (isRunning ? ' running' : '');
+  }}
+
+  function ghHeaders(pat) {{
+    return {{
+      'Accept': 'application/vnd.github+json',
+      'Authorization': 'Bearer ' + pat,
+      'Content-Type': 'application/json'
+    }};
+  }}
+
+  function pollRun(pat, prevRunId, dispatchedMs) {{
+    if (pollTimer) clearInterval(pollTimer);
+    var url = 'https://api.github.com/repos/' + REPO_SLUG + '/actions/workflows/update.yml/runs?branch=main&per_page=3';
+    function tick() {{
+      fetch(url, {{ headers: ghHeaders(pat) }})
+        .then(function (r) {{ return r.ok ? r.json() : null; }})
+        .then(function (data) {{
+          if (!data || !data.workflow_runs || !data.workflow_runs.length) return;
+          var run = null;
+          for (var i = 0; i < data.workflow_runs.length; i++) {{
+            var candidate = data.workflow_runs[i];
+            if ((prevRunId && candidate.id !== prevRunId) || new Date(candidate.created_at).getTime() >= dispatchedMs) {{
+              run = candidate;
+              break;
+            }}
+          }}
+          if (!run) return;
+          var link = '<a href="' + esc(run.html_url) + '" target="_blank" rel="noopener">View run ↗</a>';
+          if (run.status === 'completed') {{
+            clearInterval(pollTimer);
+            pollTimer = null;
+            document.getElementById('updateNowBtn').disabled = false;
+            if (run.conclusion === 'success') {{
+              setLiveStatus('Refresh complete · Netlify updating · <a href="javascript:location.reload()">Reload ↻</a>', false);
+            }} else {{
+              setLiveStatus('Update ended (' + esc(run.conclusion || 'unknown') + ') · ' + link, false);
+            }}
+          }} else {{
+            var lbl = run.status === 'in_progress' ? 'Refreshing (~8 min)… ' : 'Queued… ';
+            setLiveStatus(lbl + link, true);
+          }}
+        }})
+        .catch(function () {{}});
+    }}
+    setTimeout(tick, 4000);
+    pollTimer = setInterval(tick, 15000);
+  }}
+
+  function triggerUpdate(pat) {{
+    var btn = document.getElementById('updateNowBtn');
+    btn.disabled = true;
+    setLiveStatus('Dispatching workflow…', true);
+    var runsUrl = 'https://api.github.com/repos/' + REPO_SLUG + '/actions/workflows/update.yml/runs?branch=main&per_page=1';
+    var dispatchUrl = 'https://api.github.com/repos/' + REPO_SLUG + '/actions/workflows/update.yml/dispatches';
+    var dispatchedMs = Date.now() - 10000;
+
+    fetch(runsUrl, {{ headers: ghHeaders(pat) }})
+      .then(function (r) {{ return r.ok ? r.json() : null; }})
+      .then(function (d) {{
+        var prevId = (d && d.workflow_runs && d.workflow_runs[0]) ? d.workflow_runs[0].id : null;
+        return fetch(dispatchUrl, {{
+          method: 'POST',
+          headers: ghHeaders(pat),
+          body: JSON.stringify({{ ref: 'main' }})
+        }}).then(function (resp) {{
+          if (resp.status === 204) {{
+            setLiveStatus('Queued on GitHub Actions…', true);
+            pollRun(pat, prevId, dispatchedMs);
+          }} else if (resp.status === 401 || resp.status === 403) {{
+            btn.disabled = false;
+            setPat('');
+            setLiveStatus('Token rejected (' + resp.status + ') — click Update Now to re-enter PAT', false);
+          }} else {{
+            btn.disabled = false;
+            setLiveStatus('Dispatch failed (HTTP ' + resp.status + ')', false);
+          }}
+        }});
+      }})
+      .catch(function () {{
+        btn.disabled = false;
+        setLiveStatus('Network error triggering workflow', false);
+      }});
+  }}
+
+  document.getElementById('updateNowBtn').addEventListener('click', function (e) {{
+    e.stopPropagation();
+    var pat = getPat();
+    if (pat && !e.shiftKey) {{
+      closeAllMenus();
+      triggerUpdate(pat);
+      return;
+    }}
+    var pop = document.getElementById('patPop');
+    var wasOpen = pop.classList.contains('open');
+    closeAllMenus();
+    if (!wasOpen) {{
+      document.getElementById('patInput').value = pat;
+      document.getElementById('patClearBtn').style.display = pat ? '' : 'none';
+      pop.classList.add('open');
+      document.getElementById('patInput').focus();
+    }}
+  }});
+  document.getElementById('patPop').addEventListener('click', function (e) {{
+    e.stopPropagation();
+  }});
+  document.getElementById('patRunBtn').addEventListener('click', function () {{
+    var val = document.getElementById('patInput').value.trim();
+    if (!val) return;
+    setPat(val);
+    closeAllMenus();
+    triggerUpdate(val);
+  }});
+  document.getElementById('patClearBtn').addEventListener('click', function () {{
+    setPat('');
+    document.getElementById('patInput').value = '';
+    document.getElementById('patClearBtn').style.display = 'none';
+    closeAllMenus();
+  }});
 
   document.getElementById('q').addEventListener('input', function (e) {{
     state.q = e.target.value.trim().toLowerCase();
