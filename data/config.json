@@ -1,0 +1,34 @@
+{
+  "cycles": [
+    "Summer 2027",
+    "Spring 2027",
+    "Winter 2026"
+  ],
+  "default_cycle": "Summer 2027",
+  "rolling_label": "Rolling / Live Project",
+  "regions": [
+    "India"
+  ],
+  "role_scope": "mba",
+  "max_age_days": 60,
+  "max_per_company": 8,
+  "infer_undated": true,
+  "infer_max_age_days": 60,
+  "include_interndoor": false,
+  "include_ypatodkar": false,
+  "include_yc_waas": false,
+  "internshala_enabled": false,
+  "portal_min_stipend_inr": 20000,
+  "portal_min_total_stipend_inr": 40000,
+  "list_sort": "date",
+  "link_check": true,
+  "link_check_budget": 60,
+  "link_check_recheck_hours": 24,
+  "link_check_strikes": 2,
+  "section_limits": {
+    "Summer 2027": 400,
+    "Spring 2027": 150,
+    "Winter 2026": 100,
+    "Rolling / Live Project": 250
+  }
+}
