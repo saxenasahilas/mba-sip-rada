@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>🇮🇳 India MBA Summer Internships — IIM Raipur PlaceCom</h1>
+  <h1>🇮🇳 India MBA Summer Internships</h1>
   <p><strong>Self-updating engine tracking MBA Summer Internships (SIP), Management Trainee roles, and Live Projects across India.</strong></p>
   <p>
     <a href="https://saxenasahilas.github.io/mba-sip-rada/">
