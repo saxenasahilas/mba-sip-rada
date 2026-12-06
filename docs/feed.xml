@@ -4,7 +4,7 @@
   <link href="https://saxenasahilas.github.io/mba-sip-radar/feed.xml" rel="self"/>
   <link href="https://mba-sip-daily-update.netlify.app/" rel="alternate"/>
   <id>https://saxenasahilas.github.io/mba-sip-radar/</id>
-  <updated>2026-12-06T14:59:11Z</updated>
+  <updated>2026-12-06T23:51:02Z</updated>
   <author><name>MBA SIP Radar India</name></author>
   <entry>
     <title>Thames &amp; Tiger — Graduate Management Trainee</title>
@@ -151,18 +151,6 @@
     <updated>2026-12-05T10:42:19Z</updated>
     <summary>Pune, MH, India · HR &amp; People · Summer 2027</summary>
   </entry>  <entry>
-    <title>LabCorp — Intern - Associate Data Analyst</title>
-    <link href="https://labcorp.wd1.myworkdayjobs.com/external/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244" rel="alternate"/>
-    <id>workday:labcorp:/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244</id>
-    <updated>2026-12-05T10:42:19Z</updated>
-    <summary>Bengaluru India · Business Analytics · Summer 2027</summary>
-  </entry>  <entry>
-    <title>LabCorp — Intern-SDS(Operations)</title>
-    <link href="https://labcorp.wd1.myworkdayjobs.com/external/job/Bengaluru-India/Intern-SDS-Operations-_2638092" rel="alternate"/>
-    <id>workday:labcorp:/job/Bengaluru-India/Intern-SDS-Operations-_2638092</id>
-    <updated>2026-12-05T10:42:19Z</updated>
-    <summary>Bengaluru India · Operations &amp; Supply Chain · Summer 2027</summary>
-  </entry>  <entry>
     <title>Tower Research Capital — HR Intern</title>
     <link href="https://www.linkedin.com/jobs/view/4473221231/" rel="alternate"/>
     <id>linkedin:4473221231</id>
@@ -259,12 +247,6 @@
     <updated>2026-12-05T10:42:19Z</updated>
     <summary>Hyderabad, Telangana, India · Marketing &amp; Brand · Summer 2027</summary>
   </entry>  <entry>
-    <title>Stryker — Sales Intern</title>
-    <link href="https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578240" rel="alternate"/>
-    <id>workday:stryker:/job/Gurugram-India/Sales-Intern_R578240</id>
-    <updated>2026-12-05T10:42:19Z</updated>
-    <summary>Gurugram, India · Sales &amp; Growth · Summer 2027</summary>
-  </entry>  <entry>
     <title>Taar — Finance Accounting Intern</title>
     <link href="https://www.linkedin.com/jobs/view/4494810753/" rel="alternate"/>
     <id>linkedin:4494810753</id>
@@ -306,5 +288,23 @@
     <id>linkedin:4496550636</id>
     <updated>2026-12-05T10:42:19Z</updated>
     <summary>Sadar, Uttar Pradesh, India · Marketing &amp; Brand · Summer 2027</summary>
+  </entry>  <entry>
+    <title>39Solutions — Management Consultant Internship in Mumbai</title>
+    <link href="https://www.linkedin.com/jobs/view/4496556254/" rel="alternate"/>
+    <id>linkedin:4496556254</id>
+    <updated>2026-12-05T10:42:19Z</updated>
+    <summary>Mumbai Metropolitan Region · Consulting &amp; Strategy · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Genpact — Management Trainee / Assistant Manager- FP&amp;A</title>
+    <link href="https://www.linkedin.com/jobs/view/4496704167/" rel="alternate"/>
+    <id>linkedin:4496704167</id>
+    <updated>2026-12-05T10:42:19Z</updated>
+    <summary>Hyderabad, Telangana, India · Finance &amp; Markets · Rolling / Live Project</summary>
+  </entry>  <entry>
+    <title>Novixpert Tech Inc. — Product Manager Intern</title>
+    <link href="https://www.linkedin.com/jobs/view/4497634903/" rel="alternate"/>
+    <id>linkedin:4497634903</id>
+    <updated>2026-12-05T10:42:19Z</updated>
+    <summary>India · Product Management · Summer 2027</summary>
   </entry>
 </feed>

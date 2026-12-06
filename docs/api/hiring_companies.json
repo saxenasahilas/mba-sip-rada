@@ -85,27 +85,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Stryker",
-    "company_key": "stryker",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578240",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Stryker+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Rubrik",
     "company_key": "rubrik",
     "source_type": "Mixed",
@@ -188,28 +167,6 @@
     "stipend": "",
     "sample_url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Fampay+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "LabCorp",
-    "company_key": "labcorp",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 2,
-    "domains": [
-      "Business Analytics",
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru India"
-    ],
-    "stipend": "",
-    "sample_url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=LabCorp+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -318,27 +275,6 @@
     "stipend": "",
     "sample_url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Composio+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Schweitzer Engineering Laboratories",
-    "company_key": "schweitzerengineeringlaboratories",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India - Bengaluru"
-    ],
-    "stipend": "",
-    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Schweitzer+Engineering+Laboratories+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -2054,6 +1990,27 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Morpheus",
+    "company_key": "morpheus",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurgaon"
+    ],
+    "stipend": "₹30,000/monthly",
+    "sample_url": "https://unstop.com/internships/consulting-analyst-internship-ai-business-transformation-morpheus-1726627",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Morpheus+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "MyOperator",
     "company_key": "myoperator",
     "source_type": "Portal",
@@ -2135,6 +2092,27 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497634903/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Novixpert+Tech+Inc.+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Orvionar Tech Pvt. Ltd.",
+    "company_key": "orvionartech",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bangalore"
+    ],
+    "stipend": "₹25,000/monthly",
+    "sample_url": "https://unstop.com/internships/business-operations-internship-orvionar-tech-pvt-ltd-1841507",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Orvionar+Tech+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -2618,6 +2596,27 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495097510/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Tsaaro+People+Consulting+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Urbanscholar Private Limited",
+    "company_key": "urbanscholar",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Sales & Growth"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bangalore"
+    ],
+    "stipend": "₹33,000/monthly",
+    "sample_url": "https://unstop.com/internships/business-development-internship-urbanscholar-private-limited-1826208",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Urbanscholar+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
