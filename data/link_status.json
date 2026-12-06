@@ -84,9 +84,9 @@
     "url": "https://www.linkedin.com/jobs/view/4487267144/"
   },
   "linkedin:4487736379": {
-    "checked_at": "2026-12-05T19:46:54Z",
+    "checked_at": "2026-12-06T14:59:11Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4487736379/"
   },
   "linkedin:4487864236": {
@@ -688,5 +688,41 @@
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
+  },
+  "linkedin:4498881690": {
+    "checked_at": "2026-12-06T14:59:11Z",
+    "status": 404,
+    "strikes": 1,
+    "url": "https://www.linkedin.com/jobs/view/4498881690/"
+  },
+  "linkedin:4498882498": {
+    "checked_at": "2026-12-06T14:59:11Z",
+    "status": 404,
+    "strikes": 1,
+    "url": "https://www.linkedin.com/jobs/view/4498882498/"
+  },
+  "linkedin:4498893185": {
+    "checked_at": "2026-12-06T14:59:11Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://www.linkedin.com/jobs/view/4498893185/"
+  },
+  "unstop:business-analytics:1826208": {
+    "checked_at": "2026-12-06T14:59:11Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://unstop.com/internships/business-development-internship-urbanscholar-private-limited-1826208"
+  },
+  "unstop:business-analytics:1841507": {
+    "checked_at": "2026-12-06T14:59:11Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://unstop.com/internships/business-operations-internship-orvionar-tech-pvt-ltd-1841507"
+  },
+  "unstop:consulting:1726627": {
+    "checked_at": "2026-12-06T14:59:11Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://unstop.com/internships/consulting-analyst-internship-ai-business-transformation-morpheus-1726627"
   }
 }
