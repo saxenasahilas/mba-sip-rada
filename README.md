@@ -20,7 +20,7 @@
     <img src="https://img.shields.io/badge/Companies-5991-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 05, 2026 at 19:46 UTC</em></p>
+  <p><em>Last updated: Dec 06, 2026 at 04:41 UTC</em></p>
 </div>
 
 ---
@@ -159,9 +159,9 @@
 | **Infintor** | Odoo Techno-Functional Consultant Intern (6 Months) <sup>~</sup> 🆕 `6-Mo / Immediate` | `Consulting & Strategy` · _Portal_ | — | Kochi, Kerala, India | Oct 09, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4477871718/) |
 | **Thommidhi** | Product Manager Intern <sup>~</sup> 🆕 | `Product Management` · _Portal_ | — | Mokama, Bihar, India | Oct 06, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4475129281/) |
 | **Orvionar Tech Pvt. Ltd.** | Business Operations Internship <sup>~</sup> 🆕 | `Operations & Supply Chain` · _Portal_ | **₹25,000/monthly**<br>B.Tech/BS<br>0-1 Yr | Bangalore | — | [Apply ↗](https://unstop.com/internships/business-operations-internship-orvionar-tech-pvt-ltd-1841507) |
-| **Andromeda Sales & Distribution Pvt Ltd** | Finance Internship <sup>~</sup> 🆕 | `Finance & Markets` · _Portal_ | **₹25,000/monthly**<br>B.Tech/BS | Mumbai | — | [Apply ↗](https://unstop.com/internships/finance-internship-andromeda-sales-distribution-pvt-ltd-1844855) |
 | **Emversity** | Finance Internship <sup>~</sup> 🆕 `6-Mo / Immediate` | `Finance & Markets` · _Portal_ | **₹30,000/monthly**<br>MBA/PGDM | Bangalore | — | [Apply ↗](https://unstop.com/internships/finance-internship-emversity-1748648) |
 | | <sub>`Excel`</sub> ||||||
+| **Andromeda Sales & Distribution Pvt Ltd** | Finance Internship <sup>~</sup> 🆕 | `Finance & Markets` · _Portal_ | **₹25,000/monthly**<br>B.Tech/BS | Mumbai | — | [Apply ↗](https://unstop.com/internships/finance-internship-andromeda-sales-distribution-pvt-ltd-1844855) |
 | **Airkrit India Pvt. Ltd.** | Human Resources Internship <sup>~</sup> 🆕 | `HR & People` · _Portal_ | **₹25,000/monthly**<br>M.Tech/MS<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378) |
 | | <sub>`Excel` `HR Analytics`</sub> ||||||
 | **Vortizo AI** | Data Analytics Internship <sup>~</sup> 🆕 | `Business Analytics` · _Portal_ | **₹35,000/monthly**<br>B.Tech/BS<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/data-analytics-internship-vortizo-ai-1809347) |
