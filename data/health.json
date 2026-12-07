@@ -10,8 +10,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/6sense?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:abaka": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T05:02:21Z",
+    "consecutive_failures": 4,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/abaka?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:accelya": {
@@ -35,8 +35,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/acko?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
   "ashby:aditude": {
-    "consecutive_failures": 9,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 10,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/aditude?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "ashby:airspace-intelligence": {
@@ -50,8 +50,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/amigo?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:anything": {
-    "consecutive_failures": 15,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 16,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/anything?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   "ashby:atomicsemi": {
@@ -60,8 +60,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/atomicsemi?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   "ashby:beaconsoftware": {
-    "consecutive_failures": 17,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 18,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/beaconsoftware?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/"
   },
   "ashby:brightstar-ai": {
@@ -85,8 +85,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/candidate?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   "ashby:cedar": {
-    "consecutive_failures": 10,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 11,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/cedar?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:chainlink-labs": {
@@ -200,8 +200,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/heidihealth?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-"
   },
   "ashby:hiive": {
-    "consecutive_failures": 24,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 25,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/hiive?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:hilberts": {
@@ -255,8 +255,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/klarity-ai?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   "ashby:kobalt": {
-    "consecutive_failures": 9,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 10,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/kobalt?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:kos": {
@@ -265,8 +265,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/kos?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
   },
   "ashby:latitude": {
-    "consecutive_failures": 38,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 39,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/latitude?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   "ashby:levels": {
@@ -300,13 +300,13 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/magical?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "ashby:makermaker": {
-    "consecutive_failures": 10,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 11,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/makermaker?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   "ashby:maple": {
-    "consecutive_failures": 12,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 13,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/maple?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:marathon": {
@@ -375,8 +375,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/patch?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:pryzm": {
-    "consecutive_failures": 20,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 21,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/pryzm?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:remedy": {
@@ -405,13 +405,13 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/silnahealth?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-"
   },
   "ashby:skyband": {
-    "consecutive_failures": 17,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 18,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/skyband?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
   "ashby:spectral": {
-    "consecutive_failures": 17,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 18,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/spectral?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   "ashby:squint": {
@@ -440,8 +440,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/tandem?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:tavily": {
-    "consecutive_failures": 12,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 13,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/tavily?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:tempo": {
@@ -485,8 +485,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/two-dots?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   "ashby:veeda-labs": {
-    "consecutive_failures": 35,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 36,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/veeda-labs?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   "ashby:vytalize": {
@@ -505,13 +505,13 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/withcherry?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-U"
   },
   "ashby:within": {
-    "consecutive_failures": 17,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 18,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/within?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:xterra": {
-    "consecutive_failures": 17,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 18,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/xterra?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "bloomberg:bloomberg": {
@@ -530,8 +530,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/10xgenomics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "greenhouse:abnormalsecurity": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/abnormalsecurity/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "greenhouse:alma": {
@@ -540,8 +540,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/alma/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:alphaawmnaearlycareers": {
-    "consecutive_failures": 13,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 14,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/alphaawmnaearlycareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   "greenhouse:amagi": {
@@ -590,8 +590,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/artefactus/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/"
   },
   "greenhouse:atlassand": {
-    "consecutive_failures": 14,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 15,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/atlassand/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:atlassian": {
@@ -600,8 +600,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/atlassian/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:auctane": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/auctane/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:barkley": {
@@ -665,8 +665,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/chargebee/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:classpass": {
-    "consecutive_failures": 12,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 13,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/classpass/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:clevertap": {
@@ -689,6 +689,11 @@
     "last_attempt_at": "2026-12-05T09:48:01Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/cred-club/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
+  "greenhouse:cribl": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
+    "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/cribl/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
+  },
   "greenhouse:cti": {
     "consecutive_failures": 47,
     "last_attempt_at": "2026-12-05T09:48:01Z",
@@ -700,8 +705,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/darwinbox/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:debtbook": {
-    "consecutive_failures": 22,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 23,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/debtbook/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40"
   },
   "greenhouse:deepmind": {
@@ -745,8 +750,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/genies/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:getscale": {
-    "consecutive_failures": 9,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 10,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/getscale/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40"
   },
   "greenhouse:glossgenius": {
@@ -760,8 +765,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/google/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:hankooktireamericacorp": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T05:02:21Z",
+    "consecutive_failures": 4,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/hankooktireamericacorp/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   "greenhouse:hasura": {
@@ -780,8 +785,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/hightouch/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:hubspot": {
-    "consecutive_failures": 24,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 25,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/hubspot/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:ibkr": {
@@ -825,8 +830,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/job-boards/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/"
   },
   "greenhouse:liveviewtechnologiesinc": {
-    "consecutive_failures": 26,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 27,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/liveviewtechnologiesinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "greenhouse:locus": {
@@ -840,8 +845,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/loop/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:lucidbots": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-07T05:02:21Z",
+    "consecutive_failures": 4,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/lucidbots/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:maintainx": {
@@ -920,8 +925,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/postman/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:pretiuminternships2027": {
-    "consecutive_failures": 14,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 15,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/pretiuminternships2027/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   "greenhouse:qualifiedhealth": {
@@ -940,8 +945,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/razorpay/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/40"
   },
   "greenhouse:rdccareers": {
-    "consecutive_failures": 23,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 24,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/rdccareers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/"
   },
   "greenhouse:reach": {
@@ -975,8 +980,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/shein/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:shyftsolutionsllc": {
-    "consecutive_failures": 45,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 46,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/shyftsolutionsllc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
   "greenhouse:sixthstreet": {
@@ -1060,8 +1065,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/urbancompany/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
   },
   "greenhouse:viseai": {
-    "consecutive_failures": 14,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 15,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/viseai/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:visiersolutionsinc": {
@@ -1090,8 +1095,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/withumsmithbrown/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "greenhouse:xai": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-05T09:48:01Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/xai/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:zepto": {
@@ -1105,48 +1110,48 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/zerodha/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "indeed:business+analyst+intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Indeed rate limited or returned 0 jobs on page 1"
   },
   "indeed:finance+intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Indeed rate limited or returned 0 jobs on page 1"
   },
   "indeed:human+resources+intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Indeed rate limited or returned 0 jobs on page 1"
   },
   "indeed:management+trainee": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Indeed rate limited or returned 0 jobs on page 1"
   },
   "indeed:marketing+intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Indeed rate limited or returned 0 jobs on page 1"
   },
   "indeed:mba+intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Indeed rate limited or returned 0 jobs on page 1"
   },
   "indeed:operations+supply+chain+intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Indeed rate limited or returned 0 jobs on page 1"
   },
   "indeed:product+management+intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Indeed rate limited or returned 0 jobs on page 1"
   },
   "indeed:strategy+consulting+intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Indeed rate limited or returned 0 jobs on page 1"
   },
   "lever:acko": {
@@ -1310,8 +1315,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/grid?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:hotstar": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-05T09:48:01Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/hotstar?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:inductiveautomation": {
@@ -1375,8 +1380,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/mbrdna?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:metlife": {
-    "consecutive_failures": 12,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 13,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/metlife?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:navi-technologies": {
@@ -1435,8 +1440,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/regalvoice?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:researchinnovations": {
-    "consecutive_failures": 21,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 22,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/researchinnovations?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
   },
   "lever:sanctuary": {
@@ -1450,8 +1455,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/saronic?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:secureframe": {
-    "consecutive_failures": 8,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 9,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/secureframe?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "lever:sensortower": {
@@ -1555,58 +1560,58 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/zomato?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "linkedin:business+analyst+intern": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-06T23:51:02Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:business+development+intern": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-06T23:51:02Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:consulting+intern": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-06T23:51:02Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:finance+intern": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-06T23:51:02Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:human+resources+intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:management+trainee": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-06T23:51:02Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:marketing+intern": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-06T23:51:02Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:mba+intern": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-06T23:51:02Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:mba+summer+intern": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-06T23:51:02Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:product+manager+intern": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-06T23:51:02Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:strategy+intern": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-06T23:51:02Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:supply+chain+intern": {
@@ -1615,48 +1620,48 @@
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "naukri:business-analyst-intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Naukri rate limited or returned 0 jobs on page 1"
   },
   "naukri:finance-intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Naukri rate limited or returned 0 jobs on page 1"
   },
   "naukri:hr-intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Naukri rate limited or returned 0 jobs on page 1"
   },
   "naukri:management-trainee": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Naukri rate limited or returned 0 jobs on page 1"
   },
   "naukri:marketing-intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Naukri rate limited or returned 0 jobs on page 1"
   },
   "naukri:mba-summer-intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Naukri rate limited or returned 0 jobs on page 1"
   },
   "naukri:product-management-intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Naukri rate limited or returned 0 jobs on page 1"
   },
   "naukri:strategy-consulting-intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Naukri rate limited or returned 0 jobs on page 1"
   },
   "naukri:supply-chain-operations-intern": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Naukri rate limited or returned 0 jobs on page 1"
   },
   "recruitee:1x": {
@@ -1680,13 +1685,13 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.rippling.com/platform/api/ats/v1/board/etg/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "rippling:gitar-careers": {
-    "consecutive_failures": 26,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 27,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.rippling.com/platform/api/ats/v1/board/gitar-careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
   },
   "rippling:harness-careers": {
-    "consecutive_failures": 23,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 24,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.rippling.com/platform/api/ats/v1/board/harness-careers/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "rippling:sennos": {
@@ -1700,23 +1705,23 @@
     "last_error": "ModuleNotFoundError: No module named 'patchright'"
   },
   "wellfound:marketing": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Wellfound rate limited or returned 0 jobs"
   },
   "wellfound:operations": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Wellfound rate limited or returned 0 jobs"
   },
   "wellfound:product-manager": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-06T14:59:11Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "RuntimeError: Wellfound rate limited or returned 0 jobs"
   },
   "workable:coldquanta": {
-    "consecutive_failures": 8,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 9,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/coldquanta/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP"
   },
   "workable:currier-plastics": {
@@ -1800,8 +1805,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/kanbrick/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "workable:kestra-medical-technologies-inc": {
-    "consecutive_failures": 12,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 13,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/kestra-medical-technologies-inc/jobs'\nFor more information check: https://developer.mozilla.or"
   },
   "workable:keycafe": {
@@ -1815,8 +1820,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/kihomac/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   "workable:leap-legal-software": {
-    "consecutive_failures": 14,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 15,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/leap-legal-software/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs"
   },
   "workable:legatics": {
@@ -1850,8 +1855,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/luminance-1/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
   },
   "workable:luxium-solutions-llc": {
-    "consecutive_failures": 15,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 16,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/luxium-solutions-llc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "workable:matternet": {
@@ -1900,8 +1905,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/murphy-research/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workable:mustard-systems": {
-    "consecutive_failures": 15,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 16,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/mustard-systems/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workable:navionsl": {
@@ -2050,8 +2055,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/prevail/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   "workable:prolucid-technologies": {
-    "consecutive_failures": 8,
-    "last_attempt_at": "2026-12-04T07:05:41Z",
+    "consecutive_failures": 9,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/prolucid-technologies/jobs'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "workable:pronexus-1": {
@@ -2180,8 +2185,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/semios/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
   },
   "workable:senseye": {
-    "consecutive_failures": 12,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 13,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/senseye/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   "workable:serko-ltd": {
@@ -2335,8 +2340,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/thingtrax/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
   "workable:thorlabs": {
-    "consecutive_failures": 12,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 13,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/thorlabs/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "workable:tickpick": {
@@ -2350,8 +2355,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/tmeic-corporation-americas/jobs'\nFor more information check: https://developer.mozilla.org/en-"
   },
   "workable:tokamak-energy": {
-    "consecutive_failures": 12,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 13,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/tokamak-energy/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   "workable:tp-link-usa-corp": {
@@ -2390,8 +2395,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/utilisave-llc-1/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workable:validus-risk-management": {
-    "consecutive_failures": 12,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 13,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/validus-risk-management/jobs'\nFor more information check: https://developer.mozilla.org/en-US/"
   },
   "workable:valsoft-corp": {
@@ -2415,8 +2420,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/versa-networks/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   "workable:viewline-ventures": {
-    "consecutive_failures": 12,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 13,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/viewline-ventures/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   "workable:volga-partners": {
@@ -2430,8 +2435,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/vortexa/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   "workable:waggoner-financial": {
-    "consecutive_failures": 10,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 11,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/waggoner-financial/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/"
   },
   "workable:wallstreetquants": {
@@ -2460,8 +2465,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/western-magnetics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   "workable:willis-aviation": {
-    "consecutive_failures": 12,
-    "last_attempt_at": "2026-12-04T15:45:03Z",
+    "consecutive_failures": 13,
+    "last_attempt_at": "2026-12-07T17:54:12Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/willis-aviation/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workable:xodus-group": {

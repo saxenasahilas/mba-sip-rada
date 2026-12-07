@@ -1,10 +1,4 @@
 {
-  "lever:paytm:426a6834-1397-4e65-94af-69874c790805": {
-    "checked_at": "2026-12-07T05:02:21Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://jobs.lever.co/paytm/426a6834-1397-4e65-94af-69874c790805"
-  },
   "linkedin:4473221231": {
     "checked_at": "2026-12-07T05:02:21Z",
     "status": 429,
@@ -606,13 +600,13 @@
     "url": "https://www.linkedin.com/jobs/view/4497317014/"
   },
   "linkedin:4497381472": {
-    "checked_at": "2026-12-06T04:41:53Z",
+    "checked_at": "2026-12-07T17:54:12Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497381472/"
   },
   "linkedin:4497385353": {
-    "checked_at": "2026-12-06T04:41:53Z",
+    "checked_at": "2026-12-07T17:54:12Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497385353/"
@@ -648,7 +642,7 @@
     "url": "https://www.linkedin.com/jobs/view/4497515800/"
   },
   "linkedin:4497590860": {
-    "checked_at": "2026-12-06T04:41:53Z",
+    "checked_at": "2026-12-07T17:54:12Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497590860/"
@@ -690,33 +684,51 @@
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
   "linkedin:4498881690": {
-    "checked_at": "2026-12-06T23:51:02Z",
-    "status": 429,
-    "strikes": 1,
+    "checked_at": "2026-12-07T17:54:12Z",
+    "status": 404,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4498881690/"
   },
   "linkedin:4498882498": {
-    "checked_at": "2026-12-06T23:51:02Z",
-    "status": 429,
-    "strikes": 1,
+    "checked_at": "2026-12-07T17:54:12Z",
+    "status": 404,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4498882498/"
   },
   "linkedin:4498893185": {
-    "checked_at": "2026-12-06T14:59:11Z",
+    "checked_at": "2026-12-07T17:54:12Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4498893185/"
   },
-  "workday:revvity:/job/Mumbai/Intern-Procurement_JR-046169": {
-    "checked_at": "2026-12-07T05:02:21Z",
+  "unstop:business-analytics:1809347": {
+    "checked_at": "2026-12-07T17:54:12Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern-Procurement_JR-046169"
+    "url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1809347"
   },
-  "workday:revvity:/job/Mumbai/Procurement---Supply-Planning---Intern_JR-046170": {
-    "checked_at": "2026-12-07T05:02:21Z",
+  "unstop:business-analytics:1841507": {
+    "checked_at": "2026-12-07T17:54:12Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Procurement---Supply-Planning---Intern_JR-046170"
+    "url": "https://unstop.com/internships/business-operations-internship-orvionar-tech-pvt-ltd-1841507"
+  },
+  "workday:equifax:/job/IND-Bangalore-Equifax-Credit-Information-Services/Trainee--Data-Operations-Analyst_J00170586": {
+    "checked_at": "2026-12-07T17:54:12Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://equifax.wd5.myworkdayjobs.com/UR_External/job/IND-Bangalore-Equifax-Credit-Information-Services/Trainee--Data-Operations-Analyst_J00170586"
+  },
+  "workday:oaktree:/job/Hyderabad/Intern--Corporate-Finance_2026-580-1": {
+    "checked_at": "2026-12-07T17:54:12Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://oaktree.wd1.myworkdayjobs.com/oaktree/job/Hyderabad/Intern--Corporate-Finance_2026-580-1"
+  },
+  "workday:selinc:/job/India---Bengaluru/Finance-Intern_2026-24598": {
+    "checked_at": "2026-12-07T17:54:12Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598"
   }
 }
