@@ -5,7 +5,7 @@
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (lever)",
     "is_direct": true,
-    "active_roles": 5,
+    "active_roles": 4,
     "domains": [
       "HR & People"
     ],
@@ -22,24 +22,24 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Revvity",
-    "company_key": "revvity",
+    "company": "Oaktree Capital Management",
+    "company_key": "oaktreecapitalmanagement",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
-    "active_roles": 2,
+    "active_roles": 1,
     "domains": [
-      "Operations & Supply Chain"
+      "Finance & Markets"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "Mumbai"
+      "Hyderabad"
     ],
     "stipend": "",
-    "sample_url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Procurement---Supply-Planning---Intern_JR-046170",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Revvity+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "sample_url": "https://oaktree.wd1.myworkdayjobs.com/oaktree/job/Hyderabad/Intern--Corporate-Finance_2026-580-1",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Oaktree+Capital+Management+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -275,6 +275,48 @@
     "stipend": "",
     "sample_url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Composio+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Equifax",
+    "company_key": "equifax",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "IND-Bangalore-Equifax Credit Information Services"
+    ],
+    "stipend": "",
+    "sample_url": "https://equifax.wd5.myworkdayjobs.com/UR_External/job/IND-Bangalore-Equifax-Credit-Information-Services/Trainee--Data-Operations-Analyst_J00170586",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Equifax+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-07"
+  },
+  {
+    "company": "Schweitzer Engineering Laboratories",
+    "company_key": "schweitzerengineeringlaboratories",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bengaluru"
+    ],
+    "stipend": "",
+    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Schweitzer+Engineering+Laboratories+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {

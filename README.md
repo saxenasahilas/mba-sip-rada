@@ -20,12 +20,12 @@
     <img src="https://img.shields.io/badge/Companies-6004-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 06, 2026 at 23:51 UTC</em></p>
+  <p><em>Last updated: Dec 07, 2026 at 05:02 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>135 open</kbd>
+## Summer 2027 (India) <kbd>136 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -33,10 +33,8 @@
 | | <sub>`Excel` `HR Analytics`</sub> ||||||
 | **Paytm** | Talent Acquisition Intern- Product  hiring <sup>~</sup> 🆕 | `HR & People` · _ATS Direct_ | MBA/PGDM | Noida, Uttar Pradesh | Nov 25, 2026 | [Apply ↗](https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1) |
 | | <sub>`Excel` `HR Analytics`</sub> ||||||
-| **Revvity** | Procurement & Supply Planning - Intern <sup>~</sup> 🆕 | `Operations & Supply Chain` · _ATS Direct_ | MBA/PGDM | Mumbai | Dec 04, 2026 | [Apply ↗](https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Procurement---Supply-Planning---Intern_JR-046170) |
-| | <sub>`Excel` `SQL` `Power BI` `Supply Chain`</sub> ||||||
-| **Revvity** | Intern-Procurement <sup>~</sup> 🆕 | `Operations & Supply Chain` · _ATS Direct_ | MBA/PGDM | Mumbai | Dec 01, 2026 | [Apply ↗](https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Intern-Procurement_JR-046169) |
-| | <sub>`Excel` `SQL` `Power BI` `Supply Chain`</sub> ||||||
+| **Oaktree Capital Management** | Intern, Corporate Finance <sup>~</sup> 🆕 | `Finance & Markets` · _ATS Direct_ | B.Tech/BS | Hyderabad | Nov 26, 2026 | [Apply ↗](https://oaktree.wd1.myworkdayjobs.com/oaktree/job/Hyderabad/Intern--Corporate-Finance_2026-580-1) |
+| | <sub>`Excel` `PowerPoint`</sub> ||||||
 | **Pearson** | Apprentice, Portfolio Management <sup>~</sup> 🆕 | `Finance & Markets` · _ATS Direct_ | — | Bangalore, Karnataka, India | Dec 04, 2026 | [Apply ↗](https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26049) |
 | | <sub>`Excel` `PowerPoint`</sub> ||||||
 | **Eurofins** | Trainee - Finance <sup>~</sup> 🆕 | `Finance & Markets` · _ATS Direct_ | B.Tech/BS | Bengaluru, KA, India | Dec 03, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/Eurofins/744000165005869) |
@@ -56,10 +54,13 @@
 | | <sub>`Excel` `Six Sigma`</sub> ||||||
 | **66 Degrees** | HR Intern <sup>~</sup> 🆕 | `HR & People` · _ATS Direct_ | B.Tech/BS<br>0-1 Yr | Pune | Nov 13, 2026 | [Apply ↗](https://job-boards.greenhouse.io/66degrees/jobs/6260964004) |
 | | <sub>`HR Analytics`</sub> ||||||
+| **Schweitzer Engineering Laboratories** | Finance Intern <sup>~</sup> 🆕 | `Finance & Markets` · _ATS Direct_ | — | India - Bengaluru | Nov 11, 2026 | [Apply ↗](https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598) |
+| | <sub>`Excel`</sub> ||||||
 | **Composio** | Product  Ops Intern <sup>~</sup> 🆕 | `Product Management` · _ATS Direct_ | B.Tech/BS | Bangalore | Oct 30, 2026 | [Apply ↗](https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff) |
 | | <sub>`B2B Sales`</sub> ||||||
 | **NEC Software Solutions** | Finance Intern <sup>~</sup> 🆕 | `Finance & Markets` · _ATS Direct_ | B.Tech/BS | Navi Mumbai, MH, India | Oct 12, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/NECSWS/744000154970739) |
 | | <sub>`Excel`</sub> ||||||
+| **Equifax** | Trainee -Data Operations Analyst <sup>~</sup> 🆕 | `Operations & Supply Chain` · _ATS Direct_ | — | IND-Bangalore-Equifax Credit Informat… | — | [Apply ↗](https://equifax.wd5.myworkdayjobs.com/UR_External/job/IND-Bangalore-Equifax-Credit-Information-Services/Trainee--Data-Operations-Analyst_J00170586) |
 | **Cushman & Wakefield** | EIC Intern - Strategic Consulting <sup>~</sup> 🆕 | `Consulting & Strategy` · _Portal_ | — | Gurugram, Haryana, India | Nov 17, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4475586064/) |
 | **Amazon** | Financial Analyst Intern <sup>~</sup> 🆕 | `Finance & Markets` · _Portal_ | — | Bengaluru, Karnataka, India | Nov 21, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4483444675/) |
 | **Rubrik** | Product Management Intern <sup>~</sup> 🆕 | `Product Management` · _Portal_ | — | Bengaluru, Karnataka, India | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4487267144/) |
@@ -214,23 +215,24 @@
 | **Safari Industries India Ltd.** | Management Trainee- Corporate Sales 🆕 `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Mumbai, Maharashtra, India | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4493400664/) |
 | **Sunon Furniture** | Sales Management Trainee 🆕 `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Greater Hyderabad Area | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4494773768/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (134 of 154)._
+_~ = the title doesn't state a year; bucketed here from its posting date (135 of 154)._
 
 <details>
-<summary><strong>Recently closed</strong> — 11 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 12 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Paytm | Intern - Talent Acquisition | Summer 2027 | 2026-12-07 |
+| Revvity | Intern-Procurement | Summer 2027 | 2026-12-07 |
+| Revvity | Procurement & Supply Planning - Intern | Summer 2027 | 2026-12-07 |
 | LabCorp | Intern - Associate Data Analyst | Summer 2027 | 2026-12-06 |
 | LabCorp | Intern-SDS(Operations) | Summer 2027 | 2026-12-06 |
-| Schweitzer Engineering Laboratories | Finance Intern | Summer 2027 | 2026-12-06 |
 | Stryker | Sales Intern | Summer 2027 | 2026-12-06 |
 | Enculture | Business Development Intern | Summer 2027 | 2026-12-06 |
 | ElvoraGo Tech Solutions | Business Development Internship | Summer 2027 | 2026-12-05 |
 | Immidit | Marketing Internship | Winter 2026 | 2026-12-05 |
 | Guidewire | Talent Branding Intern | Summer 2027 | 2026-12-05 |
 | Motorola Solutions | Finance Intern | Summer 2027 | 2026-12-05 |
-| Oaktree Capital Management | Intern, Corporate Finance | Summer 2027 | 2026-12-05 |
 | Procter & Gamble (P&G) | Internship - Sales | Summer 2027 | 2026-12-05 |
 
 </details>
@@ -248,7 +250,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **5,997 companies** across **23 ATS platforms** · 99% fetch success · real posted dates on 88% of open roles · median detection lag 58.7h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **5,997 companies** across **23 ATS platforms** · 99% fetch success · real posted dates on 87% of open roles · median detection lag 58.7h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 
