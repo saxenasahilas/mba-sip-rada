@@ -1,28 +1,5 @@
 [
   {
-    "company": "Cushman & Wakefield",
-    "company_key": "cushmanwakefield",
-    "source_type": "Mixed",
-    "source_detail": "ATS Direct (workday); Portal (linkedin)",
-    "is_direct": true,
-    "active_roles": 3,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India",
-      "Gurgaon, India",
-      "Mumbai, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Strategic-Consulting_R339208",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Paytm",
     "company_key": "paytm",
     "source_type": "ATS Direct",
@@ -87,24 +64,24 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Stryker",
-    "company_key": "stryker",
+    "company": "Guidewire",
+    "company_key": "guidewire",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
     "active_roles": 1,
     "domains": [
-      "Sales & Growth"
+      "HR & People"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "Gurugram, India"
+      "India - Bangalore"
     ],
     "stipend": "",
-    "sample_url": "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Gurugram-India/Sales-Intern_R578240",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Stryker+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Guidewire+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -216,6 +193,30 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Innovaccer",
+    "company_key": "innovaccer",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workable)",
+    "is_direct": true,
+    "active_roles": 4,
+    "domains": [
+      "Consulting & Strategy",
+      "HR & People",
+      "Marketing & Brand",
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Noida, Uttar Pradesh, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://apply.workable.com/innovaccer-analytics/j/1ECE060587/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Innovaccer+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-08"
+  },
+  {
     "company": "NEC Software Solutions",
     "company_key": "necsoftware",
     "source_type": "Mixed",
@@ -257,6 +258,27 @@
     "sample_url": "https://job-boards.greenhouse.io/66degrees/jobs/6260964004",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=66+Degrees+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "CommerceIQ",
+    "company_key": "commerceiq",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (greenhouse)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Product Management"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8228267003",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=CommerceIQ+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-08"
   },
   {
     "company": "Composio",
@@ -301,6 +323,27 @@
     "first_seen": "2026-12-07"
   },
   {
+    "company": "Span",
+    "company_key": "span",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (ashby)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru"
+    ],
+    "stipend": "",
+    "sample_url": "https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Span+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-08"
+  },
+  {
     "company": "Genpact",
     "company_key": "genpact",
     "source_type": "Portal",
@@ -319,6 +362,27 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496704167/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Genpact+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Cushman & Wakefield",
+    "company_key": "cushmanwakefield",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurugram, Haryana, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4475586064/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
