@@ -22,6 +22,69 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Oaktree Capital Management",
+    "company_key": "oaktreecapitalmanagement",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Hyderabad"
+    ],
+    "stipend": "",
+    "sample_url": "https://oaktree.wd1.myworkdayjobs.com/oaktree/job/Hyderabad/Intern--Corporate-Finance_2026-580-1",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Oaktree+Capital+Management+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Revvity",
+    "company_key": "revvity",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 2,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Mumbai"
+    ],
+    "stipend": "",
+    "sample_url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Procurement---Supply-Planning---Intern_JR-046170",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Revvity+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Motorola Solutions",
+    "company_key": "motorola",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bangalore, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Motorola+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "Pearson",
     "company_key": "pearson",
     "source_type": "ATS Direct",
@@ -300,6 +363,27 @@
     "sample_url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Composio+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Rolls-Royce",
+    "company_key": "rollsroyce",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Business Analytics"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Pune"
+    ],
+    "stipend": "",
+    "sample_url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Data-Analytics_JR6164418",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Rolls-Royce+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-09"
   },
   {
     "company": "Sigmoid",
@@ -2705,6 +2789,27 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4494900168/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vizmo+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Vortizo AI",
+    "company_key": "vortizoai",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Business Analytics"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹35,000/monthly",
+    "sample_url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vortizo+AI+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-09"
   },
   {
     "company": "Voy",
