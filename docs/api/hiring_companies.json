@@ -69,9 +69,10 @@
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (smartrecruiters)",
     "is_direct": true,
-    "active_roles": 1,
+    "active_roles": 2,
     "domains": [
-      "Finance & Markets"
+      "Finance & Markets",
+      "Operations & Supply Chain"
     ],
     "cycles": [
       "Summer 2027"
@@ -80,7 +81,7 @@
       "Bengaluru, KA, India"
     ],
     "stipend": "",
-    "sample_url": "https://jobs.smartrecruiters.com/Eurofins/744000165005869",
+    "sample_url": "https://jobs.smartrecruiters.com/Eurofins/744000166403569",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Eurofins+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
@@ -260,27 +261,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "CommerceIQ",
-    "company_key": "commerceiq",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (greenhouse)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Product Management"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://job-boards.greenhouse.io/commerceiq/jobs/8228267003",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=CommerceIQ+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-08"
-  },
-  {
     "company": "Composio",
     "company_key": "composio",
     "source_type": "ATS Direct",
@@ -321,6 +301,27 @@
     "sample_url": "https://jobs.smartrecruiters.com/ixigo/744000166162589",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Ixigo+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-09"
+  },
+  {
+    "company": "Sika",
+    "company_key": "sika",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (smartrecruiters)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "General Management"
+    ],
+    "cycles": [
+      "Rolling / Live Project"
+    ],
+    "cities": [
+      "Navi Mumbai, MH, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://jobs.smartrecruiters.com/SikaAG/744000166369149",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Sika+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-10"
   },
   {
     "company": "Span",
@@ -2056,27 +2057,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Mosaic Wellness Private Limited",
-    "company_key": "mosaicwellness",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Thane"
-    ],
-    "stipend": "₹35,000/monthly",
-    "sample_url": "https://unstop.com/internships/human-resources-internship-mosaic-wellness-private-limited-1847825",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Mosaic+Wellness+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-07"
-  },
-  {
     "company": "MyOperator",
     "company_key": "myoperator",
     "source_type": "Portal",
@@ -2158,6 +2138,48 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497634903/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Novixpert+Tech+Inc.+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Orvionar Tech Pvt. Ltd.",
+    "company_key": "orvionartech",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bangalore"
+    ],
+    "stipend": "₹25,000/monthly",
+    "sample_url": "https://unstop.com/internships/business-operations-internship-orvionar-tech-pvt-ltd-1841507",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Orvionar+Tech+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Outbox Labs",
+    "company_key": "outboxlabs",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹30,000/monthly",
+    "sample_url": "https://unstop.com/internships/account-management-operations-internship-outbox-labs-1773878",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Outbox+Labs+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
