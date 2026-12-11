@@ -1,5 +1,28 @@
 [
   {
+    "company": "Cushman & Wakefield",
+    "company_key": "cushmanwakefield",
+    "source_type": "Mixed",
+    "source_detail": "ATS Direct (workday); Portal (linkedin)",
+    "is_direct": true,
+    "active_roles": 3,
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurugram, Haryana, India",
+      "Gurgaon, India",
+      "Mumbai, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Strategic-Consulting_R339208",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "Paytm",
     "company_key": "paytm",
     "source_type": "ATS Direct",
@@ -22,48 +45,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Oaktree Capital Management",
-    "company_key": "oaktreecapitalmanagement",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Hyderabad"
-    ],
-    "stipend": "",
-    "sample_url": "https://oaktree.wd1.myworkdayjobs.com/oaktree/job/Hyderabad/Intern--Corporate-Finance_2026-580-1",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Oaktree+Capital+Management+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Revvity",
-    "company_key": "revvity",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Mumbai"
-    ],
-    "stipend": "",
-    "sample_url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Procurement---Supply-Planning---Intern_JR-046170",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Revvity+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-06"
-  },
-  {
     "company": "Eurofins",
     "company_key": "eurofins",
     "source_type": "ATS Direct",
@@ -83,6 +64,27 @@
     "stipend": "",
     "sample_url": "https://jobs.smartrecruiters.com/Eurofins/744000166403569",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Eurofins+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Guidewire",
+    "company_key": "guidewire",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "HR & People"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bangalore"
+    ],
+    "stipend": "",
+    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Guidewire+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -108,27 +110,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Globalization Partners",
-    "company_key": "globalizationpartners",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (greenhouse)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Product Management"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India (Remote-First)"
-    ],
-    "stipend": "",
-    "sample_url": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8207500003",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Globalization+Partners+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Atlys",
     "company_key": "atlys",
     "source_type": "ATS Direct",
@@ -147,6 +128,27 @@
     "stipend": "",
     "sample_url": "https://jobs.ashbyhq.com/atlys/a9ce762e-1c68-4350-bd74-f3a3f536501d",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Atlys+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Fampay",
+    "company_key": "fampay",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (lever)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru"
+    ],
+    "stipend": "",
+    "sample_url": "https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Fampay+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -217,6 +219,28 @@
     "sample_url": "https://jobs.smartrecruiters.com/NECSWS/744000154970739",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=NEC+Software+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Sika",
+    "company_key": "sika",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (smartrecruiters)",
+    "is_direct": true,
+    "active_roles": 2,
+    "domains": [
+      "General Management",
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Rolling / Live Project"
+    ],
+    "cities": [
+      "Navi Mumbai, MH, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://jobs.smartrecruiters.com/SikaAG/744000166625269",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Sika+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-10"
   },
   {
     "company": "66 Degrees",
@@ -303,48 +327,6 @@
     "first_seen": "2026-12-09"
   },
   {
-    "company": "Schweitzer Engineering Laboratories",
-    "company_key": "schweitzerengineeringlaboratories",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India - Bengaluru"
-    ],
-    "stipend": "",
-    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Schweitzer+Engineering+Laboratories+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Sika",
-    "company_key": "sika",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (smartrecruiters)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "General Management"
-    ],
-    "cycles": [
-      "Rolling / Live Project"
-    ],
-    "cities": [
-      "Navi Mumbai, MH, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://jobs.smartrecruiters.com/SikaAG/744000166369149",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Sika+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-10"
-  },
-  {
     "company": "Span",
     "company_key": "span",
     "source_type": "ATS Direct",
@@ -366,6 +348,27 @@
     "first_seen": "2026-12-08"
   },
   {
+    "company": "Wise",
+    "company_key": "wise",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (smartrecruiters)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Hyderabad, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://jobs.smartrecruiters.com/Wise/744000166668559",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Wise+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-11"
+  },
+  {
     "company": "Genpact",
     "company_key": "genpact",
     "source_type": "Portal",
@@ -384,27 +387,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496704167/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Genpact+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Cushman & Wakefield",
-    "company_key": "cushmanwakefield",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4475586064/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -709,27 +691,6 @@
     "stipend": "₹25,000/monthly",
     "sample_url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Airkrit+India+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "AjnaLens",
-    "company_key": "ajnalens",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Thane, Maharashtra, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495078526/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=AjnaLens+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -2203,27 +2164,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Outbox Labs",
-    "company_key": "outboxlabs",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹30,000/monthly",
-    "sample_url": "https://unstop.com/internships/account-management-operations-internship-outbox-labs-1773878",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Outbox+Labs+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Palladium: Make It Possible",
     "company_key": "palladiummakeitpossible",
     "source_type": "Portal",
@@ -2873,6 +2813,27 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4496321807/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Whatfix+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Whollar",
+    "company_key": "whollar",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Winter 2026"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹30,000/monthly",
+    "sample_url": "https://unstop.com/internships/marketing-internship-whollar-1855939",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Whollar+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-11"
   },
   {
     "company": "Zenesis Consulting",
