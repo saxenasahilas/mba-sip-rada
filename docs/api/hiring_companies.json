@@ -22,6 +22,27 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Oaktree Capital Management",
+    "company_key": "oaktreecapitalmanagement",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Hyderabad"
+    ],
+    "stipend": "",
+    "sample_url": "https://oaktree.wd1.myworkdayjobs.com/oaktree/job/Hyderabad/Intern--Corporate-Finance_2026-580-1",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Oaktree+Capital+Management+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "Revvity",
     "company_key": "revvity",
     "source_type": "ATS Direct",
@@ -41,27 +62,6 @@
     "sample_url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Procurement---Supply-Planning---Intern_JR-046170",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Revvity+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-06"
-  },
-  {
-    "company": "Pearson",
-    "company_key": "pearson",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (oracle)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bangalore, Karnataka, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://hccz.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/26049",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Pearson+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Eurofins",
@@ -147,27 +147,6 @@
     "stipend": "",
     "sample_url": "https://jobs.ashbyhq.com/atlys/a9ce762e-1c68-4350-bd74-f3a3f536501d",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Atlys+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Smiths Detection Group",
-    "company_key": "smithsdetection",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (smartrecruiters)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Pune, MH, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000165205799",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Smiths+Detection+Group+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -301,6 +280,48 @@
     "sample_url": "https://jobs.smartrecruiters.com/ixigo/744000166162589",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Ixigo+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-09"
+  },
+  {
+    "company": "Rolls-Royce",
+    "company_key": "rollsroyce",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Business Analytics"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Pune"
+    ],
+    "stipend": "",
+    "sample_url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Data-Analytics_JR6164418",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Rolls-Royce+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-09"
+  },
+  {
+    "company": "Schweitzer Engineering Laboratories",
+    "company_key": "schweitzerengineeringlaboratories",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bengaluru"
+    ],
+    "stipend": "",
+    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Schweitzer+Engineering+Laboratories+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
   },
   {
     "company": "Sika",
@@ -496,28 +517,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Airkrit India Pvt. Ltd.",
-    "company_key": "airkrit",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 2,
-    "domains": [
-      "HR & People",
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹25,000/monthly",
-    "sample_url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Airkrit+India+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Energy Alternatives India",
     "company_key": "energyalternatives",
     "source_type": "Portal",
@@ -689,6 +688,27 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496556254/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=39Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Airkrit India Pvt. Ltd.",
+    "company_key": "airkrit",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "HR & People"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹25,000/monthly",
+    "sample_url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Airkrit+India+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -2057,6 +2077,27 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Mosaic Wellness Private Limited",
+    "company_key": "mosaicwellness",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "HR & People"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Thane"
+    ],
+    "stipend": "₹35,000/monthly",
+    "sample_url": "https://unstop.com/internships/human-resources-internship-mosaic-wellness-private-limited-1847825",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Mosaic+Wellness+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-07"
+  },
+  {
     "company": "MyOperator",
     "company_key": "myoperator",
     "source_type": "Portal",
@@ -2414,6 +2455,27 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Saush Innovations Private Limited",
+    "company_key": "saushinnovations",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹25,000/monthly",
+    "sample_url": "https://unstop.com/internships/performance-marketing-internship-saush-innovations-private-limited-1840048",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Saush+Innovations+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-11"
+  },
+  {
     "company": "Softcell Technologies Global Pvt. Ltd.",
     "company_key": "softcell",
     "source_type": "Portal",
@@ -2496,6 +2558,27 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4494810753/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Taar+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "TCM Sports",
+    "company_key": "tcmsports",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Delhi"
+    ],
+    "stipend": "₹40,000/monthly",
+    "sample_url": "https://unstop.com/internships/marketing-internship-tcm-sports-1854500",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=TCM+Sports+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-11"
   },
   {
     "company": "TestMu AI (Formerly  Lambdatest)",
