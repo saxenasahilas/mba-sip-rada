@@ -1,28 +1,5 @@
 [
   {
-    "company": "Cushman & Wakefield",
-    "company_key": "cushmanwakefield",
-    "source_type": "Mixed",
-    "source_detail": "ATS Direct (workday); Portal (linkedin)",
-    "is_direct": true,
-    "active_roles": 3,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India",
-      "Gurgaon, India",
-      "Mumbai, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Strategic-Consulting_R339208",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Paytm",
     "company_key": "paytm",
     "source_type": "ATS Direct",
@@ -43,6 +20,27 @@
     "sample_url": "https://jobs.lever.co/paytm/c6b86cd8-7f07-4469-992b-8968ed92739e",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Paytm+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Revvity",
+    "company_key": "revvity",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Mumbai"
+    ],
+    "stipend": "",
+    "sample_url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Procurement---Supply-Planning---Intern_JR-046170",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Revvity+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-06"
   },
   {
     "company": "Eurofins",
@@ -199,28 +197,6 @@
     "first_seen": "2026-12-08"
   },
   {
-    "company": "NEC Software Solutions",
-    "company_key": "necsoftware",
-    "source_type": "Mixed",
-    "source_detail": "ATS Direct (smartrecruiters); Portal (linkedin)",
-    "is_direct": true,
-    "active_roles": 2,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Navi Mumbai, MH, India",
-      "Navi Mumbai, Maharashtra, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://jobs.smartrecruiters.com/NECSWS/744000154970739",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=NEC+Software+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Sika",
     "company_key": "sika",
     "source_type": "ATS Direct",
@@ -306,25 +282,25 @@
     "first_seen": "2026-12-09"
   },
   {
-    "company": "Rolls-Royce",
-    "company_key": "rollsroyce",
+    "company": "Schweitzer Engineering Laboratories",
+    "company_key": "schweitzerengineeringlaboratories",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
     "active_roles": 1,
     "domains": [
-      "Business Analytics"
+      "Finance & Markets"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "Pune"
+      "India - Bengaluru"
     ],
     "stipend": "",
-    "sample_url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Data-Analytics_JR6164418",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Rolls-Royce+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-09"
+    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Schweitzer+Engineering+Laboratories+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
   },
   {
     "company": "Span",
@@ -387,6 +363,27 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496704167/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Genpact+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Cushman & Wakefield",
+    "company_key": "cushmanwakefield",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurugram, Haryana, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4475586064/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -2080,6 +2077,27 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "NEC Software Solutions",
+    "company_key": "necsoftware",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Navi Mumbai, Maharashtra, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4477587317/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=NEC+Software+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "Nexbillz",
     "company_key": "nexbillz",
     "source_type": "Portal",
@@ -2161,6 +2179,27 @@
     "stipend": "₹25,000/monthly",
     "sample_url": "https://unstop.com/internships/business-operations-internship-orvionar-tech-pvt-ltd-1841507",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Orvionar+Tech+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Outbox Labs",
+    "company_key": "outboxlabs",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹30,000/monthly",
+    "sample_url": "https://unstop.com/internships/account-management-operations-internship-outbox-labs-1773878",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Outbox+Labs+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -2393,27 +2432,6 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4497876235/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Sankar+Group+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Saush Innovations Private Limited",
-    "company_key": "saushinnovations",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹25,000/monthly",
-    "sample_url": "https://unstop.com/internships/performance-marketing-internship-saush-innovations-private-limited-1840048",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Saush+Innovations+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-11"
   },
   {
     "company": "Softcell Technologies Global Pvt. Ltd.",
