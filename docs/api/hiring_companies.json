@@ -22,25 +22,25 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Motorola Solutions",
-    "company_key": "motorola",
+    "company": "Revvity",
+    "company_key": "revvity",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
     "active_roles": 1,
     "domains": [
-      "Finance & Markets"
+      "Operations & Supply Chain"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "Bangalore, India"
+      "Mumbai"
     ],
     "stipend": "",
-    "sample_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Motorola+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
+    "sample_url": "https://revvity.wd103.myworkdayjobs.com/External/job/Mumbai/Procurement---Supply-Planning---Intern_JR-046170",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Revvity+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-06"
   },
   {
     "company": "Eurofins",
@@ -259,27 +259,6 @@
     "sample_url": "https://jobs.smartrecruiters.com/ixigo/744000166162589",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Ixigo+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-09"
-  },
-  {
-    "company": "Schweitzer Engineering Laboratories",
-    "company_key": "schweitzerengineeringlaboratories",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India - Bengaluru"
-    ],
-    "stipend": "",
-    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Schweitzer+Engineering+Laboratories+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Span",
@@ -2371,6 +2350,27 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Saush Innovations Private Limited",
+    "company_key": "saushinnovations",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹25,000/monthly",
+    "sample_url": "https://unstop.com/internships/performance-marketing-internship-saush-innovations-private-limited-1840048",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Saush+Innovations+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-11"
+  },
+  {
     "company": "Softcell Technologies Global Pvt. Ltd.",
     "company_key": "softcell",
     "source_type": "Portal",
@@ -2474,6 +2474,27 @@
     "sample_url": "https://unstop.com/internships/marketing-internship-tcm-sports-1854500",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=TCM+Sports+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-11"
+  },
+  {
+    "company": "TestMu AI (Formerly  Lambdatest)",
+    "company_key": "testmuai",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Noida"
+    ],
+    "stipend": "₹25,000/monthly",
+    "sample_url": "https://unstop.com/internships/marketing-internship-testmu-ai-formerly-lambdatest-1849775",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=TestMu+AI+%28Formerly++Lambdatest%29+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-09"
   },
   {
     "company": "Thames & Tiger",
@@ -2747,27 +2768,6 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4496321807/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Whatfix+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Whollar",
-    "company_key": "whollar",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Winter 2026"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹30,000/monthly",
-    "sample_url": "https://unstop.com/internships/marketing-internship-whollar-1855939",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Whollar+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-11"
   },
   {
     "company": "Zipped Hospitality",
