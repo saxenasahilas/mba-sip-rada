@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T23:56:06Z",
-  "duration_seconds": 785.2,
+  "generated_at": "2026-12-15T17:30:07Z",
+  "duration_seconds": 668.5,
   "companies_total": 6040,
   "companies_by_source": {
     "greenhouse": 1348,
@@ -27,65 +27,59 @@
     "unstop": 9,
     "wellfound": 3
   },
-  "quarantined": 134,
-  "fetched_ok": 5533,
-  "fetch_errors": 373,
+  "quarantined": 463,
+  "fetched_ok": 5535,
+  "fetch_errors": 42,
   "errors_by_source": {
-    "recruitee": 1,
-    "ashby": 85,
-    "lever": 80,
-    "greenhouse": 101,
-    "bloomberg": 1,
-    "bytedance": 1,
-    "workable": 88,
-    "rippling": 4,
-    "instahyre": 1,
-    "linkedin": 10,
-    "uber": 1
+    "lever": 3,
+    "greenhouse": 4,
+    "ashby": 2,
+    "rippling": 1,
+    "workable": 32
   },
-  "fetch_success_rate": 0.937,
-  "roles_matched": 38,
-  "roles_cycle_inferred": 36,
+  "fetch_success_rate": 0.992,
+  "roles_matched": 46,
+  "roles_cycle_inferred": 44,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 37,
+  "dropped_offcycle_by_text": 36,
   "roles_by_source": {
+    "workday": 9,
     "lever": 5,
     "smartrecruiters": 7,
-    "workday": 2,
     "greenhouse": 2,
     "ashby": 3,
-    "unstop": 19
+    "unstop": 20
   },
   "roles_by_cycle": {
-    "Summer 2027": 36,
+    "Summer 2027": 44,
     "Rolling / Live Project": 2
   },
   "roles_by_category": {
+    "Finance & Markets": 10,
     "HR & People": 10,
-    "Operations & Supply Chain": 5,
-    "Finance & Markets": 7,
+    "Sales & Growth": 3,
+    "Business Analytics": 2,
+    "Operations & Supply Chain": 6,
     "Product Management": 4,
-    "Sales & Growth": 1,
-    "Marketing & Brand": 6,
+    "Marketing & Brand": 7,
     "General Management": 2,
-    "Business Analytics": 1,
     "Consulting & Strategy": 2
   },
   "roles_by_region": {
-    "India": 38
+    "India": 46
   },
-  "posted_date_coverage": 0.875,
-  "enriched_this_run": 5,
-  "enrichment_detail_fetches": 4,
+  "posted_date_coverage": 0.873,
+  "enriched_this_run": 3,
+  "enrichment_detail_fetches": 3,
   "purged_this_run": 0,
   "dates_repaired": 0,
   "links_checked": 60,
-  "removed_dead_links": 2,
-  "new_this_run": 2,
-  "open_total": 152,
+  "removed_dead_links": 3,
+  "new_this_run": 6,
+  "open_total": 157,
   "detection_latency": {
-    "median_minutes": 1118.8,
-    "sample_size": 10,
+    "median_minutes": 1050.1,
+    "sample_size": 12,
     "window_days": 7
   }
 }
