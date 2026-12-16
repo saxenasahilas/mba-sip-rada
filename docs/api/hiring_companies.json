@@ -1,7 +1,7 @@
 [
   {
-    "company": "Deutsche Bank",
-    "company_key": "deutschebank",
+    "company": "Hindustan Unilever (HUL)",
+    "company_key": "hindustanunilever",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
@@ -13,12 +13,35 @@
       "Summer 2027"
     ],
     "cities": [
-      "Mumbai, Nirlon Knowledge Park"
+      "Uniops Bangalore Centre"
     ],
     "stipend": "",
-    "sample_url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Mumbai-Nirlon-Knowledge-Park/Treasury-IIT-Intern_R0445387",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Deutsche+Bank+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-15"
+    "sample_url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Hindustan+Unilever+%28HUL%29+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-16"
+  },
+  {
+    "company": "Cushman & Wakefield",
+    "company_key": "cushmanwakefield",
+    "source_type": "Mixed",
+    "source_detail": "ATS Direct (workday); Portal (linkedin)",
+    "is_direct": true,
+    "active_roles": 3,
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurugram, Haryana, India",
+      "Gurgaon, India",
+      "Mumbai, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Strategic-Consulting_R339208",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
   },
   {
     "company": "Paytm",
@@ -26,7 +49,7 @@
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (lever)",
     "is_direct": true,
-    "active_roles": 4,
+    "active_roles": 5,
     "domains": [
       "HR & People"
     ],
@@ -34,36 +57,13 @@
       "Summer 2027"
     ],
     "cities": [
+      "Bengaluru, Karnataka",
       "Gurugram, Haryana",
       "Noida, Uttar Pradesh"
     ],
     "stipend": "",
-    "sample_url": "https://jobs.lever.co/paytm/c6b86cd8-7f07-4469-992b-8968ed92739e",
+    "sample_url": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Paytm+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Motorola Solutions",
-    "company_key": "motorola",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 3,
-    "domains": [
-      "Business Analytics",
-      "Finance & Markets",
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bangalore offsite, India",
-      "Bangalore, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Motorola+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -86,28 +86,6 @@
     "stipend": "",
     "sample_url": "https://jobs.smartrecruiters.com/Eurofins/744000166403569",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Eurofins+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Guidewire",
-    "company_key": "guidewire",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 2,
-    "domains": [
-      "HR & People",
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India - Bangalore"
-    ],
-    "stipend": "",
-    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Guidewire+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -244,28 +222,6 @@
     "first_seen": "2026-12-10"
   },
   {
-    "company": "Valeo",
-    "company_key": "valeo",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 2,
-    "domains": [
-      "Finance & Markets",
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Chennai"
-    ],
-    "stipend": "",
-    "sample_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/Intern---Treasury_REQ2026083901",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Valeo+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-14"
-  },
-  {
     "company": "66 Degrees",
     "company_key": "66degrees",
     "source_type": "ATS Direct",
@@ -306,27 +262,6 @@
     "sample_url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Composio+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
-  },
-  {
-    "company": "RGA Reinsurance Company",
-    "company_key": "rgareinsurancecompany",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India, Mumbai"
-    ],
-    "stipend": "",
-    "sample_url": "https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=RGA+Reinsurance+Company+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-15"
   },
   {
     "company": "Span",
@@ -389,27 +324,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496704167/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Genpact+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Cushman & Wakefield",
-    "company_key": "cushmanwakefield",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4475586064/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -1513,27 +1427,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Gradus",
-    "company_key": "gradus",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹25,000/monthly",
-    "sample_url": "https://unstop.com/internships/marketing-internship-gradus-1839944",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Gradus+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Gramik®",
     "company_key": "gramik",
     "source_type": "Portal",
@@ -2374,27 +2267,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Saush Innovations Private Limited",
-    "company_key": "saushinnovations",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹25,000/monthly",
-    "sample_url": "https://unstop.com/internships/performance-marketing-internship-saush-innovations-private-limited-1840048",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Saush+Innovations+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-11"
-  },
-  {
     "company": "Softcell Technologies Global Pvt. Ltd.",
     "company_key": "softcell",
     "source_type": "Portal",
@@ -2477,27 +2349,6 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4494810753/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Taar+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
-  },
-  {
-    "company": "TCM Sports",
-    "company_key": "tcmsports",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Delhi"
-    ],
-    "stipend": "₹40,000/monthly",
-    "sample_url": "https://unstop.com/internships/marketing-internship-tcm-sports-1854500",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=TCM+Sports+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-11"
   },
   {
     "company": "TestMu AI (Formerly  Lambdatest)",
