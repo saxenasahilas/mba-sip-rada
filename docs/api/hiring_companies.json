@@ -21,35 +21,12 @@
     "first_seen": "2026-12-16"
   },
   {
-    "company": "Cushman & Wakefield",
-    "company_key": "cushmanwakefield",
-    "source_type": "Mixed",
-    "source_detail": "ATS Direct (workday); Portal (linkedin)",
-    "is_direct": true,
-    "active_roles": 3,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India",
-      "Gurgaon, India",
-      "Mumbai, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Strategic-Consulting_R339208",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Paytm",
     "company_key": "paytm",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (lever)",
     "is_direct": true,
-    "active_roles": 5,
+    "active_roles": 4,
     "domains": [
       "HR & People"
     ],
@@ -58,12 +35,35 @@
     ],
     "cities": [
       "Bengaluru, Karnataka",
-      "Gurugram, Haryana",
       "Noida, Uttar Pradesh"
     ],
     "stipend": "",
     "sample_url": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Paytm+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Motorola Solutions",
+    "company_key": "motorola",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 3,
+    "domains": [
+      "Business Analytics",
+      "Finance & Markets",
+      "Sales & Growth"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bangalore offsite, India",
+      "Bangalore, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Business-Analyst---Intern_R69551",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Motorola+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -181,11 +181,9 @@
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workable)",
     "is_direct": true,
-    "active_roles": 4,
+    "active_roles": 2,
     "domains": [
       "Consulting & Strategy",
-      "HR & People",
-      "Marketing & Brand",
       "Operations & Supply Chain"
     ],
     "cycles": [
@@ -285,6 +283,27 @@
     "first_seen": "2026-12-08"
   },
   {
+    "company": "Valeo",
+    "company_key": "valeo",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "HR & People"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Chennai"
+    ],
+    "stipend": "",
+    "sample_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Valeo+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-14"
+  },
+  {
     "company": "Wise",
     "company_key": "wise",
     "source_type": "ATS Direct",
@@ -324,6 +343,27 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496704167/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Genpact+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Cushman & Wakefield",
+    "company_key": "cushmanwakefield",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurugram, Haryana, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4475586064/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -1721,6 +1761,27 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "KIET Group of Institutions",
+    "company_key": "kietofinstitutions",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Delhi"
+    ],
+    "stipend": "₹25,000/monthly",
+    "sample_url": "https://unstop.com/internships/finance-interns-kiet-group-of-institutions-1868094",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=KIET+Group+of+Institutions+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-16"
+  },
+  {
     "company": "KrisAtWork",
     "company_key": "krisatwork",
     "source_type": "Portal",
@@ -1910,27 +1971,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Nexbillz",
-    "company_key": "nexbillz",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹50,000/monthly",
-    "sample_url": "https://unstop.com/internships/marketing-internship-nexbillz-1841147",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Nexbillz+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Northstar Academy",
     "company_key": "northstaracademy",
     "source_type": "Portal",
@@ -1970,27 +2010,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4497634903/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Novixpert+Tech+Inc.+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Orvionar Tech Pvt. Ltd.",
-    "company_key": "orvionartech",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bangalore"
-    ],
-    "stipend": "₹25,000/monthly",
-    "sample_url": "https://unstop.com/internships/business-operations-internship-orvionar-tech-pvt-ltd-1841507",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Orvionar+Tech+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
