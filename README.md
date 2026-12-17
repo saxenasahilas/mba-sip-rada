@@ -16,16 +16,16 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-147-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Open%20Roles-144-6366f1?style=for-the-badge" alt="Open Roles" />
     <img src="https://img.shields.io/badge/Companies-6069-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 16, 2026 at 20:40 UTC</em></p>
+  <p><em>Last updated: Dec 17, 2026 at 03:52 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>128 open</kbd>
+## Summer 2027 (India) <kbd>129 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -42,6 +42,10 @@
 | | <sub>`Excel` `HR Analytics`</sub> ||||||
 | **Eurofins** | Trainee - Finance <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | B.Tech/BS | Bengaluru, KA, India | Dec 03, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/Eurofins/744000165005869) |
 | | <sub>`Excel`</sub> ||||||
+| **Guidewire** | Marketplace and Technology Alliance Operations Intern <sup>~</sup> 🆕 | `Operations & Supply Chain` · _ATS Direct_ | B.Tech/BS | India - Bangalore | Dec 15, 2026 | [Apply ↗](https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569) |
+| | <sub>`B2B Sales`</sub> ||||||
+| **Guidewire** | Talent Branding Intern <sup>~</sup> | `HR & People` · _ATS Direct_ | MBA/PGDM | India - Bangalore | Dec 02, 2026 | [Apply ↗](https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361) |
+| | <sub>`Digital Marketing`</sub> ||||||
 | **Rubrik** | Product Management Intern <sup>~</sup> | `Product Management` · _ATS Direct_ | MBA/PGDM | Bangalore | Nov 04, 2026 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
 | | <sub>`GTM Strategy` `Product Strategy`</sub> ||||||
 | **Atlys** | Growth Intern <sup>~</sup> | `Sales & Growth` · _ATS Direct_ | B.Tech/BS | India | Dec 02, 2026 | [Apply ↗](https://jobs.ashbyhq.com/atlys/a9ce762e-1c68-4350-bd74-f3a3f536501d) |
@@ -51,7 +55,9 @@
 | | <sub>`HR Analytics`</sub> ||||||
 | **Qad** | Apprentice - Finance Shared Services <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | M.Tech/MS<br>0-1 Yr | Mumbai, MH, India | Nov 17, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/qadinc/744000161996879) |
 | | <sub>`Excel` `Six Sigma`</sub> ||||||
-| **Valeo** | HR Intern <sup>~</sup> 🆕 | `HR & People` · _ATS Direct_ | — | Chennai | Dec 14, 2026 | [Apply ↗](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283) |
+| **Saks Global** | Trainee, Buying Operations <sup>~</sup> 🆕 | `Operations & Supply Chain` · _ATS Direct_ | — | SG_9001_India | Dec 15, 2026 | [Apply ↗](https://saks.wd1.myworkdayjobs.com/careers_at_saks/job/SG_9001_India/Trainee--Buying-Operations_R-109966) |
+| **RGA Reinsurance Company** | Intern - Business Development <sup>~</sup> 🆕 | `Sales & Growth` · _ATS Direct_ | — | India, Mumbai | Dec 15, 2026 | [Apply ↗](https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1) |
+| **Valeo** | HR Intern <sup>~</sup> | `HR & People` · _ATS Direct_ | — | Chennai | Dec 14, 2026 | [Apply ↗](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283) |
 | **Wise** | People Operations Intern <sup>~</sup> | `Operations & Supply Chain` · _ATS Direct_ | MBA/PGDM | Hyderabad, India | Dec 11, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/Wise/744000166668559) |
 | **Span** | Intern - Finance <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | MBA/PGDM | Bengaluru | Dec 08, 2026 | [Apply ↗](https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739) |
 | | <sub>`Excel`</sub> ||||||
@@ -90,7 +96,6 @@
 | **Softcell Technologies Global Pvt. Ltd.** | Digital Marketing Internship in Pune <sup>~</sup> | `Marketing & Brand` · _Portal_ | — | Pune Division, Maharashtra, India | Dec 03, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4497875267/) |
 | **Sankar Group** | Business Growth and Revenue Strategy Internship in Delhi (Hybrid) <sup>~</sup> | `Consulting & Strategy` · _Portal_ | — | Delhi, India | Dec 03, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4497876235/) |
 | **Lumenci** | Finance & Accounts Internship in Gurgaon <sup>~</sup> | `Finance & Markets` · _Portal_ | — | Gurgaon, Haryana, India | Dec 03, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4497878156/) |
-| **Eternz** | Founder's Office Internship <sup>~</sup> | `Consulting & Strategy` · _Portal_ | — | Bengaluru South, Karnataka, India | Dec 02, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4495146948/) |
 | **Myraid Media** | B2B Marketing Internship in Hyderabad <sup>~</sup> | `Marketing & Brand` · _Portal_ | — | Hyderabad, Telangana, India | Dec 02, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4497241923/) |
 | **Taar** | Finance Accounting Intern <sup>~</sup> | `Finance & Markets` · _Portal_ | — | Bengaluru, Karnataka, India | Dec 01, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4494810753/) |
 | **HEProAI** | Business Analytics Internship <sup>~</sup> | `Business Analytics` · _Portal_ | — | India | Dec 01, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4494843995/) |
@@ -105,7 +110,6 @@
 | **Fin Maverick** | Investment Advisory Fellowship Internship in Gurgaon <sup>~</sup> | `Consulting & Strategy` · _Portal_ | — | Gurgaon, Haryana, India | Nov 29, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4496055422/) |
 | **Voy** | Full-Time Interns: Product, Growth, Ops & Design (Jan-June 2027), PPO Track `6-Mo / Immediate` | `Sales & Growth` · _Portal_ | — | Delhi, India | Nov 27, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4495098582/) |
 | **STRMLY TECHNOLOGIES PRIVATE LIMITED** | Business Development- Sales & Lead Generation Internship in Delhi <sup>~</sup> | `Sales & Growth` · _Portal_ | — | Delhi, India | Nov 27, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4495555620/) |
-| **INDmoney** | Product Management Intern <sup>~</sup> | `Product Management` · _Portal_ | — | Gurugram, Haryana, India | Nov 27, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4495582689/) |
 | **Fyno Digital Marketing** | Digital Marketing Intern <sup>~</sup> | `Marketing & Brand` · _Portal_ | — | Rajkot, Gujarat, India | Nov 27, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4495880563/) |
 | **Tsaaro People Consulting** | Finance Intern <sup>~</sup> | `Finance & Markets` · _Portal_ | — | Noida, Uttar Pradesh, India | Nov 26, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4495097510/) |
 | **Energy Alternatives India** | Strategy Consulting - Sustainability & Climate Tech Internship in Chennai <sup>~</sup> | `Consulting & Strategy` · _Portal_ | — | Chennai, Tamil Nadu, India | Nov 26, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4495212930/) |
@@ -142,7 +146,6 @@
 | **Brandshark** | Social Media Marketing Internship in Bangalore <sup>~</sup> | `Marketing & Brand` · _Portal_ | — | Bengaluru, Karnataka, India | Nov 13, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4490541646/) |
 | **Aranca** | Consultant Internship in Mumbai <sup>~</sup> | `Consulting & Strategy` · _Portal_ | — | Mumbai Metropolitan Region | Nov 13, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4490543465/) |
 | **FynTune Solution Private Limited** | Product Management Internship in Mumbai, Thane, Navi Mumbai <sup>~</sup> | `Product Management` · _Portal_ | — | Navi Mumbai, Maharashtra, India | Nov 13, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4490552162/) |
-| **Attero** | Business Development & Partnership Intern <sup>~</sup> | `Sales & Growth` · _Portal_ | — | Noida, Uttar Pradesh, India | Nov 12, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4490311185/) |
 | **Traincape Technology** | Digital Marketing Internship in Delhi <sup>~</sup> | `Marketing & Brand` · _Portal_ | — | Delhi, India | Nov 11, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4487864236/) |
 | **Mafle** | Business Development Internship in Bangalore <sup>~</sup> | `Sales & Growth` · _Portal_ | — | Bengaluru, Karnataka, India | Nov 11, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4487867084/) |
 | **Myraid Media** | Content and Social Media Marketing Internship in Bangalore <sup>~</sup> | `Marketing & Brand` · _Portal_ | — | Bengaluru, Karnataka, India | Nov 10, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4489175542/) |
@@ -157,7 +160,7 @@
 | **Infintor** | Odoo Techno-Functional Consultant Intern (6 Months) <sup>~</sup> `6-Mo / Immediate` | `Consulting & Strategy` · _Portal_ | — | Kochi, Kerala, India | Oct 09, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4477871718/) |
 | **Thommidhi** | Product Manager Intern <sup>~</sup> | `Product Management` · _Portal_ | — | Mokama, Bihar, India | Oct 06, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4475129281/) |
 | **KIET Group of Institutions** | Finance Interns <sup>~</sup> 🆕 | `Finance & Markets` · _Portal_ | **₹25,000/monthly**<br>B.Tech/BS | Delhi | — | [Apply ↗](https://unstop.com/internships/finance-interns-kiet-group-of-institutions-1868094) |
-| **Bharat Rover Private Limited** | Marketing Internship <sup>~</sup> 🆕 | `Marketing & Brand` · _Portal_ | **₹25,000/monthly**<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/marketing-internship-bharat-rover-private-limited-1861624) |
+| **Bharat Rover Private Limited** | Marketing Internship <sup>~</sup> | `Marketing & Brand` · _Portal_ | **₹25,000/monthly**<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/marketing-internship-bharat-rover-private-limited-1861624) |
 | **TestMu AI (Formerly  Lambdatest)** | Marketing Internship <sup>~</sup> | `Marketing & Brand` · _Portal_ | **₹25,000/monthly**<br>0-1 Yr | Noida | — | [Apply ↗](https://unstop.com/internships/marketing-internship-testmu-ai-formerly-lambdatest-1849775) |
 | | <sub>`Market Research`</sub> ||||||
 | **Vortizo AI** | Data Analytics Internship <sup>~</sup> `6-Mo / Immediate` | `Business Analytics` · _Portal_ | **₹35,000/monthly**<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804) |
@@ -183,13 +186,7 @@
 | **KrisAtWork** | Product Management Internship <sup>~</sup> | `Product Management` · _Portal_ | **₹50,000/monthly**<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/product-management-internship-krisatwork-1662153) |
 | | <sub>`GTM Strategy` `A/B Testing` `LLMs`</sub> ||||||
 
-## Winter 2026 (India) <kbd>1 open</kbd>
-
-| 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
-|---|---|---|---|---|---|:---:|
-| **Zycus** | AI-Driven Product Manager Intern - Graduate 2026 | `Product Management` · _Portal_ | — | Mumbai, Maharashtra, India | Nov 12, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4490307556/) |
-
-## Rolling / Live Project (India) <kbd>14 open</kbd>
+## Rolling / Live Project (India) <kbd>11 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -197,9 +194,6 @@
 | | <sub>`Excel` `PowerPoint` `SQL` `Power BI`</sub> ||||||
 | **Sika** | Management Trainee- Target Market Management `Rolling / Live Project` | `General Management` · _ATS Direct_ | B.Tech/BS | Navi Mumbai, MH, India | Dec 10, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/SikaAG/744000166369149) |
 | | <sub>`Excel` `PowerPoint` `Market Research` `GTM Strategy`</sub> ||||||
-| **Genpact** | Management Trainee / Assistant Manager- FP&A `Rolling / Live Project` | `Finance & Markets` · _Portal_ | — | Hyderabad, Telangana, India | Dec 01, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4496704167/) |
-| **Thames & Tiger** | Graduate Management Trainee `Rolling / Live Project` | `General Management` · _Portal_ | — | Bengaluru, Karnataka, India | Dec 05, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4497381472/) |
-| **Reign Sales Group** | Graduate Management Trainee `Rolling / Live Project` | `General Management` · _Portal_ | — | Bengaluru, Karnataka, India | Dec 05, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4497385353/) |
 | **factori.com** | Management Trainee (Immediate Joiners Only) `6-Mo / Immediate` | `General Management` · _Portal_ | — | Bengaluru, Karnataka, India | Dec 05, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4498893185/) |
 | **Greendzine Technologies Pvt. Ltd.** | Management Trainee Program (MTP) - Sales `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Bengaluru, Karnataka, India | Dec 04, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4498540086/) |
 | **EisnerAmper India** | Intern - Management Trainee `Rolling / Live Project` | `General Management` · _Portal_ | — | Mumbai, Maharashtra, India | Dec 04, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4498577014/) |
@@ -210,13 +204,20 @@
 | **Safari Industries India Ltd.** | Management Trainee- Corporate Sales `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Mumbai, Maharashtra, India | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4493400664/) |
 | **Sunon Furniture** | Sales Management Trainee `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Greater Hyderabad Area | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4494773768/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (127 of 147)._
+_~ = the title doesn't state a year; bucketed here from its posting date (128 of 144)._
 
 <details>
-<summary><strong>Recently closed</strong> — 51 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 55 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Zycus | AI-Driven Product Manager Intern - Graduate 2026 | Winter 2026 | 2026-12-17 |
+| Attero | Business Development & Partnership Intern | Summer 2027 | 2026-12-17 |
+| Eternz | Founder's Office Internship | Summer 2027 | 2026-12-17 |
+| INDmoney | Product Management Intern | Summer 2027 | 2026-12-17 |
+| Genpact | Management Trainee / Assistant Manager- FP&A | Rolling / Live Project | 2026-12-17 |
+| Thames & Tiger | Graduate Management Trainee | Rolling / Live Project | 2026-12-17 |
+| Reign Sales Group | Graduate Management Trainee | Rolling / Live Project | 2026-12-17 |
 | Paytm | Talent  Acquisition Internship | Summer 2027 | 2026-12-16 |
 | Orvionar Tech Pvt. Ltd. | Business Operations Internship | Summer 2027 | 2026-12-16 |
 | Nexbillz | Marketing Internship | Summer 2027 | 2026-12-16 |
@@ -228,9 +229,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (127 of
 | Saush Innovations Private Limited | Performance Marketing Internship | Summer 2027 | 2026-12-16 |
 | TCM Sports | Marketing Internship | Summer 2027 | 2026-12-16 |
 | Deutsche Bank | Treasury IIT Intern | Summer 2027 | 2026-12-16 |
-| Guidewire | Marketplace and Technology Alliance Operations Intern | Summer 2027 | 2026-12-16 |
-| Guidewire | Talent Branding Intern | Summer 2027 | 2026-12-16 |
-| RGA Reinsurance Company | Intern - Business Development | Summer 2027 | 2026-12-16 |
 | Valeo | Intern - Treasury | Summer 2027 | 2026-12-16 |
 | Osumare | Business Development (Sales) Internship in Pune | Summer 2027 | 2026-12-15 |
 | Hubode Living | Marketing Intern | Summer 2027 | 2026-12-15 |
@@ -238,10 +236,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (127 of
 | IGEN WORLD - www.igenworld.com | BUSINESS ANALYST & GROWTH ANALYST INTERNSHIP at VIKSIT BHARAT WORLD and IGEN WORLD AI DIGITAL PLATFORMS | Summer 2027 | 2026-12-14 |
 | Chain Reaction Co. | Graduate Management Trainee | Rolling / Live Project | 2026-12-14 |
 | Ixigo | Product Intern | Summer 2027 | 2026-12-14 |
-| Revvity | Procurement & Supply Planning - Intern | Summer 2027 | 2026-12-14 |
-| Whollar | Marketing Internship | Winter 2026 | 2026-12-14 |
-| Schweitzer Engineering Laboratories | Finance Intern | Summer 2027 | 2026-12-14 |
-| Zenesis Consulting | Consulting Intern | Summer 2027 | 2026-12-13 |
 
 </details>
 
@@ -258,7 +252,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,062 companies** across **23 ATS platforms** · 99% fetch success · real posted dates on 89% of open roles · median detection lag 17.5h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,062 companies** across **23 ATS platforms** · 99% fetch success · real posted dates on 88% of open roles · median detection lag 17.5h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 

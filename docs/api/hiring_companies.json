@@ -89,6 +89,28 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Guidewire",
+    "company_key": "guidewire",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 2,
+    "domains": [
+      "HR & People",
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bangalore"
+    ],
+    "stipend": "",
+    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Guidewire+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "Rubrik",
     "company_key": "rubrik",
     "source_type": "Mixed",
@@ -262,6 +284,48 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "RGA Reinsurance Company",
+    "company_key": "rgareinsurancecompany",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Sales & Growth"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India, Mumbai"
+    ],
+    "stipend": "",
+    "sample_url": "https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=RGA+Reinsurance+Company+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-15"
+  },
+  {
+    "company": "Saks Global",
+    "company_key": "saks",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "SG_9001_India"
+    ],
+    "stipend": "",
+    "sample_url": "https://saks.wd1.myworkdayjobs.com/careers_at_saks/job/SG_9001_India/Trainee--Buying-Operations_R-109966",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Saks+Global+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-17"
+  },
+  {
     "company": "Span",
     "company_key": "span",
     "source_type": "ATS Direct",
@@ -323,27 +387,6 @@
     "sample_url": "https://jobs.smartrecruiters.com/Wise/744000166668559",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Wise+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-11"
-  },
-  {
-    "company": "Genpact",
-    "company_key": "genpact",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Rolling / Live Project"
-    ],
-    "cities": [
-      "Hyderabad, Telangana, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4496704167/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Genpact+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Cushman & Wakefield",
@@ -582,30 +625,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Zycus",
-    "company_key": "zycus",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 2,
-    "domains": [
-      "Operations & Supply Chain",
-      "Product Management"
-    ],
-    "cycles": [
-      "Summer 2027",
-      "Winter 2026"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India",
-      "Mumbai, Maharashtra, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4491114744/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Zycus+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "39Solutions",
     "company_key": "39solutions",
     "source_type": "Portal",
@@ -792,27 +811,6 @@
     "stipend": "₹25,000/monthly",
     "sample_url": "https://unstop.com/internships/general-management-internship-arnifi-india-technologies-private-limited-1769810",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Arnifi+India+Technologies+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Attero",
-    "company_key": "attero",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Noida, Uttar Pradesh, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4490311185/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Attero+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -1212,27 +1210,6 @@
     "stipend": "₹30,000/monthly",
     "sample_url": "https://unstop.com/internships/finance-internship-emversity-1748648",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Emversity+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Eternz",
-    "company_key": "eternz",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru South, Karnataka, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495146948/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Eternz+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -1653,27 +1630,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495809335/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=HiLITE+Group+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "INDmoney",
-    "company_key": "indmoney",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Product Management"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495582689/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=INDmoney+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -2160,27 +2116,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Reign Sales Group",
-    "company_key": "reignsales",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "General Management"
-    ],
-    "cycles": [
-      "Rolling / Live Project"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4497385353/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Reign+Sales+Group+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Remitap",
     "company_key": "remitap",
     "source_type": "Portal",
@@ -2389,27 +2324,6 @@
     "sample_url": "https://unstop.com/internships/marketing-internship-testmu-ai-formerly-lambdatest-1849775",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=TestMu+AI+%28Formerly++Lambdatest%29+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-09"
-  },
-  {
-    "company": "Thames & Tiger",
-    "company_key": "thamestiger",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "General Management"
-    ],
-    "cycles": [
-      "Rolling / Live Project"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4497381472/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Thames+%26+Tiger+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Thommidhi",
@@ -2682,6 +2596,27 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495753341/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Zipped+Hospitality+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Zycus",
+    "company_key": "zycus",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4491114744/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Zycus+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
