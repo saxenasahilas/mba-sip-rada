@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T17:50:26Z",
-  "duration_seconds": 575.8,
+  "generated_at": "2026-12-17T21:44:22Z",
+  "duration_seconds": 558.5,
   "companies_total": 6067,
   "companies_by_source": {
     "greenhouse": 1353,
@@ -27,23 +27,22 @@
     "unstop": 9,
     "wellfound": 3
   },
-  "quarantined": 485,
-  "fetched_ok": 5560,
-  "fetch_errors": 22,
+  "quarantined": 504,
+  "fetched_ok": 5557,
+  "fetch_errors": 6,
   "errors_by_source": {
-    "lever": 2,
-    "greenhouse": 3,
+    "oracle": 1,
+    "workable": 3,
     "ashby": 1,
-    "rippling": 1,
-    "workable": 15
+    "lever": 1
   },
-  "fetch_success_rate": 0.996,
-  "roles_matched": 39,
-  "roles_cycle_inferred": 37,
+  "fetch_success_rate": 0.999,
+  "roles_matched": 38,
+  "roles_cycle_inferred": 36,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 35,
+  "dropped_offcycle_by_text": 40,
   "roles_by_source": {
-    "workday": 6,
+    "workday": 5,
     "lever": 5,
     "smartrecruiters": 6,
     "greenhouse": 2,
@@ -51,32 +50,32 @@
     "unstop": 17
   },
   "roles_by_cycle": {
-    "Summer 2027": 37,
+    "Summer 2027": 36,
     "Rolling / Live Project": 2
   },
   "roles_by_category": {
-    "Finance & Markets": 11,
+    "Finance & Markets": 10,
     "HR & People": 9,
-    "Sales & Growth": 2,
     "Operations & Supply Chain": 4,
     "Product Management": 4,
+    "Sales & Growth": 2,
     "Marketing & Brand": 3,
     "General Management": 2,
     "Business Analytics": 2,
     "Consulting & Strategy": 2
   },
   "roles_by_region": {
-    "India": 39
+    "India": 38
   },
-  "posted_date_coverage": 0.876,
-  "enriched_this_run": 5,
-  "enrichment_detail_fetches": 4,
+  "posted_date_coverage": 0.868,
+  "enriched_this_run": 0,
+  "enrichment_detail_fetches": 0,
   "purged_this_run": 0,
   "dates_repaired": 0,
-  "links_checked": 8,
-  "removed_dead_links": 4,
+  "links_checked": 51,
+  "removed_dead_links": 0,
   "new_this_run": 1,
-  "open_total": 137,
+  "open_total": 136,
   "detection_latency": {
     "median_minutes": 1050.1,
     "sample_size": 12,
