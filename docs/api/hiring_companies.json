@@ -1,5 +1,26 @@
 [
   {
+    "company": "Hindustan Unilever (HUL)",
+    "company_key": "hindustanunilever",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Uniops Bangalore Centre"
+    ],
+    "stipend": "",
+    "sample_url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Hindustan+Unilever+%28HUL%29+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-16"
+  },
+  {
     "company": "Paytm",
     "company_key": "paytm",
     "source_type": "ATS Direct",
@@ -27,9 +48,8 @@
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
-    "active_roles": 3,
+    "active_roles": 2,
     "domains": [
-      "Business Analytics",
       "Finance & Markets",
       "Sales & Growth"
     ],
@@ -41,7 +61,7 @@
       "Bangalore, India"
     ],
     "stipend": "",
-    "sample_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Business-Analyst---Intern_R69551",
+    "sample_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Motorola+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
@@ -65,6 +85,28 @@
     "stipend": "",
     "sample_url": "https://jobs.smartrecruiters.com/Eurofins/744000166403569",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Eurofins+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Guidewire",
+    "company_key": "guidewire",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 2,
+    "domains": [
+      "HR & People",
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bangalore"
+    ],
+    "stipend": "",
+    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Guidewire+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -241,48 +283,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Jade Global",
-    "company_key": "jade",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka"
-    ],
-    "stipend": "",
-    "sample_url": "https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Bengaluru-Karnataka/HR-Intern_R-105369",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Jade+Global+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-17"
-  },
-  {
-    "company": "Saks Global",
-    "company_key": "saks",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "SG_9001_India"
-    ],
-    "stipend": "",
-    "sample_url": "https://saks.wd1.myworkdayjobs.com/careers_at_saks/job/SG_9001_India/Trainee--Buying-Operations_R-109966",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Saks+Global+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-17"
-  },
-  {
     "company": "Schweitzer Engineering Laboratories",
     "company_key": "schweitzerengineeringlaboratories",
     "source_type": "ATS Direct",
@@ -323,27 +323,6 @@
     "sample_url": "https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Span+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-08"
-  },
-  {
-    "company": "Valeo",
-    "company_key": "valeo",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Chennai"
-    ],
-    "stipend": "",
-    "sample_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Valeo+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-14"
   },
   {
     "company": "Cushman & Wakefield",
@@ -939,27 +918,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "CBOSIT (Premium Zoho Partner)",
-    "company_key": "cbosit",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Dehradun, Uttarakhand, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4489563394/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=CBOSIT+%28Premium+Zoho+Partner%29+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "CINQ.IN",
     "company_key": "cinqin",
     "source_type": "Portal",
@@ -1209,27 +1167,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494456273/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=FabAlley+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "factori.com",
-    "company_key": "factoricom",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "General Management"
-    ],
-    "cycles": [
-      "Rolling / Live Project"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4498893185/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=factori.com+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -2094,27 +2031,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Roadside Awareness Private Limited",
-    "company_key": "roadsideawareness",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "New Delhi, Delhi, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4497396605/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Roadside+Awareness+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Rylestate",
     "company_key": "rylestate",
     "source_type": "Portal",
@@ -2367,27 +2283,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Tsaaro People Consulting",
-    "company_key": "tsaaropeopleconsulting",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Noida, Uttar Pradesh, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495097510/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Tsaaro+People+Consulting+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "ViralChilly: Create | Grow | Learn",
     "company_key": "viralchillycreategrowlearn",
     "source_type": "Portal",
@@ -2533,6 +2428,27 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4496321807/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Whatfix+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Zenotalent",
+    "company_key": "zenotalent",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Business Analytics"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹35,000/monthly",
+    "sample_url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Zenotalent+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-17"
   },
   {
     "company": "Zipped Hospitality",
