@@ -370,8 +370,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/odin-dynamics?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/e"
   },
   "ashby:oligo": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-18T03:09:47Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-18T11:51:03Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/oligo?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:orbitalmaterials": {
@@ -1200,8 +1200,8 @@
     "last_error": "RuntimeError: Indeed rate limited or returned 0 jobs on page 1"
   },
   "instahyre:india-internships": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-16T08:25:27Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-18T11:51:03Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://www.instahyre.com/api/v1/job_search?search=internship&offset=0'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
   },
   "lever:3pillarglobal": {
@@ -1730,8 +1730,8 @@
     "last_error": "RuntimeError: Naukri rate limited or returned 0 jobs on page 1"
   },
   "oracle:jpmc.fa.oraclecloud.com": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-17T21:44:22Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-18T11:51:03Z",
     "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.seconda"
   },
   "recruitee:1x": {
@@ -2004,11 +2004,6 @@
     "last_attempt_at": "2026-12-16T08:25:27Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/navionsl/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
-  "workable:neurohire-dot-a-i": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-18T03:09:47Z",
-    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/neurohire-dot-a-i/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
-  },
   "workable:neutreeno-1": {
     "consecutive_failures": 16,
     "last_attempt_at": "2026-12-16T08:25:27Z",
@@ -2030,8 +2025,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/node/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Statu"
   },
   "workable:nogigiddy": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-18T03:09:47Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-18T11:51:03Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/nogigiddy/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
   "workable:nu-quantum": {
@@ -2090,13 +2085,13 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/pacific-defense/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web"
   },
   "workable:palona": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-16T08:25:27Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-18T11:51:03Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/palona/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
   },
   "workable:paxton-access": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-16T08:25:27Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-18T11:51:03Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/paxton-access/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
   },
   "workable:perryhomes": {
@@ -2109,6 +2104,11 @@
     "last_attempt_at": "2026-12-16T08:25:27Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/persimmons-ai/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/H"
   },
+  "workable:pgtek": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-18T11:51:03Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/pgtek/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
+  },
   "workable:phoenix-software": {
     "consecutive_failures": 11,
     "last_attempt_at": "2026-12-16T08:25:27Z",
@@ -2120,8 +2120,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/planetart/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
   },
   "workable:pony-dot-ai": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-16T08:25:27Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-18T11:51:03Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/pony-dot-ai/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTT"
   },
   "workable:porsche-retail-group": {
@@ -2135,8 +2135,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/praytell/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "workable:premium-merchant-funding-3": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-16T08:25:27Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-18T11:51:03Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/premium-merchant-funding-3/jobs'\nFor more information check: https://developer.mozilla.org/en-"
   },
   "workable:prevail": {
@@ -2215,8 +2215,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/resource-innovations/jobs'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "workable:responsiveads-inc": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-18T03:09:47Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-18T11:51:03Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/responsiveads-inc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/W"
   },
   "workable:ripjar": {
@@ -2275,8 +2275,8 @@
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/semios/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
   },
   "workable:senseye": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-16T08:25:27Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2026-12-18T11:51:03Z",
     "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://apply.workable.com/api/v3/accounts/senseye/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
   },
   "workable:serko-ltd": {

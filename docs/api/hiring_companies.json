@@ -1,44 +1,25 @@
 [
   {
-    "company": "Hindustan Unilever (HUL)",
-    "company_key": "hindustanunilever",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Uniops Bangalore Centre"
-    ],
-    "stipend": "",
-    "sample_url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Hindustan+Unilever+%28HUL%29+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-16"
-  },
-  {
     "company": "Paytm",
     "company_key": "paytm",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (lever)",
     "is_direct": true,
-    "active_roles": 4,
+    "active_roles": 5,
     "domains": [
-      "HR & People"
+      "HR & People",
+      "Sales & Growth"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
+      "Mumbai, Maharashtra",
       "Bengaluru, Karnataka",
       "Noida, Uttar Pradesh"
     ],
     "stipend": "",
-    "sample_url": "https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02",
+    "sample_url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Paytm+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
@@ -217,50 +198,29 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Composio",
-    "company_key": "composio",
+    "company": "Emerson Electric",
+    "company_key": "emersonelectric",
     "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (ashby)",
+    "source_detail": "ATS Direct (oracle)",
     "is_direct": true,
     "active_roles": 1,
     "domains": [
-      "Product Management"
+      "Marketing & Brand"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "Bangalore"
+      "NOIDA, UTTAR PRADESH, India"
     ],
     "stipend": "",
-    "sample_url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Composio+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Haleon",
-    "company_key": "haleon",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru Campus 31"
-    ],
-    "stipend": "",
-    "sample_url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Bengaluru-Campus-31/Intern--Talent-Acquisition-Operations_550796",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Haleon+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "sample_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015714",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Emerson+Electric+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-18"
   },
   {
-    "company": "Jade Global",
-    "company_key": "jade",
+    "company": "RTX",
+    "company_key": "rtx",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
@@ -272,75 +232,14 @@
       "Summer 2027"
     ],
     "cities": [
-      "Bengaluru, Karnataka"
+      "IN-KA-BENGALURU-NORTHGATE ~ Sy No 2",
+      "2 Venkatala Village ~ SY NO 2",
+      "2 VENKATALA VILLAGE, Yelahanka Hobli"
     ],
     "stipend": "",
-    "sample_url": "https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Bengaluru-Karnataka/HR-Intern_R-105369",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Jade+Global+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-17"
-  },
-  {
-    "company": "Member Solutions",
-    "company_key": "member",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India (Jonas Collections and Recovery Inc)"
-    ],
-    "stipend": "",
-    "sample_url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/India-Jonas-Collections-and-Recovery-Inc/Security-Operations-Intern_R47658",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Member+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-17"
-  },
-  {
-    "company": "RGA Reinsurance Company",
-    "company_key": "rgareinsurancecompany",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India, Mumbai"
-    ],
-    "stipend": "",
-    "sample_url": "https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=RGA+Reinsurance+Company+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-15"
-  },
-  {
-    "company": "Saks Global",
-    "company_key": "saks",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "SG_9001_India"
-    ],
-    "stipend": "",
-    "sample_url": "https://saks.wd1.myworkdayjobs.com/careers_at_saks/job/SG_9001_India/Trainee--Buying-Operations_R-109966",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Saks+Global+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-17"
+    "sample_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/IN-KA-BENGALURU-NORTHGATE--Sy-No-22-Venkatala-Village--SY-NO-22-VENKATALA-VILLAGE-Yelahanka-Hobli/Intern--HR-Digital--Extend_01893716",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=RTX+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-18"
   },
   {
     "company": "Span",
@@ -362,27 +261,6 @@
     "sample_url": "https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Span+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-08"
-  },
-  {
-    "company": "Valeo",
-    "company_key": "valeo",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Chennai"
-    ],
-    "stipend": "",
-    "sample_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Valeo+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-14"
   },
   {
     "company": "Cushman & Wakefield",
@@ -578,28 +456,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Myraid Media",
-    "company_key": "myraidmedia",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 2,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Hyderabad, Telangana, India",
-      "Bengaluru, Karnataka, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4497241923/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Myraid+Media+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "RChilli Inc.",
     "company_key": "rchilli",
     "source_type": "Portal",
@@ -702,27 +558,6 @@
     "stipend": "₹25,000/monthly",
     "sample_url": "https://unstop.com/internships/finance-internship-andromeda-sales-distribution-pvt-ltd-1844855",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Andromeda+Sales+%26+Distribution+Pvt+Ltd+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Apollo Radiology International",
-    "company_key": "apolloradiology",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Hyderabad, Telangana, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4489175543/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Apollo+Radiology+International+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -1836,6 +1671,27 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4492900207/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=MyOperator+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Myraid Media",
+    "company_key": "myraidmedia",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Hyderabad, Telangana, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4497241923/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Myraid+Media+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {

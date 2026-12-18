@@ -1,4 +1,10 @@
 {
+  "ashby:composio:cceb9883-7967-45a9-8e37-ed72cec3deff": {
+    "checked_at": "2026-12-18T11:51:03Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://jobs.ashbyhq.com/composio/cceb9883-7967-45a9-8e37-ed72cec3deff"
+  },
   "linkedin:4473221231": {
     "checked_at": "2026-12-17T12:09:25Z",
     "status": 429,
@@ -71,18 +77,6 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4487267144/"
   },
-  "linkedin:4487864236": {
-    "checked_at": "2026-12-18T03:09:47Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4487864236/"
-  },
-  "linkedin:4487867084": {
-    "checked_at": "2026-12-18T03:09:47Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4487867084/"
-  },
   "linkedin:4488939341": {
     "checked_at": "2026-12-17T21:44:22Z",
     "status": 200,
@@ -90,22 +84,16 @@
     "url": "https://www.linkedin.com/jobs/view/4488939341/"
   },
   "linkedin:4489175542": {
-    "checked_at": "2026-12-18T03:09:47Z",
-    "status": 429,
-    "strikes": 1,
+    "checked_at": "2026-12-18T11:51:03Z",
+    "status": 404,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4489175542/"
   },
   "linkedin:4489175543": {
-    "checked_at": "2026-12-18T03:09:47Z",
-    "status": 429,
-    "strikes": 1,
-    "url": "https://www.linkedin.com/jobs/view/4489175543/"
-  },
-  "linkedin:4489418523": {
-    "checked_at": "2026-12-18T03:09:47Z",
+    "checked_at": "2026-12-18T11:51:03Z",
     "status": 404,
     "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4489418523/"
+    "url": "https://www.linkedin.com/jobs/view/4489175543/"
   },
   "linkedin:4489735709": {
     "checked_at": "2026-12-17T21:44:22Z",
@@ -432,7 +420,7 @@
     "url": "https://www.linkedin.com/jobs/view/4495753341/"
   },
   "linkedin:4495760005": {
-    "checked_at": "2026-12-17T03:52:17Z",
+    "checked_at": "2026-12-18T11:51:03Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4495760005/"
@@ -516,14 +504,14 @@
     "url": "https://www.linkedin.com/jobs/view/4497317014/"
   },
   "linkedin:4497394972": {
-    "checked_at": "2026-12-17T03:52:17Z",
+    "checked_at": "2026-12-18T11:51:03Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497394972/"
   },
   "linkedin:4497504635": {
-    "checked_at": "2026-12-17T03:52:17Z",
-    "status": 429,
+    "checked_at": "2026-12-18T11:51:03Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497504635/"
   },
@@ -534,8 +522,8 @@
     "url": "https://www.linkedin.com/jobs/view/4497515800/"
   },
   "linkedin:4497590860": {
-    "checked_at": "2026-12-17T03:52:17Z",
-    "status": 429,
+    "checked_at": "2026-12-18T11:51:03Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497590860/"
   },
@@ -576,21 +564,57 @@
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
   "workable:innovaccer-analytics:1ECE060587": {
-    "checked_at": "2026-12-17T03:52:17Z",
+    "checked_at": "2026-12-18T11:51:03Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/1ECE060587/"
   },
   "workable:innovaccer-analytics:D2103CA6F3": {
-    "checked_at": "2026-12-17T03:52:17Z",
+    "checked_at": "2026-12-18T11:51:03Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
   },
-  "workday:selinc:/job/India---Bengaluru/Finance-Intern_2026-24598": {
-    "checked_at": "2026-12-18T03:09:47Z",
+  "workday:gsknch:/job/Bengaluru-Campus-31/Intern--Talent-Acquisition-Operations_550796": {
+    "checked_at": "2026-12-18T11:51:03Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598"
+    "url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Bengaluru-Campus-31/Intern--Talent-Acquisition-Operations_550796"
+  },
+  "workday:jadeglobal:/job/Bengaluru-Karnataka/HR-Intern_R-105369": {
+    "checked_at": "2026-12-18T11:51:03Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Bengaluru-Karnataka/HR-Intern_R-105369"
+  },
+  "workday:rgare:/job/India-Mumbai/Intern---Business-Development_J29838-1": {
+    "checked_at": "2026-12-18T11:51:03Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1"
+  },
+  "workday:saks:/job/SG_9001_India/Trainee--Buying-Operations_R-109966": {
+    "checked_at": "2026-12-18T11:51:03Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://saks.wd1.myworkdayjobs.com/careers_at_saks/job/SG_9001_India/Trainee--Buying-Operations_R-109966"
+  },
+  "workday:talentmanagementsolution:/job/India-Jonas-Collections-and-Recovery-Inc/Security-Operations-Intern_R47658": {
+    "checked_at": "2026-12-18T11:51:03Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/India-Jonas-Collections-and-Recovery-Inc/Security-Operations-Intern_R47658"
+  },
+  "workday:unilever:/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326": {
+    "checked_at": "2026-12-18T11:51:03Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326"
+  },
+  "workday:valeo:/job/Chennai/HR-Intern_REQ2026084283": {
+    "checked_at": "2026-12-18T11:51:03Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283"
   }
 }
