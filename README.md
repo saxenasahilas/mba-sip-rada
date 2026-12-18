@@ -16,16 +16,16 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-128-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Open%20Roles-127-6366f1?style=for-the-badge" alt="Open Roles" />
     <img src="https://img.shields.io/badge/Companies-6079-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 18, 2026 at 11:51 UTC</em></p>
+  <p><em>Last updated: Dec 18, 2026 at 17:08 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>114 open</kbd>
+## Summer 2027 (India) <kbd>113 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -48,7 +48,6 @@
 | | <sub>`Excel` `Six Sigma`</sub> ||||||
 | **Emerson Electric** | Intern-Marketing & Proposals <sup>~</sup> 🆕 | `Marketing & Brand` · _ATS Direct_ | B.Tech/BS | NOIDA, UTTAR PRADESH, India | Dec 18, 2026 | [Apply ↗](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015714) |
 | | <sub>`Excel` `PowerPoint`</sub> ||||||
-| **RTX** | Intern, HR Digital, Extend <sup>~</sup> 🆕 | `HR & People` · _ATS Direct_ | — | IN-KA-BENGALURU-NORTHGATE ~ Sy No 2/2… | Dec 18, 2026 | [Apply ↗](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/IN-KA-BENGALURU-NORTHGATE--Sy-No-22-Venkatala-Village--SY-NO-22-VENKATALA-VILLAGE-Yelahanka-Hobli/Intern--HR-Digital--Extend_01893716) |
 | **Span** | Intern - Finance <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | MBA/PGDM | Bengaluru | Dec 08, 2026 | [Apply ↗](https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739) |
 | | <sub>`Excel`</sub> ||||||
 | **Innovaccer** | 1009-Intern - Growth Strategy <sup>~</sup> | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Noida, Uttar Pradesh, India | Dec 08, 2026 | [Apply ↗](https://apply.workable.com/innovaccer-analytics/j/1ECE060587/) |
@@ -184,13 +183,14 @@
 | **Safari Industries India Ltd.** | Management Trainee- Corporate Sales `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Mumbai, Maharashtra, India | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4493400664/) |
 | **Sunon Furniture** | Sales Management Trainee `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Greater Hyderabad Area | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4494773768/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (113 of 128)._
+_~ = the title doesn't state a year; bucketed here from its posting date (112 of 127)._
 
 <details>
-<summary><strong>Recently closed</strong> — 78 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 79 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| RTX | Intern, HR Digital, Extend | Summer 2027 | 2026-12-18 |
 | Composio | Product  Ops Intern | Summer 2027 | 2026-12-18 |
 | Myraid Media | Content and Social Media Marketing Internship in Bangalore | Summer 2027 | 2026-12-18 |
 | Apollo Radiology International | Finance Internship in Hyderabad | Summer 2027 | 2026-12-18 |
@@ -215,7 +215,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (113 of
 | factori.com | Management Trainee (Immediate Joiners Only) | Rolling / Live Project | 2026-12-17 |
 | Motorola Solutions | Business Analyst - Intern | Summer 2027 | 2026-12-17 |
 | Wise | People Operations Intern | Summer 2027 | 2026-12-17 |
-| Zycus | AI-Driven Product Manager Intern - Graduate 2026 | Winter 2026 | 2026-12-17 |
 
 </details>
 
@@ -232,7 +231,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,072 companies** across **23 ATS platforms** · 99% fetch success · real posted dates on 86% of open roles · median detection lag 17.5h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,072 companies** across **23 ATS platforms** · 100% fetch success · real posted dates on 86% of open roles · median detection lag 17.5h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 

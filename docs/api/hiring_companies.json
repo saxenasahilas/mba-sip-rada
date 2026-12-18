@@ -219,29 +219,6 @@
     "first_seen": "2026-12-18"
   },
   {
-    "company": "RTX",
-    "company_key": "rtx",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "IN-KA-BENGALURU-NORTHGATE ~ Sy No 2",
-      "2 Venkatala Village ~ SY NO 2",
-      "2 VENKATALA VILLAGE, Yelahanka Hobli"
-    ],
-    "stipend": "",
-    "sample_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/IN-KA-BENGALURU-NORTHGATE--Sy-No-22-Venkatala-Village--SY-NO-22-VENKATALA-VILLAGE-Yelahanka-Hobli/Intern--HR-Digital--Extend_01893716",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=RTX+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-18"
-  },
-  {
     "company": "Span",
     "company_key": "span",
     "source_type": "ATS Direct",
