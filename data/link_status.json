@@ -264,9 +264,9 @@
     "url": "https://www.linkedin.com/jobs/view/4494501826/"
   },
   "linkedin:4494617508": {
-    "checked_at": "2026-12-18T17:08:46Z",
+    "checked_at": "2026-12-18T21:33:58Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4494617508/"
   },
   "linkedin:4494651582": {
@@ -288,9 +288,9 @@
     "url": "https://www.linkedin.com/jobs/view/4494810753/"
   },
   "linkedin:4494843995": {
-    "checked_at": "2026-12-18T17:08:46Z",
+    "checked_at": "2026-12-18T21:33:58Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4494843995/"
   },
   "linkedin:4494865266": {
@@ -312,15 +312,15 @@
     "url": "https://www.linkedin.com/jobs/view/4494900168/"
   },
   "linkedin:4494948660": {
-    "checked_at": "2026-12-18T17:08:46Z",
+    "checked_at": "2026-12-18T21:33:58Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4494948660/"
   },
   "linkedin:4495098582": {
-    "checked_at": "2026-12-18T17:08:46Z",
+    "checked_at": "2026-12-18T21:33:58Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4495098582/"
   },
   "linkedin:4495212930": {
@@ -438,9 +438,9 @@
     "url": "https://www.linkedin.com/jobs/view/4496270516/"
   },
   "linkedin:4496281995": {
-    "checked_at": "2026-12-18T17:08:46Z",
+    "checked_at": "2026-12-18T21:33:58Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4496281995/"
   },
   "linkedin:4496321807": {
@@ -545,10 +545,16 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
-  "workday:globalhr:/job/IN-KA-BENGALURU-NORTHGATE--Sy-No-22-Venkatala-Village--SY-NO-22-VENKATALA-VILLAGE-Yelahanka-Hobli/Intern--HR-Digital--Extend_01893716": {
-    "checked_at": "2026-12-18T17:08:46Z",
+  "workable:innovaccer-analytics:1ECE060587": {
+    "checked_at": "2026-12-18T21:33:58Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/IN-KA-BENGALURU-NORTHGATE--Sy-No-22-Venkatala-Village--SY-NO-22-VENKATALA-VILLAGE-Yelahanka-Hobli/Intern--HR-Digital--Extend_01893716"
+    "url": "https://apply.workable.com/innovaccer-analytics/j/1ECE060587/"
+  },
+  "workable:innovaccer-analytics:D2103CA6F3": {
+    "checked_at": "2026-12-18T21:33:58Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
   }
 }

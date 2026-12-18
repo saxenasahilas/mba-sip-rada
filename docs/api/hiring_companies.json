@@ -1,5 +1,49 @@
 [
   {
+    "company": "Hindustan Unilever (HUL)",
+    "company_key": "hindustanunilever",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Uniops Bangalore Centre"
+    ],
+    "stipend": "",
+    "sample_url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Hindustan+Unilever+%28HUL%29+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-16"
+  },
+  {
+    "company": "Cushman & Wakefield",
+    "company_key": "cushmanwakefield",
+    "source_type": "Mixed",
+    "source_detail": "ATS Direct (workday); Portal (linkedin)",
+    "is_direct": true,
+    "active_roles": 2,
+    "domains": [
+      "Consulting & Strategy",
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurgaon, India",
+      "Gurugram, Haryana, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Marketing_R347181",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "Paytm",
     "company_key": "paytm",
     "source_type": "ATS Direct",
@@ -219,6 +263,29 @@
     "first_seen": "2026-12-18"
   },
   {
+    "company": "RTX",
+    "company_key": "rtx",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "HR & People"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "IN-KA-BENGALURU-NORTHGATE ~ Sy No 2",
+      "2 Venkatala Village ~ SY NO 2",
+      "2 VENKATALA VILLAGE, Yelahanka Hobli"
+    ],
+    "stipend": "",
+    "sample_url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/IN-KA-BENGALURU-NORTHGATE--Sy-No-22-Venkatala-Village--SY-NO-22-VENKATALA-VILLAGE-Yelahanka-Hobli/Intern--HR-Digital--Extend_01893716",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=RTX+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-18"
+  },
+  {
     "company": "Span",
     "company_key": "span",
     "source_type": "ATS Direct",
@@ -238,27 +305,6 @@
     "sample_url": "https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Span+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-08"
-  },
-  {
-    "company": "Cushman & Wakefield",
-    "company_key": "cushmanwakefield",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4475586064/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Amazon",
@@ -643,6 +689,27 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "B E Clothing Technology",
+    "company_key": "beclothing",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹25,000/monthly",
+    "sample_url": "https://unstop.com/internships/marketing-internship-b-e-clothing-technology-1873261",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=B+E+Clothing+Technology+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-18"
+  },
+  {
     "company": "Bharat Rover Private Limited",
     "company_key": "bharatrover",
     "source_type": "Portal",
@@ -871,27 +938,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495746695/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=CyberFrat+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Deconstruct",
-    "company_key": "deconstruct",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Greater Bengaluru Area"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4494617508/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Deconstruct+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -1126,27 +1172,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Fykli",
-    "company_key": "fykli",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Product Management"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4494948660/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Fykli+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Fyno Digital Marketing",
     "company_key": "fynodigitalmarketing",
     "source_type": "Portal",
@@ -1273,27 +1298,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Hancod",
-    "company_key": "hancod",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Business Analytics"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Perintalmanna, Kerala, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4496281995/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Hancod+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Helios Tech Labs",
     "company_key": "heliostechlabs",
     "source_type": "Portal",
@@ -1312,27 +1316,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4494455317/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Helios+Tech+Labs+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "HEProAI",
-    "company_key": "heproai",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Business Analytics"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4494843995/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=HEProAI+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -2195,27 +2178,6 @@
     "sample_url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vortizo+AI+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-09"
-  },
-  {
-    "company": "Voy",
-    "company_key": "voy",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Delhi, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495098582/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Voy+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "WeblineIndia",
