@@ -72,15 +72,15 @@
     "url": "https://www.linkedin.com/jobs/view/4487267144/"
   },
   "linkedin:4487864236": {
-    "checked_at": "2026-12-17T21:44:22Z",
+    "checked_at": "2026-12-18T03:09:47Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4487864236/"
   },
   "linkedin:4487867084": {
-    "checked_at": "2026-12-17T21:44:22Z",
+    "checked_at": "2026-12-18T03:09:47Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4487867084/"
   },
   "linkedin:4488939341": {
@@ -90,21 +90,21 @@
     "url": "https://www.linkedin.com/jobs/view/4488939341/"
   },
   "linkedin:4489175542": {
-    "checked_at": "2026-12-17T21:44:22Z",
-    "status": 404,
+    "checked_at": "2026-12-18T03:09:47Z",
+    "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4489175542/"
   },
   "linkedin:4489175543": {
-    "checked_at": "2026-12-17T21:44:22Z",
-    "status": 404,
+    "checked_at": "2026-12-18T03:09:47Z",
+    "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4489175543/"
   },
   "linkedin:4489418523": {
-    "checked_at": "2026-12-17T21:44:22Z",
+    "checked_at": "2026-12-18T03:09:47Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4489418523/"
   },
   "linkedin:4489735709": {
@@ -587,28 +587,10 @@
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
   },
-  "workday:guidewire:/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569": {
-    "checked_at": "2026-12-17T21:44:22Z",
+  "workday:selinc:/job/India---Bengaluru/Finance-Intern_2026-24598": {
+    "checked_at": "2026-12-18T03:09:47Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569"
-  },
-  "workday:guidewire:/job/India---Bangalore/Talent-Attraction-Intern_JR_15361": {
-    "checked_at": "2026-12-17T21:44:22Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361"
-  },
-  "workday:motorolasolutions:/job/Bangalore-India/Finance-Intern_R69750": {
-    "checked_at": "2026-12-17T21:44:22Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750"
-  },
-  "workday:motorolasolutions:/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626": {
-    "checked_at": "2026-12-17T21:44:22Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-offsite-India/Sales-Cloud-Intern_R69626"
+    "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598"
   }
 }

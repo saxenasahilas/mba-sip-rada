@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T21:44:22Z",
-  "duration_seconds": 558.5,
+  "generated_at": "2026-12-18T03:09:47Z",
+  "duration_seconds": 781.3,
   "companies_total": 6067,
   "companies_by_source": {
     "greenhouse": 1353,
@@ -27,22 +27,28 @@
     "unstop": 9,
     "wellfound": 3
   },
-  "quarantined": 504,
+  "quarantined": 150,
   "fetched_ok": 5557,
-  "fetch_errors": 6,
+  "fetch_errors": 360,
   "errors_by_source": {
-    "oracle": 1,
-    "workable": 3,
-    "ashby": 1,
-    "lever": 1
+    "recruitee": 1,
+    "ashby": 85,
+    "lever": 79,
+    "greenhouse": 99,
+    "bloomberg": 1,
+    "bytedance": 1,
+    "workable": 79,
+    "rippling": 4,
+    "linkedin": 10,
+    "uber": 1
   },
-  "fetch_success_rate": 0.999,
-  "roles_matched": 38,
-  "roles_cycle_inferred": 36,
+  "fetch_success_rate": 0.939,
+  "roles_matched": 40,
+  "roles_cycle_inferred": 38,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 40,
+  "dropped_offcycle_by_text": 24,
   "roles_by_source": {
-    "workday": 5,
+    "workday": 7,
     "lever": 5,
     "smartrecruiters": 6,
     "greenhouse": 2,
@@ -50,13 +56,13 @@
     "unstop": 17
   },
   "roles_by_cycle": {
-    "Summer 2027": 36,
+    "Summer 2027": 38,
     "Rolling / Live Project": 2
   },
   "roles_by_category": {
-    "Finance & Markets": 10,
-    "HR & People": 9,
-    "Operations & Supply Chain": 4,
+    "Finance & Markets": 9,
+    "HR & People": 10,
+    "Operations & Supply Chain": 6,
     "Product Management": 4,
     "Sales & Growth": 2,
     "Marketing & Brand": 3,
@@ -65,20 +71,20 @@
     "Consulting & Strategy": 2
   },
   "roles_by_region": {
-    "India": 38
+    "India": 40
   },
-  "posted_date_coverage": 0.868,
-  "enriched_this_run": 0,
-  "enrichment_detail_fetches": 0,
+  "posted_date_coverage": 0.859,
+  "enriched_this_run": 1,
+  "enrichment_detail_fetches": 1,
   "purged_this_run": 0,
   "dates_repaired": 0,
-  "links_checked": 51,
-  "removed_dead_links": 0,
+  "links_checked": 6,
+  "removed_dead_links": 3,
   "new_this_run": 1,
-  "open_total": 136,
+  "open_total": 135,
   "detection_latency": {
     "median_minutes": 1050.1,
-    "sample_size": 12,
+    "sample_size": 11,
     "window_days": 7
   }
 }

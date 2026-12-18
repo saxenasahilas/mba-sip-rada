@@ -238,6 +238,48 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Haleon",
+    "company_key": "haleon",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru Campus 31"
+    ],
+    "stipend": "",
+    "sample_url": "https://gsknch.wd3.myworkdayjobs.com/GSKCareers/job/Bengaluru-Campus-31/Intern--Talent-Acquisition-Operations_550796",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Haleon+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-18"
+  },
+  {
+    "company": "Jade Global",
+    "company_key": "jade",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "HR & People"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru, Karnataka"
+    ],
+    "stipend": "",
+    "sample_url": "https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Bengaluru-Karnataka/HR-Intern_R-105369",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Jade+Global+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-17"
+  },
+  {
     "company": "Member Solutions",
     "company_key": "member",
     "source_type": "ATS Direct",
@@ -280,25 +322,25 @@
     "first_seen": "2026-12-15"
   },
   {
-    "company": "Schweitzer Engineering Laboratories",
-    "company_key": "schweitzerengineeringlaboratories",
+    "company": "Saks Global",
+    "company_key": "saks",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
     "active_roles": 1,
     "domains": [
-      "Finance & Markets"
+      "Operations & Supply Chain"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "India - Bengaluru"
+      "SG_9001_India"
     ],
     "stipend": "",
-    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Schweitzer+Engineering+Laboratories+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
+    "sample_url": "https://saks.wd1.myworkdayjobs.com/careers_at_saks/job/SG_9001_India/Trainee--Buying-Operations_R-109966",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Saks+Global+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-17"
   },
   {
     "company": "Span",
@@ -1713,27 +1755,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Mafle",
-    "company_key": "mafle",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4487867084/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Mafle+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "MicDrop! Advertising",
     "company_key": "micdropadvertising",
     "source_type": "Portal",
@@ -2028,27 +2049,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Remitap",
-    "company_key": "remitap",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Ernakulam, Kerala, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4489418523/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Remitap+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Rylestate",
     "company_key": "rylestate",
     "source_type": "Portal",
@@ -2256,27 +2256,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4473221231/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Tower+Research+Capital+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Traincape Technology",
-    "company_key": "traincape",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Delhi, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4487864236/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Traincape+Technology+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
