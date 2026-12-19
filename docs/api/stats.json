@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T11:22:40Z",
-  "duration_seconds": 798.5,
+  "generated_at": "2026-12-19T16:17:32Z",
+  "duration_seconds": 491.9,
   "companies_total": 6086,
   "companies_by_source": {
     "greenhouse": 1355,
@@ -27,28 +27,20 @@
     "unstop": 9,
     "wellfound": 3
   },
-  "quarantined": 377,
-  "fetched_ok": 5537,
-  "fetch_errors": 172,
+  "quarantined": 510,
+  "fetched_ok": 5572,
+  "fetch_errors": 4,
   "errors_by_source": {
-    "greenhouse": 16,
-    "rippling": 2,
-    "oracle": 31,
-    "ashby": 16,
-    "lever": 2,
-    "workable": 83,
-    "indeed": 9,
-    "linkedin": 1,
-    "naukri": 9,
-    "wellfound": 3
+    "ashby": 3,
+    "workable": 1
   },
-  "fetch_success_rate": 0.97,
-  "roles_matched": 39,
-  "roles_cycle_inferred": 37,
+  "fetch_success_rate": 0.999,
+  "roles_matched": 37,
+  "roles_cycle_inferred": 35,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 25,
+  "dropped_offcycle_by_text": 68,
   "roles_by_source": {
-    "workday": 5,
+    "workday": 3,
     "lever": 6,
     "smartrecruiters": 6,
     "greenhouse": 2,
@@ -56,32 +48,32 @@
     "unstop": 18
   },
   "roles_by_cycle": {
-    "Summer 2027": 37,
+    "Summer 2027": 35,
     "Rolling / Live Project": 2
   },
   "roles_by_category": {
-    "Marketing & Brand": 6,
+    "Marketing & Brand": 5,
     "Sales & Growth": 2,
-    "HR & People": 9,
+    "HR & People": 8,
     "Operations & Supply Chain": 3,
-    "Finance & Markets": 9,
+    "Finance & Markets": 8,
     "Product Management": 3,
-    "Consulting & Strategy": 3,
     "General Management": 2,
+    "Consulting & Strategy": 4,
     "Business Analytics": 2
   },
   "roles_by_region": {
-    "India": 39
+    "India": 37
   },
-  "posted_date_coverage": 0.858,
-  "enriched_this_run": 3,
-  "enrichment_detail_fetches": 3,
+  "posted_date_coverage": 0.84,
+  "enriched_this_run": 2,
+  "enrichment_detail_fetches": 2,
   "purged_this_run": 0,
   "dates_repaired": 0,
-  "links_checked": 2,
+  "links_checked": 8,
   "removed_dead_links": 0,
-  "new_this_run": 2,
-  "open_total": 127,
+  "new_this_run": 0,
+  "open_total": 125,
   "detection_latency": {
     "median_minutes": 1050.1,
     "sample_size": 17,

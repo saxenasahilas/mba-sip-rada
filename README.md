@@ -16,26 +16,25 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-127-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Open%20Roles-125-6366f1?style=for-the-badge" alt="Open Roles" />
     <img src="https://img.shields.io/badge/Companies-6093-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 19, 2026 at 11:22 UTC</em></p>
+  <p><em>Last updated: Dec 19, 2026 at 16:17 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>113 open</kbd>
+## Summer 2027 (India) <kbd>109 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
 | **Cushman & Wakefield** | EIC Intern - Marketing <sup>~</sup> 🆕 | `Marketing & Brand` · _ATS Direct_ | — | Gurgaon, India | Dec 18, 2026 | [Apply ↗](https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Marketing_R347181) |
+| **Cushman & Wakefield** | EIC Intern - Strategic Consulting <sup>~</sup> | `Consulting & Strategy` · _ATS Direct_ | — | Gurgaon, India | — | [Apply ↗](https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Strategic-Consulting_R339208) |
 | **Paytm** | Intern - Business Growth(Broking) - Paytm Money <sup>~</sup> 🆕 | `Sales & Growth` · _ATS Direct_ | MBA/PGDM | Mumbai, Maharashtra | Dec 18, 2026 | [Apply ↗](https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba) |
 | | <sub>`Market Research`</sub> ||||||
 | **Paytm** | Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) <sup>~</sup> | `HR & People` · _ATS Direct_ | M.Tech/MS | Bengaluru, Karnataka | Dec 16, 2026 | [Apply ↗](https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02) |
 | | <sub>`Excel` `HR Analytics` `LLMs`</sub> ||||||
-| **Motorola Solutions** | Finance Intern <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | MBA/PGDM | Bangalore, India | Oct 27, 2026 | [Apply ↗](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750) |
-| | <sub>`Six Sigma`</sub> ||||||
 | **Eurofins** | HR Trainee – Recruitment & HR Operations <sup>~</sup> | `Operations & Supply Chain` · _ATS Direct_ | B.Tech/BS | Bengaluru, KA, India | Dec 10, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/Eurofins/744000166403569) |
 | | <sub>`Excel` `HR Analytics`</sub> ||||||
 | **Eurofins** | Trainee - Finance <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | B.Tech/BS | Bengaluru, KA, India | Dec 03, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/Eurofins/744000165005869) |
@@ -49,11 +48,6 @@
 | | <sub>`HR Analytics`</sub> ||||||
 | **Qad** | Apprentice - Finance Shared Services <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | M.Tech/MS<br>0-1 Yr | Mumbai, MH, India | Nov 17, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/qadinc/744000161996879) |
 | | <sub>`Excel` `Six Sigma`</sub> ||||||
-| **PUMA** | Intern Sports Marketing <sup>~</sup> 🆕 | `Marketing & Brand` · _ATS Direct_ | B.Tech/BS | Local Office Bangalore | Dec 14, 2026 | [Apply ↗](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Sports-Marketing_R44840) |
-| | <sub>`Excel` `SQL` `Power BI` `Tableau`</sub> ||||||
-| **PUMA** | Intern - Strategy & Insights <sup>~</sup> 🆕 | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Local Office Bangalore | Dec 14, 2026 | [Apply ↗](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern---Strategy---Insights_R44838) |
-| | <sub>`Excel` `PowerPoint` `Market Research`</sub> ||||||
-| **Valeo** | HR Intern <sup>~</sup> | `HR & People` · _ATS Direct_ | — | Chennai | Dec 14, 2026 | [Apply ↗](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283) |
 | **Span** | Intern - Finance <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | MBA/PGDM | Bengaluru | Dec 08, 2026 | [Apply ↗](https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739) |
 | | <sub>`Excel`</sub> ||||||
 | **Innovaccer** | 1009-Intern - Growth Strategy <sup>~</sup> | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Noida, Uttar Pradesh, India | Dec 08, 2026 | [Apply ↗](https://apply.workable.com/innovaccer-analytics/j/1ECE060587/) |
@@ -62,7 +56,6 @@
 | | <sub>`Excel` `Power BI` `A/B Testing` `HR Analytics`</sub> ||||||
 | **66 Degrees** | Human Resources Intern <sup>~</sup> | `HR & People` · _ATS Direct_ | B.Tech/BS<br>0-1 Yr | Pune | Nov 13, 2026 | [Apply ↗](https://job-boards.greenhouse.io/66degrees/jobs/6260964004) |
 | | <sub>`HR Analytics`</sub> ||||||
-| **Cushman & Wakefield** | EIC Intern - Strategic Consulting <sup>~</sup> | `Consulting & Strategy` · _Portal_ | — | Gurugram, Haryana, India | Nov 17, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4475586064/) |
 | **Amazon** | Financial Analyst Intern <sup>~</sup> | `Finance & Markets` · _Portal_ | — | Bengaluru, Karnataka, India | Nov 21, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4483444675/) |
 | **Rubrik** | Product Management Intern <sup>~</sup> | `Product Management` · _Portal_ | — | Bengaluru, Karnataka, India | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4487267144/) |
 | **Zaggle** | Founder's Office Intern <sup>~</sup> | `Consulting & Strategy` · _Portal_ | — | Hyderabad, Telangana, India | Nov 20, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4492592193/) |
@@ -185,13 +178,17 @@
 | **Safari Industries India Ltd.** | Management Trainee- Corporate Sales `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Mumbai, Maharashtra, India | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4493400664/) |
 | **Sunon Furniture** | Sales Management Trainee `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Greater Hyderabad Area | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4494773768/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (113 of 127)._
+_~ = the title doesn't state a year; bucketed here from its posting date (109 of 125)._
 
 <details>
-<summary><strong>Recently closed</strong> — 84 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 86 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Motorola Solutions | Finance Intern | Summer 2027 | 2026-12-19 |
+| PUMA | Intern - Strategy & Insights | Summer 2027 | 2026-12-19 |
+| PUMA | Intern Sports Marketing | Summer 2027 | 2026-12-19 |
+| Valeo | HR Intern | Summer 2027 | 2026-12-19 |
 | Emerson Electric | Intern-Marketing & Proposals | Summer 2027 | 2026-12-19 |
 | RGA Reinsurance Company | Intern - Business Development | Summer 2027 | 2026-12-19 |
 | Paytm | Talent Acquisition Intern | Summer 2027 | 2026-12-19 |
@@ -213,10 +210,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (113 of
 | Mafle | Business Development Internship in Bangalore | Summer 2027 | 2026-12-18 |
 | Remitap | MARKETING INTERN | Summer 2027 | 2026-12-18 |
 | Schweitzer Engineering Laboratories | Finance Intern | Summer 2027 | 2026-12-18 |
-| Guidewire | Marketplace and Technology Alliance Operations Intern | Summer 2027 | 2026-12-17 |
-| Guidewire | Talent Branding Intern | Summer 2027 | 2026-12-17 |
-| Motorola Solutions | Sales Cloud Intern | Summer 2027 | 2026-12-17 |
-| CBOSIT (Premium Zoho Partner) | AI Business Consultant Intern | Summer 2027 | 2026-12-17 |
 
 </details>
 
@@ -233,7 +226,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,086 companies** across **23 ATS platforms** · 97% fetch success · real posted dates on 85% of open roles · median detection lag 17.5h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,086 companies** across **23 ATS platforms** · 99% fetch success · real posted dates on 84% of open roles · median detection lag 17.5h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 

@@ -378,8 +378,8 @@
     "url": "https://www.linkedin.com/jobs/view/4495753341/"
   },
   "linkedin:4495760005": {
-    "checked_at": "2026-12-18T11:51:03Z",
-    "status": 429,
+    "checked_at": "2026-12-19T16:17:32Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4495760005/"
   },
@@ -456,13 +456,13 @@
     "url": "https://www.linkedin.com/jobs/view/4497317014/"
   },
   "linkedin:4497394972": {
-    "checked_at": "2026-12-18T11:51:03Z",
-    "status": 429,
+    "checked_at": "2026-12-19T16:17:32Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497394972/"
   },
   "linkedin:4497504635": {
-    "checked_at": "2026-12-18T11:51:03Z",
+    "checked_at": "2026-12-19T16:17:32Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497504635/"
@@ -474,9 +474,9 @@
     "url": "https://www.linkedin.com/jobs/view/4497515800/"
   },
   "linkedin:4497590860": {
-    "checked_at": "2026-12-18T11:51:03Z",
-    "status": 200,
-    "strikes": 0,
+    "checked_at": "2026-12-19T16:17:32Z",
+    "status": 404,
+    "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4497590860/"
   },
   "linkedin:4497634903": {
@@ -515,12 +515,6 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
-  "oracle:hdjq.fa.us2.oraclecloud.com:26015714": {
-    "checked_at": "2026-12-19T11:22:40Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015714"
-  },
   "workable:innovaccer-analytics:1ECE060587": {
     "checked_at": "2026-12-18T21:33:58Z",
     "status": 200,
@@ -533,10 +527,28 @@
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
   },
-  "workday:rgare:/job/India-Mumbai/Intern---Business-Development_J29838-1": {
-    "checked_at": "2026-12-19T11:22:40Z",
+  "workday:motorolasolutions:/job/Bangalore-India/Finance-Intern_R69750": {
+    "checked_at": "2026-12-19T16:17:32Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1"
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750"
+  },
+  "workday:puma:/job/Local-Office-Bangalore/Intern---Strategy---Insights_R44838": {
+    "checked_at": "2026-12-19T16:17:32Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern---Strategy---Insights_R44838"
+  },
+  "workday:puma:/job/Local-Office-Bangalore/Intern-Sports-Marketing_R44840": {
+    "checked_at": "2026-12-19T16:17:32Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Sports-Marketing_R44840"
+  },
+  "workday:valeo:/job/Chennai/HR-Intern_REQ2026084283": {
+    "checked_at": "2026-12-19T16:17:32Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283"
   }
 }
