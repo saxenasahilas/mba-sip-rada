@@ -1,5 +1,26 @@
 [
   {
+    "company": "Hindustan Unilever (HUL)",
+    "company_key": "hindustanunilever",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Uniops Bangalore Centre"
+    ],
+    "stipend": "",
+    "sample_url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Hindustan+Unilever+%28HUL%29+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-16"
+  },
+  {
     "company": "Cushman & Wakefield",
     "company_key": "cushmanwakefield",
     "source_type": "Mixed",
@@ -46,6 +67,27 @@
     "stipend": "5,000–5,000 INR / per month salary",
     "sample_url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Paytm+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Motorola Solutions",
+    "company_key": "motorola",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bangalore, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Motorola+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -180,6 +222,28 @@
     "first_seen": "2026-12-08"
   },
   {
+    "company": "PUMA",
+    "company_key": "puma",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 2,
+    "domains": [
+      "Consulting & Strategy",
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Local Office Bangalore"
+    ],
+    "stipend": "",
+    "sample_url": "https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern---Strategy---Insights_R44838",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=PUMA+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-19"
+  },
+  {
     "company": "Sika",
     "company_key": "sika",
     "source_type": "ATS Direct",
@@ -220,6 +284,90 @@
     "stipend": "",
     "sample_url": "https://job-boards.greenhouse.io/66degrees/jobs/6260964004",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=66+Degrees+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Equifax",
+    "company_key": "equifax",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "IND-Bangalore-Equifax Credit Information Services"
+    ],
+    "stipend": "",
+    "sample_url": "https://equifax.wd5.myworkdayjobs.com/UR_External/job/IND-Bangalore-Equifax-Credit-Information-Services/Trainee--Data-Operations-Analyst_J00170586",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Equifax+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-07"
+  },
+  {
+    "company": "Jade Global",
+    "company_key": "jade",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "HR & People"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru, Karnataka"
+    ],
+    "stipend": "",
+    "sample_url": "https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Bengaluru-Karnataka/HR-Intern_R-105369",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Jade+Global+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "company": "Saks Global",
+    "company_key": "saks",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "SG_9001_India"
+    ],
+    "stipend": "",
+    "sample_url": "https://saks.wd1.myworkdayjobs.com/careers_at_saks/job/SG_9001_India/Trainee--Buying-Operations_R-109966",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Saks+Global+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-17"
+  },
+  {
+    "company": "Schweitzer Engineering Laboratories",
+    "company_key": "schweitzerengineeringlaboratories",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bengaluru"
+    ],
+    "stipend": "",
+    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Schweitzer+Engineering+Laboratories+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
