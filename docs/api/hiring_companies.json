@@ -1,5 +1,28 @@
 [
   {
+    "company": "Cushman & Wakefield",
+    "company_key": "cushmanwakefield",
+    "source_type": "Mixed",
+    "source_detail": "ATS Direct (workday); Portal (linkedin)",
+    "is_direct": true,
+    "active_roles": 2,
+    "domains": [
+      "Consulting & Strategy",
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurgaon, India",
+      "Gurugram, Haryana, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Marketing_R347181",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "Paytm",
     "company_key": "paytm",
     "source_type": "ATS Direct",
@@ -22,6 +45,27 @@
     "stipend": "5,000–5,000 INR / per month salary",
     "sample_url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Paytm+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Motorola Solutions",
+    "company_key": "motorola",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bangalore, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Motorola+Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -156,6 +200,28 @@
     "first_seen": "2026-12-08"
   },
   {
+    "company": "PUMA",
+    "company_key": "puma",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 2,
+    "domains": [
+      "Consulting & Strategy",
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Local Office Bangalore"
+    ],
+    "stipend": "",
+    "sample_url": "https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Sports-Marketing_R44840",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=PUMA+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-19"
+  },
+  {
     "company": "Sika",
     "company_key": "sika",
     "source_type": "ATS Direct",
@@ -199,48 +265,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Emerson Electric",
-    "company_key": "emersonelectric",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (oracle)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "NOIDA, UTTAR PRADESH, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015714",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Emerson+Electric+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-18"
-  },
-  {
-    "company": "RGA Reinsurance Company",
-    "company_key": "rgareinsurancecompany",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India, Mumbai"
-    ],
-    "stipend": "",
-    "sample_url": "https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=RGA+Reinsurance+Company+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-15"
-  },
-  {
     "company": "Span",
     "company_key": "span",
     "source_type": "ATS Direct",
@@ -262,25 +286,25 @@
     "first_seen": "2026-12-08"
   },
   {
-    "company": "Cushman & Wakefield",
-    "company_key": "cushmanwakefield",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
+    "company": "Valeo",
+    "company_key": "valeo",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
     "active_roles": 1,
     "domains": [
-      "Consulting & Strategy"
+      "HR & People"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "Gurugram, Haryana, India"
+      "Chennai"
     ],
     "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4475586064/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
+    "sample_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Valeo+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-14"
   },
   {
     "company": "Amazon",

@@ -16,23 +16,26 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-124-6366f1?style=for-the-badge" alt="Open Roles" />
-    <img src="https://img.shields.io/badge/Companies-6079-22c55e?style=for-the-badge" alt="Companies" />
+    <img src="https://img.shields.io/badge/Open%20Roles-127-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Companies-6093-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 19, 2026 at 03:06 UTC</em></p>
+  <p><em>Last updated: Dec 19, 2026 at 11:22 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>110 open</kbd>
+## Summer 2027 (India) <kbd>113 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
+| **Cushman & Wakefield** | EIC Intern - Marketing <sup>~</sup> 🆕 | `Marketing & Brand` · _ATS Direct_ | — | Gurgaon, India | Dec 18, 2026 | [Apply ↗](https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Marketing_R347181) |
 | **Paytm** | Intern - Business Growth(Broking) - Paytm Money <sup>~</sup> 🆕 | `Sales & Growth` · _ATS Direct_ | MBA/PGDM | Mumbai, Maharashtra | Dec 18, 2026 | [Apply ↗](https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba) |
 | | <sub>`Market Research`</sub> ||||||
 | **Paytm** | Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) <sup>~</sup> | `HR & People` · _ATS Direct_ | M.Tech/MS | Bengaluru, Karnataka | Dec 16, 2026 | [Apply ↗](https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02) |
 | | <sub>`Excel` `HR Analytics` `LLMs`</sub> ||||||
+| **Motorola Solutions** | Finance Intern <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | MBA/PGDM | Bangalore, India | Oct 27, 2026 | [Apply ↗](https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750) |
+| | <sub>`Six Sigma`</sub> ||||||
 | **Eurofins** | HR Trainee – Recruitment & HR Operations <sup>~</sup> | `Operations & Supply Chain` · _ATS Direct_ | B.Tech/BS | Bengaluru, KA, India | Dec 10, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/Eurofins/744000166403569) |
 | | <sub>`Excel` `HR Analytics`</sub> ||||||
 | **Eurofins** | Trainee - Finance <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | B.Tech/BS | Bengaluru, KA, India | Dec 03, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/Eurofins/744000165005869) |
@@ -46,10 +49,11 @@
 | | <sub>`HR Analytics`</sub> ||||||
 | **Qad** | Apprentice - Finance Shared Services <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | M.Tech/MS<br>0-1 Yr | Mumbai, MH, India | Nov 17, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/qadinc/744000161996879) |
 | | <sub>`Excel` `Six Sigma`</sub> ||||||
-| **Emerson Electric** | Intern-Marketing & Proposals <sup>~</sup> 🆕 | `Marketing & Brand` · _ATS Direct_ | B.Tech/BS | NOIDA, UTTAR PRADESH, India | Dec 18, 2026 | [Apply ↗](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015714) |
-| | <sub>`Excel` `PowerPoint`</sub> ||||||
-| **RGA Reinsurance Company** | Intern - Business Development <sup>~</sup> | `Sales & Growth` · _ATS Direct_ | — | India, Mumbai | Dec 15, 2026 | [Apply ↗](https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1) |
-| | <sub>`Excel`</sub> ||||||
+| **PUMA** | Intern Sports Marketing <sup>~</sup> 🆕 | `Marketing & Brand` · _ATS Direct_ | B.Tech/BS | Local Office Bangalore | Dec 14, 2026 | [Apply ↗](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Sports-Marketing_R44840) |
+| | <sub>`Excel` `SQL` `Power BI` `Tableau`</sub> ||||||
+| **PUMA** | Intern - Strategy & Insights <sup>~</sup> 🆕 | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Local Office Bangalore | Dec 14, 2026 | [Apply ↗](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern---Strategy---Insights_R44838) |
+| | <sub>`Excel` `PowerPoint` `Market Research`</sub> ||||||
+| **Valeo** | HR Intern <sup>~</sup> | `HR & People` · _ATS Direct_ | — | Chennai | Dec 14, 2026 | [Apply ↗](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283) |
 | **Span** | Intern - Finance <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | MBA/PGDM | Bengaluru | Dec 08, 2026 | [Apply ↗](https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739) |
 | | <sub>`Excel`</sub> ||||||
 | **Innovaccer** | 1009-Intern - Growth Strategy <sup>~</sup> | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Noida, Uttar Pradesh, India | Dec 08, 2026 | [Apply ↗](https://apply.workable.com/innovaccer-analytics/j/1ECE060587/) |
@@ -181,15 +185,16 @@
 | **Safari Industries India Ltd.** | Management Trainee- Corporate Sales `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Mumbai, Maharashtra, India | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4493400664/) |
 | **Sunon Furniture** | Sales Management Trainee `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Greater Hyderabad Area | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4494773768/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (110 of 124)._
+_~ = the title doesn't state a year; bucketed here from its posting date (113 of 127)._
 
 <details>
-<summary><strong>Recently closed</strong> — 85 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 84 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Emerson Electric | Intern-Marketing & Proposals | Summer 2027 | 2026-12-19 |
+| RGA Reinsurance Company | Intern - Business Development | Summer 2027 | 2026-12-19 |
 | Paytm | Talent Acquisition Intern | Summer 2027 | 2026-12-19 |
-| Cushman & Wakefield | EIC Intern - Marketing | Summer 2027 | 2026-12-19 |
 | RTX | Intern, HR Digital, Extend | Summer 2027 | 2026-12-19 |
 | Hindustan Unilever (HUL) | Finance Intern – Group Reporting, Accounting and Operations team (GCAD) | Summer 2027 | 2026-12-19 |
 | Deconstruct | Finance Intern | Summer 2027 | 2026-12-18 |
@@ -204,15 +209,14 @@ _~ = the title doesn't state a year; bucketed here from its posting date (110 of
 | Jade Global | HR Intern | Summer 2027 | 2026-12-18 |
 | Saks Global | Trainee, Buying Operations | Summer 2027 | 2026-12-18 |
 | Member Solutions | Security Operations Intern | Summer 2027 | 2026-12-18 |
-| Valeo | HR Intern | Summer 2027 | 2026-12-18 |
 | Traincape Technology | Digital Marketing Internship in Delhi | Summer 2027 | 2026-12-18 |
 | Mafle | Business Development Internship in Bangalore | Summer 2027 | 2026-12-18 |
 | Remitap | MARKETING INTERN | Summer 2027 | 2026-12-18 |
 | Schweitzer Engineering Laboratories | Finance Intern | Summer 2027 | 2026-12-18 |
 | Guidewire | Marketplace and Technology Alliance Operations Intern | Summer 2027 | 2026-12-17 |
 | Guidewire | Talent Branding Intern | Summer 2027 | 2026-12-17 |
-| Motorola Solutions | Finance Intern | Summer 2027 | 2026-12-17 |
 | Motorola Solutions | Sales Cloud Intern | Summer 2027 | 2026-12-17 |
+| CBOSIT (Premium Zoho Partner) | AI Business Consultant Intern | Summer 2027 | 2026-12-17 |
 
 </details>
 
@@ -229,7 +233,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,072 companies** across **23 ATS platforms** · 97% fetch success · real posted dates on 85% of open roles · median detection lag 17.5h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,086 companies** across **23 ATS platforms** · 97% fetch success · real posted dates on 85% of open roles · median detection lag 17.5h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 
@@ -246,7 +250,7 @@ Companies are found two ways: dataset mining for ATS tokens, and InternDoor's pu
 
 ## Platforms polled
 
-- **Applicant tracking systems** — 6,019 companies
+- **Applicant tracking systems** — 6,033 companies
 - **Indian job portals** — 26 companies
 - **Aggregators** — 25 companies
 - **Custom careers scrapers** — 9 companies

@@ -1,10 +1,4 @@
 {
-  "lever:paytm:6d7551f7-34c3-46a2-a4e4-18b29f15338c": {
-    "checked_at": "2026-12-19T03:06:22Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://jobs.lever.co/paytm/6d7551f7-34c3-46a2-a4e4-18b29f15338c"
-  },
   "linkedin:4473221231": {
     "checked_at": "2026-12-18T17:08:46Z",
     "status": 429,
@@ -521,6 +515,12 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
+  "oracle:hdjq.fa.us2.oraclecloud.com:26015714": {
+    "checked_at": "2026-12-19T11:22:40Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015714"
+  },
   "workable:innovaccer-analytics:1ECE060587": {
     "checked_at": "2026-12-18T21:33:58Z",
     "status": 200,
@@ -533,22 +533,10 @@
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
   },
-  "workday:cw:/job/Gurgaon-India/EIC-Intern---Marketing_R347181": {
-    "checked_at": "2026-12-19T03:06:22Z",
+  "workday:rgare:/job/India-Mumbai/Intern---Business-Development_J29838-1": {
+    "checked_at": "2026-12-19T11:22:40Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Marketing_R347181"
-  },
-  "workday:globalhr:/job/IN-KA-BENGALURU-NORTHGATE--Sy-No-22-Venkatala-Village--SY-NO-22-VENKATALA-VILLAGE-Yelahanka-Hobli/Intern--HR-Digital--Extend_01893716": {
-    "checked_at": "2026-12-19T03:06:22Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/IN-KA-BENGALURU-NORTHGATE--Sy-No-22-Venkatala-Village--SY-NO-22-VENKATALA-VILLAGE-Yelahanka-Hobli/Intern--HR-Digital--Extend_01893716"
-  },
-  "workday:unilever:/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326": {
-    "checked_at": "2026-12-19T03:06:22Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326"
+    "url": "https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1"
   }
 }
