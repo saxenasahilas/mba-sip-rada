@@ -16,22 +16,19 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-126-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Open%20Roles-124-6366f1?style=for-the-badge" alt="Open Roles" />
     <img src="https://img.shields.io/badge/Companies-6079-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 18, 2026 at 21:33 UTC</em></p>
+  <p><em>Last updated: Dec 19, 2026 at 03:06 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>112 open</kbd>
+## Summer 2027 (India) <kbd>110 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
-| **Hindustan Unilever (HUL)** | Finance Intern – Group Reporting, Accounting and Operations team (GCAD) <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | — | Uniops Bangalore Centre | Dec 15, 2026 | [Apply ↗](https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326) |
-| | <sub>`Six Sigma`</sub> ||||||
-| **Cushman & Wakefield** | EIC Intern - Marketing <sup>~</sup> 🆕 | `Marketing & Brand` · _ATS Direct_ | — | Gurgaon, India | Dec 18, 2026 | [Apply ↗](https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Marketing_R347181) |
 | **Paytm** | Intern - Business Growth(Broking) - Paytm Money <sup>~</sup> 🆕 | `Sales & Growth` · _ATS Direct_ | MBA/PGDM | Mumbai, Maharashtra | Dec 18, 2026 | [Apply ↗](https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba) |
 | | <sub>`Market Research`</sub> ||||||
 | **Paytm** | Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) <sup>~</sup> | `HR & People` · _ATS Direct_ | M.Tech/MS | Bengaluru, Karnataka | Dec 16, 2026 | [Apply ↗](https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02) |
@@ -51,7 +48,8 @@
 | | <sub>`Excel` `Six Sigma`</sub> ||||||
 | **Emerson Electric** | Intern-Marketing & Proposals <sup>~</sup> 🆕 | `Marketing & Brand` · _ATS Direct_ | B.Tech/BS | NOIDA, UTTAR PRADESH, India | Dec 18, 2026 | [Apply ↗](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015714) |
 | | <sub>`Excel` `PowerPoint`</sub> ||||||
-| **RTX** | Intern, HR Digital, Extend <sup>~</sup> 🆕 | `HR & People` · _ATS Direct_ | B.Tech/BS | IN-KA-BENGALURU-NORTHGATE ~ Sy No 2/2… | Dec 18, 2026 | [Apply ↗](https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/IN-KA-BENGALURU-NORTHGATE--Sy-No-22-Venkatala-Village--SY-NO-22-VENKATALA-VILLAGE-Yelahanka-Hobli/Intern--HR-Digital--Extend_01893716) |
+| **RGA Reinsurance Company** | Intern - Business Development <sup>~</sup> | `Sales & Growth` · _ATS Direct_ | — | India, Mumbai | Dec 15, 2026 | [Apply ↗](https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1) |
+| | <sub>`Excel`</sub> ||||||
 | **Span** | Intern - Finance <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | MBA/PGDM | Bengaluru | Dec 08, 2026 | [Apply ↗](https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739) |
 | | <sub>`Excel`</sub> ||||||
 | **Innovaccer** | 1009-Intern - Growth Strategy <sup>~</sup> | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Noida, Uttar Pradesh, India | Dec 08, 2026 | [Apply ↗](https://apply.workable.com/innovaccer-analytics/j/1ECE060587/) |
@@ -183,13 +181,17 @@
 | **Safari Industries India Ltd.** | Management Trainee- Corporate Sales `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Mumbai, Maharashtra, India | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4493400664/) |
 | **Sunon Furniture** | Sales Management Trainee `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Greater Hyderabad Area | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4494773768/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (112 of 126)._
+_~ = the title doesn't state a year; bucketed here from its posting date (110 of 124)._
 
 <details>
-<summary><strong>Recently closed</strong> — 82 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 85 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Paytm | Talent Acquisition Intern | Summer 2027 | 2026-12-19 |
+| Cushman & Wakefield | EIC Intern - Marketing | Summer 2027 | 2026-12-19 |
+| RTX | Intern, HR Digital, Extend | Summer 2027 | 2026-12-19 |
+| Hindustan Unilever (HUL) | Finance Intern – Group Reporting, Accounting and Operations team (GCAD) | Summer 2027 | 2026-12-19 |
 | Deconstruct | Finance Intern | Summer 2027 | 2026-12-18 |
 | HEProAI | Business Analytics Internship | Summer 2027 | 2026-12-18 |
 | Fykli | Product Management Intern – Consumer AI | Summer 2027 | 2026-12-18 |
@@ -200,7 +202,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (112 of
 | Apollo Radiology International | Finance Internship in Hyderabad | Summer 2027 | 2026-12-18 |
 | Haleon | Intern, Talent Acquisition Operations | Summer 2027 | 2026-12-18 |
 | Jade Global | HR Intern | Summer 2027 | 2026-12-18 |
-| RGA Reinsurance Company | Intern - Business Development | Summer 2027 | 2026-12-18 |
 | Saks Global | Trainee, Buying Operations | Summer 2027 | 2026-12-18 |
 | Member Solutions | Security Operations Intern | Summer 2027 | 2026-12-18 |
 | Valeo | HR Intern | Summer 2027 | 2026-12-18 |
@@ -212,9 +213,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (112 of
 | Guidewire | Talent Branding Intern | Summer 2027 | 2026-12-17 |
 | Motorola Solutions | Finance Intern | Summer 2027 | 2026-12-17 |
 | Motorola Solutions | Sales Cloud Intern | Summer 2027 | 2026-12-17 |
-| CBOSIT (Premium Zoho Partner) | AI Business Consultant Intern | Summer 2027 | 2026-12-17 |
-| Tsaaro People Consulting | Finance Intern | Summer 2027 | 2026-12-17 |
-| Roadside Awareness Private Limited | Business Development & Marketing Trainee | Summer 2027 | 2026-12-17 |
 
 </details>
 
@@ -231,7 +229,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,072 companies** across **23 ATS platforms** · 99% fetch success · real posted dates on 85% of open roles · median detection lag 17.5h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,072 companies** across **23 ATS platforms** · 97% fetch success · real posted dates on 85% of open roles · median detection lag 17.5h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 
