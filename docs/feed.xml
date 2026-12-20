@@ -4,7 +4,7 @@
   <link href="https://saxenasahilas.github.io/mba-sip-radar/feed.xml" rel="self"/>
   <link href="https://mba-sip-daily-update.netlify.app/" rel="alternate"/>
   <id>https://saxenasahilas.github.io/mba-sip-radar/</id>
-  <updated>2026-12-20T02:45:38Z</updated>
+  <updated>2026-12-20T11:27:21Z</updated>
   <author><name>MBA SIP Radar India</name></author>
   <entry>
     <title>Paytm — Intern - Business Growth(Broking) - Paytm Money</title>
@@ -24,6 +24,12 @@
     <id>workday:saks:/job/SG_9001_India/Trainee--Buying-Operations_R-109966</id>
     <updated>2026-12-17T03:52:17Z</updated>
     <summary>SG_9001_India · Operations &amp; Supply Chain · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Guidewire — Marketplace and Technology Alliance Operations Intern</title>
+    <link href="https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569" rel="alternate"/>
+    <id>workday:guidewire:/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569</id>
+    <updated>2026-12-15T17:30:07Z</updated>
+    <summary>India - Bangalore · Operations &amp; Supply Chain · Summer 2027</summary>
   </entry>  <entry>
     <title>PUMA — Intern - Strategy &amp; Insights</title>
     <link href="https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern---Strategy---Insights_R44838" rel="alternate"/>
@@ -235,6 +241,12 @@
     <updated>2026-12-05T10:42:19Z</updated>
     <summary>Hyderabad, Telangana, India · Marketing &amp; Brand · Summer 2027</summary>
   </entry>  <entry>
+    <title>Guidewire — Talent Branding Intern</title>
+    <link href="https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361" rel="alternate"/>
+    <id>workday:guidewire:/job/India---Bangalore/Talent-Attraction-Intern_JR_15361</id>
+    <updated>2026-12-05T10:42:19Z</updated>
+    <summary>India - Bangalore · HR &amp; People · Summer 2027</summary>
+  </entry>  <entry>
     <title>Paytm — Talent Acquisition Intern</title>
     <link href="https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447" rel="alternate"/>
     <id>lever:paytm:7da888f0-9a71-4941-a0c9-db906eb89447</id>
@@ -294,17 +306,5 @@
     <id>linkedin:4495555620</id>
     <updated>2026-12-05T10:42:19Z</updated>
     <summary>Delhi, India · Sales &amp; Growth · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Digitals AI — Management Trainee (BBA/MBA)</title>
-    <link href="https://www.linkedin.com/jobs/view/4495578124/" rel="alternate"/>
-    <id>linkedin:4495578124</id>
-    <updated>2026-12-05T10:42:19Z</updated>
-    <summary>Hyderabad, Telangana, India · General Management · Rolling / Live Project</summary>
-  </entry>  <entry>
-    <title>HiLITE Group — Corporate Management Trainee</title>
-    <link href="https://www.linkedin.com/jobs/view/4495809335/" rel="alternate"/>
-    <id>linkedin:4495809335</id>
-    <updated>2026-12-05T10:42:19Z</updated>
-    <summary>Kozhikode, Kerala, India · General Management · Rolling / Live Project</summary>
   </entry>
 </feed>

@@ -1,9 +1,9 @@
 {
-  "total": 6093,
+  "total": 6095,
   "by_ats": {
     "workday": 1716,
     "greenhouse": 1355,
-    "ashby": 998,
+    "ashby": 1000,
     "smartrecruiters": 904,
     "lever": 510,
     "workable": 267,
@@ -12176,6 +12176,11 @@
       "ats": "greenhouse"
     },
     {
+      "name": "Freetrade",
+      "slug": "freetrade",
+      "ats": "ashby"
+    },
+    {
       "name": "Freight",
       "slug": "freight",
       "ats": "workday",
@@ -22885,6 +22890,11 @@
       "name": "Parallel Wireless",
       "slug": "parallelwireless",
       "ats": "lever"
+    },
+    {
+      "name": "Parambil",
+      "slug": "parambil",
+      "ats": "ashby"
     },
     {
       "name": "Parasail",
