@@ -1,4 +1,10 @@
 {
+  "lever:paytm:95eadc2b-27bf-40fe-b6e6-93aaeadd08f7": {
+    "checked_at": "2026-12-20T02:45:38Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://jobs.lever.co/paytm/95eadc2b-27bf-40fe-b6e6-93aaeadd08f7"
+  },
   "linkedin:4473221231": {
     "checked_at": "2026-12-19T20:49:32Z",
     "status": 429,
@@ -240,9 +246,9 @@
     "url": "https://www.linkedin.com/jobs/view/4494309485/"
   },
   "linkedin:4494437935": {
-    "checked_at": "2026-12-19T20:49:32Z",
+    "checked_at": "2026-12-20T02:45:38Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4494437935/"
   },
   "linkedin:4494455317": {
@@ -396,9 +402,9 @@
     "url": "https://www.linkedin.com/jobs/view/4495880563/"
   },
   "linkedin:4496055422": {
-    "checked_at": "2026-12-19T20:49:32Z",
+    "checked_at": "2026-12-20T02:45:38Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4496055422/"
   },
   "linkedin:4496264645": {
@@ -474,9 +480,9 @@
     "url": "https://www.linkedin.com/jobs/view/4497515800/"
   },
   "linkedin:4497590860": {
-    "checked_at": "2026-12-19T20:49:32Z",
-    "status": 429,
-    "strikes": 1,
+    "checked_at": "2026-12-20T02:45:38Z",
+    "status": 404,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4497590860/"
   },
   "linkedin:4497634903": {
@@ -516,15 +522,57 @@
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
   "workable:innovaccer-analytics:1ECE060587": {
-    "checked_at": "2026-12-18T21:33:58Z",
+    "checked_at": "2026-12-20T02:45:38Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/1ECE060587/"
   },
   "workable:innovaccer-analytics:D2103CA6F3": {
-    "checked_at": "2026-12-18T21:33:58Z",
+    "checked_at": "2026-12-20T02:45:38Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
+  },
+  "workday:cw:/job/Gurgaon-India/EIC-Intern---Marketing_R347181": {
+    "checked_at": "2026-12-20T02:45:38Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Marketing_R347181"
+  },
+  "workday:cw:/job/Gurgaon-India/EIC-Intern---Strategic-Consulting_R339208": {
+    "checked_at": "2026-12-20T02:45:38Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Strategic-Consulting_R339208"
+  },
+  "workday:cw:/job/Mumbai-India/Intern---Real-Estate-Advisory--Strategic-Advisory-_R338331": {
+    "checked_at": "2026-12-20T02:45:38Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Mumbai-India/Intern---Real-Estate-Advisory--Strategic-Advisory-_R338331"
+  },
+  "workday:equifax:/job/IND-Bangalore-Equifax-Credit-Information-Services/Trainee--Data-Operations-Analyst_J00170586": {
+    "checked_at": "2026-12-20T02:45:38Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://equifax.wd5.myworkdayjobs.com/UR_External/job/IND-Bangalore-Equifax-Credit-Information-Services/Trainee--Data-Operations-Analyst_J00170586"
+  },
+  "workday:jadeglobal:/job/Bengaluru-Karnataka/HR-Intern_R-105369": {
+    "checked_at": "2026-12-20T02:45:38Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Bengaluru-Karnataka/HR-Intern_R-105369"
+  },
+  "workday:motorolasolutions:/job/Bangalore-India/Finance-Intern_R69750": {
+    "checked_at": "2026-12-20T02:45:38Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Bangalore-India/Finance-Intern_R69750"
+  },
+  "workday:unilever:/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326": {
+    "checked_at": "2026-12-20T02:45:38Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326"
   }
 }
