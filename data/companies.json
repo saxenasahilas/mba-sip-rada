@@ -12148,6 +12148,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Freetrade",
+    "slug": "freetrade",
+    "ats": "ashby"
+  },
+  {
     "name": "Freight",
     "slug": "freight",
     "ats": "workday",
@@ -22857,6 +22862,11 @@
     "name": "Parallel Wireless",
     "slug": "parallelwireless",
     "ats": "lever"
+  },
+  {
+    "name": "Parambil",
+    "slug": "parambil",
+    "ats": "ashby"
   },
   {
     "name": "Parasail",
