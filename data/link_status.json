@@ -234,9 +234,9 @@
     "url": "https://www.linkedin.com/jobs/view/4494114608/"
   },
   "linkedin:4494309485": {
-    "checked_at": "2026-12-20T21:00:02Z",
+    "checked_at": "2026-12-21T03:02:16Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4494309485/"
   },
   "linkedin:4494455317": {
@@ -372,9 +372,9 @@
     "url": "https://www.linkedin.com/jobs/view/4495753341/"
   },
   "linkedin:4495760005": {
-    "checked_at": "2026-12-20T21:00:02Z",
-    "status": 429,
-    "strikes": 1,
+    "checked_at": "2026-12-21T03:02:16Z",
+    "status": 404,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4495760005/"
   },
   "linkedin:4495809335": {
@@ -498,33 +498,15 @@
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
   "workable:innovaccer-analytics:1ECE060587": {
-    "checked_at": "2026-12-20T02:45:38Z",
+    "checked_at": "2026-12-21T03:02:16Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/1ECE060587/"
   },
   "workable:innovaccer-analytics:D2103CA6F3": {
-    "checked_at": "2026-12-20T02:45:38Z",
+    "checked_at": "2026-12-21T03:02:16Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
-  },
-  "workday:selinc:/job/India---Bengaluru/Finance-Intern_2026-24598": {
-    "checked_at": "2026-12-20T21:00:02Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598"
-  },
-  "workday:unilever:/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326": {
-    "checked_at": "2026-12-20T21:00:02Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326"
-  },
-  "workday:valeo:/job/Chennai/HR-Intern_REQ2026084283": {
-    "checked_at": "2026-12-20T21:00:02Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283"
   }
 }

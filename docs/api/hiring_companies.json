@@ -1,5 +1,26 @@
 [
   {
+    "company": "Hindustan Unilever (HUL)",
+    "company_key": "hindustanunilever",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Uniops Bangalore Centre"
+    ],
+    "stipend": "",
+    "sample_url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Hindustan+Unilever+%28HUL%29+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-16"
+  },
+  {
     "company": "Paytm",
     "company_key": "paytm",
     "source_type": "ATS Direct",
@@ -1359,27 +1380,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Inorbvict Healthcare India Pvt. Ltd.",
-    "company_key": "inorbvicthealthcare",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Pune Division, Maharashtra, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495760005/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Inorbvict+Healthcare+India+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Intas Pharmaceuticals",
     "company_key": "intaspharmaceuticals",
     "source_type": "Portal",
@@ -2007,27 +2007,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4473221231/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Tower+Research+Capital+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "TravClan",
-    "company_key": "travclan",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Business Analytics"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "New Delhi, Delhi, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4494309485/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=TravClan+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
