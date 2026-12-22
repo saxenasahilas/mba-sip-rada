@@ -1,5 +1,28 @@
 [
   {
+    "company": "Cushman & Wakefield",
+    "company_key": "cushmanwakefield",
+    "source_type": "Mixed",
+    "source_detail": "ATS Direct (workday); Portal (linkedin)",
+    "is_direct": true,
+    "active_roles": 2,
+    "domains": [
+      "Consulting & Strategy",
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurgaon, India",
+      "Gurugram, Haryana, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Marketing_R347181",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "Paytm",
     "company_key": "paytm",
     "source_type": "ATS Direct",
@@ -44,6 +67,28 @@
     "stipend": "",
     "sample_url": "https://jobs.smartrecruiters.com/Eurofins/744000166403569",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Eurofins+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Guidewire",
+    "company_key": "guidewire",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 2,
+    "domains": [
+      "HR & People",
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bangalore"
+    ],
+    "stipend": "",
+    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Guidewire+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -242,25 +287,25 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "S&P Global",
-    "company_key": "sp",
+    "company": "RGA Reinsurance Company",
+    "company_key": "rgareinsurancecompany",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
     "active_roles": 1,
     "domains": [
-      "Operations & Supply Chain"
+      "Sales & Growth"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "Gurugram, Haryana"
+      "India, Mumbai"
     ],
     "stipend": "",
-    "sample_url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Operations_333291-1",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=S%26P+Global+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-22"
+    "sample_url": "https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=RGA+Reinsurance+Company+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-15"
   },
   {
     "company": "Span",
@@ -282,27 +327,6 @@
     "sample_url": "https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Span+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-08"
-  },
-  {
-    "company": "Cushman & Wakefield",
-    "company_key": "cushmanwakefield",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4475586064/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Amazon",
@@ -1944,6 +1968,27 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4494900168/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vizmo+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Vortizo AI",
+    "company_key": "vortizoai",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Business Analytics"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹35,000/monthly",
+    "sample_url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vortizo+AI+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-09"
   },
   {
     "company": "WeblineIndia",
