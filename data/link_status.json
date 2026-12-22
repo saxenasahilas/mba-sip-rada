@@ -78,9 +78,9 @@
     "url": "https://www.linkedin.com/jobs/view/4488939341/"
   },
   "linkedin:4489735709": {
-    "checked_at": "2026-12-22T00:02:00Z",
-    "status": 429,
-    "strikes": 1,
+    "checked_at": "2026-12-22T04:47:50Z",
+    "status": 404,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4489735709/"
   },
   "linkedin:4490159649": {
@@ -96,15 +96,15 @@
     "url": "https://www.linkedin.com/jobs/view/4490541646/"
   },
   "linkedin:4490543465": {
-    "checked_at": "2026-12-22T00:02:00Z",
-    "status": 429,
-    "strikes": 1,
+    "checked_at": "2026-12-22T04:47:50Z",
+    "status": 404,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4490543465/"
   },
   "linkedin:4490552162": {
-    "checked_at": "2026-12-22T00:02:00Z",
-    "status": 429,
-    "strikes": 1,
+    "checked_at": "2026-12-22T04:47:50Z",
+    "status": 404,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4490552162/"
   },
   "linkedin:4490826518": {
@@ -114,9 +114,9 @@
     "url": "https://www.linkedin.com/jobs/view/4490826518/"
   },
   "linkedin:4491017438": {
-    "checked_at": "2026-12-22T00:02:00Z",
-    "status": 429,
-    "strikes": 1,
+    "checked_at": "2026-12-22T04:47:50Z",
+    "status": 404,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4491017438/"
   },
   "linkedin:4491076025": {
@@ -138,9 +138,9 @@
     "url": "https://www.linkedin.com/jobs/view/4491307726/"
   },
   "linkedin:4491501060": {
-    "checked_at": "2026-12-22T00:02:00Z",
-    "status": 429,
-    "strikes": 1,
+    "checked_at": "2026-12-22T04:47:50Z",
+    "status": 404,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4491501060/"
   },
   "linkedin:4491806637": {
@@ -420,9 +420,9 @@
     "url": "https://www.linkedin.com/jobs/view/4497241923/"
   },
   "linkedin:4497306382": {
-    "checked_at": "2026-12-22T00:02:00Z",
+    "checked_at": "2026-12-22T04:47:50Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4497306382/"
   },
   "linkedin:4497317014": {
@@ -485,58 +485,46 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
-  "unstop:marketing:1849775": {
-    "checked_at": "2026-12-22T00:02:00Z",
+  "unstop:business-analytics:1870914": {
+    "checked_at": "2026-12-22T04:47:50Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://unstop.com/internships/marketing-internship-testmu-ai-formerly-lambdatest-1849775"
-  },
-  "unstop:marketing:1873261": {
-    "checked_at": "2026-12-22T00:02:00Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://unstop.com/internships/marketing-internship-b-e-clothing-technology-1873261"
+    "url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914"
   },
   "workable:innovaccer-analytics:1ECE060587": {
-    "checked_at": "2026-12-21T03:02:16Z",
+    "checked_at": "2026-12-22T04:47:50Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/1ECE060587/"
   },
   "workable:innovaccer-analytics:D2103CA6F3": {
-    "checked_at": "2026-12-21T03:02:16Z",
+    "checked_at": "2026-12-22T04:47:50Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
   },
-  "workday:geaerospace:/job/New-Delhi/Sales-Intern_R5044956-1": {
-    "checked_at": "2026-12-22T00:02:00Z",
+  "workday:cw:/job/Gurgaon-India/EIC-Intern---Marketing_R347181": {
+    "checked_at": "2026-12-22T04:47:50Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1"
+    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Marketing_R347181"
   },
-  "workday:mmc:/job/Gurugram---Good-Earth-Buildin/Intern---International-Sales_R_371144": {
-    "checked_at": "2026-12-22T00:02:00Z",
+  "workday:cw:/job/Gurgaon-India/EIC-Intern---Strategic-Consulting_R339208": {
+    "checked_at": "2026-12-22T04:47:50Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Gurugram---Good-Earth-Buildin/Intern---International-Sales_R_371144"
+    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Strategic-Consulting_R339208"
   },
-  "workday:mmc:/job/Gurugram---Good-Earth-Buildin/Intern-International-Sales-APAC_R_371139": {
-    "checked_at": "2026-12-22T00:02:00Z",
+  "workday:cw:/job/Mumbai-India/Intern---Real-Estate-Advisory--Strategic-Advisory-_R338331": {
+    "checked_at": "2026-12-22T04:47:50Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://mmc.wd1.myworkdayjobs.com/mmc/job/Gurugram---Good-Earth-Buildin/Intern-International-Sales-APAC_R_371139"
+    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Mumbai-India/Intern---Real-Estate-Advisory--Strategic-Advisory-_R338331"
   },
-  "workday:unilever:/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326": {
-    "checked_at": "2026-12-22T00:02:00Z",
+  "workday:selinc:/job/India---Bengaluru/Finance-Intern_2026-24598": {
+    "checked_at": "2026-12-22T04:47:50Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://unilever.wd3.myworkdayjobs.com/Unilever_Experienced_Professionals/job/Uniops-Bangalore-Centre/Finance-Intern---Group-Reporting--Accounting-and-Operations-team--GCAD-_R-1193326"
-  },
-  "workday:valeo:/job/Chennai/HR-Intern_REQ2026084283": {
-    "checked_at": "2026-12-22T00:02:00Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283"
+    "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598"
   }
 }

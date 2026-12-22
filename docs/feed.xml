@@ -4,9 +4,15 @@
   <link href="https://saxenasahilas.github.io/mba-sip-radar/feed.xml" rel="self"/>
   <link href="https://mba-sip-daily-update.netlify.app/" rel="alternate"/>
   <id>https://saxenasahilas.github.io/mba-sip-radar/</id>
-  <updated>2026-12-22T00:02:00Z</updated>
+  <updated>2026-12-22T04:47:50Z</updated>
   <author><name>MBA SIP Radar India</name></author>
   <entry>
+    <title>Alcon — Surgical sales apprentice</title>
+    <link href="https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Mumbai/Surgical-sales-apprentice_R-2026-48313" rel="alternate"/>
+    <id>workday:alcon:/job/Mumbai/Surgical-sales-apprentice_R-2026-48313</id>
+    <updated>2026-12-22T04:47:50Z</updated>
+    <summary>Mumbai · Sales &amp; Growth · Summer 2027</summary>
+  </entry>  <entry>
     <title>Smiths Detection Group — HR Trainee</title>
     <link href="https://jobs.smartrecruiters.com/SmithsGroup2/744000168191109" rel="alternate"/>
     <id>smartrecruiters:SmithsGroup2:744000168191109</id>
@@ -18,12 +24,6 @@
     <id>workday:corpay:/job/Chennai---Cross-Border/FP-A-Intern_R09779</id>
     <updated>2026-12-21T13:55:12Z</updated>
     <summary>Chennai - Cross Border · Finance &amp; Markets · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Cushman &amp; Wakefield — EIC Intern - Marketing</title>
-    <link href="https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Marketing_R347181" rel="alternate"/>
-    <id>workday:cw:/job/Gurgaon-India/EIC-Intern---Marketing_R347181</id>
-    <updated>2026-12-18T21:33:58Z</updated>
-    <summary>Gurgaon, India · Marketing &amp; Brand · Summer 2027</summary>
   </entry>  <entry>
     <title>Paytm — Intern - Business Growth(Broking) - Paytm Money</title>
     <link href="https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba" rel="alternate"/>
@@ -205,12 +205,6 @@
     <updated>2026-12-05T10:42:19Z</updated>
     <summary>India · Sales &amp; Growth · Summer 2027</summary>
   </entry>  <entry>
-    <title>Crossing Infotech — Business Analyst Intern</title>
-    <link href="https://www.linkedin.com/jobs/view/4497306382/" rel="alternate"/>
-    <id>linkedin:4497306382</id>
-    <updated>2026-12-05T10:42:19Z</updated>
-    <summary>India · Business Analytics · Summer 2027</summary>
-  </entry>  <entry>
     <title>Crossing Infotech — Financial Analyst Intern</title>
     <link href="https://www.linkedin.com/jobs/view/4497317014/" rel="alternate"/>
     <id>linkedin:4497317014</id>
@@ -306,5 +300,11 @@
     <id>linkedin:4494501826</id>
     <updated>2026-12-05T10:42:19Z</updated>
     <summary>Greater Kolkata Area · Sales &amp; Growth · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Whatfix — Sales Engineer Intern</title>
+    <link href="https://www.linkedin.com/jobs/view/4496321807/" rel="alternate"/>
+    <id>linkedin:4496321807</id>
+    <updated>2026-12-05T10:42:19Z</updated>
+    <summary>Bengaluru, Karnataka, India · Sales &amp; Growth · Summer 2027</summary>
   </entry>
 </feed>

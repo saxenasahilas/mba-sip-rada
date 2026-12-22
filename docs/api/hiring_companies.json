@@ -1,29 +1,5 @@
 [
   {
-    "company": "Cushman & Wakefield",
-    "company_key": "cushmanwakefield",
-    "source_type": "Mixed",
-    "source_detail": "ATS Direct (workday); Portal (linkedin)",
-    "is_direct": true,
-    "active_roles": 4,
-    "domains": [
-      "Consulting & Strategy",
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurgaon, India",
-      "Gurugram, Haryana, India",
-      "Mumbai, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Marketing_R347181",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Paytm",
     "company_key": "paytm",
     "source_type": "ATS Direct",
@@ -288,6 +264,27 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Alcon",
+    "company_key": "alcon",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Sales & Growth"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Mumbai"
+    ],
+    "stipend": "",
+    "sample_url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Mumbai/Surgical-sales-apprentice_R-2026-48313",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Alcon+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-22"
+  },
+  {
     "company": "Corpay",
     "company_key": "corpay",
     "source_type": "ATS Direct",
@@ -330,27 +327,6 @@
     "first_seen": "2026-12-15"
   },
   {
-    "company": "Schweitzer Engineering Laboratories",
-    "company_key": "schweitzerengineeringlaboratories",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India - Bengaluru"
-    ],
-    "stipend": "",
-    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Schweitzer+Engineering+Laboratories+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Span",
     "company_key": "span",
     "source_type": "ATS Direct",
@@ -370,6 +346,27 @@
     "sample_url": "https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Span+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-08"
+  },
+  {
+    "company": "Cushman & Wakefield",
+    "company_key": "cushmanwakefield",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurugram, Haryana, India"
+    ],
+    "stipend": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4475586064/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
   },
   {
     "company": "Amazon",
@@ -462,9 +459,8 @@
     "source_type": "Portal",
     "source_detail": "Portal (linkedin)",
     "is_direct": false,
-    "active_roles": 3,
+    "active_roles": 2,
     "domains": [
-      "Business Analytics",
       "Finance & Markets",
       "Sales & Growth"
     ],
@@ -667,48 +663,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4491076025/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=AppSierra+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Aranca",
-    "company_key": "aranca",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Mumbai Metropolitan Region"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4490543465/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Aranca+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Arihant Publications India Limited",
-    "company_key": "arihantpublications",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Business Analytics"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Noida, Uttar Pradesh, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4491017438/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Arihant+Publications+India+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -964,27 +918,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Delphi Consulting",
-    "company_key": "delphiconsulting",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4489735709/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Delphi+Consulting+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Digitals AI",
     "company_key": "digitalsai",
     "source_type": "Portal",
@@ -1192,27 +1125,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495880563/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Fyno+Digital+Marketing+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "FynTune Solution Private Limited",
-    "company_key": "fyntunesolution",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Product Management"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Navi Mumbai, Maharashtra, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4490552162/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=FynTune+Solution+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -1762,27 +1674,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Palladium: Make It Possible",
-    "company_key": "palladiummakeitpossible",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Mumbai, Maharashtra, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4491501060/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Palladium%3A+Make+It+Possible+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Pepage",
     "company_key": "pepage",
     "source_type": "Portal",
@@ -2159,27 +2050,6 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4496321807/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Whatfix+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Zenotalent",
-    "company_key": "zenotalent",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Business Analytics"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹35,000/monthly",
-    "sample_url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Zenotalent+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-17"
   },
   {
     "company": "Zipped Hospitality",

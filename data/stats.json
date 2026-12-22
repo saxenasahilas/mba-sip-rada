@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T00:02:00Z",
-  "duration_seconds": 517.9,
+  "generated_at": "2026-12-22T04:47:50Z",
+  "duration_seconds": 604.1,
   "companies_total": 6089,
   "companies_by_source": {
     "greenhouse": 1355,
@@ -27,56 +27,57 @@
     "unstop": 9,
     "wellfound": 3
   },
-  "quarantined": 501,
-  "fetched_ok": 5585,
-  "fetch_errors": 3,
+  "quarantined": 494,
+  "fetched_ok": 5567,
+  "fetch_errors": 28,
   "errors_by_source": {
-    "greenhouse": 2,
-    "ashby": 1
+    "greenhouse": 4,
+    "ashby": 4,
+    "workable": 20
   },
-  "fetch_success_rate": 0.999,
-  "roles_matched": 43,
-  "roles_cycle_inferred": 41,
+  "fetch_success_rate": 0.995,
+  "roles_matched": 39,
+  "roles_cycle_inferred": 37,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 43,
+  "dropped_offcycle_by_text": 22,
   "roles_by_source": {
-    "workday": 10,
     "lever": 5,
     "smartrecruiters": 7,
+    "workday": 7,
     "greenhouse": 2,
     "ashby": 2,
-    "unstop": 17
+    "unstop": 16
   },
   "roles_by_cycle": {
-    "Summer 2027": 41,
+    "Summer 2027": 37,
     "Rolling / Live Project": 2
   },
   "roles_by_category": {
-    "Marketing & Brand": 4,
-    "Sales & Growth": 3,
+    "Sales & Growth": 4,
     "HR & People": 9,
     "Operations & Supply Chain": 4,
-    "Finance & Markets": 10,
+    "Finance & Markets": 9,
     "Product Management": 3,
-    "Consulting & Strategy": 5,
+    "Marketing & Brand": 3,
+    "Consulting & Strategy": 3,
     "General Management": 2,
-    "Business Analytics": 3
+    "Business Analytics": 2
   },
   "roles_by_region": {
-    "India": 43
+    "India": 39
   },
-  "posted_date_coverage": 0.849,
+  "posted_date_coverage": 0.862,
   "enriched_this_run": 1,
   "enrichment_detail_fetches": 1,
   "purged_this_run": 0,
   "dates_repaired": 0,
-  "links_checked": 51,
-  "removed_dead_links": 0,
-  "new_this_run": 0,
-  "open_total": 126,
+  "links_checked": 13,
+  "removed_dead_links": 6,
+  "new_this_run": 1,
+  "open_total": 116,
   "detection_latency": {
-    "median_minutes": 835.2,
-    "sample_size": 11,
+    "median_minutes": 773.1,
+    "sample_size": 12,
     "window_days": 7
   }
 }
