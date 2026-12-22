@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-22T04:47:50Z",
-  "duration_seconds": 604.1,
-  "companies_total": 6089,
+  "generated_at": "2026-12-22T13:17:34Z",
+  "duration_seconds": 762.2,
+  "companies_total": 6101,
   "companies_by_source": {
-    "greenhouse": 1355,
-    "lever": 510,
-    "smartrecruiters": 904,
-    "workable": 267,
-    "ashby": 1001,
+    "greenhouse": 1358,
+    "lever": 512,
+    "smartrecruiters": 905,
+    "workable": 268,
+    "ashby": 1002,
     "recruitee": 2,
-    "workday": 1716,
+    "workday": 1720,
     "oracle": 155,
     "rippling": 114,
     "amazon": 1,
@@ -27,36 +27,42 @@
     "unstop": 9,
     "wellfound": 3
   },
-  "quarantined": 494,
-  "fetched_ok": 5567,
-  "fetch_errors": 28,
+  "quarantined": 390,
+  "fetched_ok": 5578,
+  "fetch_errors": 133,
   "errors_by_source": {
-    "greenhouse": 4,
-    "ashby": 4,
-    "workable": 20
+    "greenhouse": 17,
+    "rippling": 2,
+    "ashby": 14,
+    "lever": 2,
+    "workable": 76,
+    "indeed": 9,
+    "linkedin": 1,
+    "naukri": 9,
+    "wellfound": 3
   },
-  "fetch_success_rate": 0.995,
-  "roles_matched": 39,
-  "roles_cycle_inferred": 37,
+  "fetch_success_rate": 0.977,
+  "roles_matched": 36,
+  "roles_cycle_inferred": 34,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 22,
+  "dropped_offcycle_by_text": 25,
   "roles_by_source": {
     "lever": 5,
     "smartrecruiters": 7,
-    "workday": 7,
     "greenhouse": 2,
     "ashby": 2,
-    "unstop": 16
+    "workday": 3,
+    "unstop": 17
   },
   "roles_by_cycle": {
-    "Summer 2027": 37,
+    "Summer 2027": 34,
     "Rolling / Live Project": 2
   },
   "roles_by_category": {
-    "Sales & Growth": 4,
-    "HR & People": 9,
+    "Sales & Growth": 3,
+    "HR & People": 8,
     "Operations & Supply Chain": 4,
-    "Finance & Markets": 9,
+    "Finance & Markets": 8,
     "Product Management": 3,
     "Marketing & Brand": 3,
     "Consulting & Strategy": 3,
@@ -64,20 +70,20 @@
     "Business Analytics": 2
   },
   "roles_by_region": {
-    "India": 39
+    "India": 36
   },
-  "posted_date_coverage": 0.862,
-  "enriched_this_run": 1,
+  "posted_date_coverage": 0.85,
+  "enriched_this_run": 2,
   "enrichment_detail_fetches": 1,
   "purged_this_run": 0,
   "dates_repaired": 0,
-  "links_checked": 13,
-  "removed_dead_links": 6,
-  "new_this_run": 1,
-  "open_total": 116,
+  "links_checked": 6,
+  "removed_dead_links": 0,
+  "new_this_run": 2,
+  "open_total": 113,
   "detection_latency": {
-    "median_minutes": 773.1,
-    "sample_size": 12,
+    "median_minutes": 835.2,
+    "sample_size": 13,
     "window_days": 7
   }
 }

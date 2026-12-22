@@ -77,12 +77,6 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4488939341/"
   },
-  "linkedin:4489735709": {
-    "checked_at": "2026-12-22T04:47:50Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4489735709/"
-  },
   "linkedin:4490159649": {
     "checked_at": "2026-12-21T13:55:12Z",
     "status": 429,
@@ -95,29 +89,11 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4490541646/"
   },
-  "linkedin:4490543465": {
-    "checked_at": "2026-12-22T04:47:50Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4490543465/"
-  },
-  "linkedin:4490552162": {
-    "checked_at": "2026-12-22T04:47:50Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4490552162/"
-  },
   "linkedin:4490826518": {
     "checked_at": "2026-12-21T13:55:12Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4490826518/"
-  },
-  "linkedin:4491017438": {
-    "checked_at": "2026-12-22T04:47:50Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4491017438/"
   },
   "linkedin:4491076025": {
     "checked_at": "2026-12-21T13:55:12Z",
@@ -136,12 +112,6 @@
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4491307726/"
-  },
-  "linkedin:4491501060": {
-    "checked_at": "2026-12-22T04:47:50Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4491501060/"
   },
   "linkedin:4491806637": {
     "checked_at": "2026-12-21T13:55:12Z",
@@ -419,12 +389,6 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497241923/"
   },
-  "linkedin:4497306382": {
-    "checked_at": "2026-12-22T04:47:50Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4497306382/"
-  },
   "linkedin:4497317014": {
     "checked_at": "2026-12-22T00:02:00Z",
     "status": 429,
@@ -485,11 +449,11 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
-  "unstop:business-analytics:1870914": {
-    "checked_at": "2026-12-22T04:47:50Z",
+  "unstop:business-analytics:1850804": {
+    "checked_at": "2026-12-22T13:17:34Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914"
+    "url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804"
   },
   "workable:innovaccer-analytics:1ECE060587": {
     "checked_at": "2026-12-22T04:47:50Z",
@@ -503,28 +467,34 @@
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
   },
-  "workday:cw:/job/Gurgaon-India/EIC-Intern---Marketing_R347181": {
-    "checked_at": "2026-12-22T04:47:50Z",
+  "workday:alcon:/job/Mumbai/Surgical-sales-apprentice_R-2026-48313": {
+    "checked_at": "2026-12-22T13:17:34Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Marketing_R347181"
+    "url": "https://alcon.wd5.myworkdayjobs.com/careers_alcon/job/Mumbai/Surgical-sales-apprentice_R-2026-48313"
   },
-  "workday:cw:/job/Gurgaon-India/EIC-Intern---Strategic-Consulting_R339208": {
-    "checked_at": "2026-12-22T04:47:50Z",
+  "workday:corpay:/job/Chennai---Cross-Border/FP-A-Intern_R09779": {
+    "checked_at": "2026-12-22T13:17:34Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Strategic-Consulting_R339208"
+    "url": "https://corpay.wd103.myworkdayjobs.com/ext_001/job/Chennai---Cross-Border/FP-A-Intern_R09779"
   },
-  "workday:cw:/job/Mumbai-India/Intern---Real-Estate-Advisory--Strategic-Advisory-_R338331": {
-    "checked_at": "2026-12-22T04:47:50Z",
+  "workday:guidewire:/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569": {
+    "checked_at": "2026-12-22T13:17:34Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Mumbai-India/Intern---Real-Estate-Advisory--Strategic-Advisory-_R338331"
+    "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569"
   },
-  "workday:selinc:/job/India---Bengaluru/Finance-Intern_2026-24598": {
-    "checked_at": "2026-12-22T04:47:50Z",
+  "workday:guidewire:/job/India---Bangalore/Talent-Attraction-Intern_JR_15361": {
+    "checked_at": "2026-12-22T13:17:34Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598"
+    "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361"
+  },
+  "workday:rgare:/job/India-Mumbai/Intern---Business-Development_J29838-1": {
+    "checked_at": "2026-12-22T13:17:34Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1"
   }
 }
