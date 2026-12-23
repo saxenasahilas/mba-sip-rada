@@ -25,27 +25,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "GE Aerospace",
-    "company_key": "geaerospace",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "New Delhi"
-    ],
-    "stipend": "",
-    "sample_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=GE+Aerospace+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-21"
-  },
-  {
     "company": "Eurofins",
     "company_key": "eurofins",
     "source_type": "ATS Direct",
@@ -176,6 +155,28 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "PUMA",
+    "company_key": "puma",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 3,
+    "domains": [
+      "Consulting & Strategy",
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Local Office Bangalore"
+    ],
+    "stipend": "",
+    "sample_url": "https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Performance-Marketing---Marketplace_R45004",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=PUMA+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-19"
+  },
+  {
     "company": "Innovaccer",
     "company_key": "innovaccer",
     "source_type": "ATS Direct",
@@ -196,28 +197,6 @@
     "sample_url": "https://apply.workable.com/innovaccer-analytics/j/1ECE060587/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Innovaccer+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-08"
-  },
-  {
-    "company": "PUMA",
-    "company_key": "puma",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 2,
-    "domains": [
-      "Consulting & Strategy",
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Local Office Bangalore"
-    ],
-    "stipend": "",
-    "sample_url": "https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern---Strategy---Insights_R44838",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=PUMA+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-19"
   },
   {
     "company": "Sika",
@@ -242,46 +221,25 @@
     "first_seen": "2026-12-10"
   },
   {
-    "company": "66 Degrees",
-    "company_key": "66degrees",
+    "company": "Emerson Electric",
+    "company_key": "emersonelectric",
     "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (greenhouse)",
+    "source_detail": "ATS Direct (oracle)",
     "is_direct": true,
     "active_roles": 1,
     "domains": [
-      "HR & People"
+      "Marketing & Brand"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "Pune"
+      "NOIDA, UTTAR PRADESH, India"
     ],
     "stipend": "",
-    "sample_url": "https://job-boards.greenhouse.io/66degrees/jobs/6260964004",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=66+Degrees+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Schweitzer Engineering Laboratories",
-    "company_key": "schweitzerengineeringlaboratories",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India - Bengaluru"
-    ],
-    "stipend": "",
-    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Schweitzer+Engineering+Laboratories+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
+    "sample_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015717",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Emerson+Electric+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-23"
   },
   {
     "company": "Span",
@@ -303,6 +261,27 @@
     "sample_url": "https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Span+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-08"
+  },
+  {
+    "company": "Valeo",
+    "company_key": "valeo",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "HR & People"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Chennai"
+    ],
+    "stipend": "",
+    "sample_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Valeo+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-14"
   },
   {
     "company": "Cushman & Wakefield",
@@ -1337,27 +1316,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "KIET Group of Institutions",
-    "company_key": "kietofinstitutions",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Finance & Markets"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Delhi"
-    ],
-    "stipend": "₹25,000/monthly",
-    "sample_url": "https://unstop.com/internships/finance-interns-kiet-group-of-institutions-1868094",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=KIET+Group+of+Institutions+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-16"
-  },
-  {
     "company": "KrisAtWork",
     "company_key": "krisatwork",
     "source_type": "Portal",
@@ -1650,6 +1608,27 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4494501826/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Pepage+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Protonical researchers hub",
+    "company_key": "protonicalresearchershub",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bangalore"
+    ],
+    "stipend": "₹40,000/monthly",
+    "sample_url": "https://unstop.com/internships/marketing-internship-protonical-researchers-hub-1883951",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Protonical+researchers+hub+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-23"
   },
   {
     "company": "Rajmudra Group",
@@ -1965,6 +1944,27 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4494900168/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vizmo+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Vortizo AI",
+    "company_key": "vortizoai",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Business Analytics"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹35,000/monthly",
+    "sample_url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vortizo+AI+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-09"
   },
   {
     "company": "WeblineIndia",

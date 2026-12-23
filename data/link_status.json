@@ -1,4 +1,10 @@
 {
+  "greenhouse:66degrees:6260964004": {
+    "checked_at": "2026-12-23T12:58:08Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://job-boards.greenhouse.io/66degrees/jobs/6260964004"
+  },
   "linkedin:4473221231": {
     "checked_at": "2026-12-23T03:58:56Z",
     "status": 429,
@@ -276,8 +282,8 @@
     "url": "https://www.linkedin.com/jobs/view/4495485191/"
   },
   "linkedin:4495497039": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 404,
+    "checked_at": "2026-12-23T12:58:08Z",
+    "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4495497039/"
   },
@@ -449,46 +455,34 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
-  "unstop:business-analytics:1850804": {
-    "checked_at": "2026-12-23T03:58:56Z",
+  "unstop:finance:1868094": {
+    "checked_at": "2026-12-23T12:58:08Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804"
+    "url": "https://unstop.com/internships/finance-interns-kiet-group-of-institutions-1868094"
   },
   "workable:innovaccer-analytics:1ECE060587": {
-    "checked_at": "2026-12-22T04:47:50Z",
+    "checked_at": "2026-12-23T12:58:08Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/1ECE060587/"
   },
   "workable:innovaccer-analytics:D2103CA6F3": {
-    "checked_at": "2026-12-22T04:47:50Z",
+    "checked_at": "2026-12-23T12:58:08Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
   },
-  "workday:cw:/job/Gurgaon-India/EIC-Intern---Marketing_R347181": {
-    "checked_at": "2026-12-23T03:58:56Z",
+  "workday:geaerospace:/job/New-Delhi/Sales-Intern_R5044956-1": {
+    "checked_at": "2026-12-23T12:58:08Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://cw.wd1.myworkdayjobs.com/external/job/Gurgaon-India/EIC-Intern---Marketing_R347181"
+    "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1"
   },
-  "workday:guidewire:/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569": {
-    "checked_at": "2026-12-23T03:58:56Z",
+  "workday:selinc:/job/India---Bengaluru/Finance-Intern_2026-24598": {
+    "checked_at": "2026-12-23T12:58:08Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569"
-  },
-  "workday:guidewire:/job/India---Bangalore/Talent-Attraction-Intern_JR_15361": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361"
-  },
-  "workday:rgare:/job/India-Mumbai/Intern---Business-Development_J29838-1": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1"
+    "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598"
   }
 }
