@@ -4,7 +4,7 @@
   <link href="https://saxenasahilas.github.io/mba-sip-radar/feed.xml" rel="self"/>
   <link href="https://mba-sip-daily-update.netlify.app/" rel="alternate"/>
   <id>https://saxenasahilas.github.io/mba-sip-radar/</id>
-  <updated>2026-12-23T12:58:08Z</updated>
+  <updated>2026-12-23T22:31:54Z</updated>
   <author><name>MBA SIP Radar India</name></author>
   <entry>
     <title>Emerson Electric — Intern-Marketing &amp; Proposals</title>
@@ -18,6 +18,12 @@
     <id>workday:puma:/job/Local-Office-Bangalore/Intern-Performance-Marketing---Marketplace_R45004</id>
     <updated>2026-12-23T12:58:08Z</updated>
     <summary>Local Office Bangalore · Marketing &amp; Brand · Summer 2027</summary>
+  </entry>  <entry>
+    <title>S&amp;P Global — Apprentice, Operations</title>
+    <link href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Operations_333291-1" rel="alternate"/>
+    <id>workday:spgi:/job/Gurugram-Haryana/Apprentice--Operations_333291-1</id>
+    <updated>2026-12-22T13:17:34Z</updated>
+    <summary>Gurugram, Haryana · Operations &amp; Supply Chain · Summer 2027</summary>
   </entry>  <entry>
     <title>Smiths Detection Group — HR Trainee</title>
     <link href="https://jobs.smartrecruiters.com/SmithsGroup2/744000168191109" rel="alternate"/>
@@ -300,11 +306,5 @@
     <id>linkedin:4495555620</id>
     <updated>2026-12-05T10:42:19Z</updated>
     <summary>Delhi, India · Sales &amp; Growth · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Digitals AI — Management Trainee (BBA/MBA)</title>
-    <link href="https://www.linkedin.com/jobs/view/4495578124/" rel="alternate"/>
-    <id>linkedin:4495578124</id>
-    <updated>2026-12-05T10:42:19Z</updated>
-    <summary>Hyderabad, Telangana, India · General Management · Rolling / Live Project</summary>
   </entry>
 </feed>

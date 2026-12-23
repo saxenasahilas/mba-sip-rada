@@ -242,6 +242,27 @@
     "first_seen": "2026-12-23"
   },
   {
+    "company": "S&P Global",
+    "company_key": "sp",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurugram, Haryana"
+    ],
+    "stipend": "",
+    "sample_url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Operations_333291-1",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=S%26P+Global+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-22"
+  },
+  {
     "company": "Span",
     "company_key": "span",
     "source_type": "ATS Direct",
@@ -2007,27 +2028,6 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4496321807/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Whatfix+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Zenotalent",
-    "company_key": "zenotalent",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Business Analytics"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹35,000/monthly",
-    "sample_url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Zenotalent+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-17"
   },
   {
     "company": "Zipped Hospitality",

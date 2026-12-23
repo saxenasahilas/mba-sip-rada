@@ -20,7 +20,7 @@
     <img src="https://img.shields.io/badge/Companies-6113-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 23, 2026 at 12:58 UTC</em></p>
+  <p><em>Last updated: Dec 23, 2026 at 22:31 UTC</em></p>
 </div>
 
 ---
@@ -42,7 +42,7 @@
 | **Atlys** | Growth Intern <sup>~</sup> | `Sales & Growth` · _ATS Direct_ | B.Tech/BS | India | Dec 02, 2026 | [Apply ↗](https://jobs.ashbyhq.com/atlys/a9ce762e-1c68-4350-bd74-f3a3f536501d) |
 | **Fampay** | People Operations Intern <sup>~</sup> | `Operations & Supply Chain` · _ATS Direct_ | B.Tech/BS | Bengaluru | Oct 27, 2026 | [Apply ↗](https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5) |
 | | <sub>`Excel`</sub> ||||||
-| **Smiths Detection Group** | HR Trainee <sup>~</sup> 🆕 | `HR & People` · _ATS Direct_ | B.Tech/BS | Pune, MH, India | Dec 21, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/SmithsGroup2/744000168191109) |
+| **Smiths Detection Group** | HR Trainee <sup>~</sup> | `HR & People` · _ATS Direct_ | B.Tech/BS | Pune, MH, India | Dec 21, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/SmithsGroup2/744000168191109) |
 | | <sub>`Excel` `PowerPoint` `HR Analytics`</sub> ||||||
 | **Qad** | Talent Acquisition Intern <sup>~</sup> | `HR & People` · _ATS Direct_ | B.Tech/BS | Pune, MH, India | Nov 17, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/qadinc/744000161996480) |
 | | <sub>`HR Analytics`</sub> ||||||
@@ -52,6 +52,8 @@
 | | <sub>`Excel` `PowerPoint`</sub> ||||||
 | **PUMA** | Intern Performance Marketing - Marketplace <sup>~</sup> 🆕 | `Marketing & Brand` · _ATS Direct_ | B.Tech/BS<br>0-1 Yr | Local Office Bangalore | Dec 23, 2026 | [Apply ↗](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Performance-Marketing---Marketplace_R45004) |
 | | <sub>`Excel`</sub> ||||||
+| **S&P Global** | Apprentice, Operations <sup>~</sup> 🆕 | `Operations & Supply Chain` · _ATS Direct_ | B.Tech/BS<br>0-1 Yr | Gurugram, Haryana | Dec 21, 2026 | [Apply ↗](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Operations_333291-1) |
+| | <sub>`Excel` `Supply Chain`</sub> ||||||
 | **PUMA** | Intern - Strategy & Insights <sup>~</sup> | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Local Office Bangalore | Dec 14, 2026 | [Apply ↗](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern---Strategy---Insights_R44838) |
 | | <sub>`Excel` `PowerPoint` `Market Research`</sub> ||||||
 | **Valeo** | HR Intern <sup>~</sup> | `HR & People` · _ATS Direct_ | — | Chennai | Dec 14, 2026 | [Apply ↗](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283) |
@@ -130,8 +132,7 @@
 | **Thommidhi** | Product Manager Intern <sup>~</sup> | `Product Management` · _Portal_ | — | Mokama, Bihar, India | Oct 06, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4475129281/) |
 | **Protonical researchers hub** | Marketing Internship <sup>~</sup> 🆕 | `Marketing & Brand` · _Portal_ | **₹40,000/monthly**<br>B.Tech/BS<br>0-1 Yr | Bangalore | — | [Apply ↗](https://unstop.com/internships/marketing-internship-protonical-researchers-hub-1883951) |
 | **UrbanScholar Innovations** | Campus Growth & Analytics Internship <sup>~</sup> 🆕 | `Sales & Growth` · _Portal_ | **₹25,000/monthly**<br>B.Tech/BS | India | — | [Apply ↗](https://unstop.com/internships/campus-growth-analytics-internship-urbanscholar-innovations-1881131) |
-| **IntelleQAcademy** | Data Analytics Internship <sup>~</sup> 🆕 | `Business Analytics` · _Portal_ | **₹30,000/monthly**<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/data-analytics-internship-intelleqacademy-1876802) |
-| **Zenotalent** | Data Analytics Internship <sup>~</sup> | `Business Analytics` · _Portal_ | **₹35,000/monthly**<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/data-analytics-internship-zenotalent-1870914) |
+| **IntelleQAcademy** | Data Analytics Internship <sup>~</sup> | `Business Analytics` · _Portal_ | **₹30,000/monthly**<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/data-analytics-internship-intelleqacademy-1876802) |
 | **Bharat Rover Private Limited** | Marketing Internship <sup>~</sup> | `Marketing & Brand` · _Portal_ | **₹25,000/monthly**<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/marketing-internship-bharat-rover-private-limited-1861624) |
 | **Vortizo AI** | Data Analytics Internship <sup>~</sup> `6-Mo / Immediate` | `Business Analytics` · _Portal_ | **₹35,000/monthly**<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804) |
 | **Mosaic Wellness Private Limited** | Human Resources Internship <sup>~</sup> | `HR & People` · _Portal_ | **₹35,000/monthly**<br>B.Tech/BS | Thane | — | [Apply ↗](https://unstop.com/internships/human-resources-internship-mosaic-wellness-private-limited-1847825) |
@@ -176,10 +177,11 @@
 _~ = the title doesn't state a year; bucketed here from its posting date (102 of 115)._
 
 <details>
-<summary><strong>Recently closed</strong> — 96 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 94 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Zenotalent | Data Analytics Internship | Summer 2027 | 2026-12-23 |
 | 66 Degrees | Human Resources Intern | Summer 2027 | 2026-12-23 |
 | KIET Group of Institutions | Finance Interns | Summer 2027 | 2026-12-23 |
 | GE Aerospace | Sales Intern | Summer 2027 | 2026-12-23 |
@@ -188,7 +190,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (102 of
 | Guidewire | Marketplace and Technology Alliance Operations Intern | Summer 2027 | 2026-12-23 |
 | Guidewire | Talent Branding Intern | Summer 2027 | 2026-12-23 |
 | RGA Reinsurance Company | Intern - Business Development | Summer 2027 | 2026-12-23 |
-| S&P Global | Apprentice, Operations | Summer 2027 | 2026-12-22 |
 | Alcon | Surgical sales apprentice | Summer 2027 | 2026-12-22 |
 | Corpay | FP&A Intern | Summer 2027 | 2026-12-22 |
 | Delphi Consulting | Data Presales Intern | Summer 2027 | 2026-12-22 |
@@ -221,7 +222,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,106 companies** across **23 ATS platforms** · 99% fetch success · real posted dates on 84% of open roles · median detection lag 13.4h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,106 companies** across **23 ATS platforms** · 99% fetch success · real posted dates on 85% of open roles · median detection lag 13.4h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 

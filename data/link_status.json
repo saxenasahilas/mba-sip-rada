@@ -1,10 +1,4 @@
 {
-  "greenhouse:66degrees:6260964004": {
-    "checked_at": "2026-12-23T12:58:08Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://job-boards.greenhouse.io/66degrees/jobs/6260964004"
-  },
   "linkedin:4473221231": {
     "checked_at": "2026-12-23T03:58:56Z",
     "status": 429,
@@ -282,7 +276,7 @@
     "url": "https://www.linkedin.com/jobs/view/4495485191/"
   },
   "linkedin:4495497039": {
-    "checked_at": "2026-12-23T12:58:08Z",
+    "checked_at": "2026-12-23T22:31:53Z",
     "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4495497039/"
@@ -455,11 +449,11 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
-  "unstop:finance:1868094": {
-    "checked_at": "2026-12-23T12:58:08Z",
+  "unstop:business-analytics:1870914": {
+    "checked_at": "2026-12-23T22:31:53Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://unstop.com/internships/finance-interns-kiet-group-of-institutions-1868094"
+    "url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914"
   },
   "workable:innovaccer-analytics:1ECE060587": {
     "checked_at": "2026-12-23T12:58:08Z",
@@ -472,17 +466,5 @@
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
-  },
-  "workday:geaerospace:/job/New-Delhi/Sales-Intern_R5044956-1": {
-    "checked_at": "2026-12-23T12:58:08Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1"
-  },
-  "workday:selinc:/job/India---Bengaluru/Finance-Intern_2026-24598": {
-    "checked_at": "2026-12-23T12:58:08Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598"
   }
 }

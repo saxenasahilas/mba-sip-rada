@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T12:58:08Z",
-  "duration_seconds": 607.0,
+  "generated_at": "2026-12-23T22:31:54Z",
+  "duration_seconds": 579.0,
   "companies_total": 6106,
   "companies_by_source": {
     "greenhouse": 1359,
@@ -27,28 +27,29 @@
     "unstop": 9,
     "wellfound": 3
   },
-  "quarantined": 495,
-  "fetched_ok": 5579,
-  "fetch_errors": 32,
+  "quarantined": 502,
+  "fetched_ok": 5577,
+  "fetch_errors": 27,
   "errors_by_source": {
-    "greenhouse": 8,
-    "ashby": 4,
-    "workable": 19,
-    "linkedin": 1
+    "lever": 2,
+    "greenhouse": 5,
+    "ashby": 1,
+    "rippling": 1,
+    "workable": 18
   },
-  "fetch_success_rate": 0.994,
+  "fetch_success_rate": 0.995,
   "roles_matched": 38,
   "roles_cycle_inferred": 36,
   "dropped_no_year_in_title": 0,
-  "dropped_offcycle_by_text": 47,
+  "dropped_offcycle_by_text": 36,
   "roles_by_source": {
     "lever": 5,
     "smartrecruiters": 7,
     "greenhouse": 1,
     "ashby": 2,
     "oracle": 1,
-    "workday": 4,
-    "unstop": 18
+    "workday": 5,
+    "unstop": 17
   },
   "roles_by_cycle": {
     "Summer 2027": 36,
@@ -57,25 +58,25 @@
   "roles_by_category": {
     "Sales & Growth": 3,
     "HR & People": 8,
-    "Operations & Supply Chain": 3,
+    "Operations & Supply Chain": 4,
     "Finance & Markets": 7,
     "Product Management": 3,
     "Marketing & Brand": 6,
     "Consulting & Strategy": 3,
     "General Management": 2,
-    "Business Analytics": 3
+    "Business Analytics": 2
   },
   "roles_by_region": {
     "India": 38
   },
-  "posted_date_coverage": 0.843,
-  "enriched_this_run": 3,
-  "enrichment_detail_fetches": 2,
+  "posted_date_coverage": 0.852,
+  "enriched_this_run": 0,
+  "enrichment_detail_fetches": 0,
   "purged_this_run": 0,
   "dates_repaired": 0,
-  "links_checked": 7,
+  "links_checked": 2,
   "removed_dead_links": 0,
-  "new_this_run": 3,
+  "new_this_run": 0,
   "open_total": 115,
   "detection_latency": {
     "median_minutes": 806.7,
