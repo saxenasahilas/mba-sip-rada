@@ -82,11 +82,11 @@
       "Summer 2027"
     ],
     "cities": [
-      "Bengaluru, Karnataka, India",
-      "Bangalore"
+      "Bangalore",
+      "Bengaluru, Karnataka, India"
     ],
     "stipend": "",
-    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Rubrik+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
@@ -243,10 +243,10 @@
     "first_seen": "2026-12-10"
   },
   {
-    "company": "Emerson Electric",
-    "company_key": "emersonelectric",
+    "company": "Lexsi Labs",
+    "company_key": "lexsilabs",
     "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (oracle)",
+    "source_detail": "ATS Direct (ashby)",
     "is_direct": true,
     "active_roles": 1,
     "domains": [
@@ -256,12 +256,33 @@
       "Summer 2027"
     ],
     "cities": [
-      "NOIDA, UTTAR PRADESH, India"
+      "Remote (India)"
     ],
     "stipend": "",
-    "sample_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015717",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Emerson+Electric+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-23"
+    "sample_url": "https://jobs.ashbyhq.com/Lexsi-Labs/3fb7b56d-288a-4866-ae41-d3b0336a442e",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Lexsi+Labs+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-24"
+  },
+  {
+    "company": "OakNorth",
+    "company_key": "oaknorth",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (ashby)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurugram"
+    ],
+    "stipend": "",
+    "sample_url": "https://jobs.ashbyhq.com/oaknorth/036e2938-9cb2-4955-8cec-01189421e988",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=OakNorth+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-24"
   },
   {
     "company": "Span",
@@ -538,6 +559,27 @@
     "sample_url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Airkrit+India+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Akrosstech",
+    "company_key": "akrosstech",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Marketing & Brand"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Noida"
+    ],
+    "stipend": "₹25,000/monthly",
+    "sample_url": "https://unstop.com/internships/sales-marketing-internship-akrosstech-1885883",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Akrosstech+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-24"
   },
   {
     "company": "Amber",

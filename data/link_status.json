@@ -1,7 +1,13 @@
 {
+  "greenhouse:rubrik:8345283": {
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 403,
+    "strikes": 0,
+    "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283"
+  },
   "linkedin:4473221231": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4473221231/"
   },
@@ -78,8 +84,8 @@
     "url": "https://www.linkedin.com/jobs/view/4488939341/"
   },
   "linkedin:4490159649": {
-    "checked_at": "2026-12-24T04:03:48Z",
-    "status": 404,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4490159649/"
   },
@@ -102,8 +108,8 @@
     "url": "https://www.linkedin.com/jobs/view/4491076025/"
   },
   "linkedin:4491114744": {
-    "checked_at": "2026-12-24T04:03:48Z",
-    "status": 404,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4491114744/"
   },
@@ -264,19 +270,19 @@
     "url": "https://www.linkedin.com/jobs/view/4495212930/"
   },
   "linkedin:4495456259": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4495456259/"
   },
   "linkedin:4495485191": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
-    "strikes": 0,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 404,
+    "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4495485191/"
   },
   "linkedin:4495497039": {
-    "checked_at": "2026-12-23T22:31:53Z",
+    "checked_at": "2026-12-24T13:03:13Z",
     "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4495497039/"
@@ -294,15 +300,15 @@
     "url": "https://www.linkedin.com/jobs/view/4495578124/"
   },
   "linkedin:4495732520": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4495732520/"
   },
   "linkedin:4495736957": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
-    "strikes": 0,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 404,
+    "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4495736957/"
   },
   "linkedin:4495743846": {
@@ -348,15 +354,15 @@
     "url": "https://www.linkedin.com/jobs/view/4495880563/"
   },
   "linkedin:4496264645": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
-    "strikes": 0,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 404,
+    "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4496264645/"
   },
   "linkedin:4496270516": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
-    "strikes": 0,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 404,
+    "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4496270516/"
   },
   "linkedin:4496321807": {
@@ -378,32 +384,32 @@
     "url": "https://www.linkedin.com/jobs/view/4496556254/"
   },
   "linkedin:4497186831": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
-    "strikes": 0,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 404,
+    "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4497186831/"
   },
   "linkedin:4497241923": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497241923/"
   },
   "linkedin:4497317014": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
-    "strikes": 0,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 404,
+    "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4497317014/"
   },
   "linkedin:4497394972": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497394972/"
   },
   "linkedin:4497504635": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497504635/"
   },
@@ -414,26 +420,26 @@
     "url": "https://www.linkedin.com/jobs/view/4497515800/"
   },
   "linkedin:4497634903": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497634903/"
   },
   "linkedin:4497875267": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497875267/"
   },
   "linkedin:4497876235": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497876235/"
   },
   "linkedin:4497878156": {
-    "checked_at": "2026-12-23T03:58:56Z",
-    "status": 429,
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497878156/"
   },
@@ -449,28 +455,22 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
+  "oracle:hdjq.fa.us2.oraclecloud.com:26015717": {
+    "checked_at": "2026-12-24T13:03:13Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015717"
+  },
   "workable:innovaccer-analytics:1ECE060587": {
-    "checked_at": "2026-12-23T12:58:08Z",
+    "checked_at": "2026-12-24T13:03:13Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/1ECE060587/"
   },
   "workable:innovaccer-analytics:D2103CA6F3": {
-    "checked_at": "2026-12-23T12:58:08Z",
+    "checked_at": "2026-12-24T13:03:13Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
-  },
-  "workday:spgi:/job/Gurugram-Haryana/Apprentice--Operations_333291-1": {
-    "checked_at": "2026-12-24T04:03:48Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Operations_333291-1"
-  },
-  "workday:valeo:/job/Chennai/HR-Intern_REQ2026084283": {
-    "checked_at": "2026-12-24T04:03:48Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283"
   }
 }
