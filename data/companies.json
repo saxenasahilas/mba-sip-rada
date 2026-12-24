@@ -6701,6 +6701,11 @@
     "ats": "lever"
   },
   {
+    "name": "Civitech",
+    "slug": "civitech",
+    "ats": "greenhouse"
+  },
+  {
     "name": "ClaimSorted",
     "slug": "claimsorted",
     "ats": "ashby"
@@ -9481,6 +9486,11 @@
     "name": "Duku AI",
     "slug": "duku-ai",
     "ats": "rippling"
+  },
+  {
+    "name": "Dulo",
+    "slug": "dulo-technologies",
+    "ats": "ashby"
   },
   {
     "name": "Dulyhealthandcare",
@@ -16133,6 +16143,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Ironsite",
+    "slug": "ironsite",
+    "ats": "ashby"
+  },
+  {
     "name": "Irving Oil",
     "slug": "irvingoil",
     "ats": "workday",
@@ -16177,6 +16192,11 @@
     "ats": "workday",
     "wd": "wd1",
     "site": "isscareers"
+  },
+  {
+    "name": "IST Precision",
+    "slug": "ist-precision",
+    "ats": "workable"
   },
   {
     "name": "Istari Digital",
@@ -17674,6 +17694,11 @@
     "ats": "workday",
     "wd": "wd3",
     "site": "RiskSolutions"
+  },
+  {
+    "name": "Lexsi Labs",
+    "slug": "lexsi-labs",
+    "ats": "ashby"
   },
   {
     "name": "LG Ad Solutions",
@@ -21618,6 +21643,11 @@
     "ats": "workday",
     "wd": "wd108",
     "site": "Novogradac"
+  },
+  {
+    "name": "Nowadays",
+    "slug": "nowadays",
+    "ats": "ashby"
   },
   {
     "name": "NOX METALS",
