@@ -20,7 +20,7 @@
     <img src="https://img.shields.io/badge/Companies-6113-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 23, 2026 at 22:31 UTC</em></p>
+  <p><em>Last updated: Dec 24, 2026 at 04:03 UTC</em></p>
 </div>
 
 ---
@@ -37,6 +37,10 @@
 | | <sub>`Excel` `HR Analytics`</sub> ||||||
 | **Eurofins** | Trainee - Finance <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | B.Tech/BS | Bengaluru, KA, India | Dec 03, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/Eurofins/744000165005869) |
 | | <sub>`Excel`</sub> ||||||
+| **Guidewire** | Marketplace and Technology Alliance Operations Intern <sup>~</sup> | `Operations & Supply Chain` · _ATS Direct_ | B.Tech/BS | India - Bangalore | Dec 15, 2026 | [Apply ↗](https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569) |
+| | <sub>`B2B Sales`</sub> ||||||
+| **Guidewire** | Talent Branding Intern <sup>~</sup> | `HR & People` · _ATS Direct_ | MBA/PGDM | India - Bangalore | Dec 02, 2026 | [Apply ↗](https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361) |
+| | <sub>`Digital Marketing`</sub> ||||||
 | **Rubrik** | Product Management Intern <sup>~</sup> | `Product Management` · _ATS Direct_ | MBA/PGDM | Bangalore | Nov 04, 2026 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
 | | <sub>`GTM Strategy` `Product Strategy`</sub> ||||||
 | **Atlys** | Growth Intern <sup>~</sup> | `Sales & Growth` · _ATS Direct_ | B.Tech/BS | India | Dec 02, 2026 | [Apply ↗](https://jobs.ashbyhq.com/atlys/a9ce762e-1c68-4350-bd74-f3a3f536501d) |
@@ -52,11 +56,8 @@
 | | <sub>`Excel` `PowerPoint`</sub> ||||||
 | **PUMA** | Intern Performance Marketing - Marketplace <sup>~</sup> 🆕 | `Marketing & Brand` · _ATS Direct_ | B.Tech/BS<br>0-1 Yr | Local Office Bangalore | Dec 23, 2026 | [Apply ↗](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Performance-Marketing---Marketplace_R45004) |
 | | <sub>`Excel`</sub> ||||||
-| **S&P Global** | Apprentice, Operations <sup>~</sup> 🆕 | `Operations & Supply Chain` · _ATS Direct_ | B.Tech/BS<br>0-1 Yr | Gurugram, Haryana | Dec 21, 2026 | [Apply ↗](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Operations_333291-1) |
-| | <sub>`Excel` `Supply Chain`</sub> ||||||
 | **PUMA** | Intern - Strategy & Insights <sup>~</sup> | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Local Office Bangalore | Dec 14, 2026 | [Apply ↗](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern---Strategy---Insights_R44838) |
 | | <sub>`Excel` `PowerPoint` `Market Research`</sub> ||||||
-| **Valeo** | HR Intern <sup>~</sup> | `HR & People` · _ATS Direct_ | — | Chennai | Dec 14, 2026 | [Apply ↗](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283) |
 | **Span** | Intern - Finance <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | MBA/PGDM | Bengaluru | Dec 08, 2026 | [Apply ↗](https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739) |
 | | <sub>`Excel`</sub> ||||||
 | **Innovaccer** | 1009-Intern - Growth Strategy <sup>~</sup> | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Noida, Uttar Pradesh, India | Dec 08, 2026 | [Apply ↗](https://apply.workable.com/innovaccer-analytics/j/1ECE060587/) |
@@ -181,14 +182,14 @@ _~ = the title doesn't state a year; bucketed here from its posting date (102 of
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| S&P Global | Apprentice, Operations | Summer 2027 | 2026-12-24 |
+| Valeo | HR Intern | Summer 2027 | 2026-12-24 |
 | Zenotalent | Data Analytics Internship | Summer 2027 | 2026-12-23 |
 | 66 Degrees | Human Resources Intern | Summer 2027 | 2026-12-23 |
 | KIET Group of Institutions | Finance Interns | Summer 2027 | 2026-12-23 |
 | GE Aerospace | Sales Intern | Summer 2027 | 2026-12-23 |
 | Schweitzer Engineering Laboratories | Finance Intern | Summer 2027 | 2026-12-23 |
 | Cushman & Wakefield | EIC Intern - Marketing | Summer 2027 | 2026-12-23 |
-| Guidewire | Marketplace and Technology Alliance Operations Intern | Summer 2027 | 2026-12-23 |
-| Guidewire | Talent Branding Intern | Summer 2027 | 2026-12-23 |
 | RGA Reinsurance Company | Intern - Business Development | Summer 2027 | 2026-12-23 |
 | Alcon | Surgical sales apprentice | Summer 2027 | 2026-12-22 |
 | Corpay | FP&A Intern | Summer 2027 | 2026-12-22 |
