@@ -47,28 +47,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Guidewire",
-    "company_key": "guidewire",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 2,
-    "domains": [
-      "HR & People",
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India - Bangalore"
-    ],
-    "stipend": "",
-    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Guidewire+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Rubrik",
     "company_key": "rubrik",
     "source_type": "Mixed",
@@ -285,6 +263,27 @@
     "first_seen": "2026-12-24"
   },
   {
+    "company": "Schweitzer Engineering Laboratories",
+    "company_key": "schweitzerengineeringlaboratories",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Finance & Markets"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bengaluru"
+    ],
+    "stipend": "",
+    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Schweitzer+Engineering+Laboratories+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "Span",
     "company_key": "span",
     "source_type": "ATS Direct",
@@ -304,6 +303,27 @@
     "sample_url": "https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Span+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-08"
+  },
+  {
+    "company": "Valeo",
+    "company_key": "valeo",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "HR & People"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Chennai"
+    ],
+    "stipend": "",
+    "sample_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Valeo+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-14"
   },
   {
     "company": "Cushman & Wakefield",
@@ -412,28 +432,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Crossing Infotech",
-    "company_key": "crossinginfotech",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 2,
-    "domains": [
-      "Finance & Markets",
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4497186831/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Crossing+Infotech+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Energy Alternatives India",
     "company_key": "energyalternatives",
     "source_type": "Portal",
@@ -474,27 +472,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4493387819/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=IMPRESIO+STUDIO+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Meridian",
-    "company_key": "meridian",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 2,
-    "domains": [
-      "General Management"
-    ],
-    "cycles": [
-      "Rolling / Live Project"
-    ],
-    "cities": [
-      "New Delhi, Delhi, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4496264645/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Meridian+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -666,27 +643,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Aurum PropTech Limited",
-    "company_key": "aurumproptech",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Business Analytics"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Mumbai Metropolitan Region"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495497039/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Aurum+PropTech+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Bharat Rover Private Limited",
     "company_key": "bharatrover",
     "source_type": "Portal",
@@ -750,27 +706,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "BoxUp Luxury Gifting",
-    "company_key": "boxupluxurygifting",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4490159649/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=BoxUp+Luxury+Gifting+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Brandshark",
     "company_key": "brandshark",
     "source_type": "Portal",
@@ -789,27 +724,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4490541646/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Brandshark+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "BTW Financial Services & IMF Private Limited",
-    "company_key": "btwfinancialimf",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Navi Mumbai, Maharashtra, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495736957/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=BTW+Financial+Services+%26+IMF+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -1422,27 +1336,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "MicDrop! Advertising",
-    "company_key": "micdropadvertising",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bhilai, Chhattisgarh, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495485191/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=MicDrop%21+Advertising+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Morpheus",
     "company_key": "morpheus",
     "source_type": "Portal",
@@ -2052,6 +1945,27 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "ZenoTalent",
+    "company_key": "zenotalent",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Business Analytics"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹35,000/monthly",
+    "sample_url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=ZenoTalent+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-17"
+  },
+  {
     "company": "Zipped Hospitality",
     "company_key": "zippedhospitality",
     "source_type": "Portal",
@@ -2070,27 +1984,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4495753341/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Zipped+Hospitality+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Zycus",
-    "company_key": "zycus",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4491114744/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Zycus+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
