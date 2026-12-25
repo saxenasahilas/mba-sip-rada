@@ -1,12 +1,6 @@
 {
-  "greenhouse:rubrik:8345283": {
-    "checked_at": "2026-12-25T12:55:45Z",
-    "status": 403,
-    "strikes": 0,
-    "url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283"
-  },
   "linkedin:4473221231": {
-    "checked_at": "2026-12-24T13:03:13Z",
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4473221231/"
@@ -120,9 +114,9 @@
     "url": "https://www.linkedin.com/jobs/view/4491831948/"
   },
   "linkedin:4491851118": {
-    "checked_at": "2026-12-25T12:55:45Z",
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 404,
-    "strikes": 1,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4491851118/"
   },
   "linkedin:4492536872": {
@@ -258,7 +252,7 @@
     "url": "https://www.linkedin.com/jobs/view/4495212930/"
   },
   "linkedin:4495456259": {
-    "checked_at": "2026-12-24T13:03:13Z",
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4495456259/"
@@ -276,7 +270,7 @@
     "url": "https://www.linkedin.com/jobs/view/4495578124/"
   },
   "linkedin:4495732520": {
-    "checked_at": "2026-12-24T13:03:13Z",
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4495732520/"
@@ -342,19 +336,19 @@
     "url": "https://www.linkedin.com/jobs/view/4496556254/"
   },
   "linkedin:4497241923": {
-    "checked_at": "2026-12-24T13:03:13Z",
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497241923/"
   },
   "linkedin:4497394972": {
-    "checked_at": "2026-12-24T13:03:13Z",
-    "status": 200,
+    "checked_at": "2026-12-25T22:27:11Z",
+    "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497394972/"
   },
   "linkedin:4497504635": {
-    "checked_at": "2026-12-24T13:03:13Z",
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497504635/"
@@ -366,25 +360,25 @@
     "url": "https://www.linkedin.com/jobs/view/4497515800/"
   },
   "linkedin:4497634903": {
-    "checked_at": "2026-12-24T13:03:13Z",
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497634903/"
   },
   "linkedin:4497875267": {
-    "checked_at": "2026-12-24T13:03:13Z",
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497875267/"
   },
   "linkedin:4497876235": {
-    "checked_at": "2026-12-24T13:03:13Z",
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497876235/"
   },
   "linkedin:4497878156": {
-    "checked_at": "2026-12-24T13:03:13Z",
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497878156/"
@@ -401,28 +395,40 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
-  "unstop:business-analytics:1850804": {
-    "checked_at": "2026-12-25T12:55:45Z",
+  "unstop:human-resources:1843378": {
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804"
+    "url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378"
   },
   "workable:innovaccer-analytics:1ECE060587": {
-    "checked_at": "2026-12-24T13:03:13Z",
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/1ECE060587/"
   },
   "workable:innovaccer-analytics:D2103CA6F3": {
-    "checked_at": "2026-12-24T13:03:13Z",
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
   },
-  "workday:spgi:/job/Gurugram-Haryana/Apprentice--Operations_333291-1": {
-    "checked_at": "2026-12-25T12:55:45Z",
+  "workday:geaerospace:/job/New-Delhi/Sales-Intern_R5044956-1": {
+    "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Operations_333291-1"
+    "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1"
+  },
+  "workday:guidewire:/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569": {
+    "checked_at": "2026-12-25T22:27:11Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569"
+  },
+  "workday:guidewire:/job/India---Bangalore/Talent-Attraction-Intern_JR_15361": {
+    "checked_at": "2026-12-25T22:27:11Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361"
   }
 }

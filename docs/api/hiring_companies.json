@@ -25,27 +25,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "GE Aerospace",
-    "company_key": "geaerospace",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "New Delhi"
-    ],
-    "stipend": "",
-    "sample_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=GE+Aerospace+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-21"
-  },
-  {
     "company": "Eurofins",
     "company_key": "eurofins",
     "source_type": "ATS Direct",
@@ -65,28 +44,6 @@
     "stipend": "",
     "sample_url": "https://jobs.smartrecruiters.com/Eurofins/744000166403569",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Eurofins+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Guidewire",
-    "company_key": "guidewire",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 2,
-    "domains": [
-      "HR & People",
-      "Operations & Supply Chain"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India - Bangalore"
-    ],
-    "stipend": "",
-    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Guidewire+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -369,6 +326,27 @@
     "first_seen": "2026-12-08"
   },
   {
+    "company": "Valeo",
+    "company_key": "valeo",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "HR & People"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Chennai"
+    ],
+    "stipend": "",
+    "sample_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Valeo+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-14"
+  },
+  {
     "company": "Cushman & Wakefield",
     "company_key": "cushmanwakefield",
     "source_type": "Portal",
@@ -557,27 +535,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496556254/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=39Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Airkrit India Pvt. Ltd.",
-    "company_key": "airkrit",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹25,000/monthly",
-    "sample_url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Airkrit+India+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -791,27 +748,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "CITYFURNISH",
-    "company_key": "cityfurnish",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Business Analytics"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4491851118/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=CITYFURNISH+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Codemonk",
     "company_key": "codemonk",
     "source_type": "Portal",
@@ -831,6 +767,27 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4482930575/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Codemonk+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Currently",
+    "company_key": "currently",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Sales & Growth"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Ahmedabad"
+    ],
+    "stipend": "₹25,000/monthly",
+    "sample_url": "https://unstop.com/internships/business-development-internship-currently-1890072",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Currently+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-25"
   },
   {
     "company": "CyberFrat",
@@ -1923,6 +1880,27 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4494900168/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vizmo+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Vortizo AI",
+    "company_key": "vortizoai",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "Business Analytics"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹35,000/monthly",
+    "sample_url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vortizo+AI+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-09"
   },
   {
     "company": "WeblineIndia",
