@@ -4,7 +4,7 @@
   <link href="https://saxenasahilas.github.io/mba-sip-radar/feed.xml" rel="self"/>
   <link href="https://mba-sip-daily-update.netlify.app/" rel="alternate"/>
   <id>https://saxenasahilas.github.io/mba-sip-radar/</id>
-  <updated>2026-12-25T03:49:01Z</updated>
+  <updated>2026-12-25T12:55:45Z</updated>
   <author><name>MBA SIP Radar India</name></author>
   <entry>
     <title>OakNorth — Intern - Finance (Regulatory Reporting)</title>
@@ -12,6 +12,12 @@
     <id>ashby:oaknorth:036e2938-9cb2-4955-8cec-01189421e988</id>
     <updated>2026-12-24T13:03:14Z</updated>
     <summary>Gurugram · Finance &amp; Markets · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Rubrik — Product Management Intern</title>
+    <link href="https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024" rel="alternate"/>
+    <id>greenhouse:rubrik:8506024</id>
+    <updated>2026-12-24T13:03:14Z</updated>
+    <summary>Bangalore · Product Management · Summer 2027</summary>
   </entry>  <entry>
     <title>Lexsi Labs — Product Marketing Intern (Remote)</title>
     <link href="https://jobs.ashbyhq.com/Lexsi-Labs/3fb7b56d-288a-4866-ae41-d3b0336a442e" rel="alternate"/>
@@ -25,17 +31,17 @@
     <updated>2026-12-23T12:58:08Z</updated>
     <summary>Local Office Bangalore · Marketing &amp; Brand · Summer 2027</summary>
   </entry>  <entry>
-    <title>S&amp;P Global — Apprentice, Operations</title>
-    <link href="https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Operations_333291-1" rel="alternate"/>
-    <id>workday:spgi:/job/Gurugram-Haryana/Apprentice--Operations_333291-1</id>
-    <updated>2026-12-22T13:17:34Z</updated>
-    <summary>Gurugram, Haryana · Operations &amp; Supply Chain · Summer 2027</summary>
-  </entry>  <entry>
     <title>Smiths Detection Group — HR Trainee</title>
     <link href="https://jobs.smartrecruiters.com/SmithsGroup2/744000168191109" rel="alternate"/>
     <id>smartrecruiters:SmithsGroup2:744000168191109</id>
     <updated>2026-12-21T13:55:12Z</updated>
     <summary>Pune, MH, India · HR &amp; People · Summer 2027</summary>
+  </entry>  <entry>
+    <title>GE Aerospace — Sales Intern</title>
+    <link href="https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1" rel="alternate"/>
+    <id>workday:geaerospace:/job/New-Delhi/Sales-Intern_R5044956-1</id>
+    <updated>2026-12-21T13:55:12Z</updated>
+    <summary>New Delhi · Sales &amp; Growth · Summer 2027</summary>
   </entry>  <entry>
     <title>Paytm — Intern - Business Growth(Broking) - Paytm Money</title>
     <link href="https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba" rel="alternate"/>
@@ -48,6 +54,18 @@
     <id>lever:paytm:572e7bf8-6a5b-4393-b550-f66fa409fb02</id>
     <updated>2026-12-16T08:25:27Z</updated>
     <summary>Bengaluru, Karnataka · HR &amp; People · Summer 2027</summary>
+  </entry>  <entry>
+    <title>Guidewire — Marketplace and Technology Alliance Operations Intern</title>
+    <link href="https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569" rel="alternate"/>
+    <id>workday:guidewire:/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569</id>
+    <updated>2026-12-15T17:30:07Z</updated>
+    <summary>India - Bangalore · Operations &amp; Supply Chain · Summer 2027</summary>
+  </entry>  <entry>
+    <title>RGA Reinsurance Company — Intern - Business Development</title>
+    <link href="https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1" rel="alternate"/>
+    <id>workday:rgare:/job/India-Mumbai/Intern---Business-Development_J29838-1</id>
+    <updated>2026-12-15T17:30:07Z</updated>
+    <summary>India, Mumbai · Sales &amp; Growth · Summer 2027</summary>
   </entry>  <entry>
     <title>PUMA — Intern - Strategy &amp; Insights</title>
     <link href="https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern---Strategy---Insights_R44838" rel="alternate"/>
@@ -205,6 +223,12 @@
     <updated>2026-12-05T10:42:19Z</updated>
     <summary>Hyderabad, Telangana, India · Marketing &amp; Brand · Summer 2027</summary>
   </entry>  <entry>
+    <title>Guidewire — Talent Branding Intern</title>
+    <link href="https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361" rel="alternate"/>
+    <id>workday:guidewire:/job/India---Bangalore/Talent-Attraction-Intern_JR_15361</id>
+    <updated>2026-12-05T10:42:19Z</updated>
+    <summary>India - Bangalore · HR &amp; People · Summer 2027</summary>
+  </entry>  <entry>
     <title>Paytm — Talent Acquisition Intern</title>
     <link href="https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447" rel="alternate"/>
     <id>lever:paytm:7da888f0-9a71-4941-a0c9-db906eb89447</id>
@@ -282,29 +306,5 @@
     <id>linkedin:4495880563</id>
     <updated>2026-12-05T10:42:19Z</updated>
     <summary>Rajkot, Gujarat, India · Marketing &amp; Brand · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Energy Alternatives India — Strategy Consulting - Sustainability &amp; Climate Tech Internship in Chennai</title>
-    <link href="https://www.linkedin.com/jobs/view/4495212930/" rel="alternate"/>
-    <id>linkedin:4495212930</id>
-    <updated>2026-12-05T10:42:19Z</updated>
-    <summary>Chennai, Tamil Nadu, India · Consulting &amp; Strategy · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Paytm — Talent Acquisition Intern- Product  hiring</title>
-    <link href="https://jobs.lever.co/paytm/088a2cf3-101d-4ce8-91a7-880551d9cfd1" rel="alternate"/>
-    <id>lever:paytm:088a2cf3-101d-4ce8-91a7-880551d9cfd1</id>
-    <updated>2026-12-05T10:42:19Z</updated>
-    <summary>Noida, Uttar Pradesh · HR &amp; People · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Rubrik — Product Management Intern</title>
-    <link href="https://www.linkedin.com/jobs/view/4487267144/" rel="alternate"/>
-    <id>linkedin:4487267144</id>
-    <updated>2026-12-05T10:42:19Z</updated>
-    <summary>Bengaluru, Karnataka, India · Product Management · Summer 2027</summary>
-  </entry>  <entry>
-    <title>Safari Industries India Ltd. — Management Trainee- Corporate Sales</title>
-    <link href="https://www.linkedin.com/jobs/view/4493400664/" rel="alternate"/>
-    <id>linkedin:4493400664</id>
-    <updated>2026-12-05T10:42:19Z</updated>
-    <summary>Mumbai, Maharashtra, India · Sales &amp; Growth · Rolling / Live Project</summary>
   </entry>
 </feed>

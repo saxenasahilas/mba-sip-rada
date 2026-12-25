@@ -25,6 +25,27 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "GE Aerospace",
+    "company_key": "geaerospace",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Sales & Growth"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "New Delhi"
+    ],
+    "stipend": "",
+    "sample_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=GE+Aerospace+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-21"
+  },
+  {
     "company": "Eurofins",
     "company_key": "eurofins",
     "source_type": "ATS Direct",
@@ -47,6 +68,28 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Guidewire",
+    "company_key": "guidewire",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 2,
+    "domains": [
+      "HR & People",
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bangalore"
+    ],
+    "stipend": "",
+    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Guidewire+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "Rubrik",
     "company_key": "rubrik",
     "source_type": "Mixed",
@@ -60,11 +103,11 @@
       "Summer 2027"
     ],
     "cities": [
-      "Bengaluru, Karnataka, India",
-      "Bangalore"
+      "Bangalore",
+      "Bengaluru, Karnataka, India"
     ],
     "stipend": "",
-    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Rubrik+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
@@ -263,25 +306,25 @@
     "first_seen": "2026-12-24"
   },
   {
-    "company": "S&P Global",
-    "company_key": "sp",
+    "company": "RGA Reinsurance Company",
+    "company_key": "rgareinsurancecompany",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
     "active_roles": 1,
     "domains": [
-      "Operations & Supply Chain"
+      "Sales & Growth"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "Gurugram, Haryana"
+      "India, Mumbai"
     ],
     "stipend": "",
-    "sample_url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Operations_333291-1",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=S%26P+Global+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-22"
+    "sample_url": "https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=RGA+Reinsurance+Company+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-15"
   },
   {
     "company": "Schweitzer Engineering Laboratories",
@@ -514,6 +557,27 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496556254/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=39Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Airkrit India Pvt. Ltd.",
+    "company_key": "airkrit",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "HR & People"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "stipend": "₹25,000/monthly",
+    "sample_url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Airkrit+India+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -1859,27 +1923,6 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4494900168/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vizmo+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Vortizo AI",
-    "company_key": "vortizoai",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Business Analytics"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹35,000/monthly",
-    "sample_url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vortizo+AI+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-09"
   },
   {
     "company": "WeblineIndia",
