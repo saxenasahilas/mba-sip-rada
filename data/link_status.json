@@ -1,4 +1,10 @@
 {
+  "greenhouse:rubrik:8506024": {
+    "checked_at": "2026-12-25T03:49:00Z",
+    "status": 403,
+    "strikes": 0,
+    "url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024"
+  },
   "linkedin:4473221231": {
     "checked_at": "2026-12-24T13:03:13Z",
     "status": 200,
@@ -77,12 +83,6 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4488939341/"
   },
-  "linkedin:4490159649": {
-    "checked_at": "2026-12-24T22:29:44Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4490159649/"
-  },
   "linkedin:4490541646": {
     "checked_at": "2026-12-24T04:03:48Z",
     "status": 200,
@@ -100,12 +100,6 @@
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4491076025/"
-  },
-  "linkedin:4491114744": {
-    "checked_at": "2026-12-24T22:29:44Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4491114744/"
   },
   "linkedin:4491307726": {
     "checked_at": "2026-12-24T04:03:48Z",
@@ -269,18 +263,6 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4495456259/"
   },
-  "linkedin:4495485191": {
-    "checked_at": "2026-12-24T22:29:44Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4495485191/"
-  },
-  "linkedin:4495497039": {
-    "checked_at": "2026-12-24T22:29:44Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4495497039/"
-  },
   "linkedin:4495555620": {
     "checked_at": "2026-12-24T04:03:48Z",
     "status": 429,
@@ -298,12 +280,6 @@
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4495732520/"
-  },
-  "linkedin:4495736957": {
-    "checked_at": "2026-12-24T22:29:44Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4495736957/"
   },
   "linkedin:4495743846": {
     "checked_at": "2026-12-24T04:03:48Z",
@@ -347,18 +323,6 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4495880563/"
   },
-  "linkedin:4496264645": {
-    "checked_at": "2026-12-24T22:29:44Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4496264645/"
-  },
-  "linkedin:4496270516": {
-    "checked_at": "2026-12-24T22:29:44Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4496270516/"
-  },
   "linkedin:4496321807": {
     "checked_at": "2026-12-24T04:03:48Z",
     "status": 429,
@@ -377,23 +341,11 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4496556254/"
   },
-  "linkedin:4497186831": {
-    "checked_at": "2026-12-24T22:29:44Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4497186831/"
-  },
   "linkedin:4497241923": {
     "checked_at": "2026-12-24T13:03:13Z",
     "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4497241923/"
-  },
-  "linkedin:4497317014": {
-    "checked_at": "2026-12-24T22:29:44Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4497317014/"
   },
   "linkedin:4497394972": {
     "checked_at": "2026-12-24T13:03:13Z",
@@ -449,6 +401,12 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
+  "unstop:human-resources:1843378": {
+    "checked_at": "2026-12-25T03:49:00Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378"
+  },
   "workable:innovaccer-analytics:1ECE060587": {
     "checked_at": "2026-12-24T13:03:13Z",
     "status": 200,
@@ -461,16 +419,10 @@
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
   },
-  "workday:guidewire:/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569": {
-    "checked_at": "2026-12-24T22:29:44Z",
+  "workday:valeo:/job/Chennai/HR-Intern_REQ2026084283": {
+    "checked_at": "2026-12-25T03:49:00Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569"
-  },
-  "workday:guidewire:/job/India---Bangalore/Talent-Attraction-Intern_JR_15361": {
-    "checked_at": "2026-12-24T22:29:44Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361"
+    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283"
   }
 }

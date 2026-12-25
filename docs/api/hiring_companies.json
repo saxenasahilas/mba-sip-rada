@@ -60,11 +60,11 @@
       "Summer 2027"
     ],
     "cities": [
-      "Bangalore",
-      "Bengaluru, Karnataka, India"
+      "Bengaluru, Karnataka, India",
+      "Bangalore"
     ],
     "stipend": "",
-    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Rubrik+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
@@ -263,6 +263,27 @@
     "first_seen": "2026-12-24"
   },
   {
+    "company": "S&P Global",
+    "company_key": "sp",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "active_roles": 1,
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurugram, Haryana"
+    ],
+    "stipend": "",
+    "sample_url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Operations_333291-1",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=S%26P+Global+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-22"
+  },
+  {
     "company": "Schweitzer Engineering Laboratories",
     "company_key": "schweitzerengineeringlaboratories",
     "source_type": "ATS Direct",
@@ -303,27 +324,6 @@
     "sample_url": "https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Span+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-08"
-  },
-  {
-    "company": "Valeo",
-    "company_key": "valeo",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Chennai"
-    ],
-    "stipend": "",
-    "sample_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Valeo+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-14"
   },
   {
     "company": "Cushman & Wakefield",
@@ -514,27 +514,6 @@
     "stipend": "",
     "sample_url": "https://www.linkedin.com/jobs/view/4496556254/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=39Solutions+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Airkrit India Pvt. Ltd.",
-    "company_key": "airkrit",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "HR & People"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹25,000/monthly",
-    "sample_url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Airkrit+India+Pvt.+Ltd.+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
   {

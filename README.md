@@ -16,16 +16,16 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/Open%20Roles-109-6366f1?style=for-the-badge" alt="Open Roles" />
+    <img src="https://img.shields.io/badge/Open%20Roles-108-6366f1?style=for-the-badge" alt="Open Roles" />
     <img src="https://img.shields.io/badge/Companies-6119-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 24, 2026 at 22:29 UTC</em></p>
+  <p><em>Last updated: Dec 25, 2026 at 03:49 UTC</em></p>
 </div>
 
 ---
 
-## Summer 2027 (India) <kbd>98 open</kbd>
+## Summer 2027 (India) <kbd>97 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -37,8 +37,8 @@
 | | <sub>`Excel` `HR Analytics`</sub> ||||||
 | **Eurofins** | Trainee - Finance <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | B.Tech/BS | Bengaluru, KA, India | Dec 03, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/Eurofins/744000165005869) |
 | | <sub>`Excel`</sub> ||||||
-| **Rubrik** | Product Management Intern <sup>~</sup> 🆕 | `Product Management` · _ATS Direct_ | MBA/PGDM | Bangalore | Dec 24, 2026 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024) |
-| | <sub>`GTM Strategy`</sub> ||||||
+| **Rubrik** | Product Management Intern <sup>~</sup> | `Product Management` · _ATS Direct_ | MBA/PGDM | Bangalore | Nov 04, 2026 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
+| | <sub>`GTM Strategy` `Product Strategy`</sub> ||||||
 | **Atlys** | Growth Intern <sup>~</sup> | `Sales & Growth` · _ATS Direct_ | B.Tech/BS | India | Dec 02, 2026 | [Apply ↗](https://jobs.ashbyhq.com/atlys/a9ce762e-1c68-4350-bd74-f3a3f536501d) |
 | **Fampay** | People Operations Intern <sup>~</sup> | `Operations & Supply Chain` · _ATS Direct_ | B.Tech/BS | Bengaluru | Oct 27, 2026 | [Apply ↗](https://jobs.lever.co/fampay/213870db-ddfd-4519-9a57-54691d89cca5) |
 | | <sub>`Excel`</sub> ||||||
@@ -53,9 +53,10 @@
 | **Lexsi Labs** | Product Marketing Intern (Remote) <sup>~</sup> 🆕 | `Marketing & Brand` · _ATS Direct_ | — | Remote (India) | Dec 23, 2026 | [Apply ↗](https://jobs.ashbyhq.com/Lexsi-Labs/3fb7b56d-288a-4866-ae41-d3b0336a442e) |
 | **PUMA** | Intern Performance Marketing - Marketplace <sup>~</sup> 🆕 | `Marketing & Brand` · _ATS Direct_ | B.Tech/BS<br>0-1 Yr | Local Office Bangalore | Dec 23, 2026 | [Apply ↗](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Performance-Marketing---Marketplace_R45004) |
 | | <sub>`Excel`</sub> ||||||
+| **S&P Global** | Apprentice, Operations <sup>~</sup> | `Operations & Supply Chain` · _ATS Direct_ | B.Tech/BS<br>0-1 Yr | Gurugram, Haryana | Dec 21, 2026 | [Apply ↗](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Gurugram-Haryana/Apprentice--Operations_333291-1) |
+| | <sub>`Excel` `Supply Chain`</sub> ||||||
 | **PUMA** | Intern - Strategy & Insights <sup>~</sup> | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Local Office Bangalore | Dec 14, 2026 | [Apply ↗](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern---Strategy---Insights_R44838) |
 | | <sub>`Excel` `PowerPoint` `Market Research`</sub> ||||||
-| **Valeo** | HR Intern <sup>~</sup> | `HR & People` · _ATS Direct_ | — | Chennai | Dec 14, 2026 | [Apply ↗](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283) |
 | **Span** | Intern - Finance <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | MBA/PGDM | Bengaluru | Dec 08, 2026 | [Apply ↗](https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739) |
 | | <sub>`Excel`</sub> ||||||
 | **Innovaccer** | 1009-Intern - Growth Strategy <sup>~</sup> | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Noida, Uttar Pradesh, India | Dec 08, 2026 | [Apply ↗](https://apply.workable.com/innovaccer-analytics/j/1ECE060587/) |
@@ -135,8 +136,6 @@
 | **Emversity** | Finance Internship <sup>~</sup> `6-Mo / Immediate` | `Finance & Markets` · _Portal_ | **₹30,000/monthly**<br>MBA/PGDM | Bangalore | — | [Apply ↗](https://unstop.com/internships/finance-internship-emversity-1748648) |
 | | <sub>`Excel`</sub> ||||||
 | **Andromeda Sales & Distribution Pvt Ltd** | Finance Internship <sup>~</sup> | `Finance & Markets` · _Portal_ | **₹25,000/monthly**<br>B.Tech/BS | Mumbai | — | [Apply ↗](https://unstop.com/internships/finance-internship-andromeda-sales-distribution-pvt-ltd-1844855) |
-| **Airkrit India Pvt. Ltd.** | Human Resources Internship <sup>~</sup> | `HR & People` · _Portal_ | **₹25,000/monthly**<br>M.Tech/MS<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378) |
-| | <sub>`Excel` `HR Analytics`</sub> ||||||
 | **Morpheus** | Consulting Analyst Internship – AI & Business Transformation <sup>~</sup> | `Consulting & Strategy` · _Portal_ | **₹30,000/monthly**<br>MBA/PGDM | Gurgaon | — | [Apply ↗](https://unstop.com/internships/consulting-analyst-internship-ai-business-transformation-morpheus-1726627) |
 | | <sub>`Excel` `PowerPoint`</sub> ||||||
 | **Finance Matter LLP** | Finance Internship <sup>~</sup> | `Finance & Markets` · _Portal_ | **₹25,000/monthly** | Delhi | — | [Apply ↗](https://unstop.com/internships/finance-internship-finance-matter-llp-1715497) |
@@ -168,13 +167,16 @@
 | **Safari Industries India Ltd.** | Management Trainee- Corporate Sales `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Mumbai, Maharashtra, India | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4493400664/) |
 | **Sunon Furniture** | Sales Management Trainee `Rolling / Live Project` | `Sales & Growth` · _Portal_ | — | Greater Hyderabad Area | Nov 25, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4494773768/) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (98 of 109)._
+_~ = the title doesn't state a year; bucketed here from its posting date (97 of 108)._
 
 <details>
-<summary><strong>Recently closed</strong> — 103 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 104 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Rubrik | Product Management Intern | Summer 2027 | 2026-12-25 |
+| Airkrit India Pvt. Ltd. | Human Resources Internship | Summer 2027 | 2026-12-25 |
+| Valeo | HR Intern | Summer 2027 | 2026-12-25 |
 | BoxUp Luxury Gifting | Product Merchandising Internship in Bangalore | Summer 2027 | 2026-12-24 |
 | Zycus | Intern - TAM (MBA Operation and Supply Chain) | Summer 2027 | 2026-12-24 |
 | MicDrop! Advertising | Business Development Intern | Summer 2027 | 2026-12-24 |
@@ -186,9 +188,7 @@ _~ = the title doesn't state a year; bucketed here from its posting date (98 of 
 | Crossing Infotech | Financial Analyst Intern | Summer 2027 | 2026-12-24 |
 | Guidewire | Marketplace and Technology Alliance Operations Intern | Summer 2027 | 2026-12-24 |
 | Guidewire | Talent Branding Intern | Summer 2027 | 2026-12-24 |
-| Rubrik | Product Management Intern | Summer 2027 | 2026-12-24 |
 | Emerson Electric | Intern-Marketing & Proposals | Summer 2027 | 2026-12-24 |
-| S&P Global | Apprentice, Operations | Summer 2027 | 2026-12-24 |
 | 66 Degrees | Human Resources Intern | Summer 2027 | 2026-12-23 |
 | KIET Group of Institutions | Finance Interns | Summer 2027 | 2026-12-23 |
 | GE Aerospace | Sales Intern | Summer 2027 | 2026-12-23 |
@@ -199,7 +199,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (98 of 
 | Delphi Consulting | Data Presales Intern | Summer 2027 | 2026-12-22 |
 | Aranca | Consultant Internship in Mumbai | Summer 2027 | 2026-12-22 |
 | FynTune Solution Private Limited | Product Management Internship in Mumbai, Thane, Navi Mumbai | Summer 2027 | 2026-12-22 |
-| Arihant Publications India Limited | Business Analyst Cum Data Managing Internship in Noida | Summer 2027 | 2026-12-22 |
 
 </details>
 
@@ -216,7 +215,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,112 companies** across **23 ATS platforms** · 94% fetch success · real posted dates on 82% of open roles · median detection lag 13.1h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,112 companies** across **23 ATS platforms** · 99% fetch success · real posted dates on 83% of open roles · median detection lag 13.9h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 
