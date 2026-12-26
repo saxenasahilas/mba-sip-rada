@@ -1,27 +1,5 @@
 [
   {
-    "company": "Cushman & Wakefield",
-    "company_key": "cushmanwakefield",
-    "source_type": "Mixed",
-    "source_detail": "ATS Direct (workday); Portal (linkedin)",
-    "is_direct": true,
-    "active_roles": 2,
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India",
-      "Mumbai, India"
-    ],
-    "stipend": "",
-    "sample_url": "https://cw.wd1.myworkdayjobs.com/external/job/Mumbai-India/Intern---Real-Estate-Advisory--Strategic-Advisory-_R338331",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Paytm",
     "company_key": "paytm",
     "source_type": "ATS Direct",
@@ -45,27 +23,6 @@
     "sample_url": "https://jobs.lever.co/paytm/e3c540e6-83f6-442e-a8ad-4943d0e49aba",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Paytm+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
-  },
-  {
-    "company": "GE Aerospace",
-    "company_key": "geaerospace",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "active_roles": 1,
-    "domains": [
-      "Sales & Growth"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "New Delhi"
-    ],
-    "stipend": "",
-    "sample_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=GE+Aerospace+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-21"
   },
   {
     "company": "Eurofins",
@@ -103,11 +60,11 @@
       "Summer 2027"
     ],
     "cities": [
-      "Bangalore",
-      "Bengaluru, Karnataka, India"
+      "Bengaluru, Karnataka, India",
+      "Bangalore"
     ],
     "stipend": "",
-    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Rubrik+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
   },
@@ -348,25 +305,25 @@
     "first_seen": "2026-12-08"
   },
   {
-    "company": "Valeo",
-    "company_key": "valeo",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
+    "company": "Cushman & Wakefield",
+    "company_key": "cushmanwakefield",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
     "active_roles": 1,
     "domains": [
-      "HR & People"
+      "Consulting & Strategy"
     ],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "Chennai"
+      "Gurugram, Haryana, India"
     ],
     "stipend": "",
-    "sample_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Valeo+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-14"
+    "sample_url": "https://www.linkedin.com/jobs/view/4475586064/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Cushman+%26+Wakefield+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-05"
   },
   {
     "company": "Amazon",
@@ -1442,6 +1399,27 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Native Tech Hub Software Solutions Private Limited",
+    "company_key": "nativetechhubsoftware",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "active_roles": 1,
+    "domains": [
+      "HR & People"
+    ],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Guntakal Junction, Hyderabad"
+    ],
+    "stipend": "₹50,000/monthly",
+    "sample_url": "https://unstop.com/internships/human-resources-internship-native-tech-hub-software-solutions-private-limited-1891857",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Native+Tech+Hub+Software+Solutions+Private+Limited+Campus+Recruiting+OR+Talent+Acquisition+India",
+    "first_seen": "2026-12-26"
+  },
+  {
     "company": "NEC Software Solutions",
     "company_key": "necsoftware",
     "source_type": "Portal",
@@ -1902,27 +1880,6 @@
     "sample_url": "https://www.linkedin.com/jobs/view/4494900168/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vizmo+Campus+Recruiting+OR+Talent+Acquisition+India",
     "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Vortizo AI",
-    "company_key": "vortizoai",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "active_roles": 1,
-    "domains": [
-      "Business Analytics"
-    ],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "stipend": "₹35,000/monthly",
-    "sample_url": "https://unstop.com/internships/data-analytics-internship-vortizo-ai-1850804",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=Vortizo+AI+Campus+Recruiting+OR+Talent+Acquisition+India",
-    "first_seen": "2026-12-09"
   },
   {
     "company": "WeblineIndia",
