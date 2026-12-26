@@ -113,12 +113,6 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4491831948/"
   },
-  "linkedin:4491851118": {
-    "checked_at": "2026-12-25T22:27:11Z",
-    "status": 404,
-    "strikes": 2,
-    "url": "https://www.linkedin.com/jobs/view/4491851118/"
-  },
   "linkedin:4492536872": {
     "checked_at": "2026-12-25T12:55:45Z",
     "status": 429,
@@ -395,12 +389,6 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4498577014/"
   },
-  "unstop:human-resources:1843378": {
-    "checked_at": "2026-12-25T22:27:11Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378"
-  },
   "workable:innovaccer-analytics:1ECE060587": {
     "checked_at": "2026-12-25T22:27:11Z",
     "status": 200,
@@ -413,22 +401,10 @@
     "strikes": 0,
     "url": "https://apply.workable.com/innovaccer-analytics/j/D2103CA6F3/"
   },
-  "workday:geaerospace:/job/New-Delhi/Sales-Intern_R5044956-1": {
-    "checked_at": "2026-12-25T22:27:11Z",
+  "workday:rgare:/job/India-Mumbai/Intern---Business-Development_J29838-1": {
+    "checked_at": "2026-12-26T03:46:19Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1"
-  },
-  "workday:guidewire:/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569": {
-    "checked_at": "2026-12-25T22:27:11Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569"
-  },
-  "workday:guidewire:/job/India---Bangalore/Talent-Attraction-Intern_JR_15361": {
-    "checked_at": "2026-12-25T22:27:11Z",
-    "status": 200,
-    "strikes": 0,
-    "url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361"
+    "url": "https://rgare.wd1.myworkdayjobs.com/Careers/job/India-Mumbai/Intern---Business-Development_J29838-1"
   }
 }
