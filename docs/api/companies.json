@@ -1,5 +1,5 @@
 {
-  "total": 5991,
+  "total": 6025,
   "by_ats": {
     "workday": 1692,
     "greenhouse": 1331,
@@ -9,11 +9,11 @@
     "workable": 257,
     "oracle": 155,
     "rippling": 114,
-    "linkedin": 12,
+    "linkedin": 21,
+    "unstop": 20,
+    "naukri": 18,
+    "indeed": 14,
     "breezy": 11,
-    "indeed": 9,
-    "naukri": 9,
-    "unstop": 9,
     "internshala": 7,
     "custom": 5,
     "wellfound": 3,
@@ -33703,6 +33703,187 @@
       "name": "Zynga",
       "slug": "zyngaearlycareers",
       "ats": "greenhouse"
+    },
+    {
+      "name": "LinkedIn — Management Trainee MBA (FP)",
+      "slug": "management+trainee+mba",
+      "ats": "linkedin"
+    },
+    {
+      "name": "LinkedIn — MBA Fresher (FP)",
+      "slug": "mba+fresher",
+      "ats": "linkedin"
+    },
+    {
+      "name": "LinkedIn — MBA Leadership Program (FP)",
+      "slug": "mba+leadership+program",
+      "ats": "linkedin"
+    },
+    {
+      "name": "LinkedIn — Associate Product Manager (FP)",
+      "slug": "associate+product+manager",
+      "ats": "linkedin"
+    },
+    {
+      "name": "LinkedIn — Associate Consultant MBA (FP)",
+      "slug": "associate+consultant+mba",
+      "ats": "linkedin"
+    },
+    {
+      "name": "LinkedIn — Assistant Brand Manager (FP)",
+      "slug": "assistant+brand+manager",
+      "ats": "linkedin"
+    },
+    {
+      "name": "LinkedIn — Business Analyst MBA (FP)",
+      "slug": "business+analyst+mba",
+      "ats": "linkedin"
+    },
+    {
+      "name": "LinkedIn — Financial Analyst MBA (FP)",
+      "slug": "financial+analyst+mba",
+      "ats": "linkedin"
+    },
+    {
+      "name": "LinkedIn — HR Management Trainee (FP)",
+      "slug": "hr+management+trainee",
+      "ats": "linkedin"
+    },
+    {
+      "name": "Naukri — Management Trainee MBA (FP)",
+      "slug": "management-trainee-mba",
+      "ats": "naukri"
+    },
+    {
+      "name": "Naukri — MBA Fresher (FP)",
+      "slug": "mba-fresher",
+      "ats": "naukri"
+    },
+    {
+      "name": "Naukri — Associate Product Manager (FP)",
+      "slug": "associate-product-manager",
+      "ats": "naukri"
+    },
+    {
+      "name": "Naukri — Associate Consultant (FP)",
+      "slug": "associate-consultant",
+      "ats": "naukri"
+    },
+    {
+      "name": "Naukri — Assistant Brand Manager (FP)",
+      "slug": "assistant-brand-manager",
+      "ats": "naukri"
+    },
+    {
+      "name": "Naukri — Business Analyst MBA (FP)",
+      "slug": "business-analyst-mba",
+      "ats": "naukri"
+    },
+    {
+      "name": "Naukri — Finance Management Trainee (FP)",
+      "slug": "finance-management-trainee",
+      "ats": "naukri"
+    },
+    {
+      "name": "Naukri — Supply Chain Management Trainee (FP)",
+      "slug": "supply-chain-management-trainee",
+      "ats": "naukri"
+    },
+    {
+      "name": "Naukri — HR Management Trainee (FP)",
+      "slug": "hr-management-trainee",
+      "ats": "naukri"
+    },
+    {
+      "name": "Indeed — Management Trainee MBA (FP)",
+      "slug": "management+trainee+mba",
+      "ats": "indeed"
+    },
+    {
+      "name": "Indeed — MBA Leadership Program (FP)",
+      "slug": "mba+leadership+program",
+      "ats": "indeed"
+    },
+    {
+      "name": "Indeed — Associate Product Manager (FP)",
+      "slug": "associate+product+manager",
+      "ats": "indeed"
+    },
+    {
+      "name": "Indeed — Associate Consultant MBA (FP)",
+      "slug": "associate+consultant+mba",
+      "ats": "indeed"
+    },
+    {
+      "name": "Indeed — Business Analyst MBA (FP)",
+      "slug": "business+analyst+mba",
+      "ats": "indeed"
+    },
+    {
+      "name": "Unstop Jobs — Management Trainee (FP)",
+      "slug": "jobs:management-trainee",
+      "ats": "unstop",
+      "opportunity": "jobs"
+    },
+    {
+      "name": "Unstop Jobs — MBA (FP)",
+      "slug": "jobs:mba",
+      "ats": "unstop",
+      "opportunity": "jobs"
+    },
+    {
+      "name": "Unstop Jobs — Leadership Program (FP)",
+      "slug": "jobs:leadership-program",
+      "ats": "unstop",
+      "opportunity": "jobs"
+    },
+    {
+      "name": "Unstop Jobs — Associate Product Manager (FP)",
+      "slug": "jobs:associate-product-manager",
+      "ats": "unstop",
+      "opportunity": "jobs"
+    },
+    {
+      "name": "Unstop Jobs — Consulting (FP)",
+      "slug": "jobs:consulting",
+      "ats": "unstop",
+      "opportunity": "jobs"
+    },
+    {
+      "name": "Unstop Jobs — Finance (FP)",
+      "slug": "jobs:finance",
+      "ats": "unstop",
+      "opportunity": "jobs"
+    },
+    {
+      "name": "Unstop Jobs — Marketing (FP)",
+      "slug": "jobs:marketing",
+      "ats": "unstop",
+      "opportunity": "jobs"
+    },
+    {
+      "name": "Unstop Jobs — Product Management (FP)",
+      "slug": "jobs:product-management",
+      "ats": "unstop",
+      "opportunity": "jobs"
+    },
+    {
+      "name": "Unstop Jobs — Business Analytics (FP)",
+      "slug": "jobs:business-analytics",
+      "ats": "unstop",
+      "opportunity": "jobs"
+    },
+    {
+      "name": "Unstop Jobs — Supply Chain (FP)",
+      "slug": "jobs:supply-chain",
+      "ats": "unstop",
+      "opportunity": "jobs"
+    },
+    {
+      "name": "Unstop Jobs — Human Resources (FP)",
+      "slug": "jobs:human-resources",
+      "ats": "unstop",
+      "opportunity": "jobs"
     }
   ]
 }

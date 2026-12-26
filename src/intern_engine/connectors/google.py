@@ -7,9 +7,15 @@ async def fetch(company: dict, net: Net) -> list[Job]:
     """Fetch jobs from Google Careers."""
     jobs: list[Job] = []
     
-    # We will search for 'intern' and 'apprentice' specifically to avoid 
-    # pulling 10,000 full time jobs, since Google's UI has pagination.
-    queries = ["intern", "apprentice"]
+    # Search for SIP intern terms plus MBA early-career FP queries.
+    queries = [
+        "intern",
+        "apprentice",
+        "management trainee",
+        "mba",
+        "leadership program",
+        "associate product manager",
+    ]
     
     # Scrapling is synchronous by default unless we wrap it in a thread.
     def fetch_sync(query):

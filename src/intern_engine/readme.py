@@ -159,16 +159,18 @@ def _select(records: list[dict], cfg: dict, label: str) -> list[dict]:
     # label first so an exact per-section override still wins, then the cycle,
     # then a global "default".
     cycle = label.split(" (")[0]
-    per_company = config.max_per_company(cfg)
+    per_company = config.max_per_company_per_track(cfg)
 
     if per_company > 0:
         ranked = sorted(records, key=_sort_key, reverse=True)
         if config.list_sort(cfg) == "priority":
             ranked.sort(key=priority.sort_tuple)
-        seen: dict[str, int] = {}
+        seen: dict[tuple[str, str], int] = {}
         kept: list[dict] = []
         for job in ranked:
-            key = quality.canonical_company_key(job.get("company") or "") or (job.get("company") or "").lower().strip()
+            ckey = quality.canonical_company_key(job.get("company") or "") or (job.get("company") or "").lower().strip()
+            track = job.get("track") or "SIP"
+            key = (ckey, track)
             if seen.get(key, 0) >= per_company:
                 continue
             seen[key] = seen.get(key, 0) + 1
@@ -214,7 +216,7 @@ def _group(records: list[dict], cycles: list[str], rolling_label: str = "Rolling
 
 
 def generate(store_data: dict, stats: dict | None = None) -> dict:
-    """Render README.md, data/internships.csv, and data/hiring_companies.csv."""
+    """Render README.md, data/internships.csv, data/fulltime.csv, and data/hiring_companies.csv."""
     cfg = config.load_config()
     cycle_list = config.cycles(cfg)
     rolling_label = config.rolling_label(cfg)
@@ -239,8 +241,11 @@ def generate(store_data: dict, stats: dict | None = None) -> dict:
             f"company_filter: {len(open_jobs)}/{before} roles match companies.txt"
         )
 
+    sip_jobs = [j for j in open_jobs if (j.get("track") or "SIP") == "SIP"]
+    fp_jobs = [j for j in open_jobs if (j.get("track") or "SIP") == "FP"]
+
     sections = _group(
-        open_jobs,
+        sip_jobs,
         cycle_list,
         rolling_label=rolling_label,
         split_remote=config.want_remote(cfg),
@@ -250,15 +255,18 @@ def generate(store_data: dict, stats: dict | None = None) -> dict:
 
     lines = [
         '<div align="center">',
-        "  <h1>\U0001f1ee\U0001f1f3 India MBA Summer Internships</h1>",
+        "  <h1>\U0001f1ee\U0001f1f3 India MBA SIP &amp; Final Placement Radar</h1>",
         "  <p><strong>Self-updating engine tracking MBA Summer Internships (SIP), "
-        "Management Trainee roles, and Live Projects across India.</strong></p>",
+        "Live Projects, and Final Placements (FP / Early-Career) across India.</strong></p>",
         "  <p>",
         f'    <a href="{dash_url}">',
         '      <img src="https://img.shields.io/badge/Live_Dashboard-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="Live Dashboard" />',
         "    </a>",
         f'    <a href="https://github.com/{repo}/blob/main/data/hiring_companies.csv">',
-        '      <img src="https://img.shields.io/badge/PlaceCom_Calling_DB-16a34a?style=for-the-badge" alt="Hiring Companies CSV" />',
+        '      <img src="https://img.shields.io/badge/Hiring_Companies_DB-16a34a?style=for-the-badge" alt="Hiring Companies CSV" />',
+        "    </a>",
+        f'    <a href="https://github.com/{repo}/blob/main/data/fulltime.csv">',
+        '      <img src="https://img.shields.io/badge/Full_Time_FP_CSV-0f766e?style=for-the-badge" alt="Full Time FP CSV" />',
         "    </a>",
         f'    <a href="https://{owner.lower()}.github.io/{name}/api/jobs.json">',
         '      <img src="https://img.shields.io/badge/JSON_API-007ACC?style=for-the-badge&logo=json&logoColor=white" alt="JSON API" />',
@@ -268,7 +276,8 @@ def generate(store_data: dict, stats: dict | None = None) -> dict:
         "    </a>",
         "  </p>",
         "  <p>",
-        f'    <img src="https://img.shields.io/badge/Open%20Roles-{len(open_jobs)}-6366f1?style=for-the-badge" alt="Open Roles" />',
+        f'    <img src="https://img.shields.io/badge/SIP%20Roles-{len(sip_jobs)}-124534?style=for-the-badge" alt="SIP Roles" />',
+        f'    <img src="https://img.shields.io/badge/FP%20Roles-{len(fp_jobs)}-1d4ed8?style=for-the-badge" alt="FP Roles" />',
         f'    <img src="https://img.shields.io/badge/Companies-{_company_count()}-22c55e?style=for-the-badge" alt="Companies" />',
         "    <img src=\"https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge\" alt=\"Updates\" />",
         "  </p>",
@@ -277,34 +286,26 @@ def generate(store_data: dict, stats: dict | None = None) -> dict:
         "",
         "---",
         "",
+        "## Summer Internships (SIP)",
+        "",
     ]
 
     inferred_count = 0
-    for label, jobs in sections.items():
-        if not jobs:
-            continue
-        jobs = _select(jobs, cfg, label)
-        if not jobs:
-            continue
-        lines.append(f"## {_cell(label)} <kbd>{len(jobs)} open</kbd>")
-        lines.append("")
-        if label == GLOBAL_SECTION:
-            # Said in the page, not left for the reader to infer from a location
-            # column: on that board "remote" means remote within the employer's
-            # own country, so eligibility is not implied by appearing here.
-            lines.append(
-                "> Remote internships at US venture-backed companies. **Remote "
-                "means remote within the employer's country** — nearly all of "
-                "these are US-only and need US work authorisation. Listed "
-                "separately so they are never mistaken for India-open roles."
-            )
+
+    def _render_table(rows: list[dict], heading: str | None = None, note: str | None = None) -> None:
+        nonlocal inferred_count
+        if heading:
+            lines.append(f"### {_cell(heading)} <kbd>{len(rows)} open</kbd>")
+            lines.append("")
+        if note:
+            lines.append(note)
             lines.append("")
         lines.append(
             "| \U0001f3e2 Company | \U0001f4bc Role | \U0001f3f7\ufe0f Category "
             "| \U0001f4b0 Pay & Specs | \U0001f4cd Location | \U0001f4c5 Posted | \U0001f517 Apply |"
         )
         lines.append("|---|---|---|---|---|---|:---:|")
-        for job in jobs:
+        for job in rows:
             url = job.get("url") or ""
             apply_link = f"[Apply ↗]({url})" if url else "—"
             tilde = " <sup>~</sup>" if job.get("season_inferred") else ""
@@ -312,12 +313,12 @@ def generate(store_data: dict, stats: dict | None = None) -> dict:
             if job.get("season_inferred"):
                 inferred_count += 1
             specs = _specs(job) or "—"
-            skills = _skill_tags(job)
+            skills_str = _skill_tags(job)
             src_tag = config.source_bucket(job.get("source"))
             dur = job.get("duration") or filters.detect_duration(
                 job.get("title", ""), job.get("season", "")
             )
-            dur_note = f" `{dur}`" if dur and dur != "Summer SIP" else ""
+            dur_note = f" `{dur}`" if dur and dur not in ("Summer SIP", "Full-Time") else ""
             lines.append(
                 f"| **{_cell(job.get('company', ''))}** "
                 f"| {_cell(job.get('title', ''))}{tilde}{flag}{dur_note} "
@@ -325,11 +326,35 @@ def generate(store_data: dict, stats: dict | None = None) -> dict:
                 f"| {specs} | {_cell(_short_location(job.get('location', '')))} "
                 f"| {_pretty_date(job)} | {apply_link} |"
             )
-            # Skills ride under the role rather than in their own column: a
-            # separate one pushes the apply link off the right edge, and the
-            # role title is what the eye tracks down the column anyway.
-            if skills:
-                lines.append(f"| | <sub>{skills}</sub> ||||||")
+            if skills_str:
+                lines.append(f"| | <sub>{skills_str}</sub> ||||||")
+        lines.append("")
+
+    for label, jobs in sections.items():
+        if not jobs:
+            continue
+        selected = _select(jobs, cfg, label)
+        if not selected:
+            continue
+        note = None
+        if label == GLOBAL_SECTION:
+            note = (
+                "> Remote internships at US venture-backed companies. **Remote "
+                "means remote within the employer's country** — nearly all of "
+                "these are US-only and need US work authorisation. Listed "
+                "separately so they are never mistaken for India-open roles."
+            )
+        _render_table(selected, heading=label, note=note)
+
+    lines.append("---")
+    lines.append("")
+    lines.append("## Final Placements (FP) — Campus & Early-Career (0–3 Yrs)")
+    lines.append("")
+    if fp_jobs:
+        fp_selected = _select(fp_jobs, cfg, "Final Placements (India)")
+        _render_table(fp_selected)
+    else:
+        lines.append("_No Final Placement roles matched in the current snapshot._")
         lines.append("")
 
     if inferred_count:
@@ -418,13 +443,14 @@ def generate(store_data: dict, stats: dict | None = None) -> dict:
             "",
             "## Scope",
             "",
-            "- **Roles:** MBA Summer Internships, Management Trainees & Live Projects across 9 domains "
+            "- **Roles:** MBA Summer Internships (SIP), Live Projects, and Final Placements / "
+            "Early-Career roles (0–3 yrs) across 9 domains "
             "(Consulting & Strategy, Finance & Markets, Product Management, Marketing & Brand, "
             "Sales & Growth, Operations & Supply Chain, HR & People, General Management, Business Analytics)",
             "- **Region:** India (strictly India-located roles)",
-            f"- **Cycles:** {', '.join(cycle_list)}, {rolling_label}",
-            "- **PlaceCom Outputs:** [`data/hiring_companies.csv`](data/hiring_companies.csv) (deduplicated outreach sheet) "
-            "& [`data/internships.csv`](data/internships.csv)",
+            f"- **Cycles:** {', '.join(cycle_list)}, {rolling_label}, Full-Time (2027)",
+            "- **CSV Exports:** [`data/hiring_companies.csv`](data/hiring_companies.csv) (deduplicated company tracker), "
+            "[`data/internships.csv`](data/internships.csv) (SIP), & [`data/fulltime.csv`](data/fulltime.csv) (FP)",
             "",
             "## Platforms polled",
             "",
@@ -453,11 +479,14 @@ def generate(store_data: dict, stats: dict | None = None) -> dict:
     with open(paths.README_PATH, "w", encoding="utf-8") as f:
         f.write("\n".join(lines))
 
-    _write_csv(open_jobs)
+    _write_csv(sip_jobs)
+    _write_fulltime_csv(fp_jobs)
     hiring_companies_count = _write_hiring_companies_csv(open_jobs)
 
     return {
         "open": len(open_jobs),
+        "sip": len(sip_jobs),
+        "fp": len(fp_jobs),
         "companies": _company_count(),
         "hiring_companies": hiring_companies_count,
     }
@@ -606,19 +635,72 @@ def _write_csv(jobs: list[dict]) -> None:
         f.write(buf.getvalue())
 
 
+def _write_fulltime_csv(jobs: list[dict]) -> None:
+    """Write FP-only roles (data/fulltime.csv) including parsed CTC bounds."""
+    buf = io.StringIO()
+    writer = csv.writer(buf)
+    writer.writerow(
+        [
+            "Company",
+            "Source/ATS Type",
+            "Signal Tier",
+            "Title",
+            "Domain",
+            "Location",
+            "CTC",
+            "CTC Min (LPA)",
+            "CTC Max (LPA)",
+            "Est. CTC",
+            "Degree",
+            "Experience",
+            "Skills",
+            "Posted",
+            "First Seen",
+            "URL",
+        ]
+    )
+    for job in jobs:
+        skills_val = job.get("skills")
+        if isinstance(skills_val, list):
+            skills_val = "; ".join(skills_val)
+        writer.writerow(
+            [
+                job.get("company") or "",
+                config.source_type_label(job.get("source")),
+                job.get("signal_tier")
+                or priority.signal_tier(job.get("company", ""), job.get("source")),
+                job.get("title") or "",
+                job.get("category") or "",
+                job.get("location") or "",
+                job.get("salary") or job.get("stipend") or "",
+                "" if job.get("ctc_min_lpa") is None else job.get("ctc_min_lpa"),
+                "" if job.get("ctc_max_lpa") is None else job.get("ctc_max_lpa"),
+                job.get("estimated_ctc") or "",
+                job.get("degree") or "",
+                job.get("experience") or "",
+                skills_val or "",
+                (job.get("posted_at") or "")[:10],
+                job.get("first_seen_at") or "",
+                job.get("url") or "",
+            ]
+        )
+    os.makedirs(os.path.dirname(paths.FULLTIME_CSV_PATH), exist_ok=True)
+    with open(paths.FULLTIME_CSV_PATH, "w", encoding="utf-8", newline="") as f:
+        f.write(buf.getvalue())
+
+
 def _company_group_key(name: str) -> str:
-    """Fold company names for deduplicating PlaceCom calling-DB rows."""
+    """Fold company names for deduplicating hiring company rows."""
     key = quality.canonical_company_key(name)
     return key or _norm(name) or (name or "").strip().lower()
 
 
 def linkedin_hr_search_url(company: str) -> str:
-    """One-click LinkedIn People search for Campus Recruiting / Talent Acquisition in India."""
-    encoded = urllib.parse.quote_plus((company or "").strip())
-    return (
-        f"https://www.linkedin.com/search/results/people/"
-        f"?keywords={encoded}+Campus+Recruiting+OR+Talent+Acquisition+India"
-    )
+    """One-click company-scoped LinkedIn People search for Campus Recruiting / TA in India."""
+    clean = (company or "").replace('"', "").strip()
+    query = f'"{clean}" ("Campus" OR "University Recruiting" OR "Talent Acquisition" OR "HRBP") India'
+    encoded = urllib.parse.quote(query)
+    return f"https://www.linkedin.com/search/results/people/?keywords={encoded}"
 
 
 def _best_benchmark(company: str, jobs: list[dict]) -> str:
@@ -651,6 +733,16 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
     for key, group in grouped.items():
         direct_jobs = [j for j in group if not config.is_portal_source(j.get("source"))]
         portal_jobs = [j for j in group if config.is_portal_source(j.get("source"))]
+        sip_group = [j for j in group if (j.get("track") or "SIP") == "SIP"]
+        fp_group = [j for j in group if (j.get("track") or "SIP") == "FP"]
+
+        if sip_group and fp_group:
+            tracks_label = "SIP + FP"
+        elif fp_group:
+            tracks_label = "FP"
+        else:
+            tracks_label = "SIP"
+
         name_pool = direct_jobs or group
         raw_display = min(
             (unescape(str(j.get("company") or "")).strip() for j in name_pool if j.get("company")),
@@ -673,26 +765,52 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
                 src_labels.append(lbl)
 
         domains = sorted({unescape(str(j.get("category") or "")).strip() for j in group if j.get("category")})
+        sip_domains = sorted({unescape(str(j.get("category") or "")).strip() for j in sip_group if j.get("category")})
+        fp_domains = sorted({unescape(str(j.get("category") or "")).strip() for j in fp_group if j.get("category")})
         cycles = sorted({str(j.get("season") or "").strip() for j in group if j.get("season")})
-        cities: list[str] = []
-        for j in group:
-            raw_loc = unescape((j.get("location") or "").strip())
-            for part in re.split(r"[;|/]", raw_loc):
-                c = part.strip()
-                if c and c != "—" and c not in cities:
-                    cities.append(c)
+
+        def _extract_cities(pool: list[dict]) -> list[str]:
+            out: list[str] = []
+            for j in pool:
+                raw_loc = unescape((j.get("location") or "").strip())
+                for part in re.split(r"[;|/]", raw_loc):
+                    c = part.strip()
+                    if c and c != "—" and c not in out:
+                        out.append(c)
+            return out
+
+        cities = _extract_cities(group)
+        sip_cities = _extract_cities(sip_group)
+        fp_cities = _extract_cities(fp_group)
 
         stipend = _best_benchmark(display_name, group)
+        sip_pay = _best_benchmark(display_name, sip_group) if sip_group else ""
+        fp_pay = _best_benchmark(display_name, fp_group) if fp_group else ""
 
         ordered = sorted(
             group,
             key=lambda r: (
                 0 if not config.is_portal_source(r.get("source")) else 1,
+                int(r.get("signal_tier") or priority.signal_tier(r.get("company", ""), r.get("source"))),
                 -(int((r.get("posted_at") or "0000-00-00")[:10].replace("-", "")) if re.match(r"^\d{4}-\d{2}-\d{2}", (r.get("posted_at") or "")[:10]) else 0),
             ),
         )
+        top_titles: list[str] = []
+        for r in ordered:
+            t = unescape((r.get("title") or "").strip())
+            if t and t not in top_titles:
+                top_titles.append(t)
+            if len(top_titles) >= 3:
+                break
+
         sample_url = next((j.get("url") or "" for j in ordered if j.get("url")), "")
+        sip_url = next((j.get("url") or "" for j in ordered if (j.get("track") or "SIP") == "SIP" and j.get("url")), "")
+        fp_url = next((j.get("url") or "" for j in ordered if (j.get("track") or "SIP") == "FP" and j.get("url")), "")
         hr_url = linkedin_hr_search_url(display_name)
+        best_tier = min(
+            int(j.get("signal_tier") or priority.signal_tier(display_name, j.get("source")))
+            for j in group
+        )
 
         first_seen_dates = [
             (j.get("first_seen_at") or "")[:10]
@@ -703,6 +821,8 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
 
         sort_meta = (
             0 if direct_jobs else 1,
+            0 if tracks_label == "SIP + FP" else 1,
+            best_tier,
             priority.rank(display_name),
             -len(group),
             display_name.lower(),
@@ -716,13 +836,27 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
                     "source_type": coarse_type,
                     "source_detail": "; ".join(src_labels),
                     "is_direct": bool(direct_jobs),
+                    "signal_tier": best_tier,
+                    "tracks": tracks_label,
+                    "sip_count": len(sip_group),
+                    "fp_count": len(fp_group),
                     "active_roles": len(group),
+                    "top_roles": "; ".join(top_titles),
                     "domains": domains,
+                    "sip_domains": sip_domains,
+                    "fp_domains": fp_domains,
                     "cycles": cycles,
                     "cities": cities or ["India"],
+                    "sip_cities": sip_cities or (["India"] if sip_group else []),
+                    "fp_cities": fp_cities or (["India"] if fp_group else []),
                     "stipend": stipend,
+                    "sip_pay": sip_pay,
+                    "fp_pay": fp_pay,
                     "sample_url": sample_url,
+                    "sip_url": sip_url,
+                    "fp_url": fp_url,
                     "linkedin_hr_search_url": hr_url,
+                    "find_hr_url": hr_url,
                     "first_seen": first_seen,
                 },
             )
@@ -733,7 +867,7 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
 
 
 def _write_hiring_companies_csv(jobs: list[dict]) -> int:
-    """Write deduplicated data/hiring_companies.csv for PlaceCom outreach."""
+    """Write deduplicated data/hiring_companies.csv for outreach tracking."""
     companies = build_hiring_companies(jobs)
 
     buf = io.StringIO()
@@ -741,14 +875,19 @@ def _write_hiring_companies_csv(jobs: list[dict]) -> int:
     writer.writerow(
         [
             "Company",
+            "Tracks",
+            "SIP_Count",
+            "FP_Count",
+            "Signal_Tier",
             "source_type",
             "Source/ATS Detail",
             "Active MBA Roles Count",
+            "Top_Roles",
             "Domains",
             "Cities",
             "Stipend/Benchmark",
             "Sample Role URL",
-            "linkedin_hr_search_url",
+            "Find_HR_URL",
             "First Seen Date",
         ]
     )
@@ -758,14 +897,19 @@ def _write_hiring_companies_csv(jobs: list[dict]) -> int:
         writer.writerow(
             [
                 c["company"],
+                c["tracks"],
+                c["sip_count"],
+                c["fp_count"],
+                c["signal_tier"],
                 c["source_type"],
                 c["source_detail"],
                 c["active_roles"],
+                c["top_roles"],
                 "; ".join(c["domains"]),
                 cities_str or "India",
                 c["stipend"],
                 c["sample_url"],
-                c["linkedin_hr_search_url"],
+                c["find_hr_url"],
                 c["first_seen"],
             ]
         )

@@ -25,6 +25,7 @@ Three things this connector gets right that a naive one does not:
 
 from __future__ import annotations
 
+import asyncio
 import re
 from datetime import UTC, datetime, timedelta
 
@@ -41,6 +42,7 @@ _DAYS_AGO = re.compile(r"(\d+)\s*\+?\s*days?\s+ago", re.IGNORECASE)
 
 _PAGE_SIZE = 20  # hard server-side cap per request
 _MAX_JOBS = 100  # intern-search results beyond this are noise
+_FP_QUERIES = ("management trainee", "mba", "leadership program", "associate product manager")
 
 # Only used for the handful of registry rows that never recorded a data centre.
 _FALLBACK_DCS = ("wd5", "wd1", "wd3")
@@ -91,14 +93,14 @@ def _location(posting: dict) -> str:
     return str(locs).strip() or "—"
 
 
-def _body(offset: int) -> dict:
+def _body(offset: int, search_text: str = "intern") -> dict:
     return {
         "appliedFacets": {},
         "limit": _PAGE_SIZE,
         "offset": offset,
-        # Ask the board for interns. Without this the endpoint returns the
-        # entire tenant and we download thousands of roles to discard them.
-        "searchText": "intern",
+        # Ask the board for focused campus/early-career terms instead of downloading
+        # thousands of unrelated full-time roles across dozens of pages.
+        "searchText": search_text,
     }
 
 
@@ -114,10 +116,10 @@ async def fetch(company: dict, net: Net) -> list[Job]:
     dc = company.get("wd") or company.get("dc")
     candidates = [dc] if dc else list(_FALLBACK_DCS)
 
-    async def _first_page(api_url: str) -> dict | None:
+    async def _first_page(url: str) -> dict | None:
         """Return page 1, or None when this endpoint is not a live board."""
         try:
-            data = await net.post_json(api_url, json=_body(0), headers=HEADERS)
+            data = await net.post_json(url, json=_body(0, "intern"), headers=HEADERS, retries=1)
         except Exception:
             return None
         return data if isinstance(data, dict) and "jobPostings" in data else None
@@ -133,13 +135,18 @@ async def fetch(company: dict, net: Net) -> list[Job]:
         return []
 
     jobs: list[Job] = []
+    seen_ids: set[str] = set()
 
     def _parse(data: dict) -> None:
         for posting in data.get("jobPostings", []):
             path = posting.get("externalPath") or ""
+            jid = f"workday:{tenant}:{path or posting.get('title')}"
+            if jid in seen_ids:
+                continue
+            seen_ids.add(jid)
             jobs.append(
                 Job(
-                    id=f"workday:{tenant}:{path or posting.get('title')}",
+                    id=jid,
                     source="workday",
                     company=company["name"],
                     company_slug=tenant,
@@ -151,12 +158,11 @@ async def fetch(company: dict, net: Net) -> list[Job]:
             )
 
     _parse(first)
-    if len(jobs) >= _MAX_JOBS:
-        return jobs[:_MAX_JOBS]
-
     for offset in range(_PAGE_SIZE, _MAX_JOBS, _PAGE_SIZE):
+        if len(first.get("jobPostings", [])) < _PAGE_SIZE and offset == _PAGE_SIZE:
+            break
         try:
-            data = await net.post_json(api_url, json=_body(offset), headers=HEADERS)
+            data = await net.post_json(api_url, json=_body(offset, "intern"), headers=HEADERS)
         except Exception:
             break
         postings = data.get("jobPostings", [])
@@ -164,4 +170,13 @@ async def fetch(company: dict, net: Net) -> list[Job]:
         if len(postings) < _PAGE_SIZE:
             break
 
-    return jobs[:_MAX_JOBS]
+    # Lightweight single-page FP campus queries run concurrently on the live endpoint.
+    fp_results = await asyncio.gather(
+        *(net.post_json(api_url, json=_body(0, q), headers=HEADERS, retries=0) for q in _FP_QUERIES),
+        return_exceptions=True,
+    )
+    for res in fp_results:
+        if isinstance(res, dict) and "jobPostings" in res:
+            _parse(res)
+
+    return jobs[: _MAX_JOBS + (_PAGE_SIZE * len(_FP_QUERIES))]

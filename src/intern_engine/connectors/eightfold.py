@@ -49,35 +49,49 @@ async def fetch(company: dict, net: Net) -> list[Job]:
     host = company["host"]
     url = f"https://{host}/api/apply/v2/jobs"
 
-    jobs: list[Job] = []
-    start = 0
-    while start < _MAX:
-        params = {
-            "domain": company.get("domain", ""),
-            "query": "intern",
-            "num": _PAGE,
-            "start": start,
-            "sort_by": "timestamp",
-        }
-        data = await net.get_json(url, params=params, headers=_BROWSER_HEADERS)
-        positions = data.get("positions") or []
-        for p in positions:
-            external = p.get("id") or p.get("ats_job_id") or p.get("display_job_id")
-            job_url = p.get("canonicalPositionUrl") or f"https://{host}/careers"
-            jobs.append(
-                Job(
-                    id=f"eightfold:{slug}:{external}",
-                    source="eightfold",
-                    company=company["name"],
-                    company_slug=slug,
-                    title=(p.get("name") or "").strip(),
-                    location=_location(p),
-                    url=job_url,
-                    posted_at=_posted(p.get("t_create")),
-                    description=p.get("job_description") or None,
+    raw_jobs: list[Job] = []
+    queries = (
+        ("intern", _MAX),
+        ("management trainee", 50),
+        ("mba", 50),
+        ("leadership program", 50),
+        ("associate product manager", 50),
+    )
+    for q_text, max_q in queries:
+        start = 0
+        while start < max_q:
+            params = {
+                "domain": company.get("domain", ""),
+                "query": q_text,
+                "num": min(_PAGE, max_q),
+                "start": start,
+                "sort_by": "timestamp",
+            }
+            try:
+                data = await net.get_json(url, params=params, headers=_BROWSER_HEADERS, retries=1)
+            except Exception:
+                break
+            positions = data.get("positions") or []
+            if not positions:
+                break
+            for p in positions:
+                external = p.get("id") or p.get("ats_job_id") or p.get("display_job_id")
+                job_url = p.get("canonicalPositionUrl") or f"https://{host}/careers"
+                raw_jobs.append(
+                    Job(
+                        id=f"eightfold:{slug}:{external}",
+                        source="eightfold",
+                        company=company["name"],
+                        company_slug=slug,
+                        title=(p.get("name") or "").strip(),
+                        location=_location(p),
+                        url=job_url,
+                        posted_at=_posted(p.get("t_create")),
+                        description=p.get("job_description") or None,
+                    )
                 )
-            )
-        start += _PAGE
-        if len(positions) < _PAGE or start >= int(data.get("count") or 0):
-            break
-    return jobs
+            start += _PAGE
+            if len(positions) < min(_PAGE, max_q) or start >= int(data.get("count") or 0):
+                break
+    unique = {j.id: j for j in raw_jobs}
+    return list(unique.values())

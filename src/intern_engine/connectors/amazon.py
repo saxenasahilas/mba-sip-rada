@@ -12,7 +12,15 @@ from ..models import Job
 from ..net import Net
 
 URL = "https://www.amazon.jobs/en/search.json"
-_SEARCH_TERMS = ("intern", "internship", "apprentice")
+_SEARCH_TERMS = (
+    "intern",
+    "internship",
+    "apprentice",
+    "management trainee",
+    "mba",
+    "leadership program",
+    "associate product manager",
+)
 
 
 def _posted(text: str | None) -> str | None:

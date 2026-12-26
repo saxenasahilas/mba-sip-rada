@@ -38,6 +38,7 @@ from . import (
     paths,
     priority,
     quality,
+    skills,
     store,
 )
 from .connectors import (
@@ -123,8 +124,9 @@ CONNECTORS = {
     "indeed": indeed.fetch,
 }
 
-GLOBAL_CONCURRENCY = 32
+GLOBAL_CONCURRENCY = 64
 PER_HOST_CONCURRENCY = 8
+_PER_COMPANY_TIMEOUT = 30.0
 USER_AGENT = f"intern-engine-mba-india/2.0 (+https://github.com/{config.repo_slug()})"
 
 
@@ -139,7 +141,10 @@ async def _fetch_one(company: dict, net: Net):
     if fetch is None:
         return company, [], f"no connector for {company.get('ats')}"
     try:
-        return company, await fetch(company, net), None
+        jobs = await asyncio.wait_for(fetch(company, net), timeout=_PER_COMPANY_TIMEOUT)
+        return company, jobs, None
+    except TimeoutError:
+        return company, [], f"TimeoutError: >{_PER_COMPANY_TIMEOUT:.0f}s"
     except Exception as exc:  # noqa: BLE001 — one bad endpoint must not stop a run
         return company, [], f"{type(exc).__name__}: {exc}"
 
@@ -165,12 +170,20 @@ async def _fetch_all(companies: list[dict], enrich_after):
         )
         workday_net = Net(workday_client, limiter) if workday_client else default_net
 
+        done = 0
+        total = len(companies)
+
         async def worker(company: dict):
+            nonlocal done
             net = (
                 workday_net if company.get("ats") in _PROXIED_ATS else default_net
             )
             async with gate:
-                return await _fetch_one(company, net)
+                res = await _fetch_one(company, net)
+            done += 1
+            if done % 1000 == 0 or done == total:
+                print(f"  progress: {done}/{total} fetched", flush=True)
+            return res
 
         try:
             results = await asyncio.gather(*(worker(c) for c in companies))
@@ -200,22 +213,23 @@ def _dedup(jobs: list) -> list:
             priority.rank(j.company),
         ),
     )
-    seen_titles: set[tuple[str, str]] = set()
-    direct_categories: set[tuple[str, str]] = set()
+    seen_titles: set[tuple[str, str, str]] = set()
+    direct_categories: set[tuple[str, str, str]] = set()
     unique = []
     for job in jobs:
         ckey = quality.canonical_company_key(job.company)
+        track = getattr(job, "track", "SIP") or "SIP"
         title_norm = re.sub(r"[^a-z0-9]+", "", html.unescape(job.title).lower())
-        tkey = (ckey, title_norm)
+        tkey = (ckey, track, title_norm)
         if tkey in seen_titles:
             continue
 
         is_direct = not config.is_portal_source(job.source)
-        cat_key = (ckey, (job.category or "").lower())
+        cat_key = (ckey, track, (job.category or "").lower())
         if is_direct:
             direct_categories.add(cat_key)
         elif cat_key in direct_categories:
-            # Drop portal duplicate when ATS Direct already covers (company, domain)
+            # Drop portal duplicate when ATS Direct already covers (company, track, domain)
             continue
 
         seen_titles.add(tkey)
@@ -226,6 +240,7 @@ def _dedup(jobs: list) -> list:
 def _keep_matching(results, cfg, blocklist, existing=None):
     """Classify every fetched role. Returns the kept roles plus run counters."""
     cycles = config.cycles(cfg)
+    enabled_tracks = set(config.tracks(cfg))
     scope = config.role_scope(cfg)
     rolling_label = config.rolling_label(cfg)
     restrict = config.restrict_region(cfg)
@@ -239,6 +254,7 @@ def _keep_matching(results, cfg, blocklist, existing=None):
     infer_age = config.infer_max_age_days(cfg)
     max_age = config.max_age_days(cfg)
     min_stipend = config.portal_min_stipend_inr(cfg)
+    min_fp_ctc = config.min_fp_ctc_lpa(cfg)
     cutoff = (
         (datetime.now(UTC) - timedelta(days=max_age)).strftime("%Y-%m-%d")
         if max_age
@@ -270,47 +286,74 @@ def _keep_matching(results, cfg, blocklist, existing=None):
             job.title = html.unescape(job.title or "").strip()
             if quality.is_blocked(job.company, blocklist):
                 continue
-            if not filters.is_internship(job.title):
-                continue
-            if scope == "tech":
-                if not filters.is_tech(job.title):
-                    continue
-            else:
-                if not filters.is_mba(
-                    job.title, job.description or "", job.stipend or job.salary
-                ):
-                    continue
-                if config.is_portal_source(job.source) and not filters.stipend_meets_floor(
-                    job.stipend or job.salary, min_stipend
-                ):
-                    continue
 
-            season = filters.detect_season(job.title, cycles)
-            inferred = False
-            if season is None:
-                if filters.states_explicit_year(job.title):
-                    # Names a year that is not a cycle we track (a 2026 role
-                    # while we follow Summer 2027). Let it go permanently
-                    # rather than re-deciding on every run.
-                    dropped_offcycle += 1
-                    continue
-                if scope == "mba" and filters.is_rolling_title(job.title):
-                    season = rolling_label
-                    inferred = False
+            track = filters.classify_track(
+                job.title,
+                description=job.description or "",
+                experience=job.experience or "",
+                salary=job.salary or "",
+                stipend=job.stipend or "",
+                role_scope=scope,
+            )
+            if not track or track not in enabled_tracks:
+                continue
+
+            is_portal = config.is_portal_source(job.source)
+            if scope == "mba":
+                if track == "SIP":
+                    if is_portal and not filters.stipend_meets_floor(
+                        job.stipend or job.salary, min_stipend
+                    ):
+                        continue
                 else:
-                    prior = existing.get(job.id) or {}
-                    prior_season = prior.get("season")
-                    if prior_season in cycles or prior_season == rolling_label:
-                        season = prior_season
-                        inferred = bool(prior.get("season_inferred"))
-                    elif infer:
-                        season = filters.infer_season(
-                            job.title, job.posted_at, cycles, infer_age
-                        )
-                        inferred = season is not None
-            if season is None:
-                season = rolling_label if scope == "mba" else "Term Unconfirmed"
-                inferred = True
+                    pay_blob = " ".join(
+                        p for p in (job.salary or "", job.stipend or "", job.description or "") if p
+                    )
+                    ctc_min, ctc_max, ctc_fmt = skills.parse_ctc_lpa(pay_blob)
+                    if ctc_min is not None:
+                        job.ctc_min_lpa = ctc_min
+                        job.ctc_max_lpa = ctc_max
+                        if not job.salary and ctc_fmt:
+                            job.salary = ctc_fmt
+                    if is_portal and not filters.ctc_meets_floor(
+                        job.salary or job.stipend,
+                        min_lpa=min_fp_ctc,
+                        ctc_max_lpa=job.ctc_max_lpa,
+                    ):
+                        continue
+
+            if track == "FP":
+                season = "Full-Time (2027)"
+                inferred = False
+                if filters.states_explicit_year(job.title):
+                    years = [int(y) for y in filters._YEAR_RE.findall(job.title)]
+                    if years and max(years) < datetime.now(UTC).year:
+                        dropped_offcycle += 1
+                        continue
+            else:
+                season = filters.detect_season(job.title, cycles)
+                inferred = False
+                if season is None:
+                    if filters.states_explicit_year(job.title):
+                        dropped_offcycle += 1
+                        continue
+                    if scope == "mba" and filters.is_rolling_title(job.title):
+                        season = rolling_label
+                        inferred = False
+                    else:
+                        prior = existing.get(job.id) or {}
+                        prior_season = prior.get("season")
+                        if prior_season in cycles or prior_season == rolling_label:
+                            season = prior_season
+                            inferred = bool(prior.get("season_inferred"))
+                        elif infer:
+                            season = filters.infer_season(
+                                job.title, job.posted_at, cycles, infer_age
+                            )
+                            inferred = season is not None
+                if season is None:
+                    season = rolling_label if scope == "mba" else "Term Unconfirmed"
+                    inferred = True
 
             if restrict:
                 in_region = filters.region_ok(
@@ -322,9 +365,6 @@ def _keep_matching(results, cfg, blocklist, existing=None):
                     source=job.source,
                 )
                 if not in_region:
-                    # A role with a real location outside the configured
-                    # regions is only worth keeping when the user asked for
-                    # them explicitly.
                     if not international or not job.location:
                         continue
 
@@ -332,12 +372,17 @@ def _keep_matching(results, cfg, blocklist, existing=None):
             if cutoff and posted_day and posted_day < cutoff:
                 continue
 
+            job.track = track
             job.season = season
             job.season_inferred = inferred
             job.category = filters.categorize(job.title, role_scope=scope)
             job.source_type = config.source_bucket(job.source)
             job.signal_tier = priority.signal_tier(job.company, job.source)
-            job.duration = filters.detect_duration(job.title, season, job.description or "")
+            job.duration = (
+                "Full-Time"
+                if track == "FP"
+                else filters.detect_duration(job.title, season, job.description or "")
+            )
             kept.append(job)
 
     return kept, succeeded, errors, errors_by_ats, dropped_no_year, dropped_offcycle
@@ -378,7 +423,7 @@ async def _enrich_stage(results, net: Net, workday_net: Net):
         # Correct the inferred bucket and clear the flag when it does.
         cycles = config.cycles(cfg)
         for job in kept:
-            if not job.season_inferred:
+            if job.track != "SIP" or not job.season_inferred:
                 continue
             from_text = filters.detect_season_from_description(
                 job.description or "", cycles
@@ -388,22 +433,53 @@ async def _enrich_stage(results, net: Net, workday_net: Net):
                 job.season_inferred = False
 
     # Post-enrichment anti-noise check (catches unpaid/telecalling/field-sales
-    # revealed only inside the full JD or extracted stipend), portal stipend
+    # or 4+ yr experience revealed only inside the full JD), portal stipend/CTC
     # floor enforcement, duration backfill, and US-only USD hourly remote drop.
     if config.role_scope(cfg) == "mba":
         wants_us = config.want_us(cfg)
         min_stipend = config.portal_min_stipend_inr(cfg)
+        min_fp_ctc = config.min_fp_ctc_lpa(cfg)
         filtered_kept = []
         for job in kept:
-            if filters.is_noise(job.title, job.description or "", job.stipend or job.salary):
+            re_track = filters.classify_track(
+                job.title,
+                description=job.description or "",
+                experience=job.experience or "",
+                salary=job.salary or "",
+                stipend=job.stipend or "",
+                role_scope="mba",
+            )
+            if not re_track:
                 continue
-            if config.is_portal_source(job.source) and not filters.stipend_meets_floor(
-                job.stipend or job.salary, min_stipend
-            ):
-                continue
+            job.track = re_track
+            is_portal = config.is_portal_source(job.source)
+            if job.track == "SIP":
+                if is_portal and not filters.stipend_meets_floor(
+                    job.stipend or job.salary, min_stipend
+                ):
+                    continue
+                job.duration = filters.detect_duration(job.title, job.season, job.description or "")
+            else:
+                pay_blob = " ".join(
+                    p for p in (job.salary or "", job.stipend or "", job.description or "") if p
+                )
+                ctc_min, ctc_max, ctc_fmt = skills.parse_ctc_lpa(pay_blob)
+                if ctc_min is not None:
+                    job.ctc_min_lpa = ctc_min
+                    job.ctc_max_lpa = ctc_max
+                    if not job.salary and ctc_fmt:
+                        job.salary = ctc_fmt
+                if is_portal and not filters.ctc_meets_floor(
+                    job.salary or job.stipend,
+                    min_lpa=min_fp_ctc,
+                    ctc_max_lpa=job.ctc_max_lpa,
+                ):
+                    continue
+                job.season = "Full-Time (2027)"
+                job.season_inferred = False
+                job.duration = "Full-Time"
             if not wants_us and not filters.is_india(job.location) and job.salary and "/hr" in job.salary and "$" in job.salary:
                 continue
-            job.duration = filters.detect_duration(job.title, job.season, job.description or "")
             filtered_kept.append(job)
         kept = filtered_kept
 
@@ -639,6 +715,7 @@ def run_update() -> tuple[dict, dict, list[str]]:
         "errors_by_source": dict(errors_by_ats),
         "fetch_success_rate": round(len(succeeded) / max(attempted, 1), 3),
         "roles_matched": len(kept),
+        "roles_by_track": dict(Counter(j.track for j in kept)),
         "roles_cycle_inferred": sum(1 for j in kept if j.season_inferred),
         "dropped_no_year_in_title": dropped_no_year,
         "dropped_offcycle_by_text": dropped_offcycle,

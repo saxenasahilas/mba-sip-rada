@@ -9,26 +9,75 @@ from __future__ import annotations
 import re
 from datetime import UTC, datetime
 
-# --- internship detection (whole words, never substrings) --------------------
+# --- internship & track detection (whole words, never substrings) -----------
 _INTERN_RE = re.compile(
     r"\b("
     r"intern|interns|internship|internships|co[\s-]?op|"
-    r"trainee|management\s+trainee|summer\s+trainee|"
-    r"summer\s+associate|summer\s+analyst|summer\s+fellow|"
-    r"apprentice|fellow|fellowship|live\s+project"
+    r"summer\s+trainee|summer\s+associate|summer\s+analyst|summer\s+fellow|"
+    r"apprentice|fellowship|live\s+project"
     r")\b",
     re.IGNORECASE,
 )
-# Hard senior titles that are never entry-level internships / MT roles.
-# Note: bare "manager" and "lead" are intentionally NOT here so MBA titles like
-# "Product Manager Intern", "Assistant Brand Manager Intern", "Category Manager
-# Intern", and "Management Trainee" pass cleanly. Recruiter/program-admin titles
-# ("Internship Program Manager", "Campus Recruiting Lead") are blocked below.
+_MT_LP_RE = re.compile(
+    r"\b("
+    r"management\s+trainee|\bmt\b|leadership\s+program|leadership\s+trainee|"
+    r"young\s+leader(?:s)?(?:\s+program)?|graduate\s+trainee"
+    r")\b",
+    re.IGNORECASE,
+)
+_EXPLICIT_INTERN_TITLE_RE = re.compile(
+    r"\b(intern|interns|internship|internships|summer)\b",
+    re.IGNORECASE,
+)
+_EXPLICIT_INTERN_DESC_RE = re.compile(
+    r"\b("
+    r"summer\s+intern(?:ship)?|internship\s+(?:program|programme|duration|opportunity|role)|"
+    r"as\s+an?\s+(?:summer\s+)?intern|this\s+is\s+an?\s+(?:2[\s-]?month|summer)\s+intern(?:ship)?|"
+    r"stipend\s*[:\-]"
+    r")\b",
+    re.IGNORECASE,
+)
+# Hard senior titles that are never entry-level internships.
 _HARD_SENIOR_RE = re.compile(
     r"\b("
     r"senior|sr\.?|staff|principal|director|vp|vice\s+president|"
-    r"chief|cxo|partner|avp|svp|evp|general\s+manager|\bgm\b|\bhead\b"
+    r"chief|cxo|partner|avp|svp|evp|general\s+manager|\bgm\b|\bdgm\b|\bhead\b"
     r")\b",
+    re.IGNORECASE,
+)
+# Strict seniority blocklist for MBA Final Placements (full-time early-career 0-3 yrs).
+# Uses whole-word matching so 'lead' does not match 'leadership'.
+_FP_SENIOR_RE = re.compile(
+    r"\b("
+    r"senior|sr\.?|staff|principal|lead|team\s+lead|tech\s+lead|"
+    r"head\s+of|\bhead\b|director|associate\s+director|managing\s+director|"
+    r"vp|vice\s+president|avp|svp|evp|\bgm\b|\bdgm\b|general\s+manager|"
+    r"chief|cxo|ceo|cfo|cmo|coo|cto|cio|chro|"
+    r"architect|partner|manager\s+ii|manager\s+iii|senior\s+manager"
+    r")\b",
+    re.IGNORECASE,
+)
+_FP_POSITIVE_RE = re.compile(
+    r"\b("
+    r"management\s+trainee|\bmt\b|leadership\s+program|leadership\s+trainee|"
+    r"young\s+leader(?:s)?|graduate\s+trainee|\bmba\b|\bpgdm\b|\bpgp\b|\bpgpm\b|"
+    r"associate\s+product\s+manager|\bapm\b|associate\s+consultant|"
+    r"junior\s+consultant|business\s+analyst|strategy\s+analyst|"
+    r"financial\s+analyst|investment\s+banking\s+analyst|brand\s+executive|"
+    r"assistant\s+brand\s+manager|\babm\b|\bhrbp\b|hr\s+executive|"
+    r"operations\s+executive|supply\s+chain\s+analyst|program\s+coordinator|"
+    r"category\s+executive|"
+    r"0\s*[-–to]+\s*[123]\s*(?:yrs?|years?)|1\s*[-–to]+\s*[23]\s*(?:yrs?|years?)"
+    r")\b",
+    re.IGNORECASE,
+)
+_FP_SENIOR_EXP_RE = re.compile(
+    r"(?:"
+    r"\b([4-9]|[12]\d)\s*(?:\+|to|-|–)\s*\d*\s*(?:years?|yrs?)\b|"
+    r"\b(?:min(?:imum)?|at\s+least|requires?)\s+([4-9]|[12]\d)\s*\+?\s*(?:years?|yrs?)\b|"
+    r"\b([4-9]|[12]\d)\s*\+?\s*(?:years?|yrs?)\s+(?:of\s+)?(?:relevant\s+|prior\s+|work\s+|industry\s+)?experience\b|"
+    r"\bexperience\s*(?:of|:)?\s*([4-9]|[12]\d)\s*(?:\+|to|-|–)?\s*\d*\s*(?:years?|yrs?)\b"
+    r")",
     re.IGNORECASE,
 )
 _RECRUITER_ADMIN_RE = re.compile(
@@ -190,7 +239,7 @@ _TITLE_GRAD_RE = re.compile(
     re.IGNORECASE,
 )
 _ROLLING_TITLE_RE = re.compile(
-    r"\b(live\s+project|management\s+trainee|rolling|off[\s-]?cycle)\b",
+    r"\b(live\s+project|rolling|off[\s-]?cycle)\b",
     re.IGNORECASE,
 )
 _LONG_DURATION_RE = re.compile(
@@ -278,14 +327,21 @@ def is_noise(title: str, description: str = "", stipend: str | None = None) -> b
     return False
 
 
-def is_internship(title: str) -> bool:
-    if not title or not _INTERN_RE.search(title):
+def is_internship(title: str, description: str = "") -> bool:
+    if not title:
         return False
     if _HARD_SENIOR_RE.search(title):
         return False
     if _RECRUITER_ADMIN_RE.search(title):
         return False
-    return True
+    # Management Trainee / Leadership Program route to FP unless intern/summer is explicit.
+    if _MT_LP_RE.search(title):
+        if _EXPLICIT_INTERN_TITLE_RE.search(title):
+            return True
+        if description and _EXPLICIT_INTERN_DESC_RE.search(description):
+            return True
+        return False
+    return bool(_INTERN_RE.search(title))
 
 
 def is_tech(title: str) -> bool:
@@ -302,6 +358,110 @@ def is_mba(title: str, description: str = "", stipend: str | None = None) -> boo
     if _MBA_EXCLUDE_RE.search(title):
         return False
     return bool(_MBA_INCLUDE_RE.search(title))
+
+
+def has_senior_experience(text: str) -> bool:
+    """True when text states a 4+ year experience requirement."""
+    return bool(text and _FP_SENIOR_EXP_RE.search(text))
+
+
+def ctc_meets_floor(
+    pay_text: str | None,
+    min_lpa: float = 10.0,
+    ctc_max_lpa: float | None = None,
+) -> bool:
+    """Drop portal FP listings whose stated CTC is explicitly below min_lpa.
+
+    Unstated ATS Direct roles return True.
+    """
+    from . import skills  # local import to avoid cycles
+
+    if ctc_max_lpa is not None:
+        return ctc_max_lpa >= min_lpa
+    if not pay_text:
+        return True
+    s = str(pay_text).strip()
+    if not s:
+        return True
+    _, hi, _ = skills.parse_ctc_lpa(s)
+    if hi is not None:
+        return hi >= min_lpa
+    low = s.lower()
+    if any(tok in low for tok in ("/mo", "month", "stipend")):
+        return stipend_meets_floor(s, min_monthly_inr=int(round((min_lpa * 100000) / 12)))
+    return True
+
+
+def classify_track(
+    title_or_job,
+    description: str = "",
+    experience: str = "",
+    salary: str = "",
+    stipend: str = "",
+    role_scope: str = "mba",
+) -> str | None:
+    """Classify a posting as 'SIP', 'FP', or None (rejected).
+
+    Accepts either a Job/dict or a title string plus optional metadata fields.
+    """
+    if not isinstance(title_or_job, str):
+        title = getattr(title_or_job, "title", None) or (
+            title_or_job.get("title", "") if isinstance(title_or_job, dict) else ""
+        )
+        description = description or (
+            getattr(title_or_job, "description", None)
+            or (title_or_job.get("description", "") if isinstance(title_or_job, dict) else "")
+            or ""
+        )
+        experience = experience or (
+            getattr(title_or_job, "experience", None)
+            or (title_or_job.get("experience", "") if isinstance(title_or_job, dict) else "")
+            or ""
+        )
+        salary = salary or (
+            getattr(title_or_job, "salary", None)
+            or (title_or_job.get("salary", "") if isinstance(title_or_job, dict) else "")
+            or ""
+        )
+        stipend = stipend or (
+            getattr(title_or_job, "stipend", None)
+            or (title_or_job.get("stipend", "") if isinstance(title_or_job, dict) else "")
+            or ""
+        )
+    else:
+        title = title_or_job
+
+    title = (title or "").strip()
+    if not title:
+        return None
+    if _RECRUITER_ADMIN_RE.search(title):
+        return None
+    if is_noise(title, description=description, stipend=stipend or salary):
+        return None
+    if role_scope == "tech":
+        return "SIP" if (is_internship(title, description) and is_tech(title)) else None
+
+    if _MBA_EXCLUDE_RE.search(title):
+        return None
+
+    # 1) Summer Internship / Live Project / Co-op / explicit intern
+    if is_internship(title, description):
+        if _MBA_INCLUDE_RE.search(title):
+            return "SIP"
+        return None
+
+    # 2) MBA Final Placement / Early-Career Full-Time role (0-3 yrs)
+    if _HARD_SENIOR_RE.search(title) or _FP_SENIOR_RE.search(title):
+        return None
+    exp_blob = " ".join(part for part in (title, experience, description[:2500]) if part)
+    if has_senior_experience(exp_blob):
+        return None
+    if not _MBA_INCLUDE_RE.search(title):
+        return None
+    pos_blob = " ".join(part for part in (title, experience, description[:2000]) if part)
+    if not _FP_POSITIVE_RE.search(pos_blob):
+        return None
+    return "FP"
 
 
 def is_rolling_title(title: str) -> bool:

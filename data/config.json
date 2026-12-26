@@ -4,6 +4,10 @@
     "Spring 2027",
     "Winter 2026"
   ],
+  "tracks": [
+    "SIP",
+    "FP"
+  ],
   "default_cycle": "Summer 2027",
   "rolling_label": "Rolling / Live Project",
   "regions": [
@@ -14,6 +18,7 @@
   "dashboard_url": "https://mba-sip-daily-update.netlify.app/",
   "max_age_days": 60,
   "max_per_company": 2,
+  "max_per_company_per_track": 2,
   "infer_undated": true,
   "infer_max_age_days": 60,
   "include_interndoor": false,
@@ -23,6 +28,8 @@
   "min_monthly_stipend_inr": 25000,
   "portal_min_stipend_inr": 25000,
   "portal_min_total_stipend_inr": 50000,
+  "min_fp_ctc_lpa": 10.0,
+  "fp_max_experience_years": 3,
   "list_sort": "priority",
   "link_check": true,
   "link_check_budget": 60,

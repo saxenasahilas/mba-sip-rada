@@ -25,9 +25,12 @@ class Job:
     # outside the India scope but are remote and worth showing; the renderer
     # buckets them into their own labelled section instead of the India ones.
     scope: str = "india"
+    track: str = "SIP"  # "SIP" (Summer Internship) or "FP" (Final Placement / Full-Time)
     source_type: str = "ATS Direct"  # "ATS Direct" or "Portal"
     signal_tier: int = 2  # 1 = Tier-1 brand/ATS Direct, 2 = ATS Direct / recognized, 3 = generic Portal
-    duration: str = "Summer SIP"  # "Summer SIP", "6-Mo / Immediate", or "Rolling / Live Project"
+    duration: str = "Summer SIP"  # "Summer SIP", "6-Mo / Immediate", "Rolling / Live Project", or "Full-Time"
+    ctc_min_lpa: float | None = None
+    ctc_max_lpa: float | None = None
     posted_at: str | None = None
     season: str = "Unspecified"
     season_inferred: bool = False

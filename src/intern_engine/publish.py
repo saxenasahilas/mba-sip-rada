@@ -38,12 +38,12 @@ def write_feed(store_data: dict) -> int:
 
     xml = f"""<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-  <title>India MBA Summer Internships — MBA SIP Radar</title>
+  <title>India MBA SIP &amp; Final Placements — Radar</title>
   <link href="{base}/feed.xml" rel="self"/>
   <link href="{dash}" rel="alternate"/>
   <id>{base}/</id>
   <updated>{updated}</updated>
-  <author><name>MBA SIP Radar India</name></author>
+  <author><name>MBA Career Radar India</name></author>
 {"".join(xml_entries)}
 </feed>
 """
@@ -65,6 +65,7 @@ _API_FIELDS = (
     "id",
     "company",
     "title",
+    "track",
     "season",
     "season_inferred",
     "category",
@@ -74,6 +75,8 @@ _API_FIELDS = (
     "posted_at",
     "first_seen_at",
     "salary",
+    "ctc_min_lpa",
+    "ctc_max_lpa",
     "stipend",
     "estimated_stipend",
     "estimated_ctc",
@@ -99,15 +102,22 @@ def write_api(store_data: dict, stats: dict) -> None:
     api_jobs = [
         {
             **{field: r.get(field) for field in _API_FIELDS},
+            "track": r.get("track") or "SIP",
             "source_type": config.source_bucket(r.get("source")),
             "source_detail": config.source_type_label(r.get("source")),
         }
         for r in open_jobs
     ]
+    sip_jobs = [j for j in api_jobs if j["track"] == "SIP"]
+    fp_jobs = [j for j in api_jobs if j["track"] == "FP"]
 
     os.makedirs(paths.API_DIR, exist_ok=True)
     with open(os.path.join(paths.API_DIR, "jobs.json"), "w", encoding="utf-8") as f:
         json.dump(api_jobs, f, indent=2, ensure_ascii=False)
+    with open(os.path.join(paths.API_DIR, "sip.json"), "w", encoding="utf-8") as f:
+        json.dump(sip_jobs, f, indent=2, ensure_ascii=False)
+    with open(os.path.join(paths.API_DIR, "fp.json"), "w", encoding="utf-8") as f:
+        json.dump(fp_jobs, f, indent=2, ensure_ascii=False)
     hiring_companies = readme.build_hiring_companies(open_jobs)
     with open(os.path.join(paths.API_DIR, "hiring_companies.json"), "w", encoding="utf-8") as f:
         json.dump(hiring_companies, f, indent=2, ensure_ascii=False)
@@ -130,11 +140,12 @@ def write_api(store_data: dict, stats: dict) -> None:
             ensure_ascii=False,
         )
 
-    # Copy PlaceCom CSVs into docs/data/ so Netlify/static hosting serves them directly.
+    # Copy CSV exports into docs/data/ so Netlify/static hosting serves them directly.
     os.makedirs(paths.DOCS_DATA_DIR, exist_ok=True)
     for src_path, filename in (
         (paths.HIRING_COMPANIES_CSV_PATH, "hiring_companies.csv"),
         (paths.CSV_PATH, "internships.csv"),
+        (paths.FULLTIME_CSV_PATH, "fulltime.csv"),
     ):
         if os.path.exists(src_path):
             shutil.copy2(src_path, os.path.join(paths.DOCS_DATA_DIR, filename))

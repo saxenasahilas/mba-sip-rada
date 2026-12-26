@@ -153,10 +153,30 @@ _STIPEND_K_RE = re.compile(
     r"(\d{1,2})k(?:\s*(?:-|to)\s*(\d{1,2})k)?\s*(?:inr|/month|/mo|per month)",
     re.IGNORECASE,
 )
-_CTC_LPA_RE = re.compile(
-    r"(?:ctc|pay)?\s*(\d{1,2}(?:\.\d{1,2})?)(?:\s*(?:-|to)\s*(\d{1,2}(?:\.\d{1,2})?))?\s*lpa",
+_CTC_LPA_RANGE_RE = re.compile(
+    r"(?:ctc|package|compensation|salary|pay|fixed)?\s*(?:₹|rs\.?|inr)?\s*"
+    r"(\d{1,2}(?:\.\d{1,2})?)\s*(?:lpa|lacs?|lakhs?|l\b)"
+    r"(?:\s*(?:-|–|to)\s*(?:₹|rs\.?|inr)?\s*(\d{1,2}(?:\.\d{1,2})?)\s*(?:lpa|lacs?|lakhs?|l\b)?)?"
+    r"(?:\s*(?:p\.?a\.?|per\s+annum|fixed|ctc|package))?",
     re.IGNORECASE,
 )
+# Handles formats like "12-15 LPA", "10 - 12 Lacs p.a.", "14L fixed"
+_CTC_DASH_LPA_RE = re.compile(
+    r"(?:₹|rs\.?|inr)?\s*(\d{1,2}(?:\.\d{1,2})?)\s*(?:-|–|to)\s*(?:₹|rs\.?|inr)?\s*"
+    r"(\d{1,2}(?:\.\d{1,2})?)\s*(?:lpa|lacs?(?:\s*p\.?a\.?)?|lakhs?(?:\s*p\.?a\.?)?)\b",
+    re.IGNORECASE,
+)
+# Handles "14L fixed", "14.5L p.a.", "12L CTC"
+_CTC_L_SHORT_RE = re.compile(
+    r"(?:₹|rs\.?|inr)?\s*(\d{1,2}(?:\.\d{1,2})?)\s*L\s*(?:fixed|ctc|p\.?a\.?|per\s+annum|package)\b",
+    re.IGNORECASE,
+)
+# Handles Indian comma-separated annual rupees: "₹12,00,000 - ₹15,00,000" or "Rs. 12,00,000 p.a."
+_CTC_INR_ANNUAL_RE = re.compile(
+    r"(?:₹|rs\.?|inr)\s*(\d{1,2},\d{2},\d{3})(?:\s*(?:-|–|to)\s*(?:₹|rs\.?|inr)?\s*(\d{1,2},\d{2},\d{3}))?",
+    re.IGNORECASE,
+)
+_CTC_LPA_RE = _CTC_LPA_RANGE_RE
 
 _DEGREE_RE = re.compile(
     r"\b(MBA|PGDM|PGP|PGPM|MMS|B\.?Tech|M\.?Tech|B\.?E\.?|M\.?E\.?|B\.?S\.?|M\.?S\.?|Ph\.?D|Bachelor's|Master's)\b",
@@ -169,6 +189,59 @@ _BATCH_RE = re.compile(r"(?:batch|class)\s*(?:of)?\s*(202[4-9])", re.IGNORECASE)
 def _inr_thousands(raw: str) -> int:
     """'30,000' -> 30, '50k' -> 50, '50000' -> 50. Always whole thousands."""
     return int(_amount(raw)) // 1000
+
+
+def _fmt_lpa(val: float) -> str:
+    return str(int(val)) if abs(val - round(val)) < 1e-6 else f"{val:.2f}".rstrip("0").rstrip(".")
+
+
+def parse_ctc_lpa(text: str | None) -> tuple[float | None, float | None, str | None]:
+    """Parse Indian annual CTC strings into (min_lpa, max_lpa, formatted).
+
+    Supports '12 LPA', '12-15 LPA', '₹12,00,000 - ₹15,00,000', '14L fixed',
+    and '10-12 Lacs p.a.'. Sanity-bounds values to 1..150 LPA.
+    """
+    if not text:
+        return None, None, None
+    flat = _WS_RE.sub(" ", str(text))
+    lo: float | None = None
+    hi: float | None = None
+
+    m = _CTC_INR_ANNUAL_RE.search(flat)
+    if m:
+        lo = round(float(m.group(1).replace(",", "")) / 100000.0, 2)
+        hi = round(float(m.group(2).replace(",", "")) / 100000.0, 2) if m.group(2) else lo
+    else:
+        m = _CTC_DASH_LPA_RE.search(flat)
+        if m:
+            lo = float(m.group(1))
+            hi = float(m.group(2))
+        else:
+            m = _CTC_L_SHORT_RE.search(flat)
+            if m:
+                lo = float(m.group(1))
+                hi = lo
+            else:
+                m = re.search(
+                    r"(?:₹|rs\.?|inr|ctc|salary|package|pay)?\s*(\d{1,2}(?:\.\d{1,2})?)\s*(?:lpa|lacs?\s*(?:p\.?a\.?|per\s+annum)|lakhs?\s*(?:p\.?a\.?|per\s+annum))",
+                    flat,
+                    re.IGNORECASE,
+                )
+                if m:
+                    lo = float(m.group(1))
+                    hi = lo
+
+    if lo is None:
+        return None, None, None
+    if hi is None:
+        hi = lo
+    if lo > hi:
+        lo, hi = hi, lo
+    if not (1.0 <= lo <= 150.0 and 1.0 <= hi <= 150.0):
+        return None, None, None
+    if abs(hi - lo) < 1e-6:
+        return lo, hi, f"₹{_fmt_lpa(lo)} LPA"
+    return lo, hi, f"₹{_fmt_lpa(lo)}–{_fmt_lpa(hi)} LPA"
 
 
 def extract_stipend(text: str | None) -> str | None:
@@ -189,13 +262,9 @@ def extract_stipend(text: str | None) -> str | None:
         if hi and hi != lo:
             return f"₹{lo}k–{hi}k/mo"
         return f"₹{lo}k/mo"
-    m = _CTC_LPA_RE.search(flat)
-    if m:
-        lo = m.group(1)
-        hi = m.group(2) if m.group(2) else None
-        if hi and hi != lo:
-            return f"{lo}–{hi} LPA"
-        return f"{lo} LPA"
+    _, _, ctc_fmt = parse_ctc_lpa(flat)
+    if ctc_fmt:
+        return ctc_fmt
     return None
 
 

@@ -35,8 +35,8 @@ def _backoff(attempt: int, response: httpx.Response | None = None) -> float:
     if response is not None:
         retry_after = response.headers.get("Retry-After", "")
         if retry_after.isdigit():
-            return min(float(retry_after), 30.0)
-    return min(2**attempt + random.random(), 20.0)
+            return min(float(retry_after), 6.0)
+    return min(2**attempt + random.random(), 8.0)
 
 
 class Net:

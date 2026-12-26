@@ -14,17 +14,18 @@ from concurrent.futures import ThreadPoolExecutor
 
 import httpx
 
+from .. import config
 from ..models import Job
 from ..net import Net
 
 _EXECUTOR = ThreadPoolExecutor(max_workers=1, thread_name_prefix="naukri")
 
-# Naukri's internal JSON search API: experience=0..2 captures both freshers
-# and MBA candidates with up to 2 years of pre-MBA / early work experience.
+# Naukri's internal JSON search API: experience=0..3 captures both freshers
+# and MBA candidates with up to 3 years of pre-MBA / early work experience.
 _API_URL = (
     "https://www.naukri.com/jobapi/v4/search"
     "?noOfResults=20&urlType=search_by_keyword&searchType=adv"
-    "&keyword={keyword}&location=india&experience=2&page={page}"
+    "&keyword={keyword}&location=india&experience={exp}&page={page}"
 )
 
 _HEADERS = {
@@ -84,25 +85,27 @@ def _location(job: dict) -> str:
     return "India"
 
 
-def _exp_ok(exp_text: str) -> bool:
-    """Keep roles accepting 0–2 years of experience."""
+def _exp_ok(exp_text: str, max_exp: int = 3) -> bool:
+    """Keep roles accepting 0–max_exp years of experience."""
     if not exp_text:
         return True
     m = _EXP_MIN_RE.search(exp_text)
     if not m:
         return True
     min_yrs = int(m.group(1))
-    return min_yrs <= 2
+    return min_yrs <= max_exp
 
 
 async def fetch(company: dict, net: Net) -> list[Job]:
-    """Search Naukri for MBA internships / MT roles matching the slug keyword."""
+    """Search Naukri for MBA internships / FP roles matching the slug keyword."""
+    cfg = config.load_config()
+    max_exp = config.fp_max_experience_years(cfg)
     keyword = company.get("slug", "mba-summer-intern").replace("-", "+")
     jobs: list[Job] = []
     loop = asyncio.get_event_loop()
 
     for page in range(1, _MAX_PAGES + 1):
-        url = _API_URL.format(keyword=keyword, page=page)
+        url = _API_URL.format(keyword=keyword, exp=max_exp, page=page)
         data = await loop.run_in_executor(_EXECUTOR, _scrape_page, url)
 
         job_list = data.get("jobDetails", [])
@@ -113,7 +116,7 @@ async def fetch(company: dict, net: Net) -> list[Job]:
 
         for item in job_list:
             exp = _placeholder(item, "experience")
-            if not _exp_ok(exp):
+            if not _exp_ok(exp, max_exp):
                 continue
             job_id = str(item.get("jobId", ""))
             title = (item.get("title") or "").strip()

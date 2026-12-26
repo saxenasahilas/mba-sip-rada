@@ -13,6 +13,7 @@ from . import paths
 
 DEFAULTS = {
     "cycles": ["Summer 2027", "Spring 2027", "Winter 2026"],
+    "tracks": ["SIP", "FP"],
     "default_cycle": "Summer 2027",
     "rolling_label": "Rolling / Live Project",
     "regions": ["India"],
@@ -20,6 +21,10 @@ DEFAULTS = {
     "min_monthly_stipend_inr": 25000,
     "portal_min_stipend_inr": 25000,
     "portal_min_total_stipend_inr": 50000,
+    "min_fp_ctc_lpa": 10.0,
+    "fp_max_experience_years": 3,
+    "max_per_company": 2,
+    "max_per_company_per_track": 2,
     "internshala_enabled": False,
     "include_ypatodkar": False,
     "include_yc_waas": False,
@@ -204,6 +209,25 @@ def portal_min_stipend_inr(cfg: dict) -> int:
 def portal_min_total_stipend_inr(cfg: dict) -> int:
     """Minimum lump-sum/2-month INR stipend required for job portals."""
     return int(cfg.get("portal_min_total_stipend_inr") or portal_min_stipend_inr(cfg) * 2)
+
+
+def tracks(cfg: dict) -> list[str]:
+    return list(cfg.get("tracks") or DEFAULTS["tracks"])
+
+
+def min_fp_ctc_lpa(cfg: dict) -> float:
+    """Minimum annual CTC (in LPA) for portal FP roles when stated."""
+    return float(cfg.get("min_fp_ctc_lpa") or DEFAULTS["min_fp_ctc_lpa"])
+
+
+def fp_max_experience_years(cfg: dict) -> int:
+    """Upper bound on years of experience for early-career MBA FP roles."""
+    return int(cfg.get("fp_max_experience_years") or DEFAULTS["fp_max_experience_years"])
+
+
+def max_per_company_per_track(cfg: dict) -> int:
+    """Cap on roles shown per company per track in rendered outputs."""
+    return int(cfg.get("max_per_company_per_track") or max_per_company(cfg) or 2)
 
 
 PORTAL_SOURCES = frozenset(

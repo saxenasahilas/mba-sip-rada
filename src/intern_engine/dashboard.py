@@ -115,6 +115,9 @@ def generate(store_data: dict, stats: dict) -> None:
 
     companies = readme.build_hiring_companies(open_jobs)
     direct_count = sum(1 for c in companies if c.get("is_direct"))
+    tier1_direct_count = sum(1 for c in companies if c.get("is_direct") and c.get("signal_tier") == 1)
+    sip_total = sum(1 for r in open_jobs if (r.get("track") or "SIP") == "SIP")
+    fp_total = sum(1 for r in open_jobs if (r.get("track") or "SIP") == "FP")
     updated = datetime.now(UTC).strftime("%b %d, %H:%M UTC")
     repo = config.repo_slug()
     boards_total = f"{stats.get('companies_total', 0):,}"
@@ -135,6 +138,8 @@ def generate(store_data: dict, stats: dict) -> None:
         if not cleaned_cities:
             cleaned_cities = ["India"]
         pay_main, pay_sub = _split_pay(c["stipend"])
+        sip_main, sip_sub = _split_pay(c.get("sip_pay") or "")
+        fp_main, fp_sub = _split_pay(c.get("fp_pay") or "")
         company_payload.append(
             {
                 "key": c["company_key"],
@@ -143,17 +148,30 @@ def generate(store_data: dict, stats: dict) -> None:
                 "source_type": c["source_type"],
                 "source_detail": c.get("source_detail") or c["source_type"],
                 "src_kind": "ATS Direct" if c["is_direct"] else "Portal",
+                "signal_tier": c.get("signal_tier", 2),
+                "tracks": c.get("tracks", "SIP"),
+                "sip_count": c.get("sip_count", 0),
+                "fp_count": c.get("fp_count", 0),
                 "active_roles": c["active_roles"],
+                "top_roles": c.get("top_roles", ""),
                 "domains": c["domains"],
+                "sip_domains": c.get("sip_domains") or c["domains"],
+                "fp_domains": c.get("fp_domains") or c["domains"],
                 "cycles": c["cycles"],
                 "primary_city": cleaned_cities[0],
                 "all_cities": cleaned_cities,
                 "city_tags": city_tags,
                 "pay_main": pay_main,
                 "pay_sub": pay_sub,
+                "sip_pay_main": sip_main or pay_main,
+                "sip_pay_sub": sip_sub or pay_sub,
+                "fp_pay_main": fp_main or pay_main,
+                "fp_pay_sub": fp_sub or pay_sub,
                 "stipend": c["stipend"],
                 "sample_url": c["sample_url"],
-                "linkedin_hr_search_url": c.get("linkedin_hr_search_url") or "",
+                "sip_url": c.get("sip_url") or c["sample_url"],
+                "fp_url": c.get("fp_url") or c["sample_url"],
+                "linkedin_hr_search_url": c.get("find_hr_url") or c.get("linkedin_hr_search_url") or "",
                 "first_seen": c["first_seen"],
             }
         )
@@ -172,8 +190,9 @@ def generate(store_data: dict, stats: dict) -> None:
         )
         pay_main, pay_sub = _split_pay(str(salary))
         src_kind = config.source_bucket(r.get("source"))
-        dur = r.get("duration") or filters.detect_duration(
-            r.get("title") or "", r.get("season") or ""
+        track = r.get("track") or "SIP"
+        dur = r.get("duration") or (
+            "Full-Time" if track == "FP" else filters.detect_duration(r.get("title") or "", r.get("season") or "")
         )
         raw_loc = (r.get("location") or "").strip() or "India"
         clean_locs = []
@@ -187,8 +206,10 @@ def generate(store_data: dict, stats: dict) -> None:
             {
                 "company": r.get("company") or "",
                 "mono": _monogram(r.get("company") or ""),
+                "track": track,
                 "source_type": config.source_type_label(r.get("source")),
                 "src_kind": src_kind,
+                "signal_tier": int(r.get("signal_tier") or priority.signal_tier(r.get("company") or "", r.get("source"))),
                 "title": r.get("title") or "",
                 "duration": dur,
                 "cycle": r.get("season") or "",
@@ -198,6 +219,8 @@ def generate(store_data: dict, stats: dict) -> None:
                 "all_cities": clean_locs,
                 "location": raw_loc,
                 "city_tags": _city_bucket(raw_loc),
+                "ctc_min_lpa": r.get("ctc_min_lpa"),
+                "ctc_max_lpa": r.get("ctc_max_lpa"),
                 "pay_main": pay_main,
                 "pay_sub": pay_sub,
                 "pay": str(salary),
@@ -215,8 +238,8 @@ def generate(store_data: dict, stats: dict) -> None:
     html_doc = f"""<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>India MBA SIP Desk — Summer Internship Radar</title>
-<meta name="description" content="India MBA summer internships, Management Trainees & Live Projects intelligence desk.">
+<title>India MBA Career Desk — SIP &amp; Final Placements Radar</title>
+<meta name="description" content="India MBA summer internships (SIP), Live Projects, and Final Placements (FP) intelligence desk.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
@@ -457,7 +480,7 @@ def generate(store_data: dict, stats: dict) -> None:
   /* Unified Metric Ribbon */
   .ribbon {{
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: 10px;
@@ -830,6 +853,28 @@ def generate(store_data: dict, stats: dict) -> None:
     color: var(--stone);
     border: 1px solid var(--line);
   }}
+  .badge-track {{
+    font-size: 10.5px;
+    font-weight: 600;
+    padding: 1px 7px;
+    margin-left: 6px;
+    vertical-align: middle;
+  }}
+  .badge-track.sip {{
+    background: #ECF5F0;
+    color: #124534;
+    border: 1px solid rgba(18, 69, 52, 0.22);
+  }}
+  .badge-track.fp {{
+    background: #EEF2FF;
+    color: #1E40AF;
+    border: 1px solid rgba(30, 64, 175, 0.22);
+  }}
+  .badge-track.both {{
+    background: #FDF6E7;
+    color: #9A6700;
+    border: 1px solid rgba(154, 103, 0, 0.28);
+  }}
   .hr-btn {{
     display: inline-flex;
     align-items: center;
@@ -979,8 +1024,8 @@ def generate(store_data: dict, stats: dict) -> None:
 
   <header class="masthead">
     <div class="mast-left">
-      <h1>India MBA SIP Desk</h1>
-      <span class="live-pill" id="livePill" title="{escape(boards_total)} boards polled · {escape(fetch_pct)} fetch success · Strictly India-located MBA roles">
+      <h1>India MBA Career Desk</h1>
+      <span class="live-pill" id="livePill" title="{escape(boards_total)} boards polled · {escape(fetch_pct)} fetch success · Strictly India-located MBA SIP &amp; FP roles">
         <span class="live-dot" id="liveDot"></span><span id="liveText">Updated {escape(updated)}</span>
       </span>
     </div>
@@ -1010,7 +1055,10 @@ def generate(store_data: dict, stats: dict) -> None:
             <span>Hiring companies (full)</span><span class="menu-sub">CSV</span>
           </a>
           <a class="menu-item" href="data/internships.csv" download="internships.csv">
-            <span>All active roles (full)</span><span class="menu-sub">CSV</span>
+            <span>Summer internships SIP (full)</span><span class="menu-sub">CSV</span>
+          </a>
+          <a class="menu-item" href="data/fulltime.csv" download="fulltime.csv">
+            <span>Final placements FP (full)</span><span class="menu-sub">CSV</span>
           </a>
         </div>
       </div>
@@ -1019,27 +1067,38 @@ def generate(store_data: dict, stats: dict) -> None:
 
   <section class="ribbon" aria-label="Key metrics">
     <div class="rib-cell">
+      <span class="rib-lbl">Total Live Roles</span>
+      <span class="rib-val num" id="kpiTotalRoles">{len(roles_payload)}</span>
+    </div>
+    <div class="rib-cell">
+      <span class="rib-lbl">SIP Roles</span>
+      <span class="rib-val num" id="kpiSipRoles">{sip_total}</span>
+    </div>
+    <div class="rib-cell">
+      <span class="rib-lbl">FP Roles</span>
+      <span class="rib-val num" id="kpiFpRoles">{fp_total}</span>
+    </div>
+    <div class="rib-cell">
       <span class="rib-lbl">Hiring Companies</span>
-      <span class="rib-val num">{len(companies)}</span>
+      <span class="rib-val num" id="kpiCompanies">{len(companies)}</span>
     </div>
     <div class="rib-cell">
-      <span class="rib-lbl">ATS Direct</span>
-      <span class="rib-val num">{direct_count}</span>
-    </div>
-    <div class="rib-cell">
-      <span class="rib-lbl">Active Roles</span>
-      <span class="rib-val num">{len(roles_payload)}</span>
-    </div>
-    <div class="rib-cell">
-      <span class="rib-lbl">New Today</span>
-      <span class="rib-val num">{new_today}</span>
+      <span class="rib-lbl">Tier 1 ATS Direct</span>
+      <span class="rib-val num" id="kpiTier1Direct">{tier1_direct_count}</span>
     </div>
   </section>
 
   <div class="nav-bar">
-    <div class="tabs">
-      <button class="tab active" id="tabCompanies" type="button">Hiring Companies <span class="num">({len(companies)})</span></button>
-      <button class="tab" id="tabRoles" type="button">All Roles <span class="num">({len(roles_payload)})</span></button>
+    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+      <div class="tabs">
+        <button class="tab active" id="tabCompanies" type="button">Hiring Companies <span class="num" id="tabCompaniesCnt">({len(companies)})</span></button>
+        <button class="tab" id="tabRoles" type="button">All Roles <span class="num" id="tabRolesCnt">({len(roles_payload)})</span></button>
+      </div>
+      <div class="tabs" id="trackSwitcher" role="group" aria-label="Track filter">
+        <button class="tab active" data-track="All" type="button">All</button>
+        <button class="tab" data-track="SIP" type="button">SIP</button>
+        <button class="tab" data-track="FP" type="button">FP</button>
+      </div>
     </div>
     <div class="outreach-meta">
       <span id="visibleCount" class="num"></span>
@@ -1121,10 +1180,12 @@ def generate(store_data: dict, stats: dict) -> None:
   </div>
 
   <footer>
-    <span>India MBA SIP Desk · Updated every 6 hours · {escape(boards_total)} boards monitored ({escape(fetch_pct)} OK)</span>
+    <span>India MBA Career Desk · Updated every 6 hours · {escape(boards_total)} boards monitored ({escape(fetch_pct)} OK) · {new_today} new today</span>
     <span>
       <a href="api/hiring_companies.json">Companies JSON</a> ·
       <a href="api/jobs.json">Jobs JSON</a> ·
+      <a href="api/sip.json">SIP JSON</a> ·
+      <a href="api/fp.json">FP JSON</a> ·
       <a href="feed.xml">RSS</a> ·
       <a href="https://github.com/{escape(repo)}" target="_blank" rel="noopener">GitHub</a>
     </span>
@@ -1145,11 +1206,12 @@ def generate(store_data: dict, stats: dict) -> None:
     status: ['Pending', 'Contacted', 'Skip']
   }};
   var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
-  var STORAGE_KEY = 'iimr_placecom_status_v1';
+  var STORAGE_KEY = 'mba_career_outreach_v1';
 
   var statusMap = {{}};
   try {{
-    statusMap = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{{}}') || {{}};
+    var rawSt = localStorage.getItem(STORAGE_KEY) || localStorage.getItem('iimr_placecom_status_v1') || '{{}}';
+    statusMap = JSON.parse(rawSt) || {{}};
   }} catch (e) {{
     statusMap = {{}};
   }}
@@ -1162,6 +1224,7 @@ def generate(store_data: dict, stats: dict) -> None:
 
   var state = {{
     tab: 'companies',
+    track: 'All',
     q: '',
     domain: [],
     city: [],
@@ -1253,34 +1316,64 @@ def generate(store_data: dict, stats: dict) -> None:
     return false;
   }}
 
+  function companyTracksMatch(c) {{
+    if (state.track === 'SIP') return c.sip_count > 0;
+    if (state.track === 'FP') return c.fp_count > 0;
+    return true;
+  }}
+
+  function companyDomains(c) {{
+    if (state.track === 'SIP') return c.sip_domains || c.domains;
+    if (state.track === 'FP') return c.fp_domains || c.domains;
+    return c.domains;
+  }}
+
   function matchesCompany(c) {{
+    if (!companyTracksMatch(c)) return false;
     if (state.source.length && state.source.indexOf(c.src_kind) === -1) return false;
-    if (!anyMatch(state.domain, c.domains)) return false;
+    if (!anyMatch(state.domain, companyDomains(c))) return false;
     if (!anyMatch(state.city, c.city_tags)) return false;
     if (!anyMatch(state.cycle, c.cycles)) return false;
     if (state.status.length && state.status.indexOf(getStatus(c.key)) === -1) return false;
     if (state.q) {{
-      var hay = (c.company + ' ' + c.source_type + ' ' + c.domains.join(' ') + ' ' + c.all_cities.join(' ') + ' ' + c.stipend).toLowerCase();
+      var hay = (c.company + ' ' + c.tracks + ' ' + c.top_roles + ' ' + c.source_type + ' ' + c.domains.join(' ') + ' ' + c.all_cities.join(' ') + ' ' + c.stipend).toLowerCase();
       if (hay.indexOf(state.q) === -1) return false;
     }}
     return true;
   }}
 
   function matchesRole(r) {{
+    if (state.track !== 'All' && r.track !== state.track) return false;
     if (state.source.length && state.source.indexOf(r.src_kind) === -1) return false;
     if (state.domain.length && state.domain.indexOf(r.domain) === -1) return false;
     if (!anyMatch(state.city, r.city_tags)) return false;
     if (state.cycle.length && state.cycle.indexOf(r.cycle) === -1) return false;
     if (state.q) {{
-      var hay = (r.company + ' ' + r.title + ' ' + r.domain + ' ' + r.location + ' ' + r.pay + ' ' + r.skills.join(' ') + ' ' + r.source_type).toLowerCase();
+      var hay = (r.company + ' ' + r.track + ' ' + r.title + ' ' + r.domain + ' ' + r.location + ' ' + r.pay + ' ' + r.skills.join(' ') + ' ' + r.source_type).toLowerCase();
       if (hay.indexOf(state.q) === -1) return false;
     }}
     return true;
   }}
 
+  function updateKPIs() {{
+    var trackRoles = state.track === 'All' ? ROLES : ROLES.filter(function (r) {{ return r.track === state.track; }});
+    var trackCos = COMPANIES.filter(companyTracksMatch);
+    var sipCnt = ROLES.filter(function (r) {{ return r.track === 'SIP'; }}).length;
+    var fpCnt = ROLES.filter(function (r) {{ return r.track === 'FP'; }}).length;
+    var t1Cnt = trackCos.filter(function (c) {{ return c.src_kind === 'ATS Direct' && c.signal_tier === 1; }}).length;
+    document.getElementById('kpiTotalRoles').textContent = trackRoles.length;
+    document.getElementById('kpiSipRoles').textContent = state.track === 'FP' ? 0 : sipCnt;
+    document.getElementById('kpiFpRoles').textContent = state.track === 'SIP' ? 0 : fpCnt;
+    document.getElementById('kpiCompanies').textContent = trackCos.length;
+    document.getElementById('kpiTier1Direct').textContent = t1Cnt;
+    document.getElementById('tabCompaniesCnt').textContent = '(' + trackCos.length + ')';
+    document.getElementById('tabRolesCnt').textContent = '(' + trackRoles.length + ')';
+  }}
+
   function updateOutreachSummary() {{
+    var pool = COMPANIES.filter(companyTracksMatch);
     var counts = {{ Pending: 0, Contacted: 0, Skip: 0 }};
-    COMPANIES.forEach(function (c) {{
+    pool.forEach(function (c) {{
       var s = getStatus(c.key);
       counts[s] = (counts[s] || 0) + 1;
     }});
@@ -1292,9 +1385,25 @@ def generate(store_data: dict, stats: dict) -> None:
         : '';
   }}
 
+  function trackBadgeHtml(tr) {{
+    var cls = tr === 'SIP + FP' ? 'both' : (tr === 'FP' ? 'fp' : 'sip');
+    return '<span class="badge badge-track ' + cls + '">' + esc(tr) + '</span>';
+  }}
+
   function renderCompanies() {{
-    var list = COMPANIES.filter(matchesCompany);
-    document.getElementById('visibleCount').textContent = list.length + ' of ' + COMPANIES.length + ' companies';
+    var pool = COMPANIES.filter(companyTracksMatch);
+    var list = pool.filter(matchesCompany);
+    if (state.track === 'All') {{
+      list = list.slice().sort(function (a, b) {{
+        var ad = a.src_kind === 'ATS Direct' ? 0 : 1;
+        var bd = b.src_kind === 'ATS Direct' ? 0 : 1;
+        if (ad !== bd) return ad - bd;
+        var ab = a.tracks === 'SIP + FP' ? 0 : 1;
+        var bb = b.tracks === 'SIP + FP' ? 0 : 1;
+        return ab - bb;
+      }});
+    }}
+    document.getElementById('visibleCount').textContent = list.length + ' of ' + pool.length + ' companies';
     var body = document.getElementById('companiesBody');
     if (!list.length) {{
       body.innerHTML = '<tr><td colspan="9" class="empty">No hiring companies match your filters.</td></tr>';
@@ -1305,8 +1414,13 @@ def generate(store_data: dict, stats: dict) -> None:
       var stLow = st.toLowerCase();
       var rowCls = st === 'Skip' ? ' class="row-skip"' : '';
       var srcCls = c.src_kind === 'ATS Direct' ? 'badge-ats' : 'badge-portal';
-      var domainHtml = c.domains.map(function (d) {{ return '<span class="badge badge-domain">' + esc(d) + '</span>'; }}).join('');
-      var roleLink = c.sample_url ? '<a class="ext-icon" href="' + esc(c.sample_url) + '" target="_blank" rel="noopener" title="Open career posting">↗</a>' : '';
+      var doms = companyDomains(c);
+      var domainHtml = doms.map(function (d) {{ return '<span class="badge badge-domain">' + esc(d) + '</span>'; }}).join('');
+      var roleCount = state.track === 'SIP' ? c.sip_count : (state.track === 'FP' ? c.fp_count : c.active_roles);
+      var roleUrl = state.track === 'SIP' ? c.sip_url : (state.track === 'FP' ? c.fp_url : c.sample_url);
+      var payM = state.track === 'SIP' ? c.sip_pay_main : (state.track === 'FP' ? c.fp_pay_main : c.pay_main);
+      var payS = state.track === 'SIP' ? c.sip_pay_sub : (state.track === 'FP' ? c.fp_pay_sub : c.pay_sub);
+      var roleLink = roleUrl ? '<a class="ext-icon" href="' + esc(roleUrl) + '" target="_blank" rel="noopener" title="Open career posting">↗</a>' : '';
       var hrLink = c.linkedin_hr_search_url ? '<a class="hr-btn" href="' + esc(c.linkedin_hr_search_url) + '" target="_blank" rel="noopener" title="Search Campus Recruiting / Talent Acquisition in India on LinkedIn">Find HR ↗</a>' : '';
       var linksCell = '<div style="display:flex;align-items:center;gap:6px;">' + hrLink + roleLink + '</div>';
       var outreachHtml =
@@ -1321,12 +1435,12 @@ def generate(store_data: dict, stats: dict) -> None:
           '</div>' +
         '</div>';
       return '<tr' + rowCls + '>' +
-        '<td><div class="comp-cell"><span class="mono-avatar">' + esc(c.mono) + '</span><span class="comp-name">' + esc(c.company) + '</span></div></td>' +
+        '<td><div class="comp-cell"><span class="mono-avatar">' + esc(c.mono) + '</span><div><span class="comp-name">' + esc(c.company) + '</span>' + trackBadgeHtml(c.tracks) + '</div></div></td>' +
         '<td><span class="badge ' + srcCls + '" title="' + esc(c.source_detail) + '">' + esc(c.source_type) + '</span></td>' +
-        '<td class="num"><strong>' + c.active_roles + '</strong></td>' +
+        '<td class="num"><strong>' + roleCount + '</strong></td>' +
         '<td>' + domainHtml + '</td>' +
         '<td>' + renderCityCell(c.primary_city, c.all_cities) + '</td>' +
-        '<td>' + renderPayCell(c.pay_main, c.pay_sub) + '</td>' +
+        '<td>' + renderPayCell(payM, payS) + '</td>' +
         '<td class="date-cell mono">' + esc(fmtDate(c.first_seen)) + '</td>' +
         '<td>' + linksCell + '</td>' +
         '<td>' + outreachHtml + '</td>' +
@@ -1335,8 +1449,9 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
 
   function renderRoles() {{
+    var pool = state.track === 'All' ? ROLES : ROLES.filter(function (r) {{ return r.track === state.track; }});
     var list = ROLES.filter(matchesRole);
-    document.getElementById('visibleCount').textContent = list.length + ' of ' + ROLES.length + ' roles';
+    document.getElementById('visibleCount').textContent = list.length + ' of ' + pool.length + ' roles';
     var body = document.getElementById('rolesBody');
     if (!list.length) {{
       body.innerHTML = '<tr><td colspan="8" class="empty">No roles match your filters.</td></tr>';
@@ -1344,13 +1459,13 @@ def generate(store_data: dict, stats: dict) -> None:
     }}
     body.innerHTML = list.map(function (r) {{
       var srcCls = r.src_kind === 'ATS Direct' ? 'badge-ats' : 'badge-portal';
-      var durCls = r.duration === '6-Mo / Immediate' ? 'long' : (r.duration === 'Rolling / Live Project' ? 'roll' : 'sip');
+      var durCls = r.duration === '6-Mo / Immediate' ? 'long' : (r.duration === 'Rolling / Live Project' || r.duration === 'Full-Time' ? 'roll' : 'sip');
       var durHtml = '<span class="badge badge-dur ' + durCls + '">' + esc(r.duration || 'Summer SIP') + '</span>';
       var cyc = r.cycle + (r.inferred ? ' ~' : '');
       var linkHtml = r.url ? '<a class="ext-icon" href="' + esc(r.url) + '" target="_blank" rel="noopener" title="Apply">↗</a>' : '—';
       return '<tr>' +
         '<td><div class="comp-cell"><span class="mono-avatar">' + esc(r.mono) + '</span><div><div class="comp-name">' + esc(r.company) + '</div><span class="badge ' + srcCls + '">' + esc(r.source_type) + '</span></div></div></td>' +
-        '<td><strong>' + esc(r.title) + '</strong>' + durHtml + (r.skills.length ? '<div class="comp-sub">' + esc(r.skills.join(' · ')) + '</div>' : '') + '</td>' +
+        '<td><strong>' + esc(r.title) + '</strong>' + trackBadgeHtml(r.track || 'SIP') + durHtml + (r.skills.length ? '<div class="comp-sub">' + esc(r.skills.join(' · ')) + '</div>' : '') + '</td>' +
         '<td><span class="badge badge-domain">' + esc(r.domain) + '</span></td>' +
         '<td class="mono">' + esc(cyc) + '</td>' +
         '<td>' + renderCityCell(r.primary_city, r.all_cities) + '</td>' +
@@ -1364,9 +1479,13 @@ def generate(store_data: dict, stats: dict) -> None:
   function render() {{
     buildFilterPopovers();
     renderActiveChips();
+    updateKPIs();
     updateOutreachSummary();
     document.getElementById('tabCompanies').className = 'tab' + (state.tab === 'companies' ? ' active' : '');
     document.getElementById('tabRoles').className = 'tab' + (state.tab === 'roles' ? ' active' : '');
+    document.querySelectorAll('#trackSwitcher .tab').forEach(function (btn) {{
+      btn.className = 'tab' + (btn.dataset.track === state.track ? ' active' : '');
+    }});
     document.getElementById('companiesWrap').style.display = state.tab === 'companies' ? '' : 'none';
     document.getElementById('rolesWrap').style.display = state.tab === 'roles' ? '' : 'none';
     if (state.tab === 'companies') renderCompanies();
@@ -1383,20 +1502,21 @@ def generate(store_data: dict, stats: dict) -> None:
 
   function exportFilteredCSV() {{
     var rows, filename;
+    var suffix = state.track === 'All' ? '' : '-' + state.track.toLowerCase();
     if (state.tab === 'companies') {{
       var list = COMPANIES.filter(matchesCompany);
-      rows = [['Company', 'source_type', 'Source/ATS Detail', 'Active MBA Roles Count', 'Domains', 'Cities', 'Stipend/Benchmark', 'Sample Role URL', 'linkedin_hr_search_url', 'First Seen Date', 'Outreach Status']];
+      rows = [['Company', 'Tracks', 'SIP_Count', 'FP_Count', 'Signal_Tier', 'source_type', 'Source/ATS Detail', 'Active MBA Roles Count', 'Top_Roles', 'Domains', 'Cities', 'Stipend/Benchmark', 'Sample Role URL', 'Find_HR_URL', 'First Seen Date', 'Outreach Status']];
       list.forEach(function (c) {{
-        rows.push([c.company, c.source_type, c.source_detail, c.active_roles, c.domains.join('; '), c.all_cities.join('; '), c.stipend, c.sample_url, c.linkedin_hr_search_url, c.first_seen, getStatus(c.key)]);
+        rows.push([c.company, c.tracks, c.sip_count, c.fp_count, c.signal_tier, c.source_type, c.source_detail, c.active_roles, c.top_roles, c.domains.join('; '), c.all_cities.join('; '), c.stipend, c.sample_url, c.linkedin_hr_search_url, c.first_seen, getStatus(c.key)]);
       }});
-      filename = 'mba-sip-hiring-companies-filtered.csv';
+      filename = 'mba-career-hiring-companies' + suffix + '.csv';
     }} else {{
       var rlist = ROLES.filter(matchesRole);
-      rows = [['Company', 'Source/ATS Type', 'Title', 'Duration', 'Domain', 'Cycle', 'Location', 'Stipend/Benchmark', 'Skills', 'Posted', 'URL']];
+      rows = [['Company', 'Track', 'Source/ATS Type', 'Title', 'Duration', 'Domain', 'Cycle', 'Location', 'Stipend/Benchmark', 'CTC Min LPA', 'CTC Max LPA', 'Skills', 'Posted', 'URL']];
       rlist.forEach(function (r) {{
-        rows.push([r.company, r.source_type, r.title, r.duration, r.domain, r.cycle, r.location, r.pay, r.skills.join('; '), r.posted, r.url]);
+        rows.push([r.company, r.track, r.source_type, r.title, r.duration, r.domain, r.cycle, r.location, r.pay, r.ctc_min_lpa == null ? '' : r.ctc_min_lpa, r.ctc_max_lpa == null ? '' : r.ctc_max_lpa, r.skills.join('; '), r.posted, r.url]);
       }});
-      filename = 'mba-sip-all-roles-filtered.csv';
+      filename = 'mba-career-roles' + suffix + '.csv';
     }}
     var csv = rows.map(function (row) {{ return row.map(csvCell).join(','); }}).join('\\n');
     var blob = new Blob([csv], {{ type: 'text/csv;charset=utf-8;' }});
@@ -1561,6 +1681,12 @@ def generate(store_data: dict, stats: dict) -> None:
   }});
   document.getElementById('tabRoles').addEventListener('click', function () {{
     state.tab = 'roles';
+    render();
+  }});
+  document.getElementById('trackSwitcher').addEventListener('click', function (e) {{
+    var btn = e.target.closest('button[data-track]');
+    if (!btn) return;
+    state.track = btn.dataset.track || 'All';
     render();
   }});
 

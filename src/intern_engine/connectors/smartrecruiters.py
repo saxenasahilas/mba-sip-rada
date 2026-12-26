@@ -33,27 +33,56 @@ def _location(loc) -> str:
 
 
 async def fetch(company: dict, net: Net) -> list[Job]:
+    import asyncio
+
     slug = company["slug"]
+    fp_queries = ("management trainee", "mba", "leadership program", "associate product manager")
+
+    async def _fetch_query(q: str, limit: int, max_jobs: int, retries: int = 1) -> list[dict]:
+        rows: list[dict] = []
+        for off in range(0, max_jobs, limit):
+            try:
+                d = await net.get_json(
+                    URL.format(slug=slug),
+                    params={"limit": limit, "offset": off, "q": q},
+                    retries=retries,
+                )
+            except Exception:
+                break
+            chunk = d.get("content", [])
+            rows.extend(chunk)
+            if len(chunk) < limit:
+                break
+        return rows
+
+    batches = await asyncio.gather(
+        _fetch_query("intern", _PAGE_SIZE, _MAX_JOBS, retries=1),
+        *(_fetch_query(q, 50, 50, retries=0) for q in fp_queries),
+    )
+    postings: list[dict] = []
+    seen_pids: set[str] = set()
+    for batch in batches:
+        for posting in batch:
+            pid = str(posting.get("id") or "")
+            if pid and pid in seen_pids:
+                continue
+            if pid:
+                seen_pids.add(pid)
+            postings.append(posting)
 
     jobs: list[Job] = []
-    for offset in range(0, _MAX_JOBS, _PAGE_SIZE):
-        params = {"limit": _PAGE_SIZE, "offset": offset, "q": "intern"}
-        data = await net.get_json(URL.format(slug=slug), params=params)
-        postings = data.get("content", [])
-        for posting in postings:
-            pid = posting.get("id")
-            jobs.append(
-                Job(
-                    id=f"smartrecruiters:{slug}:{pid}",
-                    source="smartrecruiters",
-                    company=company["name"],
-                    company_slug=slug,
-                    title=(posting.get("name") or "").strip(),
-                    location=_location(posting.get("location")),
-                    url=f"https://jobs.smartrecruiters.com/{slug}/{pid}",
-                    posted_at=posting.get("releasedDate"),
-                )
+    for posting in postings:
+        pid = posting.get("id")
+        jobs.append(
+            Job(
+                id=f"smartrecruiters:{slug}:{pid}",
+                source="smartrecruiters",
+                company=company["name"],
+                company_slug=slug,
+                title=(posting.get("name") or "").strip(),
+                location=_location(posting.get("location")),
+                url=f"https://jobs.smartrecruiters.com/{slug}/{pid}",
+                posted_at=posting.get("releasedDate"),
             )
-        if len(postings) < _PAGE_SIZE:
-            break
+        )
     return jobs

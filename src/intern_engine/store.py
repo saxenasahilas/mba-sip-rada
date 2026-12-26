@@ -24,7 +24,13 @@ def load(path: str) -> dict:
         return {}
     try:
         with open(path, encoding="utf-8") as f:
-            return json.load(f)
+            data = json.load(f)
+            if isinstance(data, dict):
+                for rec in data.values():
+                    if isinstance(rec, dict):
+                        rec.setdefault("track", "SIP")
+                return data
+            return {}
     except (json.JSONDecodeError, OSError):
         return {}
 
@@ -50,9 +56,12 @@ _REFRESH_FIELDS = (
     "source",
     "company_slug",
     "scope",
+    "track",
     "source_type",
     "signal_tier",
     "duration",
+    "ctc_min_lpa",
+    "ctc_max_lpa",
 )
 
 # Fields enrichment fills in. These only ever move from null to a value, so a
