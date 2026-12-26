@@ -341,6 +341,45 @@
     "first_seen": "2026-12-26"
   },
   {
+    "company": "Eurofins",
+    "company_key": "eurofins",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (smartrecruiters)",
+    "is_direct": true,
+    "signal_tier": 1,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "HR Trainee – Recruitment & HR Operations",
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "sip_domains": [
+      "Operations & Supply Chain"
+    ],
+    "fp_domains": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru, KA, India"
+    ],
+    "sip_cities": [
+      "Bengaluru, KA, India"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://jobs.smartrecruiters.com/Eurofins/744000166403569",
+    "sip_url": "https://jobs.smartrecruiters.com/Eurofins/744000166403569",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Eurofins%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Eurofins%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "first_seen": "2026-12-10"
+  },
+  {
     "company": "Guidewire",
     "company_key": "guidewire",
     "source_type": "ATS Direct",
@@ -501,45 +540,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Smiths Detection Group",
-    "company_key": "smithsdetection",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (smartrecruiters)",
-    "is_direct": true,
-    "signal_tier": 1,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "HR Trainee",
-    "domains": [
-      "HR & People"
-    ],
-    "sip_domains": [
-      "HR & People"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Pune, MH, India"
-    ],
-    "sip_cities": [
-      "Pune, MH, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000165205799",
-    "sip_url": "https://jobs.smartrecruiters.com/SmithsGroup2/744000165205799",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Smiths%20Detection%20Group%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Smiths%20Detection%20Group%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Qad",
     "company_key": "qad",
     "source_type": "ATS Direct",
@@ -679,6 +679,49 @@
     "first_seen": "2026-12-26"
   },
   {
+    "company": "PUMA",
+    "company_key": "puma",
+    "source_type": "Mixed",
+    "source_detail": "ATS Direct (workday); Portal (linkedin)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "SIP",
+    "sip_count": 4,
+    "fp_count": 0,
+    "active_roles": 4,
+    "top_roles": "Intern Performance Marketing - Marketplace; Intern - Strategy & Insights; Intern Sports Marketing",
+    "domains": [
+      "Consulting & Strategy",
+      "Marketing & Brand"
+    ],
+    "sip_domains": [
+      "Consulting & Strategy",
+      "Marketing & Brand"
+    ],
+    "fp_domains": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Local Office Bangalore",
+      "Bengaluru, Karnataka, India"
+    ],
+    "sip_cities": [
+      "Local Office Bangalore",
+      "Bengaluru, Karnataka, India"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Performance-Marketing---Marketplace_R45004",
+    "sip_url": "https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Performance-Marketing---Marketplace_R45004",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22PUMA%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22PUMA%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "first_seen": "2026-12-19"
+  },
+  {
     "company": "Beghou Consulting",
     "company_key": "beghouconsulting",
     "source_type": "ATS Direct",
@@ -794,6 +837,47 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Medline%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Medline%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
+  },
+  {
+    "company": "Sika",
+    "company_key": "sika",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (smartrecruiters)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "SIP",
+    "sip_count": 2,
+    "fp_count": 0,
+    "active_roles": 2,
+    "top_roles": "Management Trainee- Marketing; Management Trainee- Target Market Management",
+    "domains": [
+      "General Management",
+      "Marketing & Brand"
+    ],
+    "sip_domains": [
+      "General Management",
+      "Marketing & Brand"
+    ],
+    "fp_domains": [],
+    "cycles": [
+      "Rolling / Live Project"
+    ],
+    "cities": [
+      "Navi Mumbai, MH, India"
+    ],
+    "sip_cities": [
+      "Navi Mumbai, MH, India"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://jobs.smartrecruiters.com/SikaAG/744000166625269",
+    "sip_url": "https://jobs.smartrecruiters.com/SikaAG/744000166625269",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Sika%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Sika%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "first_seen": "2026-12-10"
   },
   {
     "company": "66 Degrees",
@@ -1938,53 +2022,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Genpact",
-    "company_key": "genpact",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 2,
-    "tracks": "SIP + FP",
-    "sip_count": 1,
-    "fp_count": 2,
-    "active_roles": 3,
-    "top_roles": "US Payroll - Management Trainee; Management Trainee-HRO Payroll & Benefits (US Payroll); Management Trainee / Assistant Manager- FP&A",
-    "domains": [
-      "Finance & Markets",
-      "General Management"
-    ],
-    "sip_domains": [
-      "Finance & Markets"
-    ],
-    "fp_domains": [
-      "General Management"
-    ],
-    "cycles": [
-      "Full-Time (2027)",
-      "Rolling / Live Project"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India",
-      "Hyderabad, Telangana, India"
-    ],
-    "sip_cities": [
-      "Hyderabad, Telangana, India"
-    ],
-    "fp_cities": [
-      "Gurugram, Haryana, India",
-      "Hyderabad, Telangana, India"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4504335494/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4496704167/",
-    "fp_url": "https://www.linkedin.com/jobs/view/4504335494/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Genpact%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Genpact%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Xander Continental LLP",
     "company_key": "xandercontinental",
     "source_type": "Portal",
@@ -1995,7 +2032,7 @@
     "sip_count": 1,
     "fp_count": 2,
     "active_roles": 3,
-    "top_roles": "Business Analyst; Data Analyst intern; Financial Analyst",
+    "top_roles": "Financial Analyst; Data Analyst intern; Business Analyst",
     "domains": [
       "Business Analytics",
       "Finance & Markets"
@@ -2023,56 +2060,12 @@
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4505289601/",
+    "sample_url": "https://www.linkedin.com/jobs/view/4505282838/",
     "sip_url": "https://www.linkedin.com/jobs/view/4505285727/",
-    "fp_url": "https://www.linkedin.com/jobs/view/4505289601/",
+    "fp_url": "https://www.linkedin.com/jobs/view/4505282838/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Xander%20Continental%20LLP%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Xander%20Continental%20LLP%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Thames & Tiger",
-    "company_key": "thamestiger",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP + FP",
-    "sip_count": 1,
-    "fp_count": 1,
-    "active_roles": 2,
-    "top_roles": "Graduate Management Trainee",
-    "domains": [
-      "General Management"
-    ],
-    "sip_domains": [
-      "General Management"
-    ],
-    "fp_domains": [
-      "General Management"
-    ],
-    "cycles": [
-      "Full-Time (2027)",
-      "Rolling / Live Project"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "sip_cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "fp_cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4502159236/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4497381472/",
-    "fp_url": "https://www.linkedin.com/jobs/view/4502159236/",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Thames%20%26%20Tiger%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Thames%20%26%20Tiger%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Loreal",
@@ -2150,6 +2143,47 @@
     "fp_url": "https://www.linkedin.com/jobs/view/4501132431/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22KPMG%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22KPMG%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "company": "Genpact",
+    "company_key": "genpact",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "signal_tier": 2,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 2,
+    "active_roles": 2,
+    "top_roles": "US Payroll - Management Trainee; Management Trainee-HRO Payroll & Benefits (US Payroll)",
+    "domains": [
+      "General Management"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "General Management"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "Gurugram, Haryana, India",
+      "Hyderabad, Telangana, India"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "Gurugram, Haryana, India",
+      "Hyderabad, Telangana, India"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4504335494/",
+    "sip_url": "",
+    "fp_url": "https://www.linkedin.com/jobs/view/4504335494/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Genpact%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Genpact%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
   },
   {
@@ -2357,18 +2391,16 @@
     "is_direct": false,
     "signal_tier": 2,
     "tracks": "SIP",
-    "sip_count": 3,
+    "sip_count": 2,
     "fp_count": 0,
-    "active_roles": 3,
-    "top_roles": "Founder's Office Intern; Inside Sales & Partnerships Intern (UAE Market); Customer Experience (Program Management) Intern",
+    "active_roles": 2,
+    "top_roles": "Founder's Office Intern; Inside Sales & Partnerships Intern (UAE Market)",
     "domains": [
       "Consulting & Strategy",
-      "Operations & Supply Chain",
       "Sales & Growth"
     ],
     "sip_domains": [
       "Consulting & Strategy",
-      "Operations & Supply Chain",
       "Sales & Growth"
     ],
     "fp_domains": [],
@@ -2512,92 +2544,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Crossing Infotech",
-    "company_key": "crossinginfotech",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 3,
-    "fp_count": 0,
-    "active_roles": 3,
-    "top_roles": "Business Development Intern; Business Analyst Intern; Financial Analyst Intern",
-    "domains": [
-      "Business Analytics",
-      "Finance & Markets",
-      "Sales & Growth"
-    ],
-    "sip_domains": [
-      "Business Analytics",
-      "Finance & Markets",
-      "Sales & Growth"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "sip_cities": [
-      "India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4497186831/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4497186831/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Crossing%20Infotech%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Crossing%20Infotech%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Myraid Media",
-    "company_key": "myraidmedia",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 3,
-    "fp_count": 0,
-    "active_roles": 3,
-    "top_roles": "Human Resources (HR) Internship in Hyderabad; B2B Marketing Internship in Hyderabad; Content and Social Media Marketing Internship in Bangalore",
-    "domains": [
-      "HR & People",
-      "Marketing & Brand"
-    ],
-    "sip_domains": [
-      "HR & People",
-      "Marketing & Brand"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Hyderabad, Telangana, India",
-      "Bengaluru, Karnataka, India"
-    ],
-    "sip_cities": [
-      "Hyderabad, Telangana, India",
-      "Bengaluru, Karnataka, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4497243942/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4497243942/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Myraid%20Media%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Myraid%20Media%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "RChilli Inc.",
     "company_key": "rchilli",
     "source_type": "Portal",
@@ -2723,164 +2669,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Aranca",
-    "company_key": "aranca",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 2,
-    "fp_count": 0,
-    "active_roles": 2,
-    "top_roles": "Growth Advisory Internship in Mumbai; Consultant Internship in Mumbai",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [
-      "Consulting & Strategy"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Mumbai Metropolitan Region"
-    ],
-    "sip_cities": [
-      "Mumbai Metropolitan Region"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4505106992/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4505106992/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Aranca%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Aranca%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Arihant Publications India Limited",
-    "company_key": "arihantpublications",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 2,
-    "fp_count": 0,
-    "active_roles": 2,
-    "top_roles": "Business Analyst Cum Data Managing Internship in Noida",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [
-      "Business Analytics"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Noida, Uttar Pradesh, India"
-    ],
-    "sip_cities": [
-      "Noida, Uttar Pradesh, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4504182916/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4504182916/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Arihant%20Publications%20India%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Arihant%20Publications%20India%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "BoxUp Luxury Gifting",
-    "company_key": "boxupluxurygifting",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 2,
-    "fp_count": 0,
-    "active_roles": 2,
-    "top_roles": "Human Resources (HR) Internship in Bangalore; Product Merchandising Internship in Bangalore",
-    "domains": [
-      "HR & People",
-      "Marketing & Brand"
-    ],
-    "sip_domains": [
-      "HR & People",
-      "Marketing & Brand"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "sip_cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4505111734/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4505111734/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22BoxUp%20Luxury%20Gifting%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22BoxUp%20Luxury%20Gifting%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Break The Code",
-    "company_key": "breakthecode",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 2,
-    "fp_count": 0,
-    "active_roles": 2,
-    "top_roles": "Business Consultant Internship in Virar, Mira Bhayandar, Nala Sopara, Dahisar, Mumbai, Dombivli, Mumbai; Business Consultant Internship in Virar, Mira Bhayandar, Nala Sopara, Dahisar, Mumbai, Mumbai, Dombivli",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [
-      "Consulting & Strategy"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Kalyan Dombivli, Maharashtra, India"
-    ],
-    "sip_cities": [
-      "Kalyan Dombivli, Maharashtra, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4499468586/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4499468586/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Break%20The%20Code%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Break%20The%20Code%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "College KakshA",
     "company_key": "collegekaksha",
     "source_type": "Portal",
@@ -2922,49 +2710,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Deconstruct",
-    "company_key": "deconstruct",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 2,
-    "fp_count": 0,
-    "active_roles": 2,
-    "top_roles": "Logistics Intern; Finance Intern",
-    "domains": [
-      "Finance & Markets",
-      "Operations & Supply Chain"
-    ],
-    "sip_domains": [
-      "Finance & Markets",
-      "Operations & Supply Chain"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India",
-      "Greater Bengaluru Area"
-    ],
-    "sip_cities": [
-      "Bengaluru, Karnataka, India",
-      "Greater Bengaluru Area"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4506154537/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4506154537/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Deconstruct%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Deconstruct%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Digitals AI",
     "company_key": "digitalsai",
     "source_type": "Portal",
@@ -3001,45 +2746,6 @@
     "fp_url": "https://www.linkedin.com/jobs/view/4495578118/",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Digitals%20AI%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Digitals%20AI%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Enculture",
-    "company_key": "enculture",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 2,
-    "fp_count": 0,
-    "active_roles": 2,
-    "top_roles": "Business Development Intern",
-    "domains": [
-      "Sales & Growth"
-    ],
-    "sip_domains": [
-      "Sales & Growth"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Hyderabad, Telangana, India"
-    ],
-    "sip_cities": [
-      "Hyderabad, Telangana, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4502650660/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4502650660/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Enculture%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Enculture%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-05"
   },
   {
@@ -3295,45 +3001,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "IGEN WORLD - www.igenworld.com",
-    "company_key": "igenworldwwwigenworldcom",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 2,
-    "fp_count": 0,
-    "active_roles": 2,
-    "top_roles": "BUSINESS ANALYST & GROWTH ANALYST INTERNSHIP at VIKSIT BHARAT WORLD and IGEN WORLD AI DIGITAL PLATFORMS (for MBA Students & Engineers); BUSINESS ANALYST & GROWTH ANALYST INTERNSHIP at VIKSIT BHARAT WORLD and IGEN WORLD AI DIGITAL PLATFORMS",
-    "domains": [
-      "Sales & Growth"
-    ],
-    "sip_domains": [
-      "Sales & Growth"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "sip_cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4503758974/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4503758974/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22IGEN%20WORLD%20-%20www.igenworld.com%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22IGEN%20WORLD%20-%20www.igenworld.com%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "IMPRESIO STUDIO",
     "company_key": "impresiostudio",
     "source_type": "Portal",
@@ -3375,8 +3042,8 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Meridian",
-    "company_key": "meridian",
+    "company": "Myraid Media",
+    "company_key": "myraidmedia",
     "source_type": "Portal",
     "source_detail": "Portal (linkedin)",
     "is_direct": false,
@@ -3385,117 +3052,34 @@
     "sip_count": 2,
     "fp_count": 0,
     "active_roles": 2,
-    "top_roles": "Management Trainee; Graduate Management Trainee",
+    "top_roles": "Human Resources (HR) Internship in Hyderabad; B2B Marketing Internship in Hyderabad",
     "domains": [
-      "General Management"
+      "HR & People",
+      "Marketing & Brand"
     ],
     "sip_domains": [
-      "General Management"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Rolling / Live Project"
-    ],
-    "cities": [
-      "New Delhi, Delhi, India"
-    ],
-    "sip_cities": [
-      "New Delhi, Delhi, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4496264645/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4496264645/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Meridian%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Meridian%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Osumare",
-    "company_key": "osumare",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 2,
-    "fp_count": 0,
-    "active_roles": 2,
-    "top_roles": "Founders Office Internship in Pune; Business Development (Sales) Internship in Pune",
-    "domains": [
-      "Consulting & Strategy",
-      "Sales & Growth"
-    ],
-    "sip_domains": [
-      "Consulting & Strategy",
-      "Sales & Growth"
+      "HR & People",
+      "Marketing & Brand"
     ],
     "fp_domains": [],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "Pune Division, Maharashtra, India"
+      "Hyderabad, Telangana, India"
     ],
     "sip_cities": [
-      "Pune Division, Maharashtra, India"
+      "Hyderabad, Telangana, India"
     ],
     "fp_cities": [],
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4493934988/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4493934988/",
+    "sample_url": "https://www.linkedin.com/jobs/view/4497243942/",
+    "sip_url": "https://www.linkedin.com/jobs/view/4497243942/",
     "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Osumare%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Osumare%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Zycus",
-    "company_key": "zycus",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 2,
-    "fp_count": 0,
-    "active_roles": 2,
-    "top_roles": "Intern - TAM (MBA Operation and Supply Chain); AI-Driven Product Manager Intern - Graduate 2026",
-    "domains": [
-      "Operations & Supply Chain",
-      "Product Management"
-    ],
-    "sip_domains": [
-      "Operations & Supply Chain",
-      "Product Management"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027",
-      "Winter 2026"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India",
-      "Mumbai, Maharashtra, India"
-    ],
-    "sip_cities": [
-      "Bengaluru, Karnataka, India",
-      "Mumbai, Maharashtra, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4491114744/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4491114744/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Zycus%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Zycus%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Myraid%20Media%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Myraid%20Media%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-05"
   },
   {
@@ -3735,45 +3319,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "AjnaLens",
-    "company_key": "ajnalens",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Founder's Office Intern",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [
-      "Consulting & Strategy"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Thane, Maharashtra, India"
-    ],
-    "sip_cities": [
-      "Thane, Maharashtra, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495078526/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4495078526/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22AjnaLens%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22AjnaLens%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Akrosstech",
     "company_key": "akrosstech",
     "source_type": "Portal",
@@ -4008,45 +3553,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Apollo Radiology International",
-    "company_key": "apolloradiology",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Finance Internship in Hyderabad",
-    "domains": [
-      "Finance & Markets"
-    ],
-    "sip_domains": [
-      "Finance & Markets"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Hyderabad, Telangana, India"
-    ],
-    "sip_cities": [
-      "Hyderabad, Telangana, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4489175543/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4489175543/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Apollo%20Radiology%20International%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Apollo%20Radiology%20International%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "AppSierra",
     "company_key": "appsierra",
     "source_type": "Portal",
@@ -4084,6 +3590,84 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22AppSierra%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22AppSierra%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-05"
+  },
+  {
+    "company": "Aranca",
+    "company_key": "aranca",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Growth Advisory Internship in Mumbai",
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "sip_domains": [
+      "Consulting & Strategy"
+    ],
+    "fp_domains": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Mumbai Metropolitan Region"
+    ],
+    "sip_cities": [
+      "Mumbai Metropolitan Region"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4505106992/",
+    "sip_url": "https://www.linkedin.com/jobs/view/4505106992/",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Aranca%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Aranca%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "company": "Arihant Publications India Limited",
+    "company_key": "arihantpublications",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Business Analyst Cum Data Managing Internship in Noida",
+    "domains": [
+      "Business Analytics"
+    ],
+    "sip_domains": [
+      "Business Analytics"
+    ],
+    "fp_domains": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Noida, Uttar Pradesh, India"
+    ],
+    "sip_cities": [
+      "Noida, Uttar Pradesh, India"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4504182916/",
+    "sip_url": "https://www.linkedin.com/jobs/view/4504182916/",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Arihant%20Publications%20India%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Arihant%20Publications%20India%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "first_seen": "2026-12-26"
   },
   {
     "company": "Armstrong Fluid Technology",
@@ -4161,84 +3745,6 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Arnifi%20India%20Technologies%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Arnifi%20India%20Technologies%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Attero",
-    "company_key": "attero",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Business Development & Partnership Intern",
-    "domains": [
-      "Sales & Growth"
-    ],
-    "sip_domains": [
-      "Sales & Growth"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Noida, Uttar Pradesh, India"
-    ],
-    "sip_cities": [
-      "Noida, Uttar Pradesh, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4490311185/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4490311185/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Attero%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Attero%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Aurum PropTech Limited",
-    "company_key": "aurumproptech",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Business Analyst Intern",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [
-      "Business Analytics"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Mumbai Metropolitan Region"
-    ],
-    "sip_cities": [
-      "Mumbai Metropolitan Region"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495497039/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4495497039/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Aurum%20PropTech%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Aurum%20PropTech%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-05"
   },
   {
@@ -4357,45 +3863,6 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Be%20Rolling%20Media%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Be%20Rolling%20Media%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Bene Kleed",
-    "company_key": "benekleed",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Business Analyst Intern",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [
-      "Business Analytics"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru South, Karnataka, India"
-    ],
-    "sip_cities": [
-      "Bengaluru South, Karnataka, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495981470/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4495981470/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Bene%20Kleed%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Bene%20Kleed%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Bigul by Bonanza Portfolio Limited",
@@ -4554,6 +4021,45 @@
     "first_seen": "2026-12-26"
   },
   {
+    "company": "BoxUp Luxury Gifting",
+    "company_key": "boxupluxurygifting",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Human Resources (HR) Internship in Bangalore",
+    "domains": [
+      "HR & People"
+    ],
+    "sip_domains": [
+      "HR & People"
+    ],
+    "fp_domains": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "sip_cities": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4505111734/",
+    "sip_url": "https://www.linkedin.com/jobs/view/4505111734/",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22BoxUp%20Luxury%20Gifting%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22BoxUp%20Luxury%20Gifting%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "first_seen": "2026-12-26"
+  },
+  {
     "company": "Branch International Inc.",
     "company_key": "branch",
     "source_type": "Portal",
@@ -4671,6 +4177,45 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Break The Code",
+    "company_key": "breakthecode",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Business Consultant Internship in Virar, Mira Bhayandar, Nala Sopara, Dahisar, Mumbai, Dombivli, Mumbai",
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "sip_domains": [
+      "Consulting & Strategy"
+    ],
+    "fp_domains": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Kalyan Dombivli, Maharashtra, India"
+    ],
+    "sip_cities": [
+      "Kalyan Dombivli, Maharashtra, India"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4499468586/",
+    "sip_url": "https://www.linkedin.com/jobs/view/4499468586/",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Break%20The%20Code%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Break%20The%20Code%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "first_seen": "2026-12-26"
+  },
+  {
     "company": "Brillon Consumer Products Pvt Ltd (Formerly known as SC Johnson).",
     "company_key": "brillonconsumerproductsformerlyknownasscjohnson",
     "source_type": "Portal",
@@ -4786,45 +4331,6 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Brose%20Group%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Brose%20Group%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "BTW Financial Services & IMF Private Limited",
-    "company_key": "btwfinancialimf",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Business Development (Sales) Internship in Thane, Navi Mumbai",
-    "domains": [
-      "Sales & Growth"
-    ],
-    "sip_domains": [
-      "Sales & Growth"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Navi Mumbai, Maharashtra, India"
-    ],
-    "sip_cities": [
-      "Navi Mumbai, Maharashtra, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495736957/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4495736957/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22BTW%20Financial%20Services%20%26%20IMF%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22BTW%20Financial%20Services%20%26%20IMF%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Buildesk",
@@ -4983,45 +4489,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "CBOSIT (Premium Zoho Partner)",
-    "company_key": "cbosit",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "AI Business Consultant Intern",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [
-      "Consulting & Strategy"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Dehradun, Uttarakhand, India"
-    ],
-    "sip_cities": [
-      "Dehradun, Uttarakhand, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4489563394/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4489563394/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22CBOSIT%20%28Premium%20Zoho%20Partner%29%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22CBOSIT%20%28Premium%20Zoho%20Partner%29%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Celeros Flow Technology",
     "company_key": "celerosflow",
     "source_type": "Portal",
@@ -5100,45 +4567,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Chain Reaction Co.",
-    "company_key": "chainreaction",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Graduate Management Trainee",
-    "domains": [
-      "General Management"
-    ],
-    "sip_domains": [
-      "General Management"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Rolling / Live Project"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "sip_cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4497511269/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4497511269/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Chain%20Reaction%20Co.%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Chain%20Reaction%20Co.%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "CINQ.IN",
     "company_key": "cinqin",
     "source_type": "Portal",
@@ -5175,45 +4603,6 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22CINQ.IN%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22CINQ.IN%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "CITYFURNISH",
-    "company_key": "cityfurnish",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "AI-native Analytics Intern",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [
-      "Business Analytics"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India"
-    ],
-    "sip_cities": [
-      "Gurugram, Haryana, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4491851118/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4491851118/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22CITYFURNISH%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22CITYFURNISH%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-05"
   },
   {
@@ -5568,6 +4957,45 @@
     "first_seen": "2026-12-26"
   },
   {
+    "company": "Deconstruct",
+    "company_key": "deconstruct",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Logistics Intern",
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "sip_domains": [
+      "Operations & Supply Chain"
+    ],
+    "fp_domains": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "sip_cities": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4506154537/",
+    "sip_url": "https://www.linkedin.com/jobs/view/4506154537/",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Deconstruct%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Deconstruct%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "first_seen": "2026-12-26"
+  },
+  {
     "company": "Deevia Software India Private Limited",
     "company_key": "deeviasoftware",
     "source_type": "Portal",
@@ -5605,45 +5033,6 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Deevia%20Software%20India%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Deevia%20Software%20India%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Delphi Consulting",
-    "company_key": "delphiconsulting",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Data Presales Intern",
-    "domains": [
-      "Sales & Growth"
-    ],
-    "sip_domains": [
-      "Sales & Growth"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "sip_cities": [
-      "India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4489735709/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4489735709/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Delphi%20Consulting%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Delphi%20Consulting%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Dexterz Technology",
@@ -6192,6 +5581,45 @@
     "first_seen": "2026-12-26"
   },
   {
+    "company": "Enculture",
+    "company_key": "enculture",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Business Development Intern",
+    "domains": [
+      "Sales & Growth"
+    ],
+    "sip_domains": [
+      "Sales & Growth"
+    ],
+    "fp_domains": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Hyderabad, Telangana, India"
+    ],
+    "sip_cities": [
+      "Hyderabad, Telangana, India"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4502650660/",
+    "sip_url": "https://www.linkedin.com/jobs/view/4502650660/",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Enculture%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Enculture%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "first_seen": "2026-12-26"
+  },
+  {
     "company": "ERIC Robotics",
     "company_key": "ericrobotics",
     "source_type": "Portal",
@@ -6229,45 +5657,6 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22ERIC%20Robotics%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22ERIC%20Robotics%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Eternz",
-    "company_key": "eternz",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Founder's Office Internship",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [
-      "Consulting & Strategy"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru South, Karnataka, India"
-    ],
-    "sip_cities": [
-      "Bengaluru South, Karnataka, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495146948/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4495146948/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Eternz%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Eternz%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Etna",
@@ -6346,45 +5735,6 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Evenflow%20Brands%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Evenflow%20Brands%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "EvePaper",
-    "company_key": "evepaper",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Business Development Intern",
-    "domains": [
-      "Sales & Growth"
-    ],
-    "sip_domains": [
-      "Sales & Growth"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "New Delhi, Delhi, India"
-    ],
-    "sip_cities": [
-      "New Delhi, Delhi, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4498881690/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4498881690/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22EvePaper%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22EvePaper%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Exide Industries Limited",
@@ -6501,45 +5851,6 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22FabAlley%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22FabAlley%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "factori.com",
-    "company_key": "factoricom",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Management Trainee (Immediate Joiners Only)",
-    "domains": [
-      "General Management"
-    ],
-    "sip_domains": [
-      "General Management"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Rolling / Live Project"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "sip_cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4498893185/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4498893185/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22factori.com%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22factori.com%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-05"
   },
   {
@@ -6699,45 +6010,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Fin Maverick",
-    "company_key": "finmaverick",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Investment Advisory Fellowship Internship in Gurgaon",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [
-      "Consulting & Strategy"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurgaon, Haryana, India"
-    ],
-    "sip_cities": [
-      "Gurgaon, Haryana, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4496055422/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4496055422/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Fin%20Maverick%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Fin%20Maverick%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Finance Matter LLP",
     "company_key": "financematter",
     "source_type": "Portal",
@@ -6894,45 +6166,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Fykli",
-    "company_key": "fykli",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Product Management Intern – Consumer AI",
-    "domains": [
-      "Product Management"
-    ],
-    "sip_domains": [
-      "Product Management"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "sip_cities": [
-      "India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4494948660/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4494948660/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Fykli%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Fykli%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Fyno Digital Marketing",
     "company_key": "fynodigitalmarketing",
     "source_type": "Portal",
@@ -6969,45 +6202,6 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Fyno%20Digital%20Marketing%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Fyno%20Digital%20Marketing%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "FynTune Solution Private Limited",
-    "company_key": "fyntunesolution",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Product Management Internship in Mumbai, Thane, Navi Mumbai",
-    "domains": [
-      "Product Management"
-    ],
-    "sip_domains": [
-      "Product Management"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Navi Mumbai, Maharashtra, India"
-    ],
-    "sip_cities": [
-      "Navi Mumbai, Maharashtra, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4490552162/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4490552162/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22FynTune%20Solution%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22FynTune%20Solution%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-05"
   },
   {
@@ -7362,45 +6556,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Hancod",
-    "company_key": "hancod",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Business Analyst Intern",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [
-      "Business Analytics"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Perintalmanna, Kerala, India"
-    ],
-    "sip_cities": [
-      "Perintalmanna, Kerala, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4496281995/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4496281995/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Hancod%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Hancod%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Happi Planet",
     "company_key": "happiplanet",
     "source_type": "Portal",
@@ -7476,45 +6631,6 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Helios%20Tech%20Labs%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Helios%20Tech%20Labs%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "HEProAI",
-    "company_key": "heproai",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Business Analytics Internship",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [
-      "Business Analytics"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "sip_cities": [
-      "India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4494843995/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4494843995/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22HEProAI%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22HEProAI%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-05"
   },
   {
@@ -7674,45 +6790,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Hubode Living",
-    "company_key": "hubodeliving",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Marketing Intern",
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "sip_domains": [
-      "Marketing & Brand"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Kozhikode, Kerala, India"
-    ],
-    "sip_cities": [
-      "Kozhikode, Kerala, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4485124989/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4485124989/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Hubode%20Living%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Hubode%20Living%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Hyperhunt",
     "company_key": "hyperhunt",
     "source_type": "Portal",
@@ -7788,6 +6865,45 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22HyperNorm%20AI%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22HyperNorm%20AI%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "company": "IGEN WORLD - www.igenworld.com",
+    "company_key": "igenworldwwwigenworldcom",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "BUSINESS ANALYST & GROWTH ANALYST INTERNSHIP at VIKSIT BHARAT WORLD and IGEN WORLD AI DIGITAL PLATFORMS (for MBA Students & Engineers)",
+    "domains": [
+      "Sales & Growth"
+    ],
+    "sip_domains": [
+      "Sales & Growth"
+    ],
+    "fp_domains": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "sip_cities": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4503758974/",
+    "sip_url": "https://www.linkedin.com/jobs/view/4503758974/",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22IGEN%20WORLD%20-%20www.igenworld.com%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22IGEN%20WORLD%20-%20www.igenworld.com%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
   },
   {
@@ -7867,45 +6983,6 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22IndiaMART%20InterMESH%20Ltd%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22IndiaMART%20InterMESH%20Ltd%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "INDmoney",
-    "company_key": "indmoney",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Product Management Intern",
-    "domains": [
-      "Product Management"
-    ],
-    "sip_domains": [
-      "Product Management"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India"
-    ],
-    "sip_cities": [
-      "Gurugram, Haryana, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495582689/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4495582689/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22INDmoney%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22INDmoney%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Indo Farm",
@@ -8023,45 +7100,6 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Infor%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Infor%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Inorbvict Healthcare India Pvt. Ltd.",
-    "company_key": "inorbvicthealthcare",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Digital Marketing Internship in Pune",
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "sip_domains": [
-      "Marketing & Brand"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Pune Division, Maharashtra, India"
-    ],
-    "sip_cities": [
-      "Pune Division, Maharashtra, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495760005/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4495760005/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Inorbvict%20Healthcare%20India%20Pvt.%20Ltd.%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Inorbvict%20Healthcare%20India%20Pvt.%20Ltd.%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Intas Pharmaceuticals",
@@ -8727,45 +7765,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Mafle",
-    "company_key": "mafle",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Business Development Internship in Bangalore",
-    "domains": [
-      "Sales & Growth"
-    ],
-    "sip_domains": [
-      "Sales & Growth"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "sip_cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4487867084/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4487867084/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Mafle%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Mafle%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Marcamor Consulting",
     "company_key": "marcamorconsulting",
     "source_type": "Portal",
@@ -8920,45 +7919,6 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Metal%20Power%20Analytical%20Pvt.%20Ltd.%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Metal%20Power%20Analytical%20Pvt.%20Ltd.%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "MicDrop! Advertising",
-    "company_key": "micdropadvertising",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Business Development Intern",
-    "domains": [
-      "Sales & Growth"
-    ],
-    "sip_domains": [
-      "Sales & Growth"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bhilai, Chhattisgarh, India"
-    ],
-    "sip_cities": [
-      "Bhilai, Chhattisgarh, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495485191/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4495485191/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22MicDrop%21%20Advertising%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22MicDrop%21%20Advertising%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Morpheus",
@@ -9702,6 +8662,45 @@
     "first_seen": "2026-12-26"
   },
   {
+    "company": "Osumare",
+    "company_key": "osumare",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Founders Office Internship in Pune",
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "sip_domains": [
+      "Consulting & Strategy"
+    ],
+    "fp_domains": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Pune Division, Maharashtra, India"
+    ],
+    "sip_cities": [
+      "Pune Division, Maharashtra, India"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4493934988/",
+    "sip_url": "https://www.linkedin.com/jobs/view/4493934988/",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Osumare%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Osumare%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "Outbox Labs",
     "company_key": "outboxlabs",
     "source_type": "Portal",
@@ -9817,45 +8816,6 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Paisabazaar%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Paisabazaar%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Palladium: Make It Possible",
-    "company_key": "palladiummakeitpossible",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "HR Intern",
-    "domains": [
-      "HR & People"
-    ],
-    "sip_domains": [
-      "HR & People"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Mumbai, Maharashtra, India"
-    ],
-    "sip_cities": [
-      "Mumbai, Maharashtra, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4491501060/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4491501060/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Palladium%3A%20Make%20It%20Possible%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Palladium%3A%20Make%20It%20Possible%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Pepage",
@@ -9975,84 +8935,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Protrainy",
-    "company_key": "protrainy",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Founder's Office Intern",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [
-      "Consulting & Strategy"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bhubaneswar, Odisha, India"
-    ],
-    "sip_cities": [
-      "Bhubaneswar, Odisha, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4498882498/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4498882498/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Protrainy%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Protrainy%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "PUMA Group",
-    "company_key": "puma",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Intern - Strategy & Insights",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [
-      "Consulting & Strategy"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "sip_cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4501974810/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4501974810/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22PUMA%20Group%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22PUMA%20Group%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-26"
-  },
-  {
     "company": "Pune Angels Network",
     "company_key": "puneangelsnetwork",
     "source_type": "Portal",
@@ -10168,45 +9050,6 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Qualcomm%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Qualcomm%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Quick Clean Laundry Systems",
-    "company_key": "quickcleanlaundry",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Founder’s Office – Strategy & Analytics Intern",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [
-      "Consulting & Strategy"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Gurugram, Haryana, India"
-    ],
-    "sip_cities": [
-      "Gurugram, Haryana, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4497590860/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4497590860/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Quick%20Clean%20Laundry%20Systems%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Quick%20Clean%20Laundry%20Systems%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "R J Gala and Associates.",
@@ -10404,84 +9247,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Reign Sales Group",
-    "company_key": "reignsales",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Graduate Management Trainee",
-    "domains": [
-      "General Management"
-    ],
-    "sip_domains": [
-      "General Management"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Rolling / Live Project"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "sip_cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4497385353/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4497385353/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Reign%20Sales%20Group%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Reign%20Sales%20Group%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Remitap",
-    "company_key": "remitap",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "MARKETING INTERN",
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "sip_domains": [
-      "Marketing & Brand"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Ernakulam, Kerala, India"
-    ],
-    "sip_cities": [
-      "Ernakulam, Kerala, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4489418523/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4489418523/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Remitap%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Remitap%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Rempact",
     "company_key": "rempact",
     "source_type": "Portal",
@@ -10558,45 +9323,6 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Requin%20Solutions%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Requin%20Solutions%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Roadside Awareness Private Limited",
-    "company_key": "roadsideawareness",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Business Development & Marketing Trainee",
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "sip_domains": [
-      "Marketing & Brand"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "New Delhi, Delhi, India"
-    ],
-    "sip_cities": [
-      "New Delhi, Delhi, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4497396605/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4497396605/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Roadside%20Awareness%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Roadside%20Awareness%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "Rockworth Systems Furniture(India)Pvt.Ltd",
@@ -11886,6 +10612,45 @@
     "first_seen": "2026-12-26"
   },
   {
+    "company": "Thames & Tiger",
+    "company_key": "thamestiger",
+    "source_type": "Portal",
+    "source_detail": "Portal (linkedin)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Graduate Management Trainee",
+    "domains": [
+      "General Management"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "General Management"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "Bengaluru, Karnataka, India"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://www.linkedin.com/jobs/view/4502159236/",
+    "sip_url": "",
+    "fp_url": "https://www.linkedin.com/jobs/view/4502159236/",
+    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Thames%20%26%20Tiger%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Thames%20%26%20Tiger%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
+    "first_seen": "2026-12-26"
+  },
+  {
     "company": "The Wellness Shop",
     "company_key": "thewellnessshop",
     "source_type": "Portal",
@@ -12042,84 +10807,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Traincape Technology",
-    "company_key": "traincape",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Digital Marketing Internship in Delhi",
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "sip_domains": [
-      "Marketing & Brand"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Delhi, India"
-    ],
-    "sip_cities": [
-      "Delhi, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4487864236/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4487864236/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Traincape%20Technology%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Traincape%20Technology%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "TravClan",
-    "company_key": "travclan",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Business Analyst Intern",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [
-      "Business Analytics"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "New Delhi, Delhi, India"
-    ],
-    "sip_cities": [
-      "New Delhi, Delhi, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4494309485/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4494309485/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22TravClan%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22TravClan%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "TraviYo",
     "company_key": "traviyo",
     "source_type": "Portal",
@@ -12196,45 +10883,6 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Troopr%20Labs%20Inc%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Troopr%20Labs%20Inc%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Tsaaro People Consulting",
-    "company_key": "tsaaropeopleconsulting",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Finance Intern",
-    "domains": [
-      "Finance & Markets"
-    ],
-    "sip_domains": [
-      "Finance & Markets"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Noida, Uttar Pradesh, India"
-    ],
-    "sip_cities": [
-      "Noida, Uttar Pradesh, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495097510/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4495097510/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Tsaaro%20People%20Consulting%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Tsaaro%20People%20Consulting%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "UrbanScholar Innovations",
@@ -12546,45 +11194,6 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Vizmo%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Vizmo%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Voy",
-    "company_key": "voy",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Full-Time Interns: Product, Growth, Ops & Design (Jan-June 2027), PPO Track",
-    "domains": [
-      "Sales & Growth"
-    ],
-    "sip_domains": [
-      "Sales & Growth"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Delhi, India"
-    ],
-    "sip_cities": [
-      "Delhi, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495098582/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4495098582/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Voy%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Voy%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-05"
   },
   {
@@ -12937,45 +11546,6 @@
     "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Zeitgeist%20Retail%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Zeitgeist%20Retail%20Private%20Limited%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Zenesis Consulting",
-    "company_key": "zenesisconsulting",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Consulting Intern",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [
-      "Consulting & Strategy"
-    ],
-    "fp_domains": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Hyderabad, Telangana, India"
-    ],
-    "sip_cities": [
-      "Hyderabad, Telangana, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4494841080/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4494841080/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.linkedin.com/search/results/people/?keywords=%22Zenesis%20Consulting%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "find_hr_url": "https://www.linkedin.com/search/results/people/?keywords=%22Zenesis%20Consulting%22%20%28%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22%29%20India",
-    "first_seen": "2026-12-05"
   },
   {
     "company": "ZenoTalent",

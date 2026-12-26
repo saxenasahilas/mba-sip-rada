@@ -3,6 +3,8 @@ accenture japan
 accordian
 acko general insurance
 acmegrade
+adani
+aditya birla group
 advantage club.ai
 akal information systems ltd
 algosec
@@ -14,14 +16,19 @@ angel one
 angelone
 arctan
 arm
+arthur d little
 ascendion
+asian paints
 aspire
+avendus
 avtaar skincare
 axa xl
 axtria
 axxela
 bachhat
+bain
 bain and co.
+bajaj finserv
 bajaj life
 barco
 battery smart
@@ -32,6 +39,7 @@ bluno
 bosch -
 bpcl
 bright money
+britannia
 byteridge
 capillary tech
 care health insurance
@@ -39,22 +47,28 @@ care insurance
 cashfree payments
 cbx1
 cimpress
+cipla
+citibank
 clickpost
 clinisys
 cognam
+colgate-palmolive
 collegedunia
 connectheor
 couture.ai
 coutureai
 coututre.ai
 coverfox insurance
+crisil
 cyfuture
+dabur
 darwix ai
 deccan ai
 decoverai
 digio
 docquity
 dolby
+dr reddys
 dr. reddy
 ea games
 ease mytrip
@@ -63,6 +77,7 @@ effiya technologies
 electronics art
 engaze
 epam
+evalueserve
 exavalu
 fareportal
 farmart
@@ -77,44 +92,56 @@ futures first
 game theory
 genpact
 gocomet
+godrej
 gokwik
 goldman sacs
 grapevine tal
 gudiepoint
 haber
 hbwsl
+hdfc bank
 headcount
 health access intiative
 heizen
+hindustan unilever
 hirepro
 hpcl
 ibwujb.fa.ocs.oraclecloud.com
 icici
 icici bank
+icra
 indiamart (associate software en
+indusind bank
 instamart
 intellipat (business development
 irage
+itc
 jakson group
 joulestowatts pvt ltd
 jsw
 jurin ai
 k12 techno services pvt. ltd.
 kai nest
+kearney
 kickdrumtech
 kivi capital
 kivi captials
+kotak mahindra
 kpmg us
 l & t
 l&t
 launched (business developme
+lek consulting
 logic fruit technologies
+loreal
 ltimindtree
 lucidity
 lumber
 lumenci- technical consultant
+mahindra
 manthaan h&w
 maq software 2.0
+marico
 marut air systems pvt. ltd.
 material plus
 mavenir
@@ -122,17 +149,20 @@ mckinsey & company
 medpace
 meesho backend
 merai
+mondelez
 moneyview
 mycareernet
 myhq
 mysivi
 nation with namo
 nava
+nestle
 neuralix.ai (full stack, data scien
 nexturn
 nextwave
 nference labs
 nisg
+nomura
 nxtwave
 octagos
 ofbusiness
@@ -148,7 +178,9 @@ people interactive
 perceptive analytics
 perfios software solution
 phonon
+pidilite
 pinnacle infotech
+piramal
 plum
 pocketful
 policybazaar
@@ -157,27 +189,34 @@ prosperr . io
 quicksell
 quicksell & doubletick
 rapido
+reckitt
 recrivio
+rpg group
 rumik
 salecode.ai
 samsung r&d
+sbi capital
 sendx
 senitalone
 shaadi.com
 shopdeck
 siemen
+simon-kucher
 skillscapital
 sowparnika
 squadstack
 staples
 straive
 success numbers
+sun pharma
 sunstone
 super money
 supermoney
 syook
 talview
 tata 1mg
+tata administrative services
+tata consumer
 tata steel
 tavant
 texas instruments - fae sales
@@ -189,16 +228,19 @@ unify apps
 unifyapps
 united breweries ltd.
 v-shesh
+vedanta
 vyapar apps
 vyaparapp
 wabtech
 warner bros discovery
 wheelseye
 willings
+wns
 workindia
 workspan
 woven by toyota, japan
 xperteez technology
+yes bank
 zadara
 zelthy
 zycus

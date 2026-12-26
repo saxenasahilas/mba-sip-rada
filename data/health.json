@@ -4,10 +4,20 @@
     "last_attempt_at": "2026-07-28T20:22:03Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/1kosmos?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/d"
   },
+  "ashby:282fac21-5bf2-4821-b2e2-c3b80daa375d": {
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-26T12:10:07Z",
+    "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/282fac21-5bf2-4821-b2e2-c3b80daa375d?includeCompensation=true'\nFor more information check: https://"
+  },
   "ashby:6sense": {
     "consecutive_failures": 2,
     "last_attempt_at": "2026-07-28T20:22:03Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/6sense?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
+  },
+  "ashby:abaka": {
+    "consecutive_failures": 11,
+    "last_attempt_at": "2026-12-24T22:29:44Z",
+    "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/abaka?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:accelya": {
     "consecutive_failures": 2,

@@ -1,5 +1,6 @@
 1kosmos
 6sense
+abbott
 accelya
 accenture
 accolite
@@ -59,6 +60,7 @@ armorcode
 asana
 ascend
 aspora
+astrazeneca
 athenahealth
 atlas
 atlassian
@@ -75,9 +77,11 @@ axis bank
 axis-bank
 axon
 baidu
+bank of america
 bankofamerica-in
 barclays
 bcg
+bdo
 bending-spoons
 bill-com
 bis
@@ -96,6 +100,7 @@ bny-mellon
 boeing
 bolt
 bookingcom
+boston consulting group
 bot consulting
 box
 bp
@@ -144,6 +149,7 @@ cloudera
 cloudflare
 clutter
 cme-group
+coca-cola
 cockroach-labs
 code-studio
 coditas
@@ -294,11 +300,13 @@ gopuff
 goto
 grab
 grammarly
+grant thornton
 graviton
 groupon
 groww
 grubhub
 gsa-capital
+gsk
 gsn-games
 guidepoint
 guidewire
@@ -359,6 +367,7 @@ jd
 jeavio
 jingchi
 jio
+johnson & johnson
 josh-technology
 jp morgan
 jpmorgan
@@ -434,6 +443,7 @@ moengage
 moloco
 moneylion
 mongodb
+morgan stanley
 morgan-stanley
 motive
 moveinsync
@@ -472,6 +482,7 @@ nokia
 noon
 nordstrom
 notion
+novartis
 npci
 nuro
 nutanix
@@ -485,6 +496,7 @@ odoo
 okta
 okx
 ola
+oliver wyman
 olx
 openai
 opentext
@@ -511,7 +523,9 @@ pearson
 peepalco
 pega
 peloton
+pepsico
 persistent-systems
+pfizer
 pharmeasy
 philips
 phonepe
@@ -532,6 +546,7 @@ postmates
 poynt
 practo
 procdna
+procter & gamble
 project44
 publicis sapient
 publicis-sapient
@@ -560,6 +575,7 @@ redbus
 reddit
 redfin
 reliance
+reliance industries
 reliance-retails
 remitly
 retailmenot
@@ -579,6 +595,7 @@ sambanova
 samsara
 samsung
 sandisk
+sanofi
 sap
 sap labs
 scale-ai
@@ -700,6 +717,7 @@ udemy
 uipath
 ukg
 unbxd
+unilever
 unity
 unstop
 upstart
@@ -758,6 +776,7 @@ zemoso
 zendesk
 zenefits
 zepto
+zerodha
 zeta
 zeta-suite
 zillow
@@ -771,6 +790,7 @@ zomato
 zoom
 zoox
 zopsmart
+zs associates
 zs-associates
 zscaler
 zulily
