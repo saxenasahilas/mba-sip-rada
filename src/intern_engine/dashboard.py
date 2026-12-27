@@ -467,39 +467,39 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   [data-theme="light"] {{
     color-scheme: light;
-    --bg: #F8FAFC;
+    --bg: #F4F4EF;
     --surface: #FFFFFF;
-    --surface-hover: #F1F5F9;
-    --surface-muted: #F1F5F9;
-    --thead-bg: #F8FAFC;
-    --line: #E2E8F0;
-    --line-strong: #CBD5E1;
-    --ink: #03203D;
-    --stone: #475569;
-    --stone-light: #475569;
-    --forest: #0E76D8;
-    --forest-hover: #0B5ED7;
-    --forest-bg: #EFF6FF;
-    --accent-border: rgba(14, 118, 216, 0.38);
-    --accent-text: #0B5ED7;
+    --surface-hover: #F7F7F3;
+    --surface-muted: #F4F4EF;
+    --thead-bg: #F8F8F4;
+    --line: #DCDCD2;
+    --line-strong: #DCDCD2;
+    --ink: #141B2D;
+    --stone: #576071;
+    --stone-light: #576071;
+    --forest: #2456A6;
+    --forest-hover: #1B4487;
+    --forest-bg: #EEF3FA;
+    --accent-border: #2456A6;
+    --accent-text: #2456A6;
     --emerald: #059669;
     --emerald-text: #047857;
     --emerald-bg: #ECFDF5;
-    --blue-text: #0E76D8;
-    --blue-bg: #EFF6FF;
+    --blue-text: #2456A6;
+    --blue-bg: #EEF3FA;
     --gold: #B45309;
     --gold-bg: #FFFBEB;
     --gold-dot: #D97706;
-    --signal: #EB2F33;
-    --signal-bg: #FEF2F2;
-    --signal-border: rgba(235, 47, 51, 0.32);
-    --skip-bg: #F1F5F9;
-    --skip-dot: #64748B;
-    --pill-text: #1E293B;
-    --status-pending-ink: #03203D;
-    --link-ink: #0E76D8;
+    --signal: #DF3E86;
+    --signal-bg: #FCEBF3;
+    --signal-border: #F5B8D4;
+    --skip-bg: #F4F4EF;
+    --skip-dot: #8A93A2;
+    --pill-text: #334155;
+    --status-pending-ink: #141B2D;
+    --link-ink: #2456A6;
     --switch-track-bg: #CBD5E1;
-    --shadow-pop: 0 14px 32px rgba(3, 32, 61, 0.12);
+    --shadow-pop: 0 12px 28px rgba(20, 27, 45, 0.10);
   }}
   * {{ box-sizing: border-box; }}
   body {{
@@ -759,17 +759,24 @@ def generate(store_data: dict, stats: dict) -> None:
     border-color: rgba(129, 140, 248, 0.55);
   }}
   [data-theme="light"] .brand-mark {{
-    background: var(--forest);
-    box-shadow: 0 4px 12px rgba(14, 118, 216, 0.22);
+    background: #2456A6;
+    box-shadow: 0 3px 10px rgba(36, 86, 166, 0.22);
   }}
   [data-theme="light"] .btn-primary {{
-    background: var(--forest);
-    border-color: var(--forest);
-    box-shadow: 0 2px 8px rgba(14, 118, 216, 0.22);
+    background: #2456A6;
+    border-color: #2456A6;
+    box-shadow: 0 2px 8px rgba(36, 86, 166, 0.20);
   }}
   [data-theme="light"] .btn-primary:hover {{
-    background: var(--forest-hover);
-    border-color: var(--forest-hover);
+    background: #1B4487;
+    border-color: #1B4487;
+  }}
+  [data-theme="light"] #kpiTotalRoles {{
+    color: #2456A6;
+  }}
+  [data-theme="light"] .rib-pill-blue {{
+    background: #EEF3FA;
+    color: #2456A6;
   }}
   .menu-pop {{
     position: absolute;
@@ -907,21 +914,32 @@ def generate(store_data: dict, stats: dict) -> None:
     .top-search {{ display: none; }}
   }}
 
-  /* Tabs & Outreach Summary */
+  /* Unified Single Control Bar */
+  .toolbar-shell {{
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 11px;
+    padding: 9px 12px;
+    margin-bottom: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }}
   .nav-bar {{
     display: flex;
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    gap: 12px;
-    margin-bottom: 12px;
+    gap: 10px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--line);
   }}
   .tabs {{
     display: inline-flex;
     gap: 3px;
-    background: var(--surface);
-    padding: 4px;
-    border-radius: 10px;
+    background: var(--bg);
+    padding: 3px;
+    border-radius: 9px;
     border: 1px solid var(--line);
   }}
   .tab {{
@@ -943,9 +961,9 @@ def generate(store_data: dict, stats: dict) -> None:
     box-shadow: inset 0 0 0 1px var(--line-strong);
   }}
   [data-theme="light"] .tab.active {{
-    background: var(--forest-bg);
-    color: var(--forest);
-    box-shadow: inset 0 0 0 1px var(--accent-border);
+    background: #EEF3FA;
+    color: #2456A6;
+    box-shadow: inset 0 0 0 1px rgba(36, 86, 166, 0.28);
   }}
   .outreach-meta {{
     display: flex;
@@ -998,18 +1016,15 @@ def generate(store_data: dict, stats: dict) -> None:
   .sdot.contacted {{ background: var(--emerald); }}
   .sdot.skip {{ background: var(--skip-dot); }}
 
-  /* Single-Row Command Bar */
+  /* Command Row inside Unified Toolbar */
   .cmd-bar {{
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 8px;
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    padding: 7px 10px;
-    margin-bottom: 12px;
+    padding: 0;
+    margin: 0;
   }}
   .search-box {{
     position: relative;
@@ -1405,16 +1420,44 @@ def generate(store_data: dict, stats: dict) -> None:
   .badge-fn.fn-operations {{ background: rgba(59, 130, 246, 0.13); color: #93C5FD; border-color: rgba(96, 165, 250, 0.28); }}
   .badge-fn.fn-analytics {{ background: rgba(20, 184, 166, 0.13); color: #5EEAD4; border-color: rgba(45, 212, 191, 0.28); }}
   .badge-fn.fn-general {{ background: var(--surface-muted); color: var(--pill-text); border-color: var(--line-strong); }}
-  [data-theme="light"] .badge-fn.fn-product {{ background: #EFF6FF; color: #0B5ED7; border-color: #BFDBFE; }}
-  [data-theme="light"] .badge-fn.fn-consulting {{ background: #ECFDF5; color: #047857; border-color: #A7F3D0; }}
-  [data-theme="light"] .badge-fn.fn-finance {{ background: #FFFBEB; color: #B45309; border-color: #FDE68A; }}
-  [data-theme="light"] .badge-fn.fn-marketing {{ background: #FDF2F8; color: #BE185D; border-color: #FBCFE8; }}
-  [data-theme="light"] .badge-fn.fn-operations {{ background: #EFF6FF; color: #1D4ED8; border-color: #BFDBFE; }}
-  [data-theme="light"] .badge-fn.fn-analytics {{ background: #F0FDFA; color: #0F766E; border-color: #99F6E4; }}
-  [data-theme="light"] .badge-fn.fn-general {{ background: #F1F5F9; color: #334155; border-color: #CBD5E1; }}
-  [data-theme="light"] .badge-track.sip {{ border-color: #A7F3D0; }}
-  [data-theme="light"] .badge-track.fp {{ border-color: #BFDBFE; }}
-  [data-theme="light"] .badge-track.both {{ border-color: #FDE68A; }}
+  [data-theme="light"] .badge-ats,
+  [data-theme="light"] .badge-portal,
+  [data-theme="light"] .badge-domain,
+  [data-theme="light"] .badge-fn,
+  [data-theme="light"] .badge-fn.fn-product,
+  [data-theme="light"] .badge-fn.fn-consulting,
+  [data-theme="light"] .badge-fn.fn-finance,
+  [data-theme="light"] .badge-fn.fn-marketing,
+  [data-theme="light"] .badge-fn.fn-operations,
+  [data-theme="light"] .badge-fn.fn-analytics,
+  [data-theme="light"] .badge-fn.fn-general {{
+    background: #F4F4EF;
+    color: #334155;
+    border-color: #E2E2DA;
+  }}
+  [data-theme="light"] .badge-track.sip {{
+    background: #F4F4EF;
+    color: #141B2D;
+    border-color: #DCDCD2;
+  }}
+  [data-theme="light"] .badge-track.fp,
+  [data-theme="light"] .badge-track.both {{
+    background: #EEF3FA;
+    color: #2456A6;
+    border-color: #C7D7EE;
+  }}
+  [data-theme="light"] .badge-signal {{
+    background: #FCEBF3;
+    color: #DF3E86;
+    border-color: #F5B8D4;
+  }}
+  [data-theme="light"] .badge-dur.sip,
+  [data-theme="light"] .badge-dur.long,
+  [data-theme="light"] .badge-dur.roll {{
+    background: #F4F4EF;
+    color: #334155;
+    border: 1px solid #E2E2DA;
+  }}
   .badge-est {{
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     font-size: 9.5px;
@@ -1449,13 +1492,13 @@ def generate(store_data: dict, stats: dict) -> None:
     color: var(--accent-text);
   }}
   [data-theme="light"] .hr-btn {{
-    background: var(--forest-bg);
-    border-color: var(--accent-border);
-    color: var(--forest);
+    background: #EEF3FA;
+    border-color: #2456A6;
+    color: #2456A6;
   }}
   [data-theme="light"] .hr-btn:hover {{
-    background: var(--forest);
-    border-color: var(--forest);
+    background: #2456A6;
+    border-color: #2456A6;
     color: #FFFFFF;
   }}
 
@@ -1525,6 +1568,17 @@ def generate(store_data: dict, stats: dict) -> None:
     background: var(--bg);
     color: var(--stone-light);
     border-color: var(--line);
+  }}
+  [data-theme="light"] .status-pill.pending,
+  [data-theme="light"] .status-pill.contacted,
+  [data-theme="light"] .status-pill.skip {{
+    background: #FFFFFF;
+    color: #141B2D;
+    border-color: #DCDCD2;
+  }}
+  [data-theme="light"] .status-pill.skip {{
+    background: #F4F4EF;
+    color: #576071;
   }}
   .status-menu {{
     position: absolute;
@@ -1700,10 +1754,6 @@ def generate(store_data: dict, stats: dict) -> None:
       </span>
     </div>
     <div class="mast-actions">
-      <div class="top-search">
-        <input id="topQ" type="search" placeholder="Search company, role, function..." autocomplete="off">
-        <span class="kbd-hint">⌘K</span>
-      </div>
       <button class="btn" id="adminHeaderBtn" type="button" style="display:none" title="Admin refresh controls">⚙ Admin</button>
       <div class="dropdown-wrap" id="exportWrap">
         <button class="btn" id="exportToggle" type="button">⬇ Export ▾</button>
@@ -1764,63 +1814,61 @@ def generate(store_data: dict, stats: dict) -> None:
     </div>
   </section>
 
-  <div class="nav-bar">
-    <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
-      <div class="tabs">
-        <button class="tab active" id="tabCompanies" type="button">Hiring Companies <span class="num" id="tabCompaniesCnt">({len(companies)})</span></button>
-        <button class="tab" id="tabRoles" type="button">All Roles <span class="num" id="tabRolesCnt">({len(roles_payload)})</span></button>
+  <div class="toolbar-shell">
+    <div class="nav-bar">
+      <div style="display:flex;flex-wrap:wrap;align-items:center;gap:10px;">
+        <div class="tabs">
+          <button class="tab active" id="tabCompanies" type="button">Hiring Companies <span class="num" id="tabCompaniesCnt">({len(companies)})</span></button>
+          <button class="tab" id="tabRoles" type="button">All Roles <span class="num" id="tabRolesCnt">({len(roles_payload)})</span></button>
+        </div>
+        <div class="tabs" id="trackSwitcher" role="group" aria-label="Track filter">
+          <button class="tab active" data-track="All" type="button">All</button>
+          <button class="tab" data-track="SIP" type="button">SIP</button>
+          <button class="tab" data-track="FP" type="button">FP</button>
+        </div>
       </div>
-      <div class="tabs" id="trackSwitcher" role="group" aria-label="Track filter">
-        <button class="tab active" data-track="All" type="button">All</button>
-        <button class="tab" data-track="SIP" type="button">SIP</button>
-        <button class="tab" data-track="FP" type="button">FP</button>
-      </div>
-      <div class="ms-wrap" data-filter="fn" id="fnFilterWrap">
-        <button class="ms-btn" type="button">Function <span class="ms-cnt"></span> ▾</button>
-        <div class="ms-pop"></div>
+      <div class="outreach-meta">
+        <span id="visibleCount" class="num"></span>
+        <span id="outreachCounts"></span>
+        <span class="notes-actions" id="outreachNotesBar">
+          <button type="button" class="tool-btn" id="exportNotesBtn" title="Download outreach statuses &amp; remarks as JSON">Export Notes</button>
+          <button type="button" class="tool-btn" id="importNotesBtn" title="Import or merge outreach notes JSON">Import Notes</button>
+          <input type="file" id="importNotesFile" accept=".json,application/json" style="display:none">
+          <span class="notes-toast" id="notesToast" aria-live="polite"></span>
+        </span>
       </div>
     </div>
-    <div class="outreach-meta">
-      <span id="visibleCount" class="num"></span>
-      <span id="outreachCounts"></span>
-      <span class="notes-actions" id="outreachNotesBar">
-        <button type="button" class="tool-btn" id="exportNotesBtn" title="Download outreach statuses &amp; remarks as JSON">Export Notes</button>
-        <button type="button" class="tool-btn" id="importNotesBtn" title="Import or merge outreach notes JSON">Import Notes</button>
-        <input type="file" id="importNotesFile" accept=".json,application/json" style="display:none">
-        <span class="notes-toast" id="notesToast" aria-live="polite"></span>
-      </span>
-    </div>
-  </div>
 
-  <div class="cmd-bar">
-    <div class="search-box">
-      <input id="q" type="search" placeholder="Search company, role, function, city, or compensation…" autocomplete="off">
-      <span class="kbd-hint">/</span>
-    </div>
-    <div class="filter-group" id="filterGroup">
-      <button class="switch-btn" id="atsDirectQuick" type="button" role="switch" aria-checked="false" title="Toggle ATS Direct companies only">
-        <span class="switch-track"><span class="switch-knob"></span></span>
-        <span>ATS Direct Only</span>
-      </button>
-      <div class="ms-wrap" data-filter="domain">
-        <button class="ms-btn" type="button">Domain <span class="ms-cnt"></span> ▾</button>
-        <div class="ms-pop"></div>
+    <div class="cmd-bar">
+      <div class="search-box">
+        <input id="q" type="search" placeholder="Search company, role, function, city, or compensation…" autocomplete="off">
+        <span class="kbd-hint">/</span>
       </div>
-      <div class="ms-wrap" data-filter="city">
-        <button class="ms-btn" type="button">City <span class="ms-cnt"></span> ▾</button>
-        <div class="ms-pop"></div>
-      </div>
-      <div class="ms-wrap" data-filter="source">
-        <button class="ms-btn" type="button">Source <span class="ms-cnt"></span> ▾</button>
-        <div class="ms-pop"></div>
-      </div>
-      <div class="ms-wrap" data-filter="cycle">
-        <button class="ms-btn" type="button">Cycle <span class="ms-cnt"></span> ▾</button>
-        <div class="ms-pop"></div>
-      </div>
-      <div class="ms-wrap" data-filter="status" id="statusFilterWrap">
-        <button class="ms-btn" type="button">Status <span class="ms-cnt"></span> ▾</button>
-        <div class="ms-pop"></div>
+      <div class="filter-group" id="filterGroup">
+        <button class="switch-btn" id="atsDirectQuick" type="button" role="switch" aria-checked="false" title="Toggle ATS Direct companies only">
+          <span class="switch-track"><span class="switch-knob"></span></span>
+          <span>ATS Direct Only</span>
+        </button>
+        <div class="ms-wrap" data-filter="fn" id="fnFilterWrap">
+          <button class="ms-btn" type="button">Function <span class="ms-cnt"></span> ▾</button>
+          <div class="ms-pop"></div>
+        </div>
+        <div class="ms-wrap" data-filter="domain">
+          <button class="ms-btn" type="button">Domain <span class="ms-cnt"></span> ▾</button>
+          <div class="ms-pop"></div>
+        </div>
+        <div class="ms-wrap" data-filter="city">
+          <button class="ms-btn" type="button">City <span class="ms-cnt"></span> ▾</button>
+          <div class="ms-pop"></div>
+        </div>
+        <div class="ms-wrap" data-filter="source">
+          <button class="ms-btn" type="button">Source <span class="ms-cnt"></span> ▾</button>
+          <div class="ms-pop"></div>
+        </div>
+        <div class="ms-wrap" data-filter="status" id="statusFilterWrap">
+          <button class="ms-btn" type="button">Status <span class="ms-cnt"></span> ▾</button>
+          <div class="ms-pop"></div>
+        </div>
       </div>
     </div>
   </div>
@@ -1916,7 +1964,6 @@ def generate(store_data: dict, stats: dict) -> None:
     domain: {_safe_json(domains)},
     city: {_safe_json(top_cities)},
     source: ['ATS Direct', 'Portal'],
-    cycle: {_safe_json(cycles)},
     status: ['Pending', 'Contacted', 'Skip']
   }};
   var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
@@ -1958,7 +2005,6 @@ def generate(store_data: dict, stats: dict) -> None:
     domain: [],
     city: [],
     source: [],
-    cycle: [],
     status: []
   }};
 
@@ -2077,7 +2123,7 @@ def generate(store_data: dict, stats: dict) -> None:
     if (state.q) {{
       chips.push({{ k: 'q', v: state.q, label: 'Search: "' + state.q + '"' }});
     }}
-    ['fn', 'domain', 'city', 'source', 'cycle', 'status'].forEach(function (k) {{
+    ['fn', 'domain', 'city', 'source', 'status'].forEach(function (k) {{
       if (k === 'status' && state.tab !== 'companies') return;
       var lblPrefix = k === 'fn' ? 'Function' : (k.charAt(0).toUpperCase() + k.slice(1));
       state[k].forEach(function (v) {{
@@ -2127,7 +2173,6 @@ def generate(store_data: dict, stats: dict) -> None:
     if (!anyMatch(state.fn, companyFunctions(c))) return false;
     if (!anyMatch(state.domain, companyDomains(c))) return false;
     if (!anyMatch(state.city, c.city_tags)) return false;
-    if (!anyMatch(state.cycle, c.cycles)) return false;
     if (state.status.length && state.status.indexOf(getStatus(c.key)) === -1) return false;
     if (state.q) {{
       var hay = (c.company + ' ' + c.tracks + ' ' + c.top_roles + ' ' + c.source_type + ' ' + companyFunctions(c).join(' ') + ' ' + c.domains.join(' ') + ' ' + c.all_cities.join(' ') + ' ' + c.stipend).toLowerCase();
@@ -2142,7 +2187,6 @@ def generate(store_data: dict, stats: dict) -> None:
     if (state.fn.length && state.fn.indexOf(r.fn) === -1) return false;
     if (state.domain.length && state.domain.indexOf(r.domain) === -1) return false;
     if (!anyMatch(state.city, r.city_tags)) return false;
-    if (state.cycle.length && state.cycle.indexOf(r.cycle) === -1) return false;
     if (state.q) {{
       var hay = (r.company + ' ' + r.track + ' ' + r.title + ' ' + (r.fn || '') + ' ' + r.domain + ' ' + r.location + ' ' + r.pay + ' ' + r.skills.join(' ') + ' ' + r.source_type).toLowerCase();
       if (hay.indexOf(state.q) === -1) return false;
@@ -2547,23 +2591,11 @@ def generate(store_data: dict, stats: dict) -> None:
     }}
   }})();
 
-  function syncSearch(val, srcId) {{
-    state.q = val.trim().toLowerCase();
-    state.page = 1;
-    if (srcId !== 'q') document.getElementById('q').value = val;
-    var tq = document.getElementById('topQ');
-    if (tq && srcId !== 'topQ') tq.value = val;
-    render();
-  }}
   document.getElementById('q').addEventListener('input', function (e) {{
-    syncSearch(e.target.value, 'q');
+    state.q = e.target.value.trim().toLowerCase();
+    state.page = 1;
+    render();
   }});
-  var topQEl = document.getElementById('topQ');
-  if (topQEl) {{
-    topQEl.addEventListener('input', function (e) {{
-      syncSearch(e.target.value, 'topQ');
-    }});
-  }}
 
   document.getElementById('tabCompanies').addEventListener('click', function () {{
     state.tab = 'companies';
@@ -2615,10 +2647,9 @@ def generate(store_data: dict, stats: dict) -> None:
     render();
   }});
 
-  ['fnFilterWrap', 'filterGroup'].forEach(function (cid) {{
-    var el = document.getElementById(cid);
-    if (!el) return;
-    el.addEventListener('click', function (e) {{
+  var filterGroupEl = document.getElementById('filterGroup');
+  if (filterGroupEl) {{
+    filterGroupEl.addEventListener('click', function (e) {{
       var btn = e.target.closest('.ms-btn');
       if (btn) {{
         e.stopPropagation();
@@ -2630,7 +2661,7 @@ def generate(store_data: dict, stats: dict) -> None:
       }}
       if (e.target.closest('.ms-pop')) e.stopPropagation();
     }});
-    el.addEventListener('change', function (e) {{
+    filterGroupEl.addEventListener('change', function (e) {{
       var cb = e.target;
       if (!cb || cb.type !== 'checkbox') return;
       var k = cb.dataset.k;
@@ -2643,7 +2674,7 @@ def generate(store_data: dict, stats: dict) -> None:
       state.page = 1;
       render();
     }});
-  }});
+  }}
 
   document.getElementById('activeChips').addEventListener('click', function (e) {{
     if (e.target.id === 'clearAllBtn') {{
@@ -2652,11 +2683,9 @@ def generate(store_data: dict, stats: dict) -> None:
       state.domain = [];
       state.city = [];
       state.source = [];
-      state.cycle = [];
       state.status = [];
       state.page = 1;
       document.getElementById('q').value = '';
-      if (document.getElementById('topQ')) document.getElementById('topQ').value = '';
       render();
       return;
     }}
@@ -2668,7 +2697,6 @@ def generate(store_data: dict, stats: dict) -> None:
     if (k === 'q') {{
       state.q = '';
       document.getElementById('q').value = '';
-      if (document.getElementById('topQ')) document.getElementById('topQ').value = '';
     }} else {{
       state[k] = state[k].filter(function (item) {{ return item !== v; }});
     }}
@@ -2778,14 +2806,12 @@ def generate(store_data: dict, stats: dict) -> None:
   document.addEventListener('keydown', function (e) {{
     if (((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') || (e.key === '/' && document.activeElement.tagName !== 'INPUT')) {{
       e.preventDefault();
-      var target = (e.metaKey || e.ctrlKey) && document.getElementById('topQ') && document.getElementById('topQ').offsetParent !== null
-        ? document.getElementById('topQ')
-        : document.getElementById('q');
+      var target = document.getElementById('q');
       if (target) target.focus();
     }} else if (e.key === 'Escape') {{
       closeAllMenus();
       closeAdminModal();
-      if (document.activeElement && (document.activeElement.id === 'q' || document.activeElement.id === 'topQ')) {{
+      if (document.activeElement && document.activeElement.id === 'q') {{
         document.activeElement.blur();
       }}
     }}
@@ -2863,10 +2889,10 @@ def generate(store_data: dict, stats: dict) -> None:
       var isLight = document.documentElement.getAttribute('data-theme') === 'light';
       var grad = sctx.createRadialGradient(16, 16, 0, 16, 16, 16);
       if (isLight) {{
-        grad.addColorStop(0, 'rgba(96, 165, 250, 0.95)');
-        grad.addColorStop(0.35, 'rgba(147, 197, 253, 0.8)');
-        grad.addColorStop(0.7, 'rgba(147, 197, 253, 0.25)');
-        grad.addColorStop(1, 'rgba(147, 197, 253, 0)');
+        grad.addColorStop(0, 'rgba(36, 86, 166, 0.35)');
+        grad.addColorStop(0.35, 'rgba(36, 86, 166, 0.22)');
+        grad.addColorStop(0.7, 'rgba(36, 86, 166, 0.08)');
+        grad.addColorStop(1, 'rgba(36, 86, 166, 0)');
       }} else {{
         grad.addColorStop(0, 'rgba(255, 255, 255, 1)');
         grad.addColorStop(0.35, 'rgba(255, 255, 255, 0.85)');
