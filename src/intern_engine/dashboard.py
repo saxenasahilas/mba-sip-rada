@@ -414,6 +414,7 @@ def generate(store_data: dict, stats: dict) -> None:
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>India MBA Career Desk — SIP &amp; Final Placements Radar</title>
 <meta name="description" content="India MBA summer internships (SIP), Live Projects, and Final Placements (FP) intelligence desk.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -539,15 +540,14 @@ def generate(store_data: dict, stats: dict) -> None:
     gap: 12px;
   }}
   .brand-mark {{
-    width: 34px;
-    height: 34px;
+    width: 36px;
+    height: 36px;
     border-radius: 9px;
-    background: linear-gradient(135deg, #4F46E5, #6366F1);
-    color: #fff;
+    background: transparent;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.35);
+    box-shadow: 0 3px 10px rgba(36, 86, 166, 0.25);
     flex-shrink: 0;
   }}
   h1 {{
@@ -759,7 +759,7 @@ def generate(store_data: dict, stats: dict) -> None:
     border-color: rgba(129, 140, 248, 0.55);
   }}
   [data-theme="light"] .brand-mark {{
-    background: #2456A6;
+    background: transparent;
     box-shadow: 0 3px 10px rgba(36, 86, 166, 0.22);
   }}
   [data-theme="light"] .btn-primary {{
@@ -1746,7 +1746,11 @@ def generate(store_data: dict, stats: dict) -> None:
   <header class="masthead">
     <div class="mast-left">
       <span class="brand-mark" aria-hidden="true">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="36" height="36">
+          <rect width="64" height="64" rx="16" fill="#2456A6"/>
+          <path d="M16 46 V24 L32 38 L48 24 V46" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="32" cy="17" r="5" fill="#DF3E86"/>
+        </svg>
       </span>
       <h1>India MBA Career Desk</h1>
       <span class="live-pill" id="livePill" title="Last refreshed {escape(updated)} · Strictly India-located MBA SIP &amp; FP roles">
@@ -3037,3 +3041,11 @@ def generate(store_data: dict, stats: dict) -> None:
     os.makedirs(paths.DOCS_DIR, exist_ok=True)
     with open(paths.DASHBOARD_PATH, "w", encoding="utf-8") as f:
         f.write(html_doc)
+    favicon_svg = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="36" height="36">
+  <rect width="64" height="64" rx="16" fill="#2456A6"/>
+  <path d="M16 46 V24 L32 38 L48 24 V46" fill="none" stroke="#FFFFFF" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="32" cy="17" r="5" fill="#DF3E86"/>
+</svg>
+"""
+    with open(os.path.join(paths.DOCS_DIR, "favicon.svg"), "w", encoding="utf-8") as f:
+        f.write(favicon_svg)
