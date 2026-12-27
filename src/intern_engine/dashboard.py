@@ -417,8 +417,20 @@ def generate(store_data: dict, stats: dict) -> None:
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script>
+(function () {{
+  try {{
+    var savedTheme = localStorage.getItem('mba_sip_theme_v1');
+    document.documentElement.setAttribute('data-theme', savedTheme === 'light' ? 'light' : 'dark');
+  }} catch (e) {{
+    document.documentElement.setAttribute('data-theme', 'dark');
+  }}
+}})();
+</script>
 <style>
-  :root {{
+  :root,
+  [data-theme="dark"] {{
+    color-scheme: dark;
     --bg: #0B0F17;
     --surface: #111824;
     --surface-hover: #172133;
@@ -432,6 +444,8 @@ def generate(store_data: dict, stats: dict) -> None:
     --forest: #5B5CEB;
     --forest-hover: #4F46E5;
     --forest-bg: rgba(91, 92, 235, 0.16);
+    --accent-border: rgba(91, 92, 235, 0.45);
+    --accent-text: #A5B4FC;
     --emerald: #10B981;
     --emerald-text: #34D399;
     --emerald-bg: rgba(16, 185, 129, 0.14);
@@ -440,8 +454,52 @@ def generate(store_data: dict, stats: dict) -> None:
     --gold: #FBBF24;
     --gold-bg: rgba(245, 158, 11, 0.14);
     --gold-dot: #F59E0B;
+    --signal: #F87171;
+    --signal-bg: rgba(235, 47, 51, 0.16);
+    --signal-border: rgba(235, 47, 51, 0.35);
     --skip-bg: #161F30;
     --skip-dot: #64748B;
+    --pill-text: #CBD5E1;
+    --status-pending-ink: #E2E8F0;
+    --link-ink: #818CF8;
+    --switch-track-bg: #273449;
+    --shadow-pop: 0 16px 36px rgba(0, 0, 0, 0.45);
+  }}
+  [data-theme="light"] {{
+    color-scheme: light;
+    --bg: #F8FAFC;
+    --surface: #FFFFFF;
+    --surface-hover: #F1F5F9;
+    --surface-muted: #F1F5F9;
+    --thead-bg: #F8FAFC;
+    --line: #E2E8F0;
+    --line-strong: #CBD5E1;
+    --ink: #03203D;
+    --stone: #475569;
+    --stone-light: #475569;
+    --forest: #0E76D8;
+    --forest-hover: #0B5ED7;
+    --forest-bg: #EFF6FF;
+    --accent-border: rgba(14, 118, 216, 0.38);
+    --accent-text: #0B5ED7;
+    --emerald: #059669;
+    --emerald-text: #047857;
+    --emerald-bg: #ECFDF5;
+    --blue-text: #0E76D8;
+    --blue-bg: #EFF6FF;
+    --gold: #B45309;
+    --gold-bg: #FFFBEB;
+    --gold-dot: #D97706;
+    --signal: #EB2F33;
+    --signal-bg: #FEF2F2;
+    --signal-border: rgba(235, 47, 51, 0.32);
+    --skip-bg: #F1F5F9;
+    --skip-dot: #64748B;
+    --pill-text: #1E293B;
+    --status-pending-ink: #03203D;
+    --link-ink: #0E76D8;
+    --switch-track-bg: #CBD5E1;
+    --shadow-pop: 0 14px 32px rgba(3, 32, 61, 0.12);
   }}
   * {{ box-sizing: border-box; }}
   body {{
@@ -637,7 +695,7 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .pat-link {{
     font-size: 11.5px;
-    color: #818CF8;
+    color: var(--link-ink);
     text-decoration: none;
     font-weight: 500;
   }}
@@ -658,7 +716,7 @@ def generate(store_data: dict, stats: dict) -> None:
     background: var(--surface);
   }}
   .live-pill a {{
-    color: #818CF8;
+    color: var(--link-ink);
     text-decoration: none;
     font-weight: 600;
   }}
@@ -688,7 +746,7 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .btn:hover {{
     background: var(--surface-hover);
-    border-color: #3E506E;
+    border-color: var(--accent-border);
   }}
   .btn-primary {{
     background: linear-gradient(135deg, #4F46E5, #6366F1);
@@ -700,6 +758,19 @@ def generate(store_data: dict, stats: dict) -> None:
     background: linear-gradient(135deg, #4338CA, #5855EB);
     border-color: rgba(129, 140, 248, 0.55);
   }}
+  [data-theme="light"] .brand-mark {{
+    background: var(--forest);
+    box-shadow: 0 4px 12px rgba(14, 118, 216, 0.22);
+  }}
+  [data-theme="light"] .btn-primary {{
+    background: var(--forest);
+    border-color: var(--forest);
+    box-shadow: 0 2px 8px rgba(14, 118, 216, 0.22);
+  }}
+  [data-theme="light"] .btn-primary:hover {{
+    background: var(--forest-hover);
+    border-color: var(--forest-hover);
+  }}
   .menu-pop {{
     position: absolute;
     right: 0;
@@ -708,7 +779,7 @@ def generate(store_data: dict, stats: dict) -> None:
     background: var(--surface);
     border: 1px solid var(--line-strong);
     border-radius: 10px;
-    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+    box-shadow: var(--shadow-pop);
     padding: 5px;
     z-index: 40;
     display: none;
@@ -733,7 +804,7 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .menu-item:hover {{
     background: var(--surface-hover);
-    color: #A5B4FC;
+    color: var(--accent-text);
   }}
   .menu-sub {{
     color: var(--stone-light);
@@ -871,6 +942,11 @@ def generate(store_data: dict, stats: dict) -> None:
     color: var(--ink);
     box-shadow: inset 0 0 0 1px var(--line-strong);
   }}
+  [data-theme="light"] .tab.active {{
+    background: var(--forest-bg);
+    color: var(--forest);
+    box-shadow: inset 0 0 0 1px var(--accent-border);
+  }}
   .outreach-meta {{
     display: flex;
     flex-wrap: wrap;
@@ -957,6 +1033,12 @@ def generate(store_data: dict, stats: dict) -> None:
     outline: none;
     background: var(--bg);
     border-color: var(--forest);
+    box-shadow: 0 0 0 3px var(--forest-bg);
+  }}
+  .top-search input:focus {{
+    outline: none;
+    border-color: var(--forest);
+    box-shadow: 0 0 0 3px var(--forest-bg);
   }}
   .kbd-hint {{
     position: absolute;
@@ -993,14 +1075,17 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .switch-btn.on {{
     color: var(--ink);
-    border-color: rgba(91, 92, 235, 0.45);
+    border-color: var(--accent-border);
     background: var(--forest-bg);
+  }}
+  [data-theme="light"] .switch-btn.on {{
+    color: var(--forest);
   }}
   .switch-track {{
     width: 28px;
     height: 16px;
     border-radius: 999px;
-    background: #273449;
+    background: var(--switch-track-bg);
     position: relative;
     transition: background .15s;
     flex-shrink: 0;
@@ -1045,8 +1130,8 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .ms-btn.has-val {{
     background: var(--forest-bg);
-    border-color: rgba(91, 92, 235, 0.45);
-    color: #A5B4FC;
+    border-color: var(--accent-border);
+    color: var(--accent-text);
     font-weight: 600;
   }}
   .ms-cnt {{
@@ -1064,7 +1149,7 @@ def generate(store_data: dict, stats: dict) -> None:
     background: var(--surface);
     border: 1px solid var(--line-strong);
     border-radius: 10px;
-    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+    box-shadow: var(--shadow-pop);
     padding: 6px;
     z-index: 35;
     display: none;
@@ -1117,7 +1202,7 @@ def generate(store_data: dict, stats: dict) -> None:
   .clear-all {{
     background: none;
     border: none;
-    color: #818CF8;
+    color: var(--link-ink);
     font-size: 11.5px;
     font-weight: 600;
     cursor: pointer;
@@ -1224,8 +1309,8 @@ def generate(store_data: dict, stats: dict) -> None:
     white-space: nowrap;
   }}
   .badge-ats {{
-    background: #172133;
-    color: #CBD5E1;
+    background: var(--surface-muted);
+    color: var(--pill-text);
     border: 1px solid var(--line-strong);
   }}
   .badge-portal {{
@@ -1235,9 +1320,20 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .badge-domain {{
     background: var(--surface-muted);
-    color: #CBD5E1;
+    color: var(--pill-text);
     border: 1px solid var(--line-strong);
     margin: 2px 4px 2px 0;
+  }}
+  .badge-signal {{
+    background: var(--signal-bg);
+    color: var(--signal);
+    border: 1px solid var(--signal-border);
+    font-size: 10px;
+    font-weight: 700;
+    padding: 1px 6px;
+    border-radius: 5px;
+    margin-left: 5px;
+    vertical-align: middle;
   }}
   .badge-plus {{
     background: var(--surface-muted);
@@ -1308,7 +1404,17 @@ def generate(store_data: dict, stats: dict) -> None:
   .badge-fn.fn-marketing {{ background: rgba(236, 72, 153, 0.13); color: #F9A8D4; border-color: rgba(244, 114, 182, 0.28); }}
   .badge-fn.fn-operations {{ background: rgba(59, 130, 246, 0.13); color: #93C5FD; border-color: rgba(96, 165, 250, 0.28); }}
   .badge-fn.fn-analytics {{ background: rgba(20, 184, 166, 0.13); color: #5EEAD4; border-color: rgba(45, 212, 191, 0.28); }}
-  .badge-fn.fn-general {{ background: var(--surface-muted); color: #CBD5E1; border-color: var(--line-strong); }}
+  .badge-fn.fn-general {{ background: var(--surface-muted); color: var(--pill-text); border-color: var(--line-strong); }}
+  [data-theme="light"] .badge-fn.fn-product {{ background: #EFF6FF; color: #0B5ED7; border-color: #BFDBFE; }}
+  [data-theme="light"] .badge-fn.fn-consulting {{ background: #ECFDF5; color: #047857; border-color: #A7F3D0; }}
+  [data-theme="light"] .badge-fn.fn-finance {{ background: #FFFBEB; color: #B45309; border-color: #FDE68A; }}
+  [data-theme="light"] .badge-fn.fn-marketing {{ background: #FDF2F8; color: #BE185D; border-color: #FBCFE8; }}
+  [data-theme="light"] .badge-fn.fn-operations {{ background: #EFF6FF; color: #1D4ED8; border-color: #BFDBFE; }}
+  [data-theme="light"] .badge-fn.fn-analytics {{ background: #F0FDFA; color: #0F766E; border-color: #99F6E4; }}
+  [data-theme="light"] .badge-fn.fn-general {{ background: #F1F5F9; color: #334155; border-color: #CBD5E1; }}
+  [data-theme="light"] .badge-track.sip {{ border-color: #A7F3D0; }}
+  [data-theme="light"] .badge-track.fp {{ border-color: #BFDBFE; }}
+  [data-theme="light"] .badge-track.both {{ border-color: #FDE68A; }}
   .badge-est {{
     font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
     font-size: 9.5px;
@@ -1339,8 +1445,18 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .hr-btn:hover {{
     background: var(--forest-bg);
-    border-color: rgba(91, 92, 235, 0.45);
-    color: #A5B4FC;
+    border-color: var(--accent-border);
+    color: var(--accent-text);
+  }}
+  [data-theme="light"] .hr-btn {{
+    background: var(--forest-bg);
+    border-color: var(--accent-border);
+    color: var(--forest);
+  }}
+  [data-theme="light"] .hr-btn:hover {{
+    background: var(--forest);
+    border-color: var(--forest);
+    color: #FFFFFF;
   }}
 
   .pay-main {{
@@ -1372,7 +1488,7 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .ext-icon:hover {{
     background: var(--forest-bg);
-    color: #A5B4FC;
+    color: var(--accent-text);
   }}
 
   /* Outreach Status Dropdown Pill */
@@ -1397,13 +1513,13 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .status-pill.pending {{
     background: var(--surface-muted);
-    color: #E2E8F0;
+    color: var(--status-pending-ink);
     border-color: var(--line-strong);
   }}
   .status-pill.contacted {{
     background: var(--emerald-bg);
     color: var(--emerald-text);
-    border-color: rgba(52, 211, 153, 0.25);
+    border-color: rgba(16, 185, 129, 0.3);
   }}
   .status-pill.skip {{
     background: var(--bg);
@@ -1418,7 +1534,7 @@ def generate(store_data: dict, stats: dict) -> None:
     background: var(--surface);
     border: 1px solid var(--line-strong);
     border-radius: 8px;
-    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+    box-shadow: var(--shadow-pop);
     padding: 4px;
     z-index: 30;
     display: none;
@@ -1503,8 +1619,29 @@ def generate(store_data: dict, stats: dict) -> None:
     text-decoration: none;
   }}
   footer a:hover {{
-    color: #A5B4FC;
+    color: var(--accent-text);
     text-decoration: underline;
+  }}
+  .theme-btn {{
+    background: var(--surface);
+    color: var(--stone);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    font-size: 14px;
+    line-height: 1;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: border-color .15s, color .15s, background .15s;
+  }}
+  .theme-btn:hover {{
+    background: var(--surface-hover);
+    border-color: var(--accent-border);
+    color: var(--ink);
   }}
 
   /* Seasonal Snowfall Overlay & Toggle */
@@ -1543,6 +1680,11 @@ def generate(store_data: dict, stats: dict) -> None:
     border-color: rgba(147, 197, 253, 0.35);
     background: rgba(59, 130, 246, 0.14);
   }}
+  [data-theme="light"] .snow-btn.on {{
+    color: var(--forest);
+    border-color: var(--accent-border);
+    background: var(--forest-bg);
+  }}
 </style></head><body>
 <canvas id="snowCanvas" aria-hidden="true"></canvas>
 <div class="wrap">
@@ -1580,6 +1722,7 @@ def generate(store_data: dict, stats: dict) -> None:
           </a>
         </div>
       </div>
+      <button class="theme-btn" id="themeToggle" type="button" title="Switch to light mode" aria-label="Toggle color theme" aria-pressed="false">☀</button>
       <button class="snow-btn" id="snowToggle" type="button" title="Toggle seasonal snowfall" aria-label="Toggle seasonal snowfall" aria-pressed="false">❄</button>
     </div>
   </header>
@@ -2126,8 +2269,9 @@ def generate(store_data: dict, stats: dict) -> None:
             }}).join('') +
           '</div>' +
         '</div>';
+      var tierBadge = c.signal_tier === 1 ? '<span class="badge badge-signal" title="High-signal employer (Tier 1)">Tier 1</span>' : '';
       return '<tr' + rowCls + '>' +
-        '<td><div class="comp-cell">' + renderAvatar(c.mono, c.brand_domain, c.company, c.site_url) + '<div><div class="comp-name">' + esc(c.company) + '</div><div>' + trackBadgeHtml(c.tracks) + ' ' + fnPills + '</div></div></div></td>' +
+        '<td><div class="comp-cell">' + renderAvatar(c.mono, c.brand_domain, c.company, c.site_url) + '<div><div class="comp-name">' + esc(c.company) + tierBadge + '</div><div>' + trackBadgeHtml(c.tracks) + ' ' + fnPills + '</div></div></div></td>' +
         '<td><span class="badge ' + srcCls + '" title="' + esc(c.source_detail) + '">' + esc(c.source_type) + '</span></td>' +
         '<td class="num"><strong>' + roleCount + '</strong></td>' +
         '<td>' + domainHtml + '</td>' +
@@ -2650,6 +2794,34 @@ def generate(store_data: dict, stats: dict) -> None:
   refreshTimestamps();
   render();
 
+  /* --- Dark / Light Theme Toggle (mba_sip_theme_v1) --- */
+  (function initThemeToggle() {{
+    var THEME_KEY = 'mba_sip_theme_v1';
+    var btn = document.getElementById('themeToggle');
+    function currentTheme() {{
+      return document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+    }}
+    function syncThemeBtn() {{
+      if (!btn) return;
+      var isLight = currentTheme() === 'light';
+      btn.textContent = isLight ? '☾' : '☀';
+      btn.title = isLight ? 'Switch to dark mode' : 'Switch to light mode';
+      btn.setAttribute('aria-pressed', isLight ? 'true' : 'false');
+    }}
+    if (btn) {{
+      btn.addEventListener('click', function () {{
+        var next = currentTheme() === 'light' ? 'dark' : 'light';
+        document.documentElement.setAttribute('data-theme', next);
+        try {{ localStorage.setItem(THEME_KEY, next); }} catch (e) {{}}
+        syncThemeBtn();
+        if (typeof window.CustomEvent === 'function') {{
+          window.dispatchEvent(new CustomEvent('mba-theme-change', {{ detail: next }}));
+        }}
+      }});
+    }}
+    syncThemeBtn();
+  }})();
+
   /* --- Seasonal Snowfall Overlay (Dec 21 – Jan 1, local visitor date) --- */
   (function initSeasonalSnow() {{
     var now = new Date();
@@ -2680,20 +2852,32 @@ def generate(store_data: dict, stats: dict) -> None:
     var width = 0;
     var height = 0;
 
-    // Offscreen 32x32 radial-gradient snowflake sprite (soft core -> transparent edge).
+    // Offscreen 32x32 radial-gradient snowflake sprite matching active dark/light theme.
     var sprite = document.createElement('canvas');
     sprite.width = 32;
     sprite.height = 32;
     var sctx = sprite.getContext('2d');
-    if (sctx) {{
+    function buildSnowSprite() {{
+      if (!sctx) return;
+      sctx.clearRect(0, 0, 32, 32);
+      var isLight = document.documentElement.getAttribute('data-theme') === 'light';
       var grad = sctx.createRadialGradient(16, 16, 0, 16, 16, 16);
-      grad.addColorStop(0, 'rgba(255, 255, 255, 1)');
-      grad.addColorStop(0.35, 'rgba(255, 255, 255, 0.85)');
-      grad.addColorStop(0.7, 'rgba(255, 255, 255, 0.25)');
-      grad.addColorStop(1, 'rgba(255, 255, 255, 0)');
+      if (isLight) {{
+        grad.addColorStop(0, 'rgba(96, 165, 250, 0.95)');
+        grad.addColorStop(0.35, 'rgba(147, 197, 253, 0.8)');
+        grad.addColorStop(0.7, 'rgba(147, 197, 253, 0.25)');
+        grad.addColorStop(1, 'rgba(147, 197, 253, 0)');
+      }} else {{
+        grad.addColorStop(0, 'rgba(255, 255, 255, 1)');
+        grad.addColorStop(0.35, 'rgba(255, 255, 255, 0.85)');
+        grad.addColorStop(0.7, 'rgba(255, 255, 255, 0.25)');
+        grad.addColorStop(1, 'rgba(255, 255, 255, 0)');
+      }}
       sctx.fillStyle = grad;
       sctx.fillRect(0, 0, 32, 32);
     }}
+    buildSnowSprite();
+    window.addEventListener('mba-theme-change', buildSnowSprite);
 
     function targetCount() {{
       var w = width || window.innerWidth || 1200;
