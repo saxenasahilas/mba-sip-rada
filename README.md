@@ -56,7 +56,7 @@
 | | <sub>`HR Analytics`</sub> ||||||
 | **Qad** | Apprentice - Finance Shared Services <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | M.Tech/MS<br>0-1 Yr | Mumbai, MH, India | Nov 17, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/qadinc/744000161996879) |
 | | <sub>`Excel` `Six Sigma`</sub> ||||||
-| **OakNorth** | Intern - Finance (Regulatory Reporting) <sup>~</sup> 🆕 | `Finance & Markets` · _ATS Direct_ | B.Tech/BS | Gurugram | Dec 24, 2026 | [Apply ↗](https://jobs.ashbyhq.com/oaknorth/036e2938-9cb2-4955-8cec-01189421e988) |
+| **OakNorth** | Intern - Finance (Regulatory Reporting) <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | B.Tech/BS | Gurugram | Dec 24, 2026 | [Apply ↗](https://jobs.ashbyhq.com/oaknorth/036e2938-9cb2-4955-8cec-01189421e988) |
 | | <sub>`Excel`</sub> ||||||
 | **Innovaccer** | Apprentice - Talent Acquisition (Night Shift) <sup>~</sup> 🆕 | `HR & People` · _ATS Direct_ | B.Tech/BS | Noida, Uttar Pradesh, India | Dec 24, 2026 | [Apply ↗](https://apply.workable.com/innovaccer-analytics/j/47A86DE96A/) |
 | | <sub>`A/B Testing` `HR Analytics`</sub> ||||||
