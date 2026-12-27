@@ -343,19 +343,19 @@
       "Summer 2027"
     ],
     "cities": [
-      "Bengaluru, Karnataka, India",
-      "Bangalore"
+      "Bangalore",
+      "Bengaluru, Karnataka, India"
     ],
     "sip_cities": [
-      "Bengaluru, Karnataka, India",
-      "Bangalore"
+      "Bangalore",
+      "Bengaluru, Karnataka, India"
     ],
     "fp_cities": [],
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
-    "sip_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+    "sip_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rubrik%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rubrik%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
@@ -711,52 +711,6 @@
     "fp_url": "https://haber.keka.com/careers/jobdetails/101006",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Haber%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Haber%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Medline",
-    "company_key": "medline",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "signal_tier": 2,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 2,
-    "active_roles": 2,
-    "top_roles": "Associate Analyst Systems IT - Business Analyst; Business Analyst & Product Orchestration Specialist",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Business Analytics"
-    ],
-    "functions": [
-      "Analytics"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Analytics"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Pune"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Pune"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://medline.wd5.myworkdayjobs.com/Medline/job/Pune/Associate-Analyst-Systems-IT---Business-Analyst_R2625427-1",
-    "sip_url": "",
-    "fp_url": "https://medline.wd5.myworkdayjobs.com/Medline/job/Pune/Associate-Analyst-Systems-IT---Business-Analyst_R2625427-1",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Medline%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Medline%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -1132,6 +1086,52 @@
     "first_seen": "2026-12-26"
   },
   {
+    "company": "Schweitzer Engineering Laboratories",
+    "company_key": "schweitzerengineeringlaboratories",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Finance Intern",
+    "domains": [
+      "Finance & Markets"
+    ],
+    "sip_domains": [
+      "Finance & Markets"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "Finance"
+    ],
+    "sip_functions": [
+      "Finance"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bengaluru"
+    ],
+    "sip_cities": [
+      "India - Bengaluru"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
+    "sip_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Schweitzer+Engineering+Laboratories%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Schweitzer+Engineering+Laboratories%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "Span",
     "company_key": "span",
     "source_type": "ATS Direct",
@@ -1221,52 +1221,6 @@
     "fp_url": "https://jobs.smartrecruiters.com/SyngentaGroup/744000168877807",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Syngenta+Group%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Syngenta+Group%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Unisys",
-    "company_key": "unisys",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "signal_tier": 2,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Business Analyst",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Business Analytics"
-    ],
-    "functions": [
-      "Analytics"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Analytics"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Bangalore, KA, India"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Bangalore, KA, India"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://unisys.wd5.myworkdayjobs.com/External/job/Bangalore-KA-India/Business-Analyst_REQ577132",
-    "sip_url": "",
-    "fp_url": "https://unisys.wd5.myworkdayjobs.com/External/job/Bangalore-KA-India/Business-Analyst_REQ577132",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Unisys%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Unisys%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -1704,52 +1658,6 @@
     "fp_url": "https://unstop.com/jobs/business-analyst-mba-cisco-242905",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Cisco%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Cisco%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Flipkart Internet Pvt. Ltd.",
-    "company_key": "flipkartinternet",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 2,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Supply Chain  Certification Program",
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Operations & Supply Chain"
-    ],
-    "functions": [
-      "Operations"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Operations"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Delhi"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Delhi"
-    ],
-    "stipend": "~₹1.0L–1.4L/mo (CTC 25–34 LPA)",
-    "sip_pay": "",
-    "fp_pay": "~₹1.0L–1.4L/mo (CTC 25–34 LPA)",
-    "sample_url": "https://unstop.com/jobs/regional-business-finance-executive-flipkart-internet-pvt-ltd-874355",
-    "sip_url": "",
-    "fp_url": "https://unstop.com/jobs/regional-business-finance-executive-flipkart-internet-pvt-ltd-874355",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Flipkart+Internet%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Flipkart+Internet%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -3418,6 +3326,52 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Armstrong+Fluid+Technology%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Armstrong+Fluid+Technology%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "company": "Awign",
+    "company_key": "awign",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Associate-Operations",
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Operations & Supply Chain"
+    ],
+    "functions": [
+      "Operations"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Operations"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "Bangalore, Delhi"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "Bangalore, Delhi"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://unstop.com/jobs/associate-operations-awign-1868139",
+    "sip_url": "",
+    "fp_url": "https://unstop.com/jobs/associate-operations-awign-1868139",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Awign%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Awign%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -8524,52 +8478,6 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Olcademy%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Olcademy%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Omnepat Enterprises Pvt Ltd",
-    "company_key": "omnepat",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Business Analyst",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Business Analytics"
-    ],
-    "functions": [
-      "Analytics"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Analytics"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "India"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "India"
-    ],
-    "stipend": "₹5–10 LPA",
-    "sip_pay": "",
-    "fp_pay": "₹5–10 LPA",
-    "sample_url": "https://unstop.com/jobs/business-analyst-omnepat-enterprises-pvt-ltd-1862674",
-    "sip_url": "",
-    "fp_url": "https://unstop.com/jobs/business-analyst-omnepat-enterprises-pvt-ltd-1862674",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Omnepat+Enterprises%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Omnepat+Enterprises%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
