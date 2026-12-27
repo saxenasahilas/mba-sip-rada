@@ -291,6 +291,11 @@ def _keep_matching(results, cfg, blocklist, existing=None):
             if quality.is_blocked(job.company, blocklist):
                 continue
 
+            if skills.is_anomalous_monthly_inr(job.salary):
+                job.salary = None
+            if skills.is_anomalous_monthly_inr(job.stipend):
+                job.stipend = None
+
             track = filters.classify_track(
                 job.title,
                 description=job.description or "",
@@ -624,6 +629,124 @@ def _repair_legacy_dates(store: dict) -> int:
     return repaired
 
 
+def sanitize_store(
+    existing: dict,
+    cfg: dict | None = None,
+    blocklist: dict | None = None,
+) -> dict[str, int]:
+    """Re-validate existing open records in data/jobs.json against current rules.
+
+    Re-buckets track changes (e.g. Management Trainee -> FP), clears anomalous
+    < ₹10,000/mo pay strings, and closes blocked/non-India/off-track legacy rows.
+    """
+    cfg = cfg if cfg is not None else config.load_config()
+    blocklist = blocklist if blocklist is not None else quality.load_blocklist()
+    scope = config.role_scope(cfg)
+    enabled_tracks = set(config.tracks(cfg))
+    restrict = config.restrict_region(cfg)
+    wants_us = config.want_us(cfg)
+    wants_canada = config.want_canada(cfg)
+    wants_india = config.want_india(cfg)
+    wants_remote = config.want_remote(cfg)
+    international = config.include_international(cfg)
+    min_stipend = config.portal_min_stipend_inr(cfg)
+    min_fp_ctc = config.min_fp_ctc_lpa(cfg)
+    rolling_label = config.rolling_label(cfg)
+    ts = store.now_iso()
+
+    counts = {"closed": 0, "re_bucketed": 0, "pay_sanitized": 0}
+
+    for record in existing.values():
+        if not isinstance(record, dict) or not record.get("is_open"):
+            continue
+
+        if skills.is_anomalous_monthly_inr(record.get("salary")):
+            record["salary"] = None
+            counts["pay_sanitized"] += 1
+        if skills.is_anomalous_monthly_inr(record.get("stipend")):
+            record["stipend"] = None
+            counts["pay_sanitized"] += 1
+
+        comp = str(record.get("company") or "")
+        if quality.is_blocked(comp, blocklist):
+            record["is_open"] = False
+            record["closed_at"] = ts
+            record["closed_reason"] = "backfill_blocked"
+            counts["closed"] += 1
+            continue
+
+        if restrict and record.get("scope") != "global":
+            loc = str(record.get("location") or "")
+            if not filters.region_ok(
+                loc, wants_us, wants_canada, wants_india, wants_remote, source=record.get("source")
+            ):
+                if not international or not loc:
+                    record["is_open"] = False
+                    record["closed_at"] = ts
+                    record["closed_reason"] = "backfill_region"
+                    counts["closed"] += 1
+                    continue
+
+        new_track = filters.classify_track(record, role_scope=scope)
+        if not new_track or new_track not in enabled_tracks:
+            record["is_open"] = False
+            record["closed_at"] = ts
+            record["closed_reason"] = "backfill_track"
+            counts["closed"] += 1
+            continue
+
+        src = record.get("source")
+        is_portal = config.is_portal_source(src)
+        if new_track == "SIP":
+            if is_portal and not filters.stipend_meets_floor(
+                record.get("stipend") or record.get("salary"), min_stipend
+            ):
+                record["is_open"] = False
+                record["closed_at"] = ts
+                record["closed_reason"] = "backfill_pay_floor"
+                counts["closed"] += 1
+                continue
+        else:
+            if record.get("ctc_max_lpa") is None:
+                pay_blob = " ".join(
+                    p for p in (record.get("salary") or "", record.get("stipend") or "") if p
+                )
+                ctc_min, ctc_max, ctc_fmt = skills.parse_ctc_lpa(pay_blob)
+                if ctc_min is not None:
+                    record["ctc_min_lpa"] = ctc_min
+                    record["ctc_max_lpa"] = ctc_max
+                    if not record.get("salary") and ctc_fmt:
+                        record["salary"] = ctc_fmt
+            if is_portal and not filters.ctc_meets_floor(
+                record.get("salary") or record.get("stipend"),
+                min_lpa=min_fp_ctc,
+                ctc_max_lpa=record.get("ctc_max_lpa"),
+            ):
+                record["is_open"] = False
+                record["closed_at"] = ts
+                record["closed_reason"] = "backfill_pay_floor"
+                counts["closed"] += 1
+                continue
+
+        old_track = record.get("track") or "SIP"
+        if old_track != new_track:
+            record["track"] = new_track
+            counts["re_bucketed"] += 1
+            if new_track == "FP":
+                record["season"] = "Full-Time (2027)"
+                record["season_inferred"] = False
+                record["duration"] = "Full-Time"
+            else:
+                record["duration"] = filters.detect_duration(
+                    record.get("title", ""), record.get("season") or rolling_label
+                )
+
+        record["source_type"] = config.source_bucket(src)
+        record["signal_tier"] = priority.signal_tier(comp, src)
+
+    return counts
+
+
 def run_update() -> tuple[dict, dict, list[str]]:
     cfg = config.load_config()
     blocklist = quality.load_blocklist()
@@ -633,6 +756,13 @@ def run_update() -> tuple[dict, dict, list[str]]:
     dates_repaired = _repair_legacy_dates(existing)
     if dates_repaired:
         print(f"Cleared {dates_repaired} non-ISO posted dates from the store.")
+
+    backfill = sanitize_store(existing, cfg, blocklist)
+    if any(backfill.values()):
+        print(
+            f"Backfill sanitized store: {backfill['closed']} closed, "
+            f"{backfill['re_bucketed']} re-bucketed, {backfill['pay_sanitized']} pay cleaned."
+        )
 
     health_data = health.load()
 

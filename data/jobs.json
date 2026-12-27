@@ -2,6 +2,8 @@
   "amazon:amazon:10597468": {
     "batch": null,
     "category": "Operations & Supply Chain",
+    "closed_at": "2026-12-27T10:59:22Z",
+    "closed_reason": "backfill_track",
     "company": "Amazon",
     "company_slug": "amazon",
     "ctc_max_lpa": null,
@@ -14,7 +16,7 @@
     "experience": "2+ Yrs",
     "first_seen_at": "2026-12-26T20:46:29Z",
     "id": "amazon:amazon:10597468",
-    "is_open": true,
+    "is_open": false,
     "last_seen_at": "2026-12-26T20:46:29Z",
     "location": "Bengaluru, Karnataka, India",
     "pay_source": null,
@@ -40,6 +42,8 @@
   "amazon:amazon:10625709": {
     "batch": null,
     "category": "Finance & Markets",
+    "closed_at": "2026-12-27T10:59:22Z",
+    "closed_reason": "backfill_track",
     "company": "Amazon",
     "company_slug": "amazon",
     "ctc_max_lpa": null,
@@ -52,7 +56,7 @@
     "experience": null,
     "first_seen_at": "2026-12-26T20:46:29Z",
     "id": "amazon:amazon:10625709",
-    "is_open": true,
+    "is_open": false,
     "last_seen_at": "2026-12-26T20:46:29Z",
     "location": "Bengaluru, Karnataka, India",
     "pay_source": null,
@@ -936,7 +940,7 @@
     "pay_source": null,
     "posted_at": "2026-12-01T05:00:24Z",
     "region": "India",
-    "salary": "5,000–5,000 INR / per month salary",
+    "salary": null,
     "scope": "india",
     "season": "Summer 2027",
     "season_inferred": true,
@@ -950,41 +954,6 @@
     "stipend": null,
     "title": "Talent Acquisition Intern",
     "track": "SIP",
-    "url": "https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447"
-  },
-  "lever:paytm:95eadc2b-27bf-40fe-b6e6-93aaeadd08f7": {
-    "batch": null,
-    "category": "HR & People",
-    "closed_at": "2026-12-26T20:46:29Z",
-    "company": "Paytm",
-    "company_slug": "paytm",
-    "degree": "MBA/PGDM",
-    "duration": "Summer SIP",
-    "enriched_at": "2026-12-19T03:06:22Z",
-    "estimated_ctc": null,
-    "estimated_stipend": null,
-    "experience": null,
-    "first_seen_at": "2026-12-19T03:06:22Z",
-    "id": "lever:paytm:7da888f0-9a71-4941-a0c9-db906eb89447",
-    "is_open": true,
-    "last_seen_at": "2026-12-27T03:14:25Z",
-    "location": "Gurugram, Haryana",
-    "pay_source": null,
-    "posted_at": "2026-12-01T05:00:24Z",
-    "region": "India",
-    "salary": "5,000–5,000 INR / per month salary",
-    "scope": "india",
-    "season": "Summer 2027",
-    "season_inferred": true,
-    "signal_tier": 1,
-    "skills": [
-      "Excel",
-      "HR Analytics"
-    ],
-    "source": "lever",
-    "source_type": "ATS Direct",
-    "stipend": null,
-    "title": "Talent Acquisition Intern",
     "url": "https://jobs.lever.co/paytm/7da888f0-9a71-4941-a0c9-db906eb89447"
   },
   "lever:paytm:95eadc2b-27bf-40fe-b6e6-93aaeadd08f7": {
@@ -3134,7 +3103,7 @@
     "company": "Safari Industries India Ltd.",
     "company_slug": "safari-industries-india-ltd",
     "degree": null,
-    "duration": "Rolling / Live Project",
+    "duration": "Full-Time",
     "enriched_at": "2026-12-05T10:42:19Z",
     "estimated_ctc": null,
     "estimated_stipend": null,
@@ -3149,7 +3118,7 @@
     "region": "India",
     "salary": null,
     "scope": "india",
-    "season": "Rolling / Live Project",
+    "season": "Full-Time (2027)",
     "season_inferred": false,
     "signal_tier": 3,
     "skills": null,
@@ -3157,7 +3126,7 @@
     "source_type": "Portal",
     "stipend": null,
     "title": "Management Trainee- Corporate Sales",
-    "track": "SIP",
+    "track": "FP",
     "url": "https://www.linkedin.com/jobs/view/4493400664/"
   },
   "linkedin:4493426328": {
@@ -3594,7 +3563,7 @@
     "company": "Sunon Furniture",
     "company_slug": "sunon-furniture",
     "degree": null,
-    "duration": "Rolling / Live Project",
+    "duration": "Full-Time",
     "enriched_at": "2026-12-05T10:42:19Z",
     "estimated_ctc": null,
     "estimated_stipend": null,
@@ -3609,7 +3578,7 @@
     "region": "India",
     "salary": null,
     "scope": "india",
-    "season": "Rolling / Live Project",
+    "season": "Full-Time (2027)",
     "season_inferred": false,
     "signal_tier": 3,
     "skills": null,
@@ -3617,7 +3586,7 @@
     "source_type": "Portal",
     "stipend": null,
     "title": "Sales Management Trainee",
-    "track": "SIP",
+    "track": "FP",
     "url": "https://www.linkedin.com/jobs/view/4494773768/"
   },
   "linkedin:4494796664": {
@@ -6036,7 +6005,7 @@
     "company": "Greendzine Technologies Pvt. Ltd.",
     "company_slug": "greendzine-technologies-pvt--ltd",
     "degree": null,
-    "duration": "Rolling / Live Project",
+    "duration": "Full-Time",
     "enriched_at": "2026-12-05T10:42:19Z",
     "estimated_ctc": null,
     "estimated_stipend": null,
@@ -6051,7 +6020,7 @@
     "region": "India",
     "salary": null,
     "scope": "india",
-    "season": "Rolling / Live Project",
+    "season": "Full-Time (2027)",
     "season_inferred": false,
     "signal_tier": 3,
     "skills": null,
@@ -6059,7 +6028,7 @@
     "source_type": "Portal",
     "stipend": null,
     "title": "Management Trainee Program (MTP) - Sales",
-    "track": "SIP",
+    "track": "FP",
     "url": "https://www.linkedin.com/jobs/view/4498540086/"
   },
   "linkedin:4498577014": {
@@ -10182,6 +10151,8 @@
   "smartrecruiters:AristaNetworks:744000168790995": {
     "batch": null,
     "category": "Business Analytics",
+    "closed_at": "2026-12-27T10:59:22Z",
+    "closed_reason": "backfill_track",
     "company": "Arista Networks",
     "company_slug": "AristaNetworks",
     "ctc_max_lpa": null,
@@ -10194,7 +10165,7 @@
     "experience": null,
     "first_seen_at": "2026-12-26T20:46:29Z",
     "id": "smartrecruiters:AristaNetworks:744000168790995",
-    "is_open": true,
+    "is_open": false,
     "last_seen_at": "2026-12-26T20:46:29Z",
     "location": "Bengaluru, KA, India (Remote)",
     "pay_source": null,
@@ -10332,6 +10303,8 @@
   "smartrecruiters:Eurofins:744000166403569": {
     "batch": null,
     "category": "Operations & Supply Chain",
+    "closed_at": "2026-12-27T10:59:22Z",
+    "closed_reason": "backfill_track",
     "company": "Eurofins",
     "company_slug": "Eurofins",
     "degree": "B.Tech/BS",
@@ -10342,7 +10315,7 @@
     "experience": null,
     "first_seen_at": "2026-12-10T11:58:22Z",
     "id": "smartrecruiters:Eurofins:744000166403569",
-    "is_open": true,
+    "is_open": false,
     "last_seen_at": "2026-12-27T03:14:25Z",
     "location": "Bengaluru, KA, India",
     "pay_source": null,
@@ -10361,6 +10334,7 @@
     "source_type": "ATS Direct",
     "stipend": null,
     "title": "HR Trainee – Recruitment & HR Operations",
+    "track": "SIP",
     "url": "https://jobs.smartrecruiters.com/Eurofins/744000166403569"
   },
   "smartrecruiters:NECSWS:744000154970739": {
@@ -10395,6 +10369,7 @@
     "source_type": "ATS Direct",
     "stipend": null,
     "title": "Finance Intern",
+    "track": "SIP",
     "url": "https://jobs.smartrecruiters.com/NECSWS/744000154970739"
   },
   "smartrecruiters:SikaAG:744000166369149": {
@@ -10403,7 +10378,7 @@
     "company": "Sika",
     "company_slug": "SikaAG",
     "degree": "B.Tech/BS",
-    "duration": "Rolling / Live Project",
+    "duration": "Full-Time",
     "enriched_at": "2026-12-10T11:58:22Z",
     "estimated_ctc": null,
     "estimated_stipend": null,
@@ -10418,7 +10393,7 @@
     "region": "India",
     "salary": null,
     "scope": "india",
-    "season": "Rolling / Live Project",
+    "season": "Full-Time (2027)",
     "season_inferred": false,
     "signal_tier": 2,
     "skills": [
@@ -10431,6 +10406,7 @@
     "source_type": "ATS Direct",
     "stipend": null,
     "title": "Management Trainee- Target Market Management",
+    "track": "FP",
     "url": "https://jobs.smartrecruiters.com/SikaAG/744000166369149"
   },
   "smartrecruiters:SikaAG:744000166625269": {
@@ -10439,7 +10415,7 @@
     "company": "Sika",
     "company_slug": "SikaAG",
     "degree": "MBA/PGDM",
-    "duration": "Rolling / Live Project",
+    "duration": "Full-Time",
     "enriched_at": "2026-12-11T22:46:40Z",
     "estimated_ctc": null,
     "estimated_stipend": null,
@@ -10454,7 +10430,7 @@
     "region": "India",
     "salary": null,
     "scope": "india",
-    "season": "Rolling / Live Project",
+    "season": "Full-Time (2027)",
     "season_inferred": false,
     "signal_tier": 2,
     "skills": [
@@ -10471,6 +10447,7 @@
     "source_type": "ATS Direct",
     "stipend": null,
     "title": "Management Trainee- Marketing",
+    "track": "FP",
     "url": "https://jobs.smartrecruiters.com/SikaAG/744000166625269"
   },
   "smartrecruiters:SmithsGroup2:744000165205799": {
@@ -11731,6 +11708,8 @@
   "unstop:jobs:finance:1545288": {
     "batch": null,
     "category": "Finance & Markets",
+    "closed_at": "2026-12-27T10:59:22Z",
+    "closed_reason": "backfill_track",
     "company": "Zed Group Of Companies",
     "company_slug": "jobs:finance",
     "ctc_max_lpa": null,
@@ -11743,7 +11722,7 @@
     "experience": null,
     "first_seen_at": "2026-12-26T20:46:29Z",
     "id": "unstop:jobs:finance:1545288",
-    "is_open": true,
+    "is_open": false,
     "last_seen_at": "2026-12-26T20:46:29Z",
     "location": "Mysuru",
     "pay_source": null,
@@ -11767,6 +11746,8 @@
   "unstop:jobs:finance:1813146": {
     "batch": null,
     "category": "Finance & Markets",
+    "closed_at": "2026-12-27T10:59:22Z",
+    "closed_reason": "backfill_track",
     "company": "Swift Cold Chain Group",
     "company_slug": "jobs:finance",
     "ctc_max_lpa": null,
@@ -11779,7 +11760,7 @@
     "experience": null,
     "first_seen_at": "2026-12-26T20:46:29Z",
     "id": "unstop:jobs:finance:1813146",
-    "is_open": true,
+    "is_open": false,
     "last_seen_at": "2026-12-26T20:46:29Z",
     "location": "Mumbai",
     "pay_source": null,
@@ -12758,6 +12739,8 @@
   "unstop:jobs:product-management:1840419": {
     "batch": null,
     "category": "Product Management",
+    "closed_at": "2026-12-27T10:59:22Z",
+    "closed_reason": "backfill_track",
     "company": "Troopr Labs Inc",
     "company_slug": "jobs:product-management",
     "ctc_max_lpa": 10.0,
@@ -12770,7 +12753,7 @@
     "experience": null,
     "first_seen_at": "2026-12-26T20:46:29Z",
     "id": "unstop:jobs:product-management:1840419",
-    "is_open": true,
+    "is_open": false,
     "last_seen_at": "2026-12-26T20:46:29Z",
     "location": "India",
     "pay_source": null,
@@ -12835,6 +12818,8 @@
   "unstop:jobs:supply-chain:226500": {
     "batch": null,
     "category": "Operations & Supply Chain",
+    "closed_at": "2026-12-27T10:59:22Z",
+    "closed_reason": "backfill_track",
     "company": "Evenflow Brands",
     "company_slug": "jobs:supply-chain",
     "ctc_max_lpa": null,
@@ -12847,7 +12832,7 @@
     "experience": null,
     "first_seen_at": "2026-12-26T20:46:29Z",
     "id": "unstop:jobs:supply-chain:226500",
-    "is_open": true,
+    "is_open": false,
     "last_seen_at": "2026-12-26T20:46:29Z",
     "location": "India",
     "pay_source": null,
@@ -12869,6 +12854,8 @@
   "unstop:jobs:supply-chain:874355": {
     "batch": null,
     "category": "Operations & Supply Chain",
+    "closed_at": "2026-12-27T10:59:22Z",
+    "closed_reason": "backfill_track",
     "company": "Flipkart Internet Pvt. Ltd.",
     "company_slug": "jobs:supply-chain",
     "ctc_max_lpa": null,
@@ -12881,7 +12868,7 @@
     "experience": "2 year",
     "first_seen_at": "2026-12-26T20:46:29Z",
     "id": "unstop:jobs:supply-chain:874355",
-    "is_open": true,
+    "is_open": false,
     "last_seen_at": "2026-12-26T20:46:29Z",
     "location": "Delhi",
     "pay_source": null,
@@ -13141,6 +13128,7 @@
     "source_type": "Portal",
     "stipend": "₹25,000/monthly",
     "title": "Performance Marketing Internship",
+    "track": "SIP",
     "url": "https://unstop.com/internships/performance-marketing-internship-saush-innovations-private-limited-1840048"
   },
   "unstop:marketing:1841147": {
@@ -14031,6 +14019,8 @@
   "workday:icon:/job/India-Chennai/Financial-Analyst-II_JR165628": {
     "batch": null,
     "category": "Finance & Markets",
+    "closed_at": "2026-12-27T10:59:22Z",
+    "closed_reason": "backfill_track",
     "company": "Icon",
     "company_slug": "icon",
     "ctc_max_lpa": null,
@@ -14043,7 +14033,7 @@
     "experience": null,
     "first_seen_at": "2026-12-26T20:46:29Z",
     "id": "workday:icon:/job/India-Chennai/Financial-Analyst-II_JR165628",
-    "is_open": true,
+    "is_open": false,
     "last_seen_at": "2026-12-26T20:46:29Z",
     "location": "India, Chennai",
     "pay_source": null,
@@ -14502,6 +14492,7 @@
     "source_type": "ATS Direct",
     "stipend": null,
     "title": "Intern - Strategy & Insights",
+    "track": "SIP",
     "url": "https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern---Strategy---Insights_R44838"
   },
   "workday:puma:/job/Local-Office-Bangalore/Intern-Performance-Marketing---Marketplace_R45004": {
@@ -14535,6 +14526,7 @@
     "source_type": "ATS Direct",
     "stipend": null,
     "title": "Intern Performance Marketing - Marketplace",
+    "track": "SIP",
     "url": "https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Performance-Marketing---Marketplace_R45004"
   },
   "workday:puma:/job/Local-Office-Bangalore/Intern-Sports-Marketing_R44840": {
@@ -14572,6 +14564,7 @@
     "source_type": "ATS Direct",
     "stipend": null,
     "title": "Intern Sports Marketing",
+    "track": "SIP",
     "url": "https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Sports-Marketing_R44840"
   },
   "workday:revvity:/job/Mumbai/Intern-Procurement_JR-046169": {

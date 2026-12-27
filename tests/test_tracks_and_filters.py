@@ -8,6 +8,7 @@ import sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "src"))
 
 from intern_engine import config, filters, models, pipeline, quality, readme, skills
+from intern_engine.connectors import lever
 
 
 def test_classify_track_sip_and_fp() -> None:
@@ -35,6 +36,10 @@ def test_reject_senior_noise_ca_swe() -> None:
     assert filters.classify_track("Software Engineer Intern") is None
     assert filters.classify_track("Field Sales Executive", description="door-to-door") is None
     assert filters.classify_track("Campus Ambassador Intern") is None
+    assert filters.classify_track("Financial Analyst II") is None
+    assert filters.classify_track("IT Business Analyst II") is None
+    assert filters.classify_track("Financial Analyst II", description="MBA graduate with 0-2 years experience") == "FP"
+    assert filters.classify_track("Financial Analyst II", experience="0-2 Yrs") == "FP"
 
 
 def test_ctc_parser_and_floor() -> None:
@@ -94,10 +99,36 @@ def test_find_hr_url() -> None:
     assert filters.is_india("Bengaluru, Karnataka") is True
 
 
+def test_pay_guard_and_sanitize_store() -> None:
+    assert skills.is_anomalous_monthly_inr("5,000–5,000 INR / per month salary") is True
+    assert skills.is_anomalous_monthly_inr("₹25,000/month") is False
+    assert skills.is_anomalous_monthly_inr("₹12–15 LPA") is False
+    assert lever._salary({"salaryRange": {"min": 5000, "max": 5000, "currency": "INR", "interval": "per-month-salary"}}) is None
+    assert lever._salary({"salaryRange": {"min": 30000, "max": 40000, "currency": "INR", "interval": "per-month"}}) == "30,000–40,000 INR / per month"
+
+    cfg = config.load_config()
+    blocklist = quality.load_blocklist()
+    sample = {
+        "j1": {"company": "Paytm", "title": "Talent Acquisition Intern", "location": "Gurugram, Haryana", "source": "lever", "track": "SIP", "salary": "5,000–5,000 INR / per month salary", "is_open": True},
+        "j2": {"company": "Acme", "title": "Management Trainee", "location": "Mumbai, India", "source": "workday", "track": "SIP", "is_open": True},
+        "j3": {"company": "Amazon", "title": "Financial Analyst II", "location": "Bengaluru, India", "source": "amazon", "track": "FP", "is_open": True},
+        "j4": {"company": "Amazon", "title": "Product Manager Intern", "location": "Seattle, WA", "source": "amazon", "track": "SIP", "is_open": True},
+    }
+    res = pipeline.sanitize_store(sample, cfg, blocklist)
+    assert res["pay_sanitized"] == 1
+    assert res["re_bucketed"] == 1
+    assert res["closed"] == 2
+    assert sample["j1"]["salary"] is None and sample["j1"]["is_open"] is True
+    assert sample["j2"]["track"] == "FP"
+    assert sample["j3"]["is_open"] is False
+    assert sample["j4"]["is_open"] is False
+
+
 if __name__ == "__main__":
     test_classify_track_sip_and_fp()
     test_reject_senior_noise_ca_swe()
     test_ctc_parser_and_floor()
     test_pipeline_keep_matching_and_dedup()
     test_find_hr_url()
+    test_pay_guard_and_sanitize_store()
     print("All unit tests passed!")

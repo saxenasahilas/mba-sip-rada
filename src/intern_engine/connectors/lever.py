@@ -34,9 +34,15 @@ def _description(posting: dict) -> str:
 def _salary(posting: dict) -> str | None:
     rng = posting.get("salaryRange")
     if isinstance(rng, dict) and rng.get("min") and rng.get("max"):
-        currency = rng.get("currency") or "INR"
-        interval = (rng.get("interval") or "").replace("-", " ").lower()
-        text = f"{int(rng['min']):,}–{int(rng['max']):,} {currency}"
+        lo = float(rng["min"])
+        hi = float(rng["max"])
+        currency = str(rng.get("currency") or "INR").upper()
+        interval = str(rng.get("interval") or "").replace("-", " ").lower()
+        # Discard anomalous < ₹10,000/mo INR salary artifacts so benchmark/— shows cleanly.
+        if currency == "INR" and ("month" in interval or "mo" in interval or (not interval and max(lo, hi) < 10000)):
+            if max(lo, hi) < 10000:
+                return None
+        text = f"{int(lo):,}–{int(hi):,} {currency}"
         return f"{text} / {interval}" if interval else text
     return None
 

@@ -57,6 +57,18 @@ _FP_SENIOR_RE = re.compile(
     r")\b",
     re.IGNORECASE,
 )
+_FP_LEVEL_II_RE = re.compile(
+    r"\b(?:analyst|associate|specialist|consultant|executive|coordinator|officer|advisor)\s+(?:ii|iii|iv)\b",
+    re.IGNORECASE,
+)
+_FP_EARLY_SIGNAL_RE = re.compile(
+    r"\b(?:"
+    r"0\s*[-–to]+\s*[123]\s*(?:yrs?|years?)|"
+    r"1\s*[-–to]+\s*[23]\s*(?:yrs?|years?)|"
+    r"mba|pgdm|pgp|pgpm|campus|graduate"
+    r")\b",
+    re.IGNORECASE,
+)
 _FP_POSITIVE_RE = re.compile(
     r"\b("
     r"management\s+trainee|\bmt\b|leadership\s+program|leadership\s+trainee|"
@@ -455,6 +467,8 @@ def classify_track(
         return None
     exp_blob = " ".join(part for part in (title, experience, description[:2500]) if part)
     if has_senior_experience(exp_blob):
+        return None
+    if _FP_LEVEL_II_RE.search(title) and not _FP_EARLY_SIGNAL_RE.search(exp_blob):
         return None
     if not _MBA_INCLUDE_RE.search(title):
         return None

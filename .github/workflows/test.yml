@@ -1,0 +1,63 @@
+name: Test suite & dashboard check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install minimal dependencies
+        run: pip install httpx==0.27.0 pyyaml>=6.0
+
+      - name: Run unit tests
+        run: python tests/test_tracks_and_filters.py
+
+      - name: Validate docs/index.html inline scripts
+        run: |
+          python - <<'EOF'
+          import pathlib, re, subprocess, sys, tempfile
+
+          html_path = pathlib.Path("docs/index.html")
+          if not html_path.exists():
+              print("docs/index.html missing", file=sys.stderr)
+              sys.exit(1)
+
+          html_txt = html_path.read_text(encoding="utf-8")
+          if "{{" in html_txt or "}}" in html_txt:
+              print("Unresolved template braces in docs/index.html", file=sys.stderr)
+              sys.exit(1)
+
+          scripts = re.findall(r"<script\b[^>]*>(.*?)</script>", html_txt, re.S | re.I)
+          if not scripts:
+              print("No inline <script> blocks found in docs/index.html", file=sys.stderr)
+              sys.exit(1)
+
+          for idx, js in enumerate(scripts, 1):
+              if not js.strip():
+                  continue
+              with tempfile.NamedTemporaryFile("w", suffix=".js", delete=False, encoding="utf-8") as tf:
+                  tf.write(js)
+                  js_path = tf.name
+              res = subprocess.run(["node", "--check", js_path], capture_output=True, text=True)
+              if res.returncode != 0:
+                  print(f"Script block #{idx} failed node --check:\n{res.stderr}", file=sys.stderr)
+                  sys.exit(1)
+          print(f"Validated {len(scripts)} inline script block(s) in docs/index.html")
+          EOF

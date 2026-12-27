@@ -244,6 +244,29 @@ def parse_ctc_lpa(text: str | None) -> tuple[float | None, float | None, str | N
     return lo, hi, f"₹{_fmt_lpa(lo)}–{_fmt_lpa(hi)} LPA"
 
 
+def is_anomalous_monthly_inr(text: str | None, min_inr: int = 10000) -> bool:
+    """True when text states an explicit monthly INR figure below min_inr (e.g. '5,000 INR / per month')."""
+    if not text:
+        return False
+    low = _WS_RE.sub(" ", str(text)).strip().lower()
+    if not low or any(tok in low for tok in ("lpa", "lac", "lakh", "annual", "year", "yr", "$", "usd", "/hr", "hour")):
+        return False
+    if not any(tok in low for tok in ("inr", "₹", "rs", "/mo", "month")):
+        return False
+    if not any(tok in low for tok in ("/mo", "month")):
+        return False
+    nums = re.findall(r"(\d[\d,]*(?:\.\d+)?)", low)
+    if not nums:
+        return False
+    vals: list[float] = []
+    for n in nums:
+        v = float(n.replace(",", ""))
+        if re.search(rf"{re.escape(n)}\s*k\b", low):
+            v *= 1000.0
+        vals.append(v)
+    return bool(vals) and max(vals) < min_inr
+
+
 def extract_stipend(text: str | None) -> str | None:
     if not text:
         return None
@@ -252,16 +275,18 @@ def extract_stipend(text: str | None) -> str | None:
     if m:
         lo = _inr_thousands(m.group(1))
         hi = _inr_thousands(m.group(2)) if m.group(2) else None
-        if hi is not None and hi != lo:
-            return f"₹{lo}k–{hi}k/mo"
-        return f"₹{lo}k/mo"
+        if max(lo, hi or lo) >= 10:
+            if hi is not None and hi != lo:
+                return f"₹{lo}k–{hi}k/mo"
+            return f"₹{lo}k/mo"
     m = _STIPEND_K_RE.search(flat)
     if m:
-        lo = m.group(1)
-        hi = m.group(2) if m.group(2) else None
-        if hi and hi != lo:
-            return f"₹{lo}k–{hi}k/mo"
-        return f"₹{lo}k/mo"
+        lo_k = int(m.group(1))
+        hi_k = int(m.group(2)) if m.group(2) else None
+        if max(lo_k, hi_k or lo_k) >= 10:
+            if hi_k and hi_k != lo_k:
+                return f"₹{lo_k}k–{hi_k}k/mo"
+            return f"₹{lo_k}k/mo"
     _, _, ctc_fmt = parse_ctc_lpa(flat)
     if ctc_fmt:
         return ctc_fmt
