@@ -2323,9 +2323,9 @@ def generate(store_data: dict, stats: dict) -> None:
   /* --- Seasonal Snowfall Overlay (Dec 21 – Jan 1, local visitor date) --- */
   (function initSeasonalSnow() {{
     var now = new Date();
-    var month = now.getMonth() + 1;
-    var day = now.getDate();
-    var inSeason = (month === 12 && day >= 21) || (month === 1 && day === 1);
+    var m = now.getMonth() + 1;
+    var d = now.getDate();
+    var inSeason = (m === 12 && d >= 21) || (m === 1 && d === 1);
     if (!inSeason) return;
 
     var canvas = document.getElementById('snowCanvas');
@@ -2344,10 +2344,30 @@ def generate(store_data: dict, stats: dict) -> None:
 
     var enabled = savedPref ? savedPref === 'on' : !reduceMotion;
     var rafId = null;
+    var lastTime = 0;
     var flakes = [];
-    var FLAKE_COUNT = 75;
     var width = 0;
     var height = 0;
+
+    // Offscreen 32x32 radial-gradient snowflake sprite (soft core -> transparent edge).
+    var sprite = document.createElement('canvas');
+    sprite.width = 32;
+    sprite.height = 32;
+    var sctx = sprite.getContext('2d');
+    if (sctx) {{
+      var grad = sctx.createRadialGradient(16, 16, 0, 16, 16, 16);
+      grad.addColorStop(0, 'rgba(255, 255, 255, 1)');
+      grad.addColorStop(0.35, 'rgba(255, 255, 255, 0.85)');
+      grad.addColorStop(0.7, 'rgba(255, 255, 255, 0.25)');
+      grad.addColorStop(1, 'rgba(255, 255, 255, 0)');
+      sctx.fillStyle = grad;
+      sctx.fillRect(0, 0, 32, 32);
+    }}
+
+    function targetCount() {{
+      var w = width || window.innerWidth || 1200;
+      return Math.round(Math.max(45, Math.min(120, w / 12)));
+    }}
 
     function resize() {{
       var dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -2359,43 +2379,68 @@ def generate(store_data: dict, stats: dict) -> None:
     }}
 
     function spawnFlake(randomY) {{
+      var z = 0.15 + Math.pow(Math.random(), 1.6) * 0.85;
+      var size = 1.5 + z * 5.5;
       return {{
+        z: z,
+        size: size,
         x: Math.random() * (width || window.innerWidth),
-        y: randomY ? Math.random() * (height || window.innerHeight) : -8,
-        r: 1.0 + Math.random() * 2.1,
-        vy: 0.45 + Math.random() * 0.75,
-        amp: 0.25 + Math.random() * 0.55,
-        freq: 0.008 + Math.random() * 0.014,
-        phase: Math.random() * Math.PI * 2,
-        alpha: 0.25 + Math.random() * 0.45
+        y: randomY ? Math.random() * (height || window.innerHeight) : -size,
+        vy: 18 + z * 55,
+        alpha: 0.2 + z * 0.6,
+        swayAmp: 8 + (1 - z) * 14,
+        swayFreq: 0.4 + Math.random() * 0.9,
+        phase: Math.random() * Math.PI * 2
       }};
     }}
 
     function ensureFlakes() {{
-      if (flakes.length) return;
-      for (var i = 0; i < FLAKE_COUNT; i++) {{
+      var want = targetCount();
+      while (flakes.length < want) {{
         flakes.push(spawnFlake(true));
+      }}
+      if (flakes.length > want) {{
+        flakes.length = want;
       }}
     }}
 
-    function step() {{
+    function stopLoop() {{
+      if (rafId) {{
+        cancelAnimationFrame(rafId);
+        rafId = null;
+      }}
+      lastTime = 0;
+    }}
+
+    function step(nowMs) {{
+      if (!enabled || document.hidden) {{
+        stopLoop();
+        return;
+      }}
+      if (!lastTime) lastTime = nowMs;
+      var dt = Math.min((nowMs - lastTime) / 1000, 0.05);
+      lastTime = nowMs;
+
+      var t = nowMs / 1000;
+      var wind = Math.sin(t * 0.15) * 18 + Math.sin(t * 0.043 + 1.7) * 12;
+
       ctx.clearRect(0, 0, width, height);
       for (var i = 0; i < flakes.length; i++) {{
         var f = flakes[i];
-        f.phase += f.freq;
-        f.y += f.vy;
-        f.x += Math.sin(f.phase) * f.amp;
-        if (f.y > height + 8) {{
+        f.x += (wind * (0.4 + f.z * 0.8) + Math.sin(t * f.swayFreq + f.phase) * f.swayAmp) * dt;
+        f.y += f.vy * dt;
+
+        if (f.y > height + f.size) {{
           flakes[i] = spawnFlake(false);
           continue;
         }}
-        if (f.x > width + 8) f.x = -6;
-        else if (f.x < -8) f.x = width + 6;
-        ctx.beginPath();
-        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
-        ctx.fillStyle = 'rgba(255, 255, 255, ' + f.alpha.toFixed(2) + ')';
-        ctx.fill();
+        if (f.x > width + f.size) f.x = -f.size;
+        else if (f.x < -f.size) f.x = width + f.size;
+
+        ctx.globalAlpha = f.alpha;
+        ctx.drawImage(sprite, f.x - f.size * 0.5, f.y - f.size * 0.5, f.size, f.size);
       }}
+      ctx.globalAlpha = 1;
       rafId = requestAnimationFrame(step);
     }}
 
@@ -2408,12 +2453,12 @@ def generate(store_data: dict, stats: dict) -> None:
         resize();
         ensureFlakes();
         canvas.style.display = 'block';
-        if (!rafId) rafId = requestAnimationFrame(step);
-      }} else {{
-        if (rafId) {{
-          cancelAnimationFrame(rafId);
-          rafId = null;
+        if (!document.hidden && !rafId) {{
+          lastTime = 0;
+          rafId = requestAnimationFrame(step);
         }}
+      }} else {{
+        stopLoop();
         ctx.clearRect(0, 0, width, height);
         canvas.style.display = 'none';
       }}
@@ -2425,8 +2470,21 @@ def generate(store_data: dict, stats: dict) -> None:
       syncSnowState();
     }});
 
+    document.addEventListener('visibilitychange', function () {{
+      if (!enabled) return;
+      if (document.hidden) {{
+        stopLoop();
+      }} else if (!rafId) {{
+        lastTime = 0;
+        rafId = requestAnimationFrame(step);
+      }}
+    }});
+
     window.addEventListener('resize', function () {{
-      if (enabled) resize();
+      if (enabled) {{
+        resize();
+        ensureFlakes();
+      }}
     }});
 
     syncSnowState();
