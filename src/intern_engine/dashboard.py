@@ -64,24 +64,86 @@ _STATE_TAIL_RE = re.compile(
 
 
 def _clean_city(raw: str) -> str:
-    """Turn 'MUMBAI GENERAL OFFICE' or 'Pune Division, Maharashtra, India' -> 'Mumbai'/'Pune'."""
+    """Turn 'MUMBAI GENERAL OFFICE' or 'Client Site - IND - Chennai...' -> 'Mumbai'/'Chennai'."""
     s = (raw or "").strip()
     if not s or s == "—":
         return "India"
-    # Strip leading "India - " prefix
-    s = re.sub(r"^india\s*[-–/]\s*", "", s, flags=re.I)
+    s = re.sub(r"^(?:client\s+site\s*[-–/]\s*)?(?:ind|india)\s*[-–/]\s*", "", s, flags=re.I)
     s = _STATE_TAIL_RE.sub("", s)
     s = _NOISE_CITY_RE.sub("", s)
     s = re.sub(r"[\s,/-]+$", "", re.sub(r"^[\s,/-]+", "", s))
     s = re.sub(r"\s{2,}", " ", s).strip(" ,;-")
     if not s:
         return "India"
-    # Title-case shouting uppercase strings; normalize Bangalore -> Bengaluru, Gurgaon -> Gurugram
     if s.isupper() or s.islower():
         s = s.title()
     s = re.sub(r"\bBangalore\b", "Bengaluru", s, flags=re.I)
     s = re.sub(r"\bGurgaon\b", "Gurugram", s, flags=re.I)
     return s
+
+
+_BRAND_DOMAINS: dict[str, str] = {
+    "amazon": "amazon.com",
+    "barclays": "barclays.com",
+    "paytm": "paytm.com",
+    "meesho": "meesho.com",
+    "cred": "cred.club",
+    "gartner": "gartner.com",
+    "cushman & wakefield": "cushmanwakefield.com",
+    "capco": "capco.com",
+    "airtel": "airtel.in",
+    "avendus capital": "avendus.com",
+    "flipkart": "flipkart.com",
+    "swiggy": "swiggy.com",
+    "zomato": "zomato.com",
+    "razorpay": "razorpay.com",
+    "groww": "groww.in",
+    "guidewire": "guidewire.com",
+    "rubrik": "rubrik.com",
+    "delhivery": "delhivery.com",
+    "cars24": "cars24.com",
+    "bigbasket": "bigbasket.com",
+    "gokwik": "gokwik.co",
+    "ge aerospace": "ge.com",
+    "factset": "factset.com",
+    "levi strauss & co.": "levistrauss.com",
+    "syngenta group": "syngenta.com",
+    "arista networks": "arista.com",
+    "state street": "statestreet.com",
+    "hewlett packard (hp)": "hp.com",
+    "hitachi energy": "hitachienergy.com",
+    "beghou consulting": "beghouconsulting.com",
+    "ey": "ey.com",
+    "pwc": "pwc.com",
+    "deloitte": "deloitte.com",
+    "kpmg": "kpmg.com",
+    "mckinsey": "mckinsey.com",
+    "google": "google.com",
+    "microsoft": "microsoft.com",
+    "adobe": "adobe.com",
+    "uber": "uber.com",
+    "visa": "visa.com",
+    "mastercard": "mastercard.com",
+    "zaggle": "zaggle.in",
+    "clickpost": "clickpost.ai",
+    "atlys": "atlys.com",
+    "fampay": "fampay.in",
+    "fortrea": "fortrea.com",
+    "icon": "iconplc.com",
+    "medline": "medline.com",
+    "weatherford": "weatherford.com",
+    "genpact": "genpact.com",
+}
+
+
+def _company_domain(name: str) -> str:
+    low = (name or "").strip().lower()
+    if low in _BRAND_DOMAINS:
+        return _BRAND_DOMAINS[low]
+    for k, dom in _BRAND_DOMAINS.items():
+        if k in low:
+            return dom
+    return ""
 
 
 def _monogram(name: str) -> str:
@@ -145,6 +207,7 @@ def generate(store_data: dict, stats: dict) -> None:
                 "key": c["company_key"],
                 "company": c["company"],
                 "mono": _monogram(c["company"]),
+                "brand_domain": _company_domain(c["company"]),
                 "source_type": c["source_type"],
                 "source_detail": c.get("source_detail") or c["source_type"],
                 "src_kind": "ATS Direct" if c["is_direct"] else "Portal",
@@ -206,6 +269,7 @@ def generate(store_data: dict, stats: dict) -> None:
             {
                 "company": r.get("company") or "",
                 "mono": _monogram(r.get("company") or ""),
+                "brand_domain": _company_domain(r.get("company") or ""),
                 "track": track,
                 "source_type": config.source_type_label(r.get("source")),
                 "src_kind": src_kind,
@@ -242,26 +306,32 @@ def generate(store_data: dict, stats: dict) -> None:
 <meta name="description" content="India MBA summer internships (SIP), Live Projects, and Final Placements (FP) intelligence desk.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root {{
-    --bg: #F7F6F2;
-    --surface: #FFFFFF;
-    --surface-hover: #FAF9F5;
-    --surface-muted: #F2F0EA;
-    --line: #E6E4DD;
-    --line-strong: #D6D3C9;
-    --ink: #161614;
-    --stone: #66645E;
-    --stone-light: #949188;
-    --forest: #124534;
-    --forest-hover: #0C3125;
-    --forest-bg: #ECF5F0;
-    --gold: #9A6700;
-    --gold-bg: #FDF6E7;
-    --gold-dot: #C98A12;
-    --skip-bg: #F2F1EC;
-    --skip-dot: #9C9A92;
+    --bg: #0B0F17;
+    --surface: #111824;
+    --surface-hover: #172133;
+    --surface-muted: #161F30;
+    --thead-bg: #0E1420;
+    --line: #1E293B;
+    --line-strong: #2B394F;
+    --ink: #F1F5F9;
+    --stone: #94A3B8;
+    --stone-light: #64748B;
+    --forest: #5B5CEB;
+    --forest-hover: #4F46E5;
+    --forest-bg: rgba(91, 92, 235, 0.16);
+    --emerald: #10B981;
+    --emerald-text: #34D399;
+    --emerald-bg: rgba(16, 185, 129, 0.14);
+    --blue-text: #60A5FA;
+    --blue-bg: rgba(59, 130, 246, 0.16);
+    --gold: #FBBF24;
+    --gold-bg: rgba(245, 158, 11, 0.14);
+    --gold-dot: #F59E0B;
+    --skip-bg: #161F30;
+    --skip-dot: #64748B;
   }}
   * {{ box-sizing: border-box; }}
   body {{
@@ -279,9 +349,9 @@ def generate(store_data: dict, stats: dict) -> None:
     font-size: 12px;
   }}
   .wrap {{
-    max-width: 1260px;
+    max-width: 1320px;
     margin: 0 auto;
-    padding: 24px 24px 64px;
+    padding: 20px 24px 48px;
   }}
 
   /* Masthead */
@@ -290,31 +360,42 @@ def generate(store_data: dict, stats: dict) -> None:
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
-    gap: 16px;
+    gap: 14px;
     padding-bottom: 18px;
-    border-bottom: 1px solid var(--line);
     margin-bottom: 16px;
   }}
   .mast-left {{
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
+    align-items: center;
     gap: 12px;
+  }}
+  .brand-mark {{
+    width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #4F46E5, #6366F1);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 14px rgba(79, 70, 229, 0.35);
+    flex-shrink: 0;
   }}
   h1 {{
     margin: 0;
-    font-family: 'Newsreader', Georgia, serif;
-    font-weight: 500;
-    font-size: 28px;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-weight: 700;
+    font-size: 20px;
     letter-spacing: -0.02em;
-    line-height: 1.15;
+    line-height: 1.2;
     color: var(--ink);
   }}
   .live-pill {{
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    padding: 3px 10px;
+    padding: 4px 10px;
     border-radius: 999px;
     background: var(--surface);
     border: 1px solid var(--line);
@@ -327,13 +408,39 @@ def generate(store_data: dict, stats: dict) -> None:
     width: 6px;
     height: 6px;
     border-radius: 50%;
-    background: var(--forest);
+    background: var(--emerald);
+    box-shadow: 0 0 8px rgba(16, 185, 129, 0.7);
   }}
 
   .mast-actions {{
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     gap: 8px;
+  }}
+  .top-search {{
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 260px;
+  }}
+  .top-search input {{
+    width: 100%;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    color: var(--ink);
+    border-radius: 8px;
+    padding: 7px 42px 7px 12px;
+    font-size: 12.5px;
+    font-family: inherit;
+  }}
+  .top-search input::placeholder {{ color: var(--stone-light); }}
+  .top-search input:focus {{
+    outline: none;
+    border-color: var(--forest);
+  }}
+  .top-search .kbd-hint {{
+    right: 8px;
   }}
   /* Export & Action Dropdowns */
   .dropdown-wrap {{
@@ -348,7 +455,7 @@ def generate(store_data: dict, stats: dict) -> None:
     background: var(--surface);
     border: 1px solid var(--line-strong);
     border-radius: 10px;
-    box-shadow: 0 12px 32px rgba(22, 22, 20, 0.1);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
     padding: 14px;
     z-index: 45;
     display: none;
@@ -380,7 +487,7 @@ def generate(store_data: dict, stats: dict) -> None:
   .pat-pop input:focus {{
     outline: none;
     border-color: var(--forest);
-    background: var(--surface);
+    background: var(--surface-muted);
   }}
   .pat-actions {{
     display: flex;
@@ -390,13 +497,13 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .pat-link {{
     font-size: 11.5px;
-    color: var(--forest);
+    color: #818CF8;
     text-decoration: none;
     font-weight: 500;
   }}
   .pat-link:hover {{ text-decoration: underline; }}
   .live-pill a {{
-    color: var(--forest);
+    color: #818CF8;
     text-decoration: none;
     font-weight: 600;
   }}
@@ -426,26 +533,27 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .btn:hover {{
     background: var(--surface-hover);
-    border-color: var(--stone);
+    border-color: #3E506E;
   }}
   .btn-primary {{
-    background: var(--forest);
+    background: linear-gradient(135deg, #4F46E5, #6366F1);
     color: #FFFFFF;
-    border-color: var(--forest);
+    border-color: rgba(129, 140, 248, 0.35);
+    box-shadow: 0 2px 10px rgba(79, 70, 229, 0.28);
   }}
   .btn-primary:hover {{
-    background: var(--forest-hover);
-    border-color: var(--forest-hover);
+    background: linear-gradient(135deg, #4338CA, #5855EB);
+    border-color: rgba(129, 140, 248, 0.55);
   }}
   .menu-pop {{
     position: absolute;
     right: 0;
     top: calc(100% + 6px);
-    min-width: 230px;
+    min-width: 240px;
     background: var(--surface);
     border: 1px solid var(--line-strong);
     border-radius: 10px;
-    box-shadow: 0 10px 28px rgba(22, 22, 20, 0.08);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
     padding: 5px;
     z-index: 40;
     display: none;
@@ -470,48 +578,107 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .menu-item:hover {{
     background: var(--surface-hover);
-    color: var(--forest);
+    color: #A5B4FC;
   }}
   .menu-sub {{
     color: var(--stone-light);
     font-size: 11px;
   }}
 
-  /* Unified Metric Ribbon */
+  /* 5-Card Executive KPI Grid */
   .ribbon {{
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: 10px;
-    margin-bottom: 16px;
-    overflow: hidden;
+    gap: 12px;
+    margin-bottom: 18px;
   }}
   .rib-cell {{
-    padding: 13px 18px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 15px 18px;
     display: flex;
-    align-items: baseline;
+    flex-direction: column;
     justify-content: space-between;
-    gap: 10px;
+    gap: 8px;
+    transition: border-color .15s;
   }}
-  .rib-cell + .rib-cell {{
-    border-left: 1px solid var(--line);
+  .rib-cell:hover {{
+    border-color: var(--line-strong);
+  }}
+  .rib-top {{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
   }}
   .rib-lbl {{
     color: var(--stone);
     font-size: 12px;
     font-weight: 500;
   }}
+  .rib-main {{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }}
   .rib-val {{
-    font-size: 20px;
-    font-weight: 600;
-    letter-spacing: -0.02em;
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    line-height: 1.05;
     color: var(--ink);
   }}
-  @media (max-width: 780px) {{
+  .rib-sub {{
+    font-size: 11.5px;
+    color: var(--stone-light);
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }}
+  .rib-delta {{
+    color: var(--emerald-text);
+    font-weight: 600;
+  }}
+  .rib-pill-blue {{
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 6px;
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    font-size: 11px;
+    font-weight: 500;
+  }}
+  .logo-stack {{
+    display: flex;
+    align-items: center;
+  }}
+  .logo-stack-item {{
+    width: 22px;
+    height: 22px;
+    border-radius: 6px;
+    background: var(--surface-muted);
+    border: 1.5px solid var(--surface);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    margin-left: -4px;
+    font-size: 9px;
+    font-weight: 700;
+    color: var(--ink);
+  }}
+  .logo-stack-item:first-child {{ margin-left: 0; }}
+  .logo-stack-item img {{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    background: #fff;
+  }}
+  @media (max-width: 960px) {{
     .ribbon {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }}
-    .rib-cell:nth-child(3) {{ border-left: none; border-top: 1px solid var(--line); }}
-    .rib-cell:nth-child(4) {{ border-top: 1px solid var(--line); }}
+    .top-search {{ display: none; }}
   }}
 
   /* Tabs & Outreach Summary */
@@ -521,22 +688,22 @@ def generate(store_data: dict, stats: dict) -> None:
     justify-content: space-between;
     align-items: center;
     gap: 12px;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
   }}
   .tabs {{
     display: inline-flex;
-    gap: 4px;
-    background: var(--surface-muted);
-    padding: 3px;
-    border-radius: 9px;
+    gap: 3px;
+    background: var(--surface);
+    padding: 4px;
+    border-radius: 10px;
     border: 1px solid var(--line);
   }}
   .tab {{
     background: transparent;
     border: none;
-    border-radius: 6px;
+    border-radius: 7px;
     padding: 6px 14px;
-    font-size: 13px;
+    font-size: 12.5px;
     font-weight: 600;
     font-family: inherit;
     color: var(--stone);
@@ -545,9 +712,9 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .tab:hover {{ color: var(--ink); }}
   .tab.active {{
-    background: var(--surface);
-    color: var(--forest);
-    box-shadow: 0 1px 2px rgba(22, 22, 20, 0.05);
+    background: var(--surface-muted);
+    color: var(--ink);
+    box-shadow: inset 0 0 0 1px var(--line-strong);
   }}
   .outreach-meta {{
     display: flex;
@@ -568,7 +735,7 @@ def generate(store_data: dict, stats: dict) -> None:
     display: inline-block;
   }}
   .sdot.pending {{ background: var(--gold-dot); }}
-  .sdot.contacted {{ background: var(--forest); }}
+  .sdot.contacted {{ background: var(--emerald); }}
   .sdot.skip {{ background: var(--skip-dot); }}
 
   /* Single-Row Command Bar */
@@ -582,7 +749,7 @@ def generate(store_data: dict, stats: dict) -> None:
     border: 1px solid var(--line);
     border-radius: 10px;
     padding: 7px 10px;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
   }}
   .search-box {{
     position: relative;
@@ -604,17 +771,17 @@ def generate(store_data: dict, stats: dict) -> None:
   .search-box input::placeholder {{ color: var(--stone-light); }}
   .search-box input:focus {{
     outline: none;
-    background: var(--surface-hover);
+    background: var(--bg);
     border-color: var(--forest);
   }}
   .kbd-hint {{
     position: absolute;
     right: 8px;
     font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
+    font-size: 10.5px;
     color: var(--stone-light);
-    border: 1px solid var(--line);
-    background: var(--bg);
+    border: 1px solid var(--line-strong);
+    background: var(--surface-muted);
     padding: 1px 6px;
     border-radius: 4px;
     pointer-events: none;
@@ -624,6 +791,51 @@ def generate(store_data: dict, stats: dict) -> None:
     flex-wrap: wrap;
     align-items: center;
     gap: 6px;
+  }}
+  .switch-btn {{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--bg);
+    color: var(--stone);
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    padding: 5px 10px;
+    font-size: 12.5px;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+  }}
+  .switch-btn.on {{
+    color: var(--ink);
+    border-color: rgba(91, 92, 235, 0.45);
+    background: var(--forest-bg);
+  }}
+  .switch-track {{
+    width: 28px;
+    height: 16px;
+    border-radius: 999px;
+    background: #273449;
+    position: relative;
+    transition: background .15s;
+    flex-shrink: 0;
+  }}
+  .switch-btn.on .switch-track {{
+    background: var(--forest);
+  }}
+  .switch-knob {{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #F1F5F9;
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    transition: transform .15s;
+  }}
+  .switch-btn.on .switch-knob {{
+    transform: translateX(12px);
   }}
   .ms-wrap {{
     position: relative;
@@ -649,8 +861,8 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .ms-btn.has-val {{
     background: var(--forest-bg);
-    border-color: rgba(18, 69, 52, 0.25);
-    color: var(--forest);
+    border-color: rgba(91, 92, 235, 0.45);
+    color: #A5B4FC;
     font-weight: 600;
   }}
   .ms-cnt {{
@@ -668,7 +880,7 @@ def generate(store_data: dict, stats: dict) -> None:
     background: var(--surface);
     border: 1px solid var(--line-strong);
     border-radius: 10px;
-    box-shadow: 0 10px 28px rgba(22, 22, 20, 0.09);
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
     padding: 6px;
     z-index: 35;
     display: none;
@@ -721,7 +933,7 @@ def generate(store_data: dict, stats: dict) -> None:
   .clear-all {{
     background: none;
     border: none;
-    color: var(--forest);
+    color: #818CF8;
     font-size: 11.5px;
     font-weight: 600;
     cursor: pointer;
@@ -734,13 +946,11 @@ def generate(store_data: dict, stats: dict) -> None:
   .table-shell {{
     background: var(--surface);
     border: 1px solid var(--line);
-    border-radius: 10px;
+    border-radius: 12px;
     overflow: hidden;
   }}
   .table-scroll {{
     overflow-x: auto;
-    max-height: 74vh;
-    overflow-y: auto;
   }}
   table {{
     width: 100%;
@@ -748,44 +958,51 @@ def generate(store_data: dict, stats: dict) -> None:
     font-size: 13px;
   }}
   thead th {{
-    position: sticky;
-    top: 0;
-    z-index: 5;
-    background: #FAF9F5;
+    background: var(--thead-bg);
     border-bottom: 1px solid var(--line);
-    color: var(--stone);
+    color: var(--stone-light);
     font-weight: 600;
     font-size: 11px;
     text-transform: uppercase;
-    letter-spacing: 0.05em;
+    letter-spacing: 0.06em;
     text-align: left;
-    padding: 10px 12px;
+    padding: 11px 14px;
     white-space: nowrap;
   }}
   tbody td {{
-    padding: 10px 12px;
+    padding: 11px 14px;
     border-bottom: 1px solid var(--line);
     vertical-align: middle;
   }}
   tbody tr:last-child td {{ border-bottom: none; }}
   tbody tr:hover {{ background: var(--surface-hover); }}
-  tbody tr.row-skip {{ opacity: 0.55; }}
+  tbody tr.row-skip {{ opacity: 0.5; }}
 
   .comp-cell {{
     display: flex;
     align-items: center;
-    gap: 10px;
-    min-width: 180px;
+    gap: 11px;
+    min-width: 195px;
+  }}
+  .comp-logo {{
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+    background: #FFFFFF;
+    border: 1px solid var(--line-strong);
+    object-fit: contain;
+    padding: 2px;
+    flex-shrink: 0;
   }}
   .mono-avatar {{
-    width: 28px;
-    height: 28px;
-    border-radius: 7px;
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
     background: var(--surface-muted);
-    border: 1px solid var(--line);
-    color: #4A4842;
+    border: 1px solid var(--line-strong);
+    color: var(--ink);
     font-size: 11px;
-    font-weight: 600;
+    font-weight: 700;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -800,6 +1017,7 @@ def generate(store_data: dict, stats: dict) -> None:
   .comp-sub {{
     font-size: 11px;
     color: var(--stone);
+    margin-top: 2px;
   }}
 
   .badge {{
@@ -811,18 +1029,19 @@ def generate(store_data: dict, stats: dict) -> None:
     white-space: nowrap;
   }}
   .badge-ats {{
-    background: var(--forest-bg);
-    color: var(--forest);
+    background: #172133;
+    color: #CBD5E1;
+    border: 1px solid var(--line-strong);
   }}
   .badge-portal {{
-    background: var(--surface-muted);
+    background: var(--bg);
     color: var(--stone);
     border: 1px solid var(--line);
   }}
   .badge-domain {{
-    background: var(--bg);
-    color: var(--ink);
-    border: 1px solid var(--line);
+    background: var(--surface-muted);
+    color: #CBD5E1;
+    border: 1px solid var(--line-strong);
     margin: 2px 4px 2px 0;
   }}
   .badge-plus {{
@@ -841,8 +1060,8 @@ def generate(store_data: dict, stats: dict) -> None:
     vertical-align: middle;
   }}
   .badge-dur.sip {{
-    background: var(--forest-bg);
-    color: var(--forest);
+    background: var(--emerald-bg);
+    color: var(--emerald-text);
   }}
   .badge-dur.long {{
     background: var(--gold-bg);
@@ -851,35 +1070,36 @@ def generate(store_data: dict, stats: dict) -> None:
   .badge-dur.roll {{
     background: var(--surface-muted);
     color: var(--stone);
-    border: 1px solid var(--line);
+    border: 1px solid var(--line-strong);
   }}
   .badge-track {{
-    font-size: 10.5px;
+    font-size: 10px;
     font-weight: 600;
     padding: 1px 7px;
-    margin-left: 6px;
-    vertical-align: middle;
+    border-radius: 5px;
+    margin-top: 3px;
+    display: inline-block;
   }}
   .badge-track.sip {{
-    background: #ECF5F0;
-    color: #124534;
-    border: 1px solid rgba(18, 69, 52, 0.22);
+    background: var(--emerald-bg);
+    color: var(--emerald-text);
+    border: 1px solid rgba(52, 211, 153, 0.25);
   }}
   .badge-track.fp {{
-    background: #EEF2FF;
-    color: #1E40AF;
-    border: 1px solid rgba(30, 64, 175, 0.22);
+    background: var(--blue-bg);
+    color: var(--blue-text);
+    border: 1px solid rgba(96, 165, 250, 0.25);
   }}
   .badge-track.both {{
-    background: #FDF6E7;
-    color: #9A6700;
-    border: 1px solid rgba(154, 103, 0, 0.28);
+    background: var(--gold-bg);
+    color: var(--gold);
+    border: 1px solid rgba(251, 191, 36, 0.28);
   }}
   .hr-btn {{
     display: inline-flex;
     align-items: center;
     gap: 4px;
-    padding: 4px 9px;
+    padding: 4px 10px;
     border-radius: 7px;
     border: 1px solid var(--line-strong);
     background: var(--bg);
@@ -892,8 +1112,8 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .hr-btn:hover {{
     background: var(--forest-bg);
-    border-color: rgba(18, 69, 52, 0.35);
-    color: var(--forest);
+    border-color: rgba(91, 92, 235, 0.45);
+    color: #A5B4FC;
   }}
 
   .pay-main {{
@@ -903,7 +1123,7 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .pay-sub {{
     font-size: 11px;
-    color: var(--stone);
+    color: var(--stone-light);
     white-space: nowrap;
   }}
   .date-cell {{
@@ -925,7 +1145,7 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .ext-icon:hover {{
     background: var(--forest-bg);
-    color: var(--forest);
+    color: #A5B4FC;
   }}
 
   /* Outreach Status Dropdown Pill */
@@ -937,7 +1157,7 @@ def generate(store_data: dict, stats: dict) -> None:
     display: inline-flex;
     align-items: center;
     gap: 6px;
-    border: 1px solid transparent;
+    border: 1px solid var(--line-strong);
     border-radius: 999px;
     padding: 4px 10px;
     font-size: 11.5px;
@@ -945,21 +1165,23 @@ def generate(store_data: dict, stats: dict) -> None:
     font-family: inherit;
     cursor: pointer;
     white-space: nowrap;
+    background: var(--surface-muted);
+    color: var(--ink);
   }}
   .status-pill.pending {{
-    background: var(--gold-bg);
-    color: var(--gold);
-    border-color: rgba(154, 103, 0, 0.18);
+    background: var(--surface-muted);
+    color: #E2E8F0;
+    border-color: var(--line-strong);
   }}
   .status-pill.contacted {{
-    background: var(--forest-bg);
-    color: var(--forest);
-    border-color: rgba(18, 69, 52, 0.2);
+    background: var(--emerald-bg);
+    color: var(--emerald-text);
+    border-color: rgba(52, 211, 153, 0.25);
   }}
   .status-pill.skip {{
-    background: var(--skip-bg);
-    color: var(--stone);
-    border-color: var(--line-strong);
+    background: var(--bg);
+    color: var(--stone-light);
+    border-color: var(--line);
   }}
   .status-menu {{
     position: absolute;
@@ -969,7 +1191,7 @@ def generate(store_data: dict, stats: dict) -> None:
     background: var(--surface);
     border: 1px solid var(--line-strong);
     border-radius: 8px;
-    box-shadow: 0 8px 22px rgba(22, 22, 20, 0.1);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
     padding: 4px;
     z-index: 30;
     display: none;
@@ -993,6 +1215,43 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .status-opt:hover {{ background: var(--surface-hover); }}
 
+  /* Pagination Bar */
+  .pager {{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border-top: 1px solid var(--line);
+    background: var(--thead-bg);
+    font-size: 12px;
+    color: var(--stone);
+  }}
+  .pager-btns {{
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }}
+  .pg-btn {{
+    background: transparent;
+    border: 1px solid var(--line-strong);
+    color: var(--ink);
+    border-radius: 6px;
+    padding: 4px 10px;
+    font-size: 12px;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+  }}
+  .pg-btn:hover:not(:disabled) {{
+    background: var(--surface-hover);
+  }}
+  .pg-btn:disabled {{
+    opacity: 0.4;
+    cursor: default;
+  }}
+
   .empty {{
     padding: 36px 20px;
     text-align: center;
@@ -1010,28 +1269,35 @@ def generate(store_data: dict, stats: dict) -> None:
     align-items: center;
     gap: 10px;
     font-size: 12px;
-    color: var(--stone);
+    color: var(--stone-light);
   }}
   footer a {{
     color: var(--stone);
     text-decoration: none;
   }}
   footer a:hover {{
-    color: var(--forest);
+    color: #A5B4FC;
     text-decoration: underline;
   }}
 </style></head><body><div class="wrap">
 
   <header class="masthead">
     <div class="mast-left">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+      </span>
       <h1>India MBA Career Desk</h1>
       <span class="live-pill" id="livePill" title="{escape(boards_total)} boards polled · {escape(fetch_pct)} fetch success · Strictly India-located MBA SIP &amp; FP roles">
         <span class="live-dot" id="liveDot"></span><span id="liveText">Updated {escape(updated)}</span>
       </span>
     </div>
     <div class="mast-actions">
+      <div class="top-search">
+        <input id="topQ" type="search" placeholder="Search company, role, domains..." autocomplete="off">
+        <span class="kbd-hint">⌘K</span>
+      </div>
       <div class="dropdown-wrap" id="updateWrap">
-        <button class="btn" id="updateNowBtn" type="button" title="Trigger live GitHub Actions scrape (~8–10 min)">↻ Update Now</button>
+        <button class="btn btn-primary" id="updateNowBtn" type="button" title="Trigger live GitHub Actions scrape (~8–10 min)">↻ Update Now</button>
         <div class="pat-pop" id="patPop">
           <h3>Trigger Live Refresh</h3>
           <p>Enter a GitHub Fine-Grained PAT with <strong>Actions: Read &amp; write</strong> on <code>{escape(repo)}</code>. Saved only in your browser&rsquo;s <code>localStorage</code>.</p>
@@ -1046,7 +1312,7 @@ def generate(store_data: dict, stats: dict) -> None:
         </div>
       </div>
       <div class="dropdown-wrap" id="exportWrap">
-        <button class="btn btn-primary" id="exportToggle" type="button">Export ▾</button>
+        <button class="btn" id="exportToggle" type="button">⬇ Export ▾</button>
         <div class="menu-pop" id="exportMenu">
           <button class="menu-item" id="exportFilteredBtn" type="button">
             <span>Export filtered view</span><span class="menu-sub">CSV</span>
@@ -1067,24 +1333,38 @@ def generate(store_data: dict, stats: dict) -> None:
 
   <section class="ribbon" aria-label="Key metrics">
     <div class="rib-cell">
-      <span class="rib-lbl">Total Live Roles</span>
-      <span class="rib-val num" id="kpiTotalRoles">{len(roles_payload)}</span>
+      <div class="rib-top"><span class="rib-lbl">Total Live Roles</span></div>
+      <div class="rib-main">
+        <span class="rib-val num" id="kpiTotalRoles">{len(roles_payload)}</span>
+        <svg width="64" height="26" viewBox="0 0 64 26" fill="none" aria-hidden="true">
+          <path d="M2 22 C12 20, 18 13, 28 16 C38 19, 46 8, 62 4" stroke="#10B981" stroke-width="2" stroke-linecap="round"/>
+          <path d="M2 22 C12 20, 18 13, 28 16 C38 19, 46 8, 62 4 L62 25 L2 25 Z" fill="rgba(16,185,129,0.12)"/>
+        </svg>
+      </div>
+      <div class="rib-sub"><span class="rib-delta num">+{new_today} new</span><span>in latest sync</span></div>
     </div>
     <div class="rib-cell">
-      <span class="rib-lbl">SIP Roles</span>
-      <span class="rib-val num" id="kpiSipRoles">{sip_total}</span>
+      <div class="rib-top"><span class="rib-lbl">SIP Roles</span></div>
+      <div class="rib-main"><span class="rib-val num" id="kpiSipRoles">{sip_total}</span></div>
+      <div class="rib-sub">Summer Internships</div>
     </div>
     <div class="rib-cell">
-      <span class="rib-lbl">FP Roles</span>
-      <span class="rib-val num" id="kpiFpRoles">{fp_total}</span>
+      <div class="rib-top"><span class="rib-lbl">FP Roles</span></div>
+      <div class="rib-main"><span class="rib-val num" id="kpiFpRoles">{fp_total}</span></div>
+      <div class="rib-sub"><span class="rib-pill-blue">Full-Time Placements</span></div>
     </div>
     <div class="rib-cell">
-      <span class="rib-lbl">Hiring Companies</span>
-      <span class="rib-val num" id="kpiCompanies">{len(companies)}</span>
+      <div class="rib-top"><span class="rib-lbl">Hiring Companies</span></div>
+      <div class="rib-main">
+        <span class="rib-val num" id="kpiCompanies">{len(companies)}</span>
+        <div class="logo-stack" id="kpiLogoStack"></div>
+      </div>
+      <div class="rib-sub">Active partners</div>
     </div>
     <div class="rib-cell">
-      <span class="rib-lbl">Tier 1 ATS Direct</span>
-      <span class="rib-val num" id="kpiTier1Direct">{tier1_direct_count}</span>
+      <div class="rib-top"><span class="rib-lbl">Tier 1 ATS Direct</span></div>
+      <div class="rib-main"><span class="rib-val num" id="kpiTier1Direct">{tier1_direct_count}</span></div>
+      <div class="rib-sub"><span style="color:#FBBF24;">★</span><span>Top Priority</span></div>
     </div>
   </section>
 
@@ -1112,7 +1392,10 @@ def generate(store_data: dict, stats: dict) -> None:
       <span class="kbd-hint">/</span>
     </div>
     <div class="filter-group" id="filterGroup">
-      <button class="ms-btn" id="atsDirectQuick" type="button" title="Toggle ATS Direct companies only">ATS Direct Only</button>
+      <button class="switch-btn" id="atsDirectQuick" type="button" role="switch" aria-checked="false" title="Toggle ATS Direct companies only">
+        <span class="switch-track"><span class="switch-knob"></span></span>
+        <span>ATS Direct Only</span>
+      </button>
       <div class="ms-wrap" data-filter="domain">
         <button class="ms-btn" type="button">Domain <span class="ms-cnt"></span> ▾</button>
         <div class="ms-pop"></div>
@@ -1157,6 +1440,7 @@ def generate(store_data: dict, stats: dict) -> None:
         <tbody id="companiesBody"></tbody>
       </table>
     </div>
+    <div class="pager" id="companiesPager"></div>
   </div>
 
   <div class="table-shell" id="rolesWrap" style="display:none">
@@ -1177,6 +1461,7 @@ def generate(store_data: dict, stats: dict) -> None:
         <tbody id="rolesBody"></tbody>
       </table>
     </div>
+    <div class="pager" id="rolesPager"></div>
   </div>
 
   <footer>
@@ -1187,7 +1472,8 @@ def generate(store_data: dict, stats: dict) -> None:
       <a href="api/sip.json">SIP JSON</a> ·
       <a href="api/fp.json">FP JSON</a> ·
       <a href="feed.xml">RSS</a> ·
-      <a href="https://github.com/{escape(repo)}" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://github.com/{escape(repo)}" target="_blank" rel="noopener">GitHub</a> ·
+      <span>Hosted on Netlify</span>
     </span>
   </footer>
 
@@ -1222,9 +1508,11 @@ def generate(store_data: dict, stats: dict) -> None:
     return statusMap[key] || 'Pending';
   }}
 
+  var PAGE_SIZE = 25;
   var state = {{
     tab: 'companies',
     track: 'All',
+    page: 1,
     q: '',
     domain: [],
     city: [],
@@ -1232,6 +1520,15 @@ def generate(store_data: dict, stats: dict) -> None:
     cycle: [],
     status: []
   }};
+
+  function renderAvatar(mono, dom, name) {{
+    if (dom) {{
+      var imgUrl = 'https://www.google.com/s2/favicons?domain=' + encodeURIComponent(dom) + '&sz=64';
+      return '<img class="comp-logo" src="' + imgUrl + '" alt="' + esc(name) + '" loading="lazy" onerror="this.style.display=\\'none\\';this.nextElementSibling.style.display=\\'inline-flex\\'">' +
+        '<span class="mono-avatar" style="display:none">' + esc(mono) + '</span>';
+    }}
+    return '<span class="mono-avatar">' + esc(mono) + '</span>';
+  }}
 
   function esc(s) {{
     return String(s == null ? '' : s)
@@ -1280,7 +1577,8 @@ def generate(store_data: dict, stats: dict) -> None:
     var quickBtn = document.getElementById('atsDirectQuick');
     if (quickBtn) {{
       var atsOn = state.source.length === 1 && state.source[0] === 'ATS Direct';
-      quickBtn.className = 'ms-btn' + (atsOn ? ' has-val' : '');
+      quickBtn.className = 'switch-btn' + (atsOn ? ' on' : '');
+      quickBtn.setAttribute('aria-checked', atsOn ? 'true' : 'false');
     }}
     document.getElementById('statusFilterWrap').style.display = state.tab === 'companies' ? '' : 'none';
   }}
@@ -1368,6 +1666,15 @@ def generate(store_data: dict, stats: dict) -> None:
     document.getElementById('kpiTier1Direct').textContent = t1Cnt;
     document.getElementById('tabCompaniesCnt').textContent = '(' + trackCos.length + ')';
     document.getElementById('tabRolesCnt').textContent = '(' + trackRoles.length + ')';
+    var stackEl = document.getElementById('kpiLogoStack');
+    if (stackEl) {{
+      stackEl.innerHTML = trackCos.slice(0, 5).map(function (c) {{
+        if (c.brand_domain) {{
+          return '<span class="logo-stack-item" title="' + esc(c.company) + '"><img src="https://www.google.com/s2/favicons?domain=' + encodeURIComponent(c.brand_domain) + '&sz=64" alt="" onerror="this.parentNode.textContent=\\'' + esc(c.mono) + '\\'"></span>';
+        }}
+        return '<span class="logo-stack-item" title="' + esc(c.company) + '">' + esc(c.mono) + '</span>';
+      }}).join('');
+    }}
   }}
 
   function updateOutreachSummary() {{
@@ -1387,7 +1694,27 @@ def generate(store_data: dict, stats: dict) -> None:
 
   function trackBadgeHtml(tr) {{
     var cls = tr === 'SIP + FP' ? 'both' : (tr === 'FP' ? 'fp' : 'sip');
-    return '<span class="badge badge-track ' + cls + '">' + esc(tr) + '</span>';
+    var lbl = tr === 'SIP + FP' ? 'SIP · FP' : tr;
+    return '<span class="badge badge-track ' + cls + '">' + esc(lbl) + '</span>';
+  }}
+
+  function renderPager(elId, total, page, totalPages, noun) {{
+    var el = document.getElementById(elId);
+    if (!el) return;
+    if (!total) {{
+      el.innerHTML = '';
+      return;
+    }}
+    var start = (page - 1) * PAGE_SIZE + 1;
+    var end = Math.min(page * PAGE_SIZE, total);
+    el.innerHTML =
+      '<div class="pager-btns">' +
+        '<span class="num">Page ' + page + ' of ' + totalPages + '</span>' +
+        '<span>·</span>' +
+        '<button type="button" class="pg-btn" data-pg="prev"' + (page <= 1 ? ' disabled' : '') + '>Previous</button>' +
+        '<button type="button" class="pg-btn" data-pg="next"' + (page >= totalPages ? ' disabled' : '') + '>Next &gt;</button>' +
+      '</div>' +
+      '<div class="num">Showing ' + start + '–' + end + ' of ' + total + ' ' + noun + '</div>';
   }}
 
   function renderCompanies() {{
@@ -1403,13 +1730,17 @@ def generate(store_data: dict, stats: dict) -> None:
         return ab - bb;
       }});
     }}
-    document.getElementById('visibleCount').textContent = list.length + ' of ' + pool.length + ' companies';
+    document.getElementById('visibleCount').textContent = list.length + ' Companies';
+    var totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+    if (state.page > totalPages) state.page = totalPages;
+    var pageSlice = list.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE);
     var body = document.getElementById('companiesBody');
     if (!list.length) {{
       body.innerHTML = '<tr><td colspan="9" class="empty">No hiring companies match your filters.</td></tr>';
+      renderPager('companiesPager', 0, 1, 1, 'companies');
       return;
     }}
-    body.innerHTML = list.map(function (c) {{
+    body.innerHTML = pageSlice.map(function (c) {{
       var st = getStatus(c.key);
       var stLow = st.toLowerCase();
       var rowCls = st === 'Skip' ? ' class="row-skip"' : '';
@@ -1421,7 +1752,7 @@ def generate(store_data: dict, stats: dict) -> None:
       var payM = state.track === 'SIP' ? c.sip_pay_main : (state.track === 'FP' ? c.fp_pay_main : c.pay_main);
       var payS = state.track === 'SIP' ? c.sip_pay_sub : (state.track === 'FP' ? c.fp_pay_sub : c.pay_sub);
       var roleLink = roleUrl ? '<a class="ext-icon" href="' + esc(roleUrl) + '" target="_blank" rel="noopener" title="Open career posting">↗</a>' : '';
-      var hrLink = c.linkedin_hr_search_url ? '<a class="hr-btn" href="' + esc(c.linkedin_hr_search_url) + '" target="_blank" rel="noopener" title="Search Campus Recruiting / Talent Acquisition in India on LinkedIn">Find HR ↗</a>' : '';
+      var hrLink = c.linkedin_hr_search_url ? '<a class="hr-btn" href="' + esc(c.linkedin_hr_search_url) + '" target="_blank" rel="noopener" title="Google X-Ray LinkedIn India HR search">Find HR ↗</a>' : '';
       var linksCell = '<div style="display:flex;align-items:center;gap:6px;">' + hrLink + roleLink + '</div>';
       var outreachHtml =
         '<div class="outreach-wrap" data-key="' + esc(c.key) + '">' +
@@ -1435,7 +1766,7 @@ def generate(store_data: dict, stats: dict) -> None:
           '</div>' +
         '</div>';
       return '<tr' + rowCls + '>' +
-        '<td><div class="comp-cell"><span class="mono-avatar">' + esc(c.mono) + '</span><div><span class="comp-name">' + esc(c.company) + '</span>' + trackBadgeHtml(c.tracks) + '</div></div></td>' +
+        '<td><div class="comp-cell">' + renderAvatar(c.mono, c.brand_domain, c.company) + '<div><div class="comp-name">' + esc(c.company) + '</div>' + trackBadgeHtml(c.tracks) + '</div></div></td>' +
         '<td><span class="badge ' + srcCls + '" title="' + esc(c.source_detail) + '">' + esc(c.source_type) + '</span></td>' +
         '<td class="num"><strong>' + roleCount + '</strong></td>' +
         '<td>' + domainHtml + '</td>' +
@@ -1446,25 +1777,30 @@ def generate(store_data: dict, stats: dict) -> None:
         '<td>' + outreachHtml + '</td>' +
       '</tr>';
     }}).join('');
+    renderPager('companiesPager', list.length, state.page, totalPages, 'companies');
   }}
 
   function renderRoles() {{
     var pool = state.track === 'All' ? ROLES : ROLES.filter(function (r) {{ return r.track === state.track; }});
     var list = ROLES.filter(matchesRole);
-    document.getElementById('visibleCount').textContent = list.length + ' of ' + pool.length + ' roles';
+    document.getElementById('visibleCount').textContent = list.length + ' Roles';
+    var totalPages = Math.max(1, Math.ceil(list.length / PAGE_SIZE));
+    if (state.page > totalPages) state.page = totalPages;
+    var pageSlice = list.slice((state.page - 1) * PAGE_SIZE, state.page * PAGE_SIZE);
     var body = document.getElementById('rolesBody');
     if (!list.length) {{
       body.innerHTML = '<tr><td colspan="8" class="empty">No roles match your filters.</td></tr>';
+      renderPager('rolesPager', 0, 1, 1, 'roles');
       return;
     }}
-    body.innerHTML = list.map(function (r) {{
+    body.innerHTML = pageSlice.map(function (r) {{
       var srcCls = r.src_kind === 'ATS Direct' ? 'badge-ats' : 'badge-portal';
       var durCls = r.duration === '6-Mo / Immediate' ? 'long' : (r.duration === 'Rolling / Live Project' || r.duration === 'Full-Time' ? 'roll' : 'sip');
       var durHtml = '<span class="badge badge-dur ' + durCls + '">' + esc(r.duration || 'Summer SIP') + '</span>';
       var cyc = r.cycle + (r.inferred ? ' ~' : '');
       var linkHtml = r.url ? '<a class="ext-icon" href="' + esc(r.url) + '" target="_blank" rel="noopener" title="Apply">↗</a>' : '—';
       return '<tr>' +
-        '<td><div class="comp-cell"><span class="mono-avatar">' + esc(r.mono) + '</span><div><div class="comp-name">' + esc(r.company) + '</div><span class="badge ' + srcCls + '">' + esc(r.source_type) + '</span></div></div></td>' +
+        '<td><div class="comp-cell">' + renderAvatar(r.mono, r.brand_domain, r.company) + '<div><div class="comp-name">' + esc(r.company) + '</div><span class="badge ' + srcCls + '">' + esc(r.source_type) + '</span></div></div></td>' +
         '<td><strong>' + esc(r.title) + '</strong>' + trackBadgeHtml(r.track || 'SIP') + durHtml + (r.skills.length ? '<div class="comp-sub">' + esc(r.skills.join(' · ')) + '</div>' : '') + '</td>' +
         '<td><span class="badge badge-domain">' + esc(r.domain) + '</span></td>' +
         '<td class="mono">' + esc(cyc) + '</td>' +
@@ -1474,6 +1810,7 @@ def generate(store_data: dict, stats: dict) -> None:
         '<td>' + linkHtml + '</td>' +
       '</tr>';
     }}).join('');
+    renderPager('rolesPager', list.length, state.page, totalPages, 'roles');
   }}
 
   function render() {{
@@ -1670,24 +2007,53 @@ def generate(store_data: dict, stats: dict) -> None:
     closeAllMenus();
   }});
 
-  document.getElementById('q').addEventListener('input', function (e) {{
-    state.q = e.target.value.trim().toLowerCase();
+  function syncSearch(val, srcId) {{
+    state.q = val.trim().toLowerCase();
+    state.page = 1;
+    if (srcId !== 'q') document.getElementById('q').value = val;
+    var tq = document.getElementById('topQ');
+    if (tq && srcId !== 'topQ') tq.value = val;
     render();
+  }}
+  document.getElementById('q').addEventListener('input', function (e) {{
+    syncSearch(e.target.value, 'q');
   }});
+  var topQEl = document.getElementById('topQ');
+  if (topQEl) {{
+    topQEl.addEventListener('input', function (e) {{
+      syncSearch(e.target.value, 'topQ');
+    }});
+  }}
 
   document.getElementById('tabCompanies').addEventListener('click', function () {{
     state.tab = 'companies';
+    state.page = 1;
     render();
   }});
   document.getElementById('tabRoles').addEventListener('click', function () {{
     state.tab = 'roles';
+    state.page = 1;
     render();
   }});
   document.getElementById('trackSwitcher').addEventListener('click', function (e) {{
     var btn = e.target.closest('button[data-track]');
     if (!btn) return;
     state.track = btn.dataset.track || 'All';
+    state.page = 1;
     render();
+  }});
+
+  ['companiesPager', 'rolesPager'].forEach(function (pid) {{
+    var pEl = document.getElementById(pid);
+    if (!pEl) return;
+    pEl.addEventListener('click', function (e) {{
+      var btn = e.target.closest('button[data-pg]');
+      if (!btn || btn.disabled) return;
+      state.page += (btn.dataset.pg === 'next' ? 1 : -1);
+      if (state.page < 1) state.page = 1;
+      render();
+      window.scrollTo({{ top: 0, behavior: 'smooth' }});
+    }});
   }});
 
   document.getElementById('exportToggle').addEventListener('click', function (e) {{
@@ -1705,6 +2071,7 @@ def generate(store_data: dict, stats: dict) -> None:
   document.getElementById('atsDirectQuick').addEventListener('click', function () {{
     var atsOn = state.source.length === 1 && state.source[0] === 'ATS Direct';
     state.source = atsOn ? [] : ['ATS Direct'];
+    state.page = 1;
     render();
   }});
 
@@ -1730,6 +2097,7 @@ def generate(store_data: dict, stats: dict) -> None:
     var idx = arr.indexOf(v);
     if (cb.checked && idx === -1) arr.push(v);
     else if (!cb.checked && idx !== -1) arr.splice(idx, 1);
+    state.page = 1;
     render();
   }});
 
@@ -1741,7 +2109,9 @@ def generate(store_data: dict, stats: dict) -> None:
       state.source = [];
       state.cycle = [];
       state.status = [];
+      state.page = 1;
       document.getElementById('q').value = '';
+      if (document.getElementById('topQ')) document.getElementById('topQ').value = '';
       render();
       return;
     }}
@@ -1749,9 +2119,11 @@ def generate(store_data: dict, stats: dict) -> None:
     if (!btn) return;
     var k = btn.dataset.rk;
     var v = btn.dataset.rv;
+    state.page = 1;
     if (k === 'q') {{
       state.q = '';
       document.getElementById('q').value = '';
+      if (document.getElementById('topQ')) document.getElementById('topQ').value = '';
     }} else {{
       state[k] = state[k].filter(function (item) {{ return item !== v; }});
     }}
@@ -1781,13 +2153,16 @@ def generate(store_data: dict, stats: dict) -> None:
 
   document.addEventListener('click', closeAllMenus);
   document.addEventListener('keydown', function (e) {{
-    if (e.key === '/' && document.activeElement.tagName !== 'INPUT') {{
+    if (((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') || (e.key === '/' && document.activeElement.tagName !== 'INPUT')) {{
       e.preventDefault();
-      document.getElementById('q').focus();
+      var target = (e.metaKey || e.ctrlKey) && document.getElementById('topQ') && document.getElementById('topQ').offsetParent !== null
+        ? document.getElementById('topQ')
+        : document.getElementById('q');
+      if (target) target.focus();
     }} else if (e.key === 'Escape') {{
       closeAllMenus();
-      if (document.activeElement === document.getElementById('q')) {{
-        document.getElementById('q').blur();
+      if (document.activeElement && (document.activeElement.id === 'q' || document.activeElement.id === 'topQ')) {{
+        document.activeElement.blur();
       }}
     }}
   }});
