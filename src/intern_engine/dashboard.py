@@ -19,11 +19,12 @@ from __future__ import annotations
 import json
 import os
 import re
+import urllib.parse
 from collections import Counter
 from datetime import UTC, datetime
 from html import escape
 
-from . import config, filters, paths, priority, readme
+from . import config, filters, paths, priority, quality, readme
 
 
 def _sort_key(r: dict):
@@ -133,7 +134,81 @@ _BRAND_DOMAINS: dict[str, str] = {
     "medline": "medline.com",
     "weatherford": "weatherford.com",
     "genpact": "genpact.com",
+    "eurofins": "eurofins.com",
+    "qad": "qad.com",
+    "innovaccer": "innovaccer.com",
+    "puma": "puma.com",
+    "sika": "sika.com",
+    "alliancebernstein": "alliancebernstein.com",
+    "egis": "egis-group.com",
+    "erm": "erm.com",
+    "eversana": "eversana.com",
+    "fidelity national information services": "fisglobal.com",
+    "gallup": "gallup.com",
+    "maersk": "maersk.com",
+    "mitsubishi ufg": "mufg.jp",
+    "oaknorth": "oaknorth.com",
+    "rga reinsurance": "rgare.com",
+    "rtx": "rtx.com",
+    "schweitzer engineering": "selinc.com",
+    "signify": "signify.com",
+    "unisys": "unisys.com",
+    "valeo": "valeo.com",
+    "woolpert": "woolpert.com",
+    "loreal": "loreal.com",
+    "l'oreal": "loreal.com",
+    "cisco": "cisco.com",
+    "phonepe": "phonepe.com",
+    "makemytrip": "makemytrip.com",
+    "bnp paribas": "bnpparibas.com",
+    "shiprocket": "shiprocket.in",
+    "oxford economics": "oxfordeconomics.com",
+    "procter & gamble": "pg.com",
+    "hindustan unilever": "hul.co.in",
+    "unilever": "unilever.com",
+    "itc": "itcportal.com",
+    "icici": "icicibank.com",
+    "hdfc": "hdfcbank.com",
+    "kotak": "kotak.com",
+    "axis bank": "axisbank.com",
+    "mahindra": "mahindra.com",
+    "tata": "tata.com",
+    "bajaj": "bajajfinserv.in",
+    "reliance": "ril.com",
+    "jio": "jio.com",
+    "cipla": "cipla.com",
+    "dr. reddy": "drreddys.com",
+    "nykaa": "nykaa.com",
+    "myntra": "myntra.com",
+    "zepto": "zeptonow.com",
+    "blinkit": "blinkit.com",
+    "ather": "atherenergy.com",
+    "jpmorgan": "jpmorganchase.com",
+    "goldman sachs": "goldmansachs.com",
+    "morgan stanley": "morganstanley.com",
+    "citibank": "citigroup.com",
+    "hsbc": "hsbc.com",
+    "deutsche bank": "db.com",
+    "nomura": "nomura.com",
+    "ubs": "ubs.com",
+    "blackrock": "blackrock.com",
+    "boston consulting group": "bcg.com",
+    "bain": "bain.com",
+    "kearney": "kearney.com",
+    "accenture": "accenture.com",
+    "piramal": "piramal.com",
+    "licious": "licious.in",
+    "titan": "titancompany.in",
 }
+
+_SHARED_HOSTS = (
+    "linkedin.com", "unstop.com", "naukri.com", "indeed.com", "internshala.com",
+    "myworkdayjobs.com", "myworkdaysite.com", "greenhouse.io", "lever.co",
+    "ashbyhq.com", "smartrecruiters.com", "workable.com", "oraclecloud.com",
+    "rippling.com", "breezy.hr", "recruitee.com", "eightfold.ai", "icims.com",
+    "sapsf.com", "darwinbox.in", "darwinbox.com", "keka.com", "wellfound.com",
+    "instahyre.com",
+)
 
 
 def _company_domain(name: str) -> str:
@@ -144,6 +219,21 @@ def _company_domain(name: str) -> str:
         if k in low:
             return dom
     return ""
+
+
+def _company_site_url(name: str, brand_domain: str, sample_url: str = "") -> str:
+    """Resolve the company's official website URL for clickable company icons."""
+    if brand_domain:
+        return f"https://{brand_domain}"
+    if sample_url:
+        try:
+            host = urllib.parse.urlparse(sample_url).netloc.lower()
+            if host and not any(host == sh or host.endswith("." + sh) for sh in _SHARED_HOSTS):
+                return f"https://{host}"
+        except Exception:
+            pass
+    clean = quality.clean_company_for_search(name) or (name or "").strip()
+    return f"https://www.google.com/search?q={urllib.parse.quote_plus(clean + ' official website')}"
 
 
 def _monogram(name: str) -> str:
@@ -202,12 +292,14 @@ def generate(store_data: dict, stats: dict) -> None:
         pay_main, pay_sub = _split_pay(c["stipend"])
         sip_main, sip_sub = _split_pay(c.get("sip_pay") or "")
         fp_main, fp_sub = _split_pay(c.get("fp_pay") or "")
+        brand_dom = _company_domain(c["company"])
         company_payload.append(
             {
                 "key": c["company_key"],
                 "company": c["company"],
                 "mono": _monogram(c["company"]),
-                "brand_domain": _company_domain(c["company"]),
+                "brand_domain": brand_dom,
+                "site_url": _company_site_url(c["company"], brand_dom, c["sample_url"]),
                 "source_type": c["source_type"],
                 "source_detail": c.get("source_detail") or c["source_type"],
                 "src_kind": "ATS Direct" if c["is_direct"] else "Portal",
@@ -265,11 +357,13 @@ def generate(store_data: dict, stats: dict) -> None:
                 clean_locs.append(cc)
         if not clean_locs:
             clean_locs = ["India"]
+        r_brand_dom = _company_domain(r.get("company") or "")
         roles_payload.append(
             {
                 "company": r.get("company") or "",
                 "mono": _monogram(r.get("company") or ""),
-                "brand_domain": _company_domain(r.get("company") or ""),
+                "brand_domain": r_brand_dom,
+                "site_url": _company_site_url(r.get("company") or "", r_brand_dom, r.get("url") or ""),
                 "track": track,
                 "source_type": config.source_type_label(r.get("source")),
                 "src_kind": src_kind,
@@ -984,6 +1078,17 @@ def generate(store_data: dict, stats: dict) -> None:
     gap: 11px;
     min-width: 195px;
   }}
+  .comp-ico-link {{
+    display: inline-flex;
+    flex-shrink: 0;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform .12s, box-shadow .12s;
+  }}
+  .comp-ico-link:hover {{
+    transform: translateY(-1px);
+    box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.45);
+  }}
   .comp-logo {{
     width: 30px;
     height: 30px;
@@ -1561,13 +1666,19 @@ def generate(store_data: dict, stats: dict) -> None:
     status: []
   }};
 
-  function renderAvatar(mono, dom, name) {{
+  function renderAvatar(mono, dom, name, siteUrl) {{
+    var inner;
     if (dom) {{
       var imgUrl = 'https://www.google.com/s2/favicons?domain=' + encodeURIComponent(dom) + '&sz=64';
-      return '<img class="comp-logo" src="' + imgUrl + '" alt="' + esc(name) + '" loading="lazy" onerror="this.style.display=\\'none\\';this.nextElementSibling.style.display=\\'inline-flex\\'">' +
+      inner = '<img class="comp-logo" src="' + imgUrl + '" alt="' + esc(name) + '" loading="lazy" onerror="this.style.display=\\'none\\';this.nextElementSibling.style.display=\\'inline-flex\\'">' +
         '<span class="mono-avatar" style="display:none">' + esc(mono) + '</span>';
+    }} else {{
+      inner = '<span class="mono-avatar">' + esc(mono) + '</span>';
     }}
-    return '<span class="mono-avatar">' + esc(mono) + '</span>';
+    if (siteUrl) {{
+      return '<a class="comp-ico-link" href="' + esc(siteUrl) + '" target="_blank" rel="noopener" title="Visit ' + esc(name) + ' website ↗">' + inner + '</a>';
+    }}
+    return inner;
   }}
 
   function esc(s) {{
@@ -1709,10 +1820,10 @@ def generate(store_data: dict, stats: dict) -> None:
     var stackEl = document.getElementById('kpiLogoStack');
     if (stackEl) {{
       stackEl.innerHTML = trackCos.slice(0, 5).map(function (c) {{
-        if (c.brand_domain) {{
-          return '<span class="logo-stack-item" title="' + esc(c.company) + '"><img src="https://www.google.com/s2/favicons?domain=' + encodeURIComponent(c.brand_domain) + '&sz=64" alt="" onerror="this.parentNode.textContent=\\'' + esc(c.mono) + '\\'"></span>';
-        }}
-        return '<span class="logo-stack-item" title="' + esc(c.company) + '">' + esc(c.mono) + '</span>';
+        var content = c.brand_domain
+          ? '<img src="https://www.google.com/s2/favicons?domain=' + encodeURIComponent(c.brand_domain) + '&sz=64" alt="" onerror="this.parentNode.textContent=\\'' + esc(c.mono) + '\\'">'
+          : esc(c.mono);
+        return '<a class="logo-stack-item" href="' + esc(c.site_url || '#') + '" target="_blank" rel="noopener" title="Visit ' + esc(c.company) + ' website" style="text-decoration:none">' + content + '</a>';
       }}).join('');
     }}
   }}
@@ -1806,7 +1917,7 @@ def generate(store_data: dict, stats: dict) -> None:
           '</div>' +
         '</div>';
       return '<tr' + rowCls + '>' +
-        '<td><div class="comp-cell">' + renderAvatar(c.mono, c.brand_domain, c.company) + '<div><div class="comp-name">' + esc(c.company) + '</div>' + trackBadgeHtml(c.tracks) + '</div></div></td>' +
+        '<td><div class="comp-cell">' + renderAvatar(c.mono, c.brand_domain, c.company, c.site_url) + '<div><div class="comp-name">' + esc(c.company) + '</div>' + trackBadgeHtml(c.tracks) + '</div></div></td>' +
         '<td><span class="badge ' + srcCls + '" title="' + esc(c.source_detail) + '">' + esc(c.source_type) + '</span></td>' +
         '<td class="num"><strong>' + roleCount + '</strong></td>' +
         '<td>' + domainHtml + '</td>' +
@@ -1840,7 +1951,7 @@ def generate(store_data: dict, stats: dict) -> None:
       var cyc = r.cycle + (r.inferred ? ' ~' : '');
       var linkHtml = r.url ? '<a class="ext-icon" href="' + esc(r.url) + '" target="_blank" rel="noopener" title="Apply">↗</a>' : '—';
       return '<tr>' +
-        '<td><div class="comp-cell">' + renderAvatar(r.mono, r.brand_domain, r.company) + '<div><div class="comp-name">' + esc(r.company) + '</div><span class="badge ' + srcCls + '">' + esc(r.source_type) + '</span></div></div></td>' +
+        '<td><div class="comp-cell">' + renderAvatar(r.mono, r.brand_domain, r.company, r.site_url) + '<div><div class="comp-name">' + esc(r.company) + '</div><span class="badge ' + srcCls + '">' + esc(r.source_type) + '</span></div></div></td>' +
         '<td><strong>' + esc(r.title) + '</strong>' + trackBadgeHtml(r.track || 'SIP') + durHtml + (r.skills.length ? '<div class="comp-sub">' + esc(r.skills.join(' · ')) + '</div>' : '') + '</td>' +
         '<td><span class="badge badge-domain">' + esc(r.domain) + '</span></td>' +
         '<td class="mono">' + esc(cyc) + '</td>' +
