@@ -119,7 +119,9 @@ def test_pay_guard_and_sanitize_store() -> None:
     assert res["re_bucketed"] == 1
     assert res["closed"] == 2
     assert sample["j1"]["salary"] is None and sample["j1"]["is_open"] is True
+    assert sample["j1"]["function"] == "General Mgmt"
     assert sample["j2"]["track"] == "FP"
+    assert sample["j2"]["function"] == "General Mgmt"
     assert sample["j3"]["is_open"] is False
     assert sample["j4"]["is_open"] is False
 

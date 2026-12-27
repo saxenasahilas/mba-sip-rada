@@ -35,6 +35,7 @@ class Job:
     season: str = "Unspecified"
     season_inferred: bool = False
     category: str = "Other"
+    function: str = "General Mgmt"
     salary: str | None = None  # pay the ATS itself states
     stipend: str | None = None  # pay stated in the posting body
     estimated_stipend: str | None = None  # looked up, not stated (see compensation.py)

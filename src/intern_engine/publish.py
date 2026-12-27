@@ -8,7 +8,7 @@ import shutil
 from datetime import UTC, datetime
 from html import escape
 
-from . import config, paths, readme
+from . import config, paths, readme, skills
 
 
 def write_feed(store_data: dict) -> int:
@@ -69,6 +69,7 @@ _API_FIELDS = (
     "season",
     "season_inferred",
     "category",
+    "function",
     "region",
     "location",
     "url",
@@ -103,6 +104,7 @@ def write_api(store_data: dict, stats: dict) -> None:
         {
             **{field: r.get(field) for field in _API_FIELDS},
             "track": r.get("track") or "SIP",
+            "function": r.get("function") or skills.classify_function(r.get("title") or "", r.get("description") or ""),
             "source_type": config.source_bucket(r.get("source")),
             "source_detail": config.source_type_label(r.get("source")),
         }

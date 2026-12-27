@@ -774,10 +774,10 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
 
         def _extract_functions(pool: list[dict]) -> list[str]:
             fns = {
-                skills.classify_function(
+                (j.get("function") or skills.classify_function(
                     unescape(str(j.get("title") or "")),
                     unescape(str(j.get("description") or "")),
-                )
+                ))
                 for j in pool
             }
             return sorted(fns, key=lambda fn: fn_order.get(fn, 99))

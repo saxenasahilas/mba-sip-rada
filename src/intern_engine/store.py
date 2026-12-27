@@ -51,6 +51,7 @@ _REFRESH_FIELDS = (
     "season",
     "season_inferred",
     "category",
+    "function",
     "salary",
     "company",
     "source",

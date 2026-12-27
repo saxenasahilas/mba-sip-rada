@@ -385,6 +385,7 @@ def _keep_matching(results, cfg, blocklist, existing=None):
             job.season = season
             job.season_inferred = inferred
             job.category = filters.categorize(job.title, role_scope=scope)
+            job.function = skills.classify_function(job.title, job.description or "")
             job.source_type = config.source_bucket(job.source)
             job.signal_tier = priority.signal_tier(job.company, job.source)
             job.duration = (
@@ -743,6 +744,9 @@ def sanitize_store(
 
         record["source_type"] = config.source_bucket(src)
         record["signal_tier"] = priority.signal_tier(comp, src)
+        record["function"] = skills.classify_function(
+            record.get("title") or "", record.get("description") or ""
+        )
 
     return counts
 

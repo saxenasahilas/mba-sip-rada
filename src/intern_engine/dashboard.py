@@ -362,7 +362,7 @@ def generate(store_data: dict, stats: dict) -> None:
         dur = r.get("duration") or (
             "Full-Time" if track == "FP" else filters.detect_duration(r.get("title") or "", r.get("season") or "")
         )
-        fn_label = skills.classify_function(r.get("title") or "", r.get("description") or "")
+        fn_label = r.get("function") or skills.classify_function(r.get("title") or "", r.get("description") or "")
         raw_loc = (r.get("location") or "").strip() or "India"
         clean_locs = []
         for part in re.split(r"[;|/]", raw_loc):
@@ -873,10 +873,39 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
   .outreach-meta {{
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
-    gap: 14px;
+    gap: 10px 14px;
     font-size: 12px;
     color: var(--stone);
+  }}
+  .notes-actions {{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+  }}
+  .tool-btn {{
+    background: var(--surface);
+    color: var(--stone);
+    border: 1px solid var(--line-strong);
+    border-radius: 7px;
+    padding: 4px 9px;
+    font-size: 11.5px;
+    font-weight: 500;
+    font-family: inherit;
+    cursor: pointer;
+    white-space: nowrap;
+    transition: background .12s, color .12s, border-color .12s;
+  }}
+  .tool-btn:hover {{
+    background: var(--surface-hover);
+    color: var(--ink);
+    border-color: #3E506E;
+  }}
+  .notes-toast {{
+    font-size: 11px;
+    color: var(--emerald-text);
+    font-weight: 500;
   }}
   .dot-lbl {{
     display: inline-flex;
@@ -1557,7 +1586,7 @@ def generate(store_data: dict, stats: dict) -> None:
 
   <section class="ribbon" aria-label="Key metrics">
     <div class="rib-cell">
-      <div class="rib-top"><span class="rib-lbl">Total Active Roles</span></div>
+      <div class="rib-top"><span class="rib-lbl">Active India MBA Roles</span></div>
       <div class="rib-main">
         <span class="rib-val num" id="kpiTotalRoles">{len(roles_payload)}</span>
         <svg width="64" height="26" viewBox="0 0 64 26" fill="none" aria-hidden="true">
@@ -1611,6 +1640,12 @@ def generate(store_data: dict, stats: dict) -> None:
     <div class="outreach-meta">
       <span id="visibleCount" class="num"></span>
       <span id="outreachCounts"></span>
+      <span class="notes-actions" id="outreachNotesBar">
+        <button type="button" class="tool-btn" id="exportNotesBtn" title="Download outreach statuses &amp; remarks as JSON">Export Notes</button>
+        <button type="button" class="tool-btn" id="importNotesBtn" title="Import or merge outreach notes JSON">Import Notes</button>
+        <input type="file" id="importNotesFile" accept=".json,application/json" style="display:none">
+        <span class="notes-toast" id="notesToast" aria-live="polite"></span>
+      </span>
     </div>
   </div>
 
@@ -1755,7 +1790,19 @@ def generate(store_data: dict, stats: dict) -> None:
     try {{ localStorage.setItem(STORAGE_KEY, JSON.stringify(statusMap)); }} catch (e) {{}}
   }}
   function getStatus(key) {{
-    return statusMap[key] || 'Pending';
+    var entry = statusMap[key];
+    if (!entry) return 'Pending';
+    if (typeof entry === 'string') return entry;
+    if (typeof entry === 'object' && entry.status) return entry.status;
+    return 'Pending';
+  }}
+  function setStatus(key, nextSt) {{
+    var cur = statusMap[key];
+    if (cur && typeof cur === 'object') {{
+      statusMap[key] = Object.assign({{}}, cur, {{ status: nextSt }});
+    }} else {{
+      statusMap[key] = nextSt;
+    }}
   }}
 
   var PAGE_SIZE = 25;
@@ -1811,7 +1858,7 @@ def generate(store_data: dict, stats: dict) -> None:
 
   function renderPayCell(main, sub, isEst) {{
     if (!main && !sub) return '<span class="pay-sub">—</span>';
-    var estBadge = isEst ? ' <span class="badge badge-est" title="Benchmarked compensation estimate">Est.</span>' : '';
+    var estBadge = isEst ? ' <span class="badge badge-est" title="Estimated campus benchmark">Est.</span>' : '';
     var out = '<div class="pay-main mono">' + esc(main || '—') + estBadge + '</div>';
     if (sub) out += '<div class="pay-sub mono">' + esc(sub) + '</div>';
     return out;
@@ -2498,12 +2545,90 @@ def generate(store_data: dict, stats: dict) -> None:
     if (opt) {{
       e.stopPropagation();
       var wrap = opt.closest('.outreach-wrap');
-      statusMap[wrap.dataset.key] = opt.dataset.st;
+      setStatus(wrap.dataset.key, opt.dataset.st);
       saveStatus();
       closeAllMenus();
       render();
     }}
   }});
+
+  /* --- 1-Click Outreach Notes Export / Import (mba_career_outreach_v1) --- */
+  var notesToastTimer = null;
+  function showNotesToast(msg, isError) {{
+    var el = document.getElementById('notesToast');
+    if (!el) return;
+    el.style.color = isError ? '#FCA5A5' : 'var(--emerald-text)';
+    el.textContent = msg;
+    if (notesToastTimer) clearTimeout(notesToastTimer);
+    notesToastTimer = setTimeout(function () {{
+      el.textContent = '';
+    }}, 3500);
+  }}
+
+  (function initNotesBackup() {{
+    var expBtn = document.getElementById('exportNotesBtn');
+    var impBtn = document.getElementById('importNotesBtn');
+    var impFile = document.getElementById('importNotesFile');
+    if (expBtn) {{
+      expBtn.addEventListener('click', function () {{
+        var rawOutreach = statusMap;
+        try {{
+          var stored = localStorage.getItem(STORAGE_KEY);
+          if (stored) rawOutreach = JSON.parse(stored) || statusMap;
+        }} catch (e) {{}}
+        var json = JSON.stringify(rawOutreach, null, 2);
+        var blob = new Blob([json], {{ type: 'application/json;charset=utf-8;' }});
+        var a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'mba-outreach-notes-' + new Date().toISOString().slice(0, 10) + '.json';
+        document.body.appendChild(a);
+        a.click();
+        document.body.removeChild(a);
+        showNotesToast('Exported ' + Object.keys(rawOutreach).length + ' notes', false);
+      }});
+    }}
+    if (impBtn && impFile) {{
+      impBtn.addEventListener('click', function () {{
+        impFile.click();
+      }});
+      impFile.addEventListener('change', function () {{
+        var file = impFile.files && impFile.files[0];
+        if (!file) return;
+        var reader = new FileReader();
+        reader.onload = function () {{
+          try {{
+            var parsed = JSON.parse(String(reader.result || ''));
+            if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) {{
+              showNotesToast('Invalid notes JSON', true);
+              return;
+            }}
+            var payload = (parsed.outreach && typeof parsed.outreach === 'object' && !Array.isArray(parsed.outreach))
+              ? parsed.outreach
+              : parsed;
+            var merged = 0;
+            Object.keys(payload).forEach(function (k) {{
+              var val = payload[k];
+              if (typeof val === 'string' && (val === 'Pending' || val === 'Contacted' || val === 'Skip')) {{
+                statusMap[k] = val;
+                merged++;
+              }} else if (val && typeof val === 'object' && !Array.isArray(val)) {{
+                statusMap[k] = val;
+                merged++;
+              }}
+            }});
+            saveStatus();
+            render();
+            showNotesToast('Imported ' + merged + ' entries', false);
+          }} catch (err) {{
+            showNotesToast('Could not parse JSON', true);
+          }} finally {{
+            impFile.value = '';
+          }}
+        }};
+        reader.readAsText(file);
+      }});
+    }}
+  }})();
 
   document.addEventListener('click', closeAllMenus);
   document.addEventListener('keydown', function (e) {{
