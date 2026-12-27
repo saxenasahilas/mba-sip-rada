@@ -77,6 +77,25 @@ _CANONICAL_DISPLAY: dict[str, str] = {
 }
 
 
+_SEARCH_STRIP_RE = re.compile(
+    r"\b(?:private\s+limited|pvt\.?\s*ltd\.?|limited|ltd\.?|llp|inc\.?|llc|"
+    r"corp\.?|corporation|co\.?|india)\b",
+    re.IGNORECASE,
+)
+
+
+def clean_company_for_search(name: str) -> str:
+    """Strip parenthetical tags and legal/India suffixes for exact Google X-Ray quotes."""
+    raw = unescape((name or "").replace("®", "").replace("™", "")).strip()
+    if not raw:
+        return ""
+    cleaned = _TRAILING_PARENS_RE.sub("", raw)
+    stripped = _SEARCH_STRIP_RE.sub(" ", cleaned)
+    stripped = re.sub(r"[,./\-]+$", "", stripped).strip()
+    stripped = re.sub(r"\s{2,}", " ", stripped).strip()
+    return stripped or cleaned or raw
+
+
 def canonical_company_key(name: str) -> str:
     """Normalize company names across ATS/portals by stripping legal/regional
     suffixes and folding known aliases ('G-P' -> 'globalizationpartners',

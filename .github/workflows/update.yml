@@ -57,13 +57,13 @@ jobs:
           git config user.email "saxenasahilas@users.noreply.github.com"
           for f in \
             README.md \
-            data/jobs.json data/internships.csv data/hiring_companies.csv data/stats.json \
+            data/jobs.json data/internships.csv data/fulltime.csv data/hiring_companies.csv data/stats.json \
             data/health.json data/history.jsonl data/compensation_cache.json \
             data/link_status.json \
             docs/index.html docs/feed.xml \
             docs/trends-light.svg docs/trends-dark.svg \
-            docs/data/hiring_companies.csv docs/data/internships.csv \
-            docs/api/jobs.json docs/api/hiring_companies.json docs/api/stats.json docs/api/companies.json; do
+            docs/data/hiring_companies.csv docs/data/internships.csv docs/data/fulltime.csv \
+            docs/api/jobs.json docs/api/sip.json docs/api/fp.json docs/api/hiring_companies.json docs/api/stats.json docs/api/companies.json; do
             if [ -e "$f" ]; then git add "$f"; fi
           done
           if git diff --staged --quiet; then

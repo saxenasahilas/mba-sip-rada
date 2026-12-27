@@ -987,6 +987,11 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "Airtel",
+    "slug": "airtel",
+    "ats": "darwinbox"
+  },
+  {
     "name": "Airtel Payment Bank",
     "slug": "airtelpaymentbank",
     "ats": "smartrecruiters"
@@ -1653,6 +1658,11 @@
     "site": "AmericanCenturyInvestments"
   },
   {
+    "name": "American Chase",
+    "slug": "americanchase",
+    "ats": "keka"
+  },
+  {
     "name": "American College of Obstetricians and Gynecologists",
     "slug": "acog",
     "ats": "greenhouse"
@@ -1935,6 +1945,11 @@
     "name": "Angel City",
     "slug": "wfclainc",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Angel One",
+    "slug": "angelone",
+    "ats": "darwinbox"
   },
   {
     "name": "Angi",
@@ -3318,6 +3333,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Avendus Capital",
+    "slug": "avendus",
+    "ats": "darwinbox"
+  },
+  {
     "name": "AvePoint",
     "slug": "avepoint",
     "ats": "greenhouse"
@@ -3768,6 +3788,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Battery Smart",
+    "slug": "batterysmart",
+    "ats": "darwinbox"
+  },
+  {
     "name": "Baxter International",
     "slug": "baxter",
     "ats": "workday",
@@ -4098,6 +4123,11 @@
     "ats": "workday",
     "wd": "wd12",
     "site": "Biamp"
+  },
+  {
+    "name": "BigBasket",
+    "slug": "bigbasket",
+    "ats": "darwinbox"
   },
   {
     "name": "BigCommerce",
@@ -5731,6 +5761,11 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "CARS24",
+    "slug": "cars24",
+    "ats": "darwinbox"
+  },
+  {
     "name": "Cart.com",
     "slug": "cart",
     "ats": "workday",
@@ -6900,6 +6935,11 @@
     "name": "ClickHouse",
     "slug": "clickhouse",
     "ats": "ashby"
+  },
+  {
+    "name": "ClickPost",
+    "slug": "clickpost",
+    "ats": "keka"
   },
   {
     "name": "ClickUp",
@@ -8258,6 +8298,11 @@
     "site": "CX_1"
   },
   {
+    "name": "Cure.fit",
+    "slug": "curefit",
+    "ats": "darwinbox"
+  },
+  {
     "name": "Curefit",
     "slug": "curefit",
     "ats": "smartrecruiters"
@@ -8740,6 +8785,11 @@
     "name": "Delhivery",
     "slug": "delhivery",
     "ats": "smartrecruiters"
+  },
+  {
+    "name": "Delhivery",
+    "slug": "delhivery",
+    "ats": "darwinbox"
   },
   {
     "name": "Delinea",
@@ -11218,6 +11268,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "FarMart",
+    "slug": "farmart",
+    "ats": "keka"
+  },
+  {
     "name": "Farmer Focus",
     "slug": "farmerfocus",
     "ats": "workday",
@@ -13260,6 +13315,11 @@
     "site": "beaconmobilitycareers"
   },
   {
+    "name": "GoComet",
+    "slug": "gocomet",
+    "ats": "keka"
+  },
+  {
     "name": "GoDaddy",
     "slug": "eventsandinterns",
     "ats": "greenhouse"
@@ -13278,6 +13338,11 @@
     "name": "Gojek",
     "slug": "team-gojek",
     "ats": "smartrecruiters"
+  },
+  {
+    "name": "GoKwik",
+    "slug": "gokwik",
+    "ats": "keka"
   },
   {
     "name": "GoldCast",
@@ -13865,6 +13930,11 @@
     "name": "H3X Technologies",
     "slug": "h3x-technologies",
     "ats": "ashby"
+  },
+  {
+    "name": "Haber",
+    "slug": "haber",
+    "ats": "keka"
   },
   {
     "name": "HackerRank",
@@ -15520,8 +15590,23 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Indeed — Associate Consultant MBA (FP)",
+    "slug": "associate+consultant+mba",
+    "ats": "indeed"
+  },
+  {
+    "name": "Indeed — Associate Product Manager (FP)",
+    "slug": "associate+product+manager",
+    "ats": "indeed"
+  },
+  {
     "name": "Indeed — Business Analyst Intern",
     "slug": "business+analyst+intern",
+    "ats": "indeed"
+  },
+  {
+    "name": "Indeed — Business Analyst MBA (FP)",
+    "slug": "business+analyst+mba",
     "ats": "indeed"
   },
   {
@@ -15540,6 +15625,11 @@
     "ats": "indeed"
   },
   {
+    "name": "Indeed — Management Trainee MBA (FP)",
+    "slug": "management+trainee+mba",
+    "ats": "indeed"
+  },
+  {
     "name": "Indeed — Marketing Intern",
     "slug": "marketing+intern",
     "ats": "indeed"
@@ -15547,6 +15637,11 @@
   {
     "name": "Indeed — MBA Intern",
     "slug": "mba+intern",
+    "ats": "indeed"
+  },
+  {
+    "name": "Indeed — MBA Leadership Program (FP)",
+    "slug": "mba+leadership+program",
     "ats": "indeed"
   },
   {
@@ -17887,6 +17982,11 @@
     "site": "Liberty_Global_Careers"
   },
   {
+    "name": "Licious",
+    "slug": "licious",
+    "ats": "darwinbox"
+  },
+  {
     "name": "Life Fitness",
     "slug": "lifefitness",
     "ats": "workday",
@@ -18053,6 +18153,26 @@
     "ats": "lever"
   },
   {
+    "name": "LinkedIn — Assistant Brand Manager (FP)",
+    "slug": "assistant+brand+manager",
+    "ats": "linkedin"
+  },
+  {
+    "name": "LinkedIn — Associate Consultant MBA (FP)",
+    "slug": "associate+consultant+mba",
+    "ats": "linkedin"
+  },
+  {
+    "name": "LinkedIn — Associate Product Manager (FP)",
+    "slug": "associate+product+manager",
+    "ats": "linkedin"
+  },
+  {
+    "name": "LinkedIn — Business Analyst MBA (FP)",
+    "slug": "business+analyst+mba",
+    "ats": "linkedin"
+  },
+  {
     "name": "LinkedIn — Business Analytics Intern",
     "slug": "business+analyst+intern",
     "ats": "linkedin"
@@ -18068,6 +18188,11 @@
     "ats": "linkedin"
   },
   {
+    "name": "LinkedIn — Financial Analyst MBA (FP)",
+    "slug": "financial+analyst+mba",
+    "ats": "linkedin"
+  },
+  {
     "name": "LinkedIn — Founder Office / Strategy Intern",
     "slug": "strategy+intern",
     "ats": "linkedin"
@@ -18078,8 +18203,18 @@
     "ats": "linkedin"
   },
   {
+    "name": "LinkedIn — HR Management Trainee (FP)",
+    "slug": "hr+management+trainee",
+    "ats": "linkedin"
+  },
+  {
     "name": "LinkedIn — Management Trainee India",
     "slug": "management+trainee",
+    "ats": "linkedin"
+  },
+  {
+    "name": "LinkedIn — Management Trainee MBA (FP)",
+    "slug": "management+trainee+mba",
     "ats": "linkedin"
   },
   {
@@ -18088,8 +18223,18 @@
     "ats": "linkedin"
   },
   {
+    "name": "LinkedIn — MBA Fresher (FP)",
+    "slug": "mba+fresher",
+    "ats": "linkedin"
+  },
+  {
     "name": "LinkedIn — MBA Intern India",
     "slug": "mba+intern",
+    "ats": "linkedin"
+  },
+  {
+    "name": "LinkedIn — MBA Leadership Program (FP)",
+    "slug": "mba+leadership+program",
     "ats": "linkedin"
   },
   {
@@ -20652,6 +20797,11 @@
     "site": "CX_1"
   },
   {
+    "name": "myHQ",
+    "slug": "myhq",
+    "ats": "keka"
+  },
+  {
     "name": "Mykaarma",
     "slug": "mykaarma",
     "ats": "smartrecruiters"
@@ -20860,8 +21010,28 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Naukri — Assistant Brand Manager (FP)",
+    "slug": "assistant-brand-manager",
+    "ats": "naukri"
+  },
+  {
+    "name": "Naukri — Associate Consultant (FP)",
+    "slug": "associate-consultant",
+    "ats": "naukri"
+  },
+  {
+    "name": "Naukri — Associate Product Manager (FP)",
+    "slug": "associate-product-manager",
+    "ats": "naukri"
+  },
+  {
     "name": "Naukri — Business Analyst Intern",
     "slug": "business-analyst-intern",
+    "ats": "naukri"
+  },
+  {
+    "name": "Naukri — Business Analyst MBA (FP)",
+    "slug": "business-analyst-mba",
     "ats": "naukri"
   },
   {
@@ -20875,8 +21045,18 @@
     "ats": "naukri"
   },
   {
+    "name": "Naukri — Finance Management Trainee (FP)",
+    "slug": "finance-management-trainee",
+    "ats": "naukri"
+  },
+  {
     "name": "Naukri — HR Intern",
     "slug": "hr-intern",
+    "ats": "naukri"
+  },
+  {
+    "name": "Naukri — HR Management Trainee (FP)",
+    "slug": "hr-management-trainee",
     "ats": "naukri"
   },
   {
@@ -20885,8 +21065,18 @@
     "ats": "naukri"
   },
   {
+    "name": "Naukri — Management Trainee MBA (FP)",
+    "slug": "management-trainee-mba",
+    "ats": "naukri"
+  },
+  {
     "name": "Naukri — Marketing Intern",
     "slug": "marketing-intern",
+    "ats": "naukri"
+  },
+  {
+    "name": "Naukri — MBA Fresher (FP)",
+    "slug": "mba-fresher",
     "ats": "naukri"
   },
   {
@@ -20902,6 +21092,11 @@
   {
     "name": "Naukri — Product Management Intern",
     "slug": "product-management-intern",
+    "ats": "naukri"
+  },
+  {
+    "name": "Naukri — Supply Chain Management Trainee (FP)",
+    "slug": "supply-chain-management-trainee",
     "ats": "naukri"
   },
   {
@@ -23882,6 +24077,11 @@
     "site": "Piper_Sandler_Careers"
   },
   {
+    "name": "Piramal Group",
+    "slug": "piramal",
+    "ats": "darwinbox"
+  },
+  {
     "name": "PitchBook",
     "slug": "pitchbookdata",
     "ats": "greenhouse"
@@ -25285,6 +25485,11 @@
     "name": "Rapidfort",
     "slug": "rapidfortinc",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Rapido",
+    "slug": "rapido",
+    "ats": "darwinbox"
   },
   {
     "name": "RAPP",
@@ -30736,6 +30941,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Titan",
+    "slug": "titan",
+    "ats": "darwinbox"
+  },
+  {
     "name": "Tive",
     "slug": "tive-careers",
     "ats": "rippling"
@@ -32059,6 +32269,72 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "Unstop Jobs — Associate Product Manager (FP)",
+    "slug": "jobs:associate-product-manager",
+    "ats": "unstop",
+    "opportunity": "jobs"
+  },
+  {
+    "name": "Unstop Jobs — Business Analytics (FP)",
+    "slug": "jobs:business-analytics",
+    "ats": "unstop",
+    "opportunity": "jobs"
+  },
+  {
+    "name": "Unstop Jobs — Consulting (FP)",
+    "slug": "jobs:consulting",
+    "ats": "unstop",
+    "opportunity": "jobs"
+  },
+  {
+    "name": "Unstop Jobs — Finance (FP)",
+    "slug": "jobs:finance",
+    "ats": "unstop",
+    "opportunity": "jobs"
+  },
+  {
+    "name": "Unstop Jobs — Human Resources (FP)",
+    "slug": "jobs:human-resources",
+    "ats": "unstop",
+    "opportunity": "jobs"
+  },
+  {
+    "name": "Unstop Jobs — Leadership Program (FP)",
+    "slug": "jobs:leadership-program",
+    "ats": "unstop",
+    "opportunity": "jobs"
+  },
+  {
+    "name": "Unstop Jobs — Management Trainee (FP)",
+    "slug": "jobs:management-trainee",
+    "ats": "unstop",
+    "opportunity": "jobs"
+  },
+  {
+    "name": "Unstop Jobs — Marketing (FP)",
+    "slug": "jobs:marketing",
+    "ats": "unstop",
+    "opportunity": "jobs"
+  },
+  {
+    "name": "Unstop Jobs — MBA (FP)",
+    "slug": "jobs:mba",
+    "ats": "unstop",
+    "opportunity": "jobs"
+  },
+  {
+    "name": "Unstop Jobs — Product Management (FP)",
+    "slug": "jobs:product-management",
+    "ats": "unstop",
+    "opportunity": "jobs"
+  },
+  {
+    "name": "Unstop Jobs — Supply Chain (FP)",
+    "slug": "jobs:supply-chain",
+    "ats": "unstop",
+    "opportunity": "jobs"
+  },
+  {
     "name": "Unstop — Business Analytics",
     "slug": "business-analytics",
     "ats": "unstop"
@@ -33128,6 +33404,11 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "Vyapar",
+    "slug": "vyaparapp",
+    "ats": "keka"
+  },
+  {
     "name": "Vymo",
     "slug": "vymo",
     "ats": "greenhouse"
@@ -33954,6 +34235,11 @@
     "site": "Workday_Early_Career"
   },
   {
+    "name": "WorkIndia",
+    "slug": "workindia",
+    "ats": "keka"
+  },
+  {
     "name": "WorkOS",
     "slug": "workos",
     "ats": "ashby"
@@ -34325,6 +34611,11 @@
     "ats": "workable"
   },
   {
+    "name": "Zaggle",
+    "slug": "zaggle",
+    "ats": "keka"
+  },
+  {
     "name": "zaimler",
     "slug": "zaimler",
     "ats": "lever"
@@ -34457,6 +34748,11 @@
     "name": "Zepto",
     "slug": "zepto",
     "ats": "greenhouse"
+  },
+  {
+    "name": "Zepto",
+    "slug": "zepto",
+    "ats": "darwinbox"
   },
   {
     "name": "Zerodha",
@@ -34671,186 +34967,5 @@
     "name": "Zynga",
     "slug": "zyngaearlycareers",
     "ats": "greenhouse"
-  },
-  {
-    "name": "LinkedIn — Management Trainee MBA (FP)",
-    "slug": "management+trainee+mba",
-    "ats": "linkedin"
-  },
-  {
-    "name": "LinkedIn — MBA Fresher (FP)",
-    "slug": "mba+fresher",
-    "ats": "linkedin"
-  },
-  {
-    "name": "LinkedIn — MBA Leadership Program (FP)",
-    "slug": "mba+leadership+program",
-    "ats": "linkedin"
-  },
-  {
-    "name": "LinkedIn — Associate Product Manager (FP)",
-    "slug": "associate+product+manager",
-    "ats": "linkedin"
-  },
-  {
-    "name": "LinkedIn — Associate Consultant MBA (FP)",
-    "slug": "associate+consultant+mba",
-    "ats": "linkedin"
-  },
-  {
-    "name": "LinkedIn — Assistant Brand Manager (FP)",
-    "slug": "assistant+brand+manager",
-    "ats": "linkedin"
-  },
-  {
-    "name": "LinkedIn — Business Analyst MBA (FP)",
-    "slug": "business+analyst+mba",
-    "ats": "linkedin"
-  },
-  {
-    "name": "LinkedIn — Financial Analyst MBA (FP)",
-    "slug": "financial+analyst+mba",
-    "ats": "linkedin"
-  },
-  {
-    "name": "LinkedIn — HR Management Trainee (FP)",
-    "slug": "hr+management+trainee",
-    "ats": "linkedin"
-  },
-  {
-    "name": "Naukri — Management Trainee MBA (FP)",
-    "slug": "management-trainee-mba",
-    "ats": "naukri"
-  },
-  {
-    "name": "Naukri — MBA Fresher (FP)",
-    "slug": "mba-fresher",
-    "ats": "naukri"
-  },
-  {
-    "name": "Naukri — Associate Product Manager (FP)",
-    "slug": "associate-product-manager",
-    "ats": "naukri"
-  },
-  {
-    "name": "Naukri — Associate Consultant (FP)",
-    "slug": "associate-consultant",
-    "ats": "naukri"
-  },
-  {
-    "name": "Naukri — Assistant Brand Manager (FP)",
-    "slug": "assistant-brand-manager",
-    "ats": "naukri"
-  },
-  {
-    "name": "Naukri — Business Analyst MBA (FP)",
-    "slug": "business-analyst-mba",
-    "ats": "naukri"
-  },
-  {
-    "name": "Naukri — Finance Management Trainee (FP)",
-    "slug": "finance-management-trainee",
-    "ats": "naukri"
-  },
-  {
-    "name": "Naukri — Supply Chain Management Trainee (FP)",
-    "slug": "supply-chain-management-trainee",
-    "ats": "naukri"
-  },
-  {
-    "name": "Naukri — HR Management Trainee (FP)",
-    "slug": "hr-management-trainee",
-    "ats": "naukri"
-  },
-  {
-    "name": "Indeed — Management Trainee MBA (FP)",
-    "slug": "management+trainee+mba",
-    "ats": "indeed"
-  },
-  {
-    "name": "Indeed — MBA Leadership Program (FP)",
-    "slug": "mba+leadership+program",
-    "ats": "indeed"
-  },
-  {
-    "name": "Indeed — Associate Product Manager (FP)",
-    "slug": "associate+product+manager",
-    "ats": "indeed"
-  },
-  {
-    "name": "Indeed — Associate Consultant MBA (FP)",
-    "slug": "associate+consultant+mba",
-    "ats": "indeed"
-  },
-  {
-    "name": "Indeed — Business Analyst MBA (FP)",
-    "slug": "business+analyst+mba",
-    "ats": "indeed"
-  },
-  {
-    "name": "Unstop Jobs — Management Trainee (FP)",
-    "slug": "jobs:management-trainee",
-    "ats": "unstop",
-    "opportunity": "jobs"
-  },
-  {
-    "name": "Unstop Jobs — MBA (FP)",
-    "slug": "jobs:mba",
-    "ats": "unstop",
-    "opportunity": "jobs"
-  },
-  {
-    "name": "Unstop Jobs — Leadership Program (FP)",
-    "slug": "jobs:leadership-program",
-    "ats": "unstop",
-    "opportunity": "jobs"
-  },
-  {
-    "name": "Unstop Jobs — Associate Product Manager (FP)",
-    "slug": "jobs:associate-product-manager",
-    "ats": "unstop",
-    "opportunity": "jobs"
-  },
-  {
-    "name": "Unstop Jobs — Consulting (FP)",
-    "slug": "jobs:consulting",
-    "ats": "unstop",
-    "opportunity": "jobs"
-  },
-  {
-    "name": "Unstop Jobs — Finance (FP)",
-    "slug": "jobs:finance",
-    "ats": "unstop",
-    "opportunity": "jobs"
-  },
-  {
-    "name": "Unstop Jobs — Marketing (FP)",
-    "slug": "jobs:marketing",
-    "ats": "unstop",
-    "opportunity": "jobs"
-  },
-  {
-    "name": "Unstop Jobs — Product Management (FP)",
-    "slug": "jobs:product-management",
-    "ats": "unstop",
-    "opportunity": "jobs"
-  },
-  {
-    "name": "Unstop Jobs — Business Analytics (FP)",
-    "slug": "jobs:business-analytics",
-    "ats": "unstop",
-    "opportunity": "jobs"
-  },
-  {
-    "name": "Unstop Jobs — Supply Chain (FP)",
-    "slug": "jobs:supply-chain",
-    "ats": "unstop",
-    "opportunity": "jobs"
-  },
-  {
-    "name": "Unstop Jobs — Human Resources (FP)",
-    "slug": "jobs:human-resources",
-    "ats": "unstop",
-    "opportunity": "jobs"
   }
 ]

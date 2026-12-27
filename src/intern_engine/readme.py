@@ -527,7 +527,7 @@ def _platform_line() -> str:
         "Applicant tracking systems": (
             "workday", "greenhouse", "lever", "ashby", "smartrecruiters",
             "workable", "oracle", "rippling", "breezy", "recruitee", "eightfold",
-            "icims", "successfactors",
+            "icims", "successfactors", "darwinbox", "keka",
         ),
         "Custom careers scrapers": ("google", "bloomberg", "bytedance", "uber", "custom"),
         "Indian job portals": ("internshala", "naukri", "instahyre", "unstop"),
@@ -696,11 +696,14 @@ def _company_group_key(name: str) -> str:
 
 
 def linkedin_hr_search_url(company: str) -> str:
-    """One-click company-scoped LinkedIn People search for Campus Recruiting / TA in India."""
-    clean = (company or "").replace('"', "").strip()
-    query = f'"{clean}" ("Campus" OR "University Recruiting" OR "Talent Acquisition" OR "HRBP") India'
-    encoded = urllib.parse.quote(query)
-    return f"https://www.linkedin.com/search/results/people/?keywords={encoded}"
+    """One-click Google X-Ray search for Campus Recruiting / TA profiles in India on LinkedIn."""
+    clean = quality.clean_company_for_search(company)
+    query = (
+        f'site:linkedin.com/in "{clean}" '
+        f'("Campus" OR "University Recruiting" OR "Talent Acquisition" OR "HRBP") India'
+    )
+    encoded = urllib.parse.quote_plus(query)
+    return f"https://www.google.com/search?q={encoded}"
 
 
 def _best_benchmark(company: str, jobs: list[dict]) -> str:

@@ -4,6 +4,7 @@ from __future__ import annotations
 
 from datetime import UTC, datetime
 
+from .. import filters
 from ..models import Job
 from ..net import Net
 
@@ -47,6 +48,9 @@ async def fetch(company: dict, net: Net) -> list[Job]:
     jobs = []
     for posting in postings:
         categories = posting.get("categories") or {}
+        loc_str = (categories.get("location") or "").strip()
+        if not filters.is_india(loc_str):
+            continue
         jobs.append(
             Job(
                 id=f"lever:{slug}:{posting.get('id')}",
@@ -54,7 +58,7 @@ async def fetch(company: dict, net: Net) -> list[Job]:
                 company=company["name"],
                 company_slug=slug,
                 title=(posting.get("text") or "").strip(),
-                location=(categories.get("location") or "—").strip() or "—",
+                location=loc_str,
                 url=posting.get("hostedUrl") or posting.get("applyUrl") or "",
                 posted_at=_epoch_ms_to_iso(posting.get("createdAt")),
                 salary=_salary(posting),

@@ -30,6 +30,8 @@ PROBES = {
     "ashby": "https://api.ashbyhq.com/posting-api/job-board/{slug}",
     "smartrecruiters": "https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=1",
     "workable": "https://apply.workable.com/api/v3/accounts/{slug}/jobs",
+    "keka": "https://{slug}.keka.com/careers/api/jobs/default/active",
+    "darwinbox": "https://{slug}.darwinbox.in/ms/candidateapi/job",
 }
 
 HEADERS = {"User-Agent": "mba-sip-radar/2.0 (+https://github.com/saxenasahilas/mba-sip-radar)"}
@@ -39,15 +41,7 @@ _TIMEOUT = 12
 
 
 def _count(ats: str, payload) -> int:
-    if ats == "lever":
-        return len(payload) if isinstance(payload, list) else 0
-    if ats == "smartrecruiters":
-        if isinstance(payload, dict):
-            return payload.get("totalFound", len(payload.get("content", [])))
-        return 0
-    if ats == "workable":
-        return len(payload.get("results", [])) if isinstance(payload, dict) else 0
-    return len(payload.get("jobs", [])) if isinstance(payload, dict) else 0
+    return discover._count(ats, payload)
 
 
 def detect(candidate: dict, client: httpx.Client) -> dict | None:
@@ -55,14 +49,20 @@ def detect(candidate: dict, client: httpx.Client) -> dict | None:
     slug = candidate["slug"]
     for ats, template in PROBES.items():
         try:
+            url = template.format(slug=slug)
+            if ats == "darwinbox":
+                status, payload = discover._probe_darwinbox_sync(url, timeout=_TIMEOUT)
+                if status == 200 and _count(ats, payload) > 0:
+                    return {"name": candidate["name"], "slug": slug, "ats": ats}
+                continue
             if ats == "workable":
                 resp = client.post(
-                    template.format(slug=slug),
+                    url,
                     json={"query": "", "location": [], "department": []},
                     timeout=_TIMEOUT,
                 )
             else:
-                resp = client.get(template.format(slug=slug), timeout=_TIMEOUT)
+                resp = client.get(url, timeout=_TIMEOUT)
             if resp.status_code == 200 and _count(ats, resp.json()) > 0:
                 return {"name": candidate["name"], "slug": slug, "ats": ats}
         except Exception:  # noqa: BLE001 — a dead platform must not stop the sweep

@@ -19,19 +19,19 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/SIP%20Roles-204-124534?style=for-the-badge" alt="SIP Roles" />
+    <img src="https://img.shields.io/badge/SIP%20Roles-203-124534?style=for-the-badge" alt="SIP Roles" />
     <img src="https://img.shields.io/badge/FP%20Roles-144-1d4ed8?style=for-the-badge" alt="FP Roles" />
-    <img src="https://img.shields.io/badge/Companies-6179-22c55e?style=for-the-badge" alt="Companies" />
+    <img src="https://img.shields.io/badge/Companies-6221-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 26, 2026 at 21:01 UTC</em></p>
+  <p><em>Last updated: Dec 27, 2026 at 09:20 UTC</em></p>
 </div>
 
 ---
 
 ## Summer Internships (SIP)
 
-### Summer 2027 (India) <kbd>188 open</kbd>
+### Summer 2027 (India) <kbd>187 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -56,7 +56,7 @@
 | | <sub>`HR Analytics`</sub> ||||||
 | **Qad** | Apprentice - Finance Shared Services <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | M.Tech/MS<br>0-1 Yr | Mumbai, MH, India | Nov 17, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/qadinc/744000161996879) |
 | | <sub>`Excel` `Six Sigma`</sub> ||||||
-| **OakNorth** | Intern - Finance (Regulatory Reporting) <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | B.Tech/BS | Gurugram | Dec 24, 2026 | [Apply ↗](https://jobs.ashbyhq.com/oaknorth/036e2938-9cb2-4955-8cec-01189421e988) |
+| **OakNorth** | Intern - Finance (Regulatory Reporting) <sup>~</sup> 🆕 | `Finance & Markets` · _ATS Direct_ | B.Tech/BS | Gurugram | Dec 24, 2026 | [Apply ↗](https://jobs.ashbyhq.com/oaknorth/036e2938-9cb2-4955-8cec-01189421e988) |
 | | <sub>`Excel`</sub> ||||||
 | **Innovaccer** | Apprentice - Talent Acquisition (Night Shift) <sup>~</sup> 🆕 | `HR & People` · _ATS Direct_ | B.Tech/BS | Noida, Uttar Pradesh, India | Dec 24, 2026 | [Apply ↗](https://apply.workable.com/innovaccer-analytics/j/47A86DE96A/) |
 | | <sub>`A/B Testing` `HR Analytics`</sub> ||||||
@@ -208,7 +208,6 @@
 | **Kambaa Inc** | Founder's Office Intern <sup>~</sup> | `Consulting & Strategy` · _Portal_ | — | Coimbatore, Tamil Nadu, India | Nov 18, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4491806637/) |
 | **Rylestate** | FINANCE INTERN at Rylestate <sup>~</sup> | `Finance & Markets` · _Portal_ | — | Delhi, India | Nov 18, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4491831948/) |
 | **AppSierra** | Marketing Intern <sup>~</sup> | `Marketing & Brand` · _Portal_ | — | Noida, Uttar Pradesh, India | Nov 14, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4491076025/) |
-| **Brandshark** | Social Media Marketing Internship in Bangalore <sup>~</sup> | `Marketing & Brand` · _Portal_ | — | Bengaluru, Karnataka, India | Nov 13, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4490541646/) |
 | **ERIC Robotics** | Financial Analyst Intern <sup>~</sup> 🆕 | `Finance & Markets` · _Portal_ | — | Pune Division, Maharashtra, India | Nov 12, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4499244815/) |
 | **Globussoft Technology** | Business Development (Sales) Internship in Kolkata <sup>~</sup> 🆕 | `Sales & Growth` · _Portal_ | — | Greater Kolkata Area | Nov 04, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4487090180/) |
 | **Amber** | Intern - Data Analyst <sup>~</sup> | `Business Analytics` · _Portal_ | — | Pune Division, Maharashtra, India | Oct 31, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4485682758/) |
@@ -477,13 +476,14 @@
 | | <sub>`Excel` `PowerPoint` `Market Research` `Supply Chain`</sub> ||||||
 | **Evenflow Brands** | Supply Chain Management - Sourcing 🆕 | `Operations & Supply Chain` · _Portal_ | — | India | — | [Apply ↗](https://unstop.com/jobs/supply-chain-management-sourcing-evenflow-brands-226500) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (188 of 348)._
+_~ = the title doesn't state a year; bucketed here from its posting date (187 of 347)._
 
 <details>
-<summary><strong>Recently closed</strong> — 74 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 73 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Brandshark | Social Media Marketing Internship in Bangalore | Summer 2027 | 2026-12-27 |
 | Composio | Product  Ops Intern | Summer 2027 | 2026-12-26 |
 | 66 Degrees | HR Intern | Summer 2027 | 2026-12-26 |
 | Globalization Partners | Product Management Intern – AI & Analytics | Summer 2027 | 2026-12-26 |
@@ -508,7 +508,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (188 of
 | Revvity | Intern-Procurement | Summer 2027 | 2026-12-26 |
 | Stryker | Sales Intern | Summer 2027 | 2026-12-26 |
 | CITYFURNISH | AI-native Analytics Intern | Summer 2027 | 2026-12-25 |
-| BoxUp Luxury Gifting | Product Merchandising Internship in Bangalore | Summer 2027 | 2026-12-24 |
 
 </details>
 
@@ -542,7 +541,7 @@ Companies are found two ways: dataset mining for ATS tokens, and InternDoor's pu
 
 ## Platforms polled
 
-- **Applicant tracking systems** — 6,085 companies
+- **Applicant tracking systems** — 6,127 companies
 - **Indian job portals** — 46 companies
 - **Aggregators** — 39 companies
 - **Custom careers scrapers** — 9 companies

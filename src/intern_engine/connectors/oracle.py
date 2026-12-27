@@ -7,6 +7,7 @@ REST endpoint, browser-like headers, paginated by offset.
 
 from __future__ import annotations
 
+from .. import filters
 from ..models import Job
 from ..net import Net
 
@@ -47,6 +48,9 @@ async def fetch(company: dict, net: Net) -> list[Job]:
         requisitions = items[0].get("requisitionList", []) if items else []
         for r in requisitions:
             rid = r.get("Id")
+            loc_str = (r.get("PrimaryLocation") or "").strip()
+            if not filters.is_india(loc_str):
+                continue
             jobs.append(
                 Job(
                     id=f"oracle:{tenant}:{rid}",
@@ -54,7 +58,7 @@ async def fetch(company: dict, net: Net) -> list[Job]:
                     company=company["name"],
                     company_slug=tenant,
                     title=(r.get("Title") or "").strip(),
-                    location=(r.get("PrimaryLocation") or "—").strip() or "—",
+                    location=loc_str,
                     url=f"{base}/{rid}",
                     posted_at=_posted(r.get("PostedDate")),
                 )

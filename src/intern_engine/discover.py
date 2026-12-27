@@ -37,6 +37,8 @@ _PATTERNS = {
     "ashby": [re.compile(r"jobs\.ashbyhq\.com/([a-z0-9][a-z0-9_\-]*)", re.I)],
     "smartrecruiters": [re.compile(r"jobs\.smartrecruiters\.com/([A-Za-z0-9][\w\-]*)")],
     "workable": [re.compile(r"apply\.workable\.com/([a-z0-9][\w\-]*)/j/", re.I)],
+    "darwinbox": [re.compile(r"([a-z0-9][a-z0-9\-]*)\.darwinbox\.(?:in|com)", re.I)],
+    "keka": [re.compile(r"([a-z0-9][a-z0-9\-]*)\.keka\.com/careers", re.I)],
 }
 
 _BLOCKLIST = {"jobs", "www", "careers", "job", "embed", "search", "api", "boards"}
@@ -72,6 +74,8 @@ _PROBE_URLS = {
     "ashby": "https://api.ashbyhq.com/posting-api/job-board/{slug}",
     "smartrecruiters": "https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=1",
     "workable": "https://apply.workable.com/api/v3/accounts/{slug}/jobs",
+    "keka": "https://{slug}.keka.com/careers/api/jobs/default/active",
+    "darwinbox": "https://{slug}.darwinbox.in/ms/candidateapi/job",
 }
 
 HEADERS = {"User-Agent": "mba-sip-radar/1.0 (+https://github.com/saxenasahilas/mba-sip-radar)"}
@@ -82,8 +86,13 @@ def _prettify(slug: str) -> str:
 
 
 def _count(ats: str, payload) -> int:
-    if ats == "lever":
+    if ats in ("lever", "keka"):
         return len(payload) if isinstance(payload, list) else 0
+    if ats == "darwinbox":
+        if isinstance(payload, dict) and payload.get("status") == "success":
+            msg = payload.get("message") or {}
+            return int(msg.get("jobscount", len(msg.get("jobs", []))) if isinstance(msg, dict) else 0)
+        return 0
     if ats == "smartrecruiters":
         if isinstance(payload, dict):
             return payload.get("totalFound", len(payload.get("content", [])))
@@ -91,6 +100,24 @@ def _count(ats: str, payload) -> int:
     if ats == "workable":
         return len(payload.get("results", [])) if isinstance(payload, dict) else 0
     return len(payload.get("jobs", [])) if isinstance(payload, dict) else 0
+
+
+def _probe_darwinbox_sync(url: str, timeout: int = 8) -> tuple[int, dict]:
+    """Probe one Darwinbox endpoint using curl_cffi TLS impersonation."""
+    try:
+        from curl_cffi import requests as creq
+
+        last_status = 0
+        for profile in ("chrome", "safari17_0"):
+            resp = creq.get(url, headers={"Accept": "application/json"}, impersonate=profile, timeout=timeout)
+            last_status = resp.status_code
+            if last_status == 200:
+                return 200, resp.json()
+            if last_status != 403:
+                return last_status, {}
+        return last_status, {}
+    except Exception:
+        return 0, {}
 
 
 def _extract_from_datasets(
@@ -319,7 +346,9 @@ async def _probe_company(
             jobs = 0
             try:
                 async with sem:
-                    if ats == "workable":
+                    if ats == "darwinbox":
+                        status, payload = await asyncio.to_thread(_probe_darwinbox_sync, url, 8)
+                    elif ats == "workable":
                         resp = await client.post(
                             url,
                             json={
@@ -331,11 +360,13 @@ async def _probe_company(
                             },
                             timeout=8,
                         )
+                        status = resp.status_code
+                        payload = resp.json() if status == 200 else None
                     else:
                         resp = await client.get(url, timeout=8)
-                status = resp.status_code
-                if status == 200:
-                    payload = resp.json()
+                        status = resp.status_code
+                        payload = resp.json() if status == 200 else None
+                if status == 200 and payload is not None:
                     jobs = _count(ats, payload)
                     if jobs > 0:
                         _log_attempt(log_entries, name, candidate, ats, status, jobs)

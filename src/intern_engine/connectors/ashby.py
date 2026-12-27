@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from .. import filters
 from ..models import Job
 from ..net import Net
 
@@ -27,6 +28,9 @@ async def fetch(company: dict, net: Net) -> list[Job]:
     for posting in data.get("jobs", []):
         if posting.get("isListed") is False:
             continue
+        loc_str = (posting.get("location") or "").strip()
+        if not filters.is_india(loc_str):
+            continue
         job_url = posting.get("jobUrl") or posting.get("applyUrl") or ""
         external = (
             job_url.rstrip("/").rsplit("/", 1)[-1] if job_url else posting.get("title")
@@ -38,7 +42,7 @@ async def fetch(company: dict, net: Net) -> list[Job]:
                 company=company["name"],
                 company_slug=slug,
                 title=(posting.get("title") or "").strip(),
-                location=(posting.get("location") or "—").strip() or "—",
+                location=loc_str,
                 url=job_url,
                 posted_at=posting.get("publishedAt"),
                 salary=_salary(posting),

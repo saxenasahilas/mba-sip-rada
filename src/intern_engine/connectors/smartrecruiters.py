@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from .. import filters
 from ..models import Job
 from ..net import Net
 
@@ -44,7 +45,7 @@ async def fetch(company: dict, net: Net) -> list[Job]:
             try:
                 d = await net.get_json(
                     URL.format(slug=slug),
-                    params={"limit": limit, "offset": off, "q": q},
+                    params={"limit": limit, "offset": off, "q": q, "country": "in"},
                     retries=retries,
                 )
             except Exception:
@@ -73,6 +74,9 @@ async def fetch(company: dict, net: Net) -> list[Job]:
     jobs: list[Job] = []
     for posting in postings:
         pid = posting.get("id")
+        loc_str = _location(posting.get("location"))
+        if not filters.is_india(loc_str):
+            continue
         jobs.append(
             Job(
                 id=f"smartrecruiters:{slug}:{pid}",
@@ -80,7 +84,7 @@ async def fetch(company: dict, net: Net) -> list[Job]:
                 company=company["name"],
                 company_slug=slug,
                 title=(posting.get("name") or "").strip(),
-                location=_location(posting.get("location")),
+                location=loc_str,
                 url=f"https://jobs.smartrecruiters.com/{slug}/{pid}",
                 posted_at=posting.get("releasedDate"),
             )

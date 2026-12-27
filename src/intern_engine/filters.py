@@ -1045,7 +1045,7 @@ def is_us_or_canada(location: str) -> bool:
 
 
 # --- location: India detection ------------------------------------------------
-_INDIA_COUNTRY = ("india", "bharat")
+_INDIA_COUNTRY_RE = re.compile(r"\b(?:india|bharat)\b", re.IGNORECASE)
 _INDIA_CITIES = [
     "bangalore",
     "bengaluru",
@@ -1136,9 +1136,9 @@ def is_india(location: str) -> bool:
     """True when the location string points to India."""
     if not location:
         return False
-    low = location.lower()
-    if any(token in low for token in _INDIA_COUNTRY):
+    if _INDIA_COUNTRY_RE.search(location):
         return True
+    low = location.lower()
     if _INDIA_CITY_RE.search(low):
         return True
     if _INDIA_STATE_RE.search(low):

@@ -29,6 +29,7 @@ import asyncio
 import re
 from datetime import UTC, datetime, timedelta
 
+from .. import filters
 from ..models import Job
 from ..net import Net
 
@@ -93,9 +94,45 @@ def _location(posting: dict) -> str:
     return str(locs).strip() or "—"
 
 
-def _body(offset: int, search_text: str = "intern") -> dict:
+_MULTI_LOC_RE = re.compile(r"^(?:\d+\s+locations|multiple\s+locations|—)$", re.I)
+
+
+def _extract_india_facets(facets: list[dict] | None) -> dict[str, list[str]]:
+    """Collect India/Indian-city Workday location facet IDs from the board's facets."""
+    if not isinstance(facets, list):
+        return {}
+    out: dict[str, list[str]] = {}
+
+    def _scan(group_list: list[dict]) -> None:
+        for f in group_list:
+            if not isinstance(f, dict):
+                continue
+            param = f.get("facetParameter") or ""
+            vals = f.get("values") or []
+            if param == "locationMainGroup":
+                _scan(vals)
+                continue
+            if param in ("locations", "locationCountry"):
+                ids = [
+                    str(v["id"])
+                    for v in vals
+                    if isinstance(v, dict)
+                    and v.get("id")
+                    and filters.is_india(str(v.get("descriptor") or ""))
+                ]
+                if ids:
+                    out.setdefault(param, [])
+                    for fid in ids:
+                        if fid not in out[param] and len(out[param]) < 20:
+                            out[param].append(fid)
+
+    _scan(facets)
+    return out
+
+
+def _body(offset: int, search_text: str = "intern", applied_facets: dict | None = None) -> dict:
     return {
-        "appliedFacets": {},
+        "appliedFacets": applied_facets or {},
         "limit": _PAGE_SIZE,
         "offset": offset,
         # Ask the board for focused campus/early-career terms instead of downloading
@@ -134,15 +171,24 @@ async def fetch(company: dict, net: Net) -> list[Job]:
     if first is None:
         return []
 
+    india_facets = _extract_india_facets(first.get("facets"))
+    used_india_facets = bool(india_facets)
+
     jobs: list[Job] = []
     seen_ids: set[str] = set()
 
-    def _parse(data: dict) -> None:
+    def _parse(data: dict, faceted: bool = False) -> None:
         for posting in data.get("jobPostings", []):
             path = posting.get("externalPath") or ""
             jid = f"workday:{tenant}:{path or posting.get('title')}"
             if jid in seen_ids:
                 continue
+            loc_str = _location(posting)
+            if not filters.is_india(loc_str):
+                if faceted and _MULTI_LOC_RE.match(loc_str):
+                    loc_str = "India"
+                else:
+                    continue
             seen_ids.add(jid)
             jobs.append(
                 Job(
@@ -151,32 +197,58 @@ async def fetch(company: dict, net: Net) -> list[Job]:
                     company=company["name"],
                     company_slug=tenant,
                     title=(posting.get("title") or "").strip(),
-                    location=_location(posting),
+                    location=loc_str,
                     url=(base + path) if path else base,
                     posted_at=_resolve_posted(posting.get("postedOn")),
                 )
             )
 
-    _parse(first)
+    _parse(first, faceted=False)
+
+    # Re-query page 1 with India location facet if global results exceeded page 1.
+    intern_pages_source = first
+    if used_india_facets and int(first.get("total") or 0) > len(first.get("jobPostings", [])):
+        try:
+            faceted_first = await net.post_json(
+                api_url, json=_body(0, "intern", india_facets), headers=HEADERS, retries=1
+            )
+            if isinstance(faceted_first, dict) and "jobPostings" in faceted_first:
+                _parse(faceted_first, faceted=True)
+                intern_pages_source = faceted_first
+        except Exception:
+            pass
+
     for offset in range(_PAGE_SIZE, _MAX_JOBS, _PAGE_SIZE):
-        if len(first.get("jobPostings", [])) < _PAGE_SIZE and offset == _PAGE_SIZE:
+        if len(intern_pages_source.get("jobPostings", [])) < _PAGE_SIZE and offset == _PAGE_SIZE:
             break
         try:
-            data = await net.post_json(api_url, json=_body(offset, "intern"), headers=HEADERS)
+            data = await net.post_json(
+                api_url,
+                json=_body(offset, "intern", india_facets if used_india_facets else None),
+                headers=HEADERS,
+            )
         except Exception:
             break
         postings = data.get("jobPostings", [])
-        _parse(data)
+        _parse(data, faceted=used_india_facets)
         if len(postings) < _PAGE_SIZE:
             break
 
     # Lightweight single-page FP campus queries run concurrently on the live endpoint.
     fp_results = await asyncio.gather(
-        *(net.post_json(api_url, json=_body(0, q), headers=HEADERS, retries=0) for q in _FP_QUERIES),
+        *(
+            net.post_json(
+                api_url,
+                json=_body(0, q, india_facets if used_india_facets else None),
+                headers=HEADERS,
+                retries=0,
+            )
+            for q in _FP_QUERIES
+        ),
         return_exceptions=True,
     )
     for res in fp_results:
         if isinstance(res, dict) and "jobPostings" in res:
-            _parse(res)
+            _parse(res, faceted=used_india_facets)
 
     return jobs[: _MAX_JOBS + (_PAGE_SIZE * len(_FP_QUERIES))]

@@ -82,8 +82,16 @@ def test_pipeline_keep_matching_and_dedup() -> None:
 
 def test_find_hr_url() -> None:
     hr_url = readme.linkedin_hr_search_url("Procter & Gamble (P&G)")
-    assert hr_url.startswith("https://www.linkedin.com/search/results/people/?keywords=%22Procter")
-    assert "%22Campus%22%20OR%20%22University%20Recruiting%22%20OR%20%22Talent%20Acquisition%22%20OR%20%22HRBP%22" in hr_url
+    assert hr_url.startswith("https://www.google.com/search?q=site%3Alinkedin.com%2Fin+")
+    assert "Procter+%26+Gamble" in hr_url
+    assert "%28P%26G%29" not in hr_url
+
+    hr_clean = readme.linkedin_hr_search_url("Acme Solutions India Pvt. Ltd.")
+    assert "%22Acme+Solutions%22" in hr_clean
+    assert "Pvt" not in hr_clean
+    assert filters.is_india("Indianapolis, IN") is False
+    assert filters.is_india("Remote - India") is True
+    assert filters.is_india("Bengaluru, Karnataka") is True
 
 
 if __name__ == "__main__":
