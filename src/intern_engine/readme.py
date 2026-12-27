@@ -11,7 +11,7 @@ import urllib.parse
 from datetime import UTC, datetime, timedelta
 from html import unescape
 
-from . import compensation, config, filters, paths, priority, quality
+from . import compensation, config, filters, paths, priority, quality, skills
 
 # "Infosys Ltd." / "Infosys Limited" / "Infosys" should all match one line in
 # companies.txt. Everything that is not a letter or digit is noise for that
@@ -770,6 +770,21 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
         domains = sorted({unescape(str(j.get("category") or "")).strip() for j in group if j.get("category")})
         sip_domains = sorted({unescape(str(j.get("category") or "")).strip() for j in sip_group if j.get("category")})
         fp_domains = sorted({unescape(str(j.get("category") or "")).strip() for j in fp_group if j.get("category")})
+        fn_order = {fn: idx for idx, fn in enumerate(skills.MBA_FUNCTIONS)}
+
+        def _extract_functions(pool: list[dict]) -> list[str]:
+            fns = {
+                skills.classify_function(
+                    unescape(str(j.get("title") or "")),
+                    unescape(str(j.get("description") or "")),
+                )
+                for j in pool
+            }
+            return sorted(fns, key=lambda fn: fn_order.get(fn, 99))
+
+        functions = _extract_functions(group)
+        sip_functions = _extract_functions(sip_group)
+        fp_functions = _extract_functions(fp_group)
         cycles = sorted({str(j.get("season") or "").strip() for j in group if j.get("season")})
 
         def _extract_cities(pool: list[dict]) -> list[str]:
@@ -848,6 +863,9 @@ def build_hiring_companies(jobs: list[dict]) -> list[dict]:
                     "domains": domains,
                     "sip_domains": sip_domains,
                     "fp_domains": fp_domains,
+                    "functions": functions,
+                    "sip_functions": sip_functions,
+                    "fp_functions": fp_functions,
                     "cycles": cycles,
                     "cities": cities or ["India"],
                     "sip_cities": sip_cities or (["India"] if sip_group else []),

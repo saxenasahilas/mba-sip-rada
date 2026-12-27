@@ -24,7 +24,7 @@ from collections import Counter
 from datetime import UTC, datetime
 from html import escape
 
-from . import config, filters, paths, priority, quality, readme
+from . import config, filters, paths, priority, quality, readme, skills
 
 
 def _sort_key(r: dict):
@@ -256,6 +256,17 @@ def _split_pay(pay: str) -> tuple[str, str]:
     return s, ""
 
 
+def _split_pay_meta(pay: str, is_est_hint: bool = False) -> tuple[str, str, bool]:
+    """Split pay into (main, sub, is_estimated) and strip leading '~' benchmark prefix."""
+    raw = (pay or "").strip()
+    if not raw:
+        return "", "", False
+    is_est = is_est_hint or raw.startswith("~")
+    cleaned = raw.lstrip("~").strip()
+    main, sub = _split_pay(cleaned)
+    return main, sub, is_est
+
+
 def _safe_json(obj) -> str:
     return json.dumps(obj, ensure_ascii=False).replace("</", "<\\/")
 
@@ -270,11 +281,10 @@ def generate(store_data: dict, stats: dict) -> None:
     tier1_direct_count = sum(1 for c in companies if c.get("is_direct") and c.get("signal_tier") == 1)
     sip_total = sum(1 for r in open_jobs if (r.get("track") or "SIP") == "SIP")
     fp_total = sum(1 for r in open_jobs if (r.get("track") or "SIP") == "FP")
-    updated = datetime.now(UTC).strftime("%b %d, %H:%M UTC")
+    now_utc = datetime.now(UTC)
+    updated = now_utc.strftime("%b %d, %H:%M UTC")
+    updated_iso = now_utc.strftime("%Y-%m-%dT%H:%M:%SZ")
     repo = config.repo_slug()
-    boards_total = f"{stats.get('companies_total', 0):,}"
-    fetch_pct = f"{int(stats.get('fetch_success_rate', 0) * 100)}%"
-    new_today = stats.get("new_this_run", 0)
 
     company_payload = []
     city_counts: Counter = Counter()
@@ -289,10 +299,11 @@ def generate(store_data: dict, stats: dict) -> None:
                 cleaned_cities.append(cc)
         if not cleaned_cities:
             cleaned_cities = ["India"]
-        pay_main, pay_sub = _split_pay(c["stipend"])
-        sip_main, sip_sub = _split_pay(c.get("sip_pay") or "")
-        fp_main, fp_sub = _split_pay(c.get("fp_pay") or "")
+        pay_main, pay_sub, pay_est = _split_pay_meta(c["stipend"])
+        sip_main, sip_sub, sip_est = _split_pay_meta(c.get("sip_pay") or "")
+        fp_main, fp_sub, fp_est = _split_pay_meta(c.get("fp_pay") or "")
         brand_dom = _company_domain(c["company"])
+        comp_fns = c.get("functions") or ["General Mgmt"]
         company_payload.append(
             {
                 "key": c["company_key"],
@@ -312,16 +323,22 @@ def generate(store_data: dict, stats: dict) -> None:
                 "domains": c["domains"],
                 "sip_domains": c.get("sip_domains") or c["domains"],
                 "fp_domains": c.get("fp_domains") or c["domains"],
+                "functions": comp_fns,
+                "sip_functions": c.get("sip_functions") or comp_fns,
+                "fp_functions": c.get("fp_functions") or comp_fns,
                 "cycles": c["cycles"],
                 "primary_city": cleaned_cities[0],
                 "all_cities": cleaned_cities,
                 "city_tags": city_tags,
                 "pay_main": pay_main,
                 "pay_sub": pay_sub,
+                "pay_est": pay_est,
                 "sip_pay_main": sip_main or pay_main,
                 "sip_pay_sub": sip_sub or pay_sub,
+                "sip_pay_est": sip_est if (sip_main or sip_sub) else pay_est,
                 "fp_pay_main": fp_main or pay_main,
                 "fp_pay_sub": fp_sub or pay_sub,
+                "fp_pay_est": fp_est if (fp_main or fp_sub) else pay_est,
                 "stipend": c["stipend"],
                 "sample_url": c["sample_url"],
                 "sip_url": c.get("sip_url") or c["sample_url"],
@@ -336,19 +353,16 @@ def generate(store_data: dict, stats: dict) -> None:
     for r in open_jobs:
         cat = r.get("category") or "General Management"
         by_category[cat] = by_category.get(cat, 0) + 1
-        salary = (
-            r.get("salary")
-            or r.get("stipend")
-            or r.get("estimated_stipend")
-            or r.get("estimated_ctc")
-            or ""
-        )
-        pay_main, pay_sub = _split_pay(str(salary))
+        stated_salary = r.get("salary") or r.get("stipend") or ""
+        est_salary = r.get("estimated_stipend") or r.get("estimated_ctc") or ""
+        salary = stated_salary or est_salary
+        pay_main, pay_sub, pay_est = _split_pay_meta(str(salary), is_est_hint=(not stated_salary and bool(est_salary)))
         src_kind = config.source_bucket(r.get("source"))
         track = r.get("track") or "SIP"
         dur = r.get("duration") or (
             "Full-Time" if track == "FP" else filters.detect_duration(r.get("title") or "", r.get("season") or "")
         )
+        fn_label = skills.classify_function(r.get("title") or "", r.get("description") or "")
         raw_loc = (r.get("location") or "").strip() or "India"
         clean_locs = []
         for part in re.split(r"[;|/]", raw_loc):
@@ -369,6 +383,7 @@ def generate(store_data: dict, stats: dict) -> None:
                 "src_kind": src_kind,
                 "signal_tier": int(r.get("signal_tier") or priority.signal_tier(r.get("company") or "", r.get("source"))),
                 "title": r.get("title") or "",
+                "fn": fn_label,
                 "duration": dur,
                 "cycle": r.get("season") or "",
                 "inferred": bool(r.get("season_inferred")),
@@ -381,6 +396,7 @@ def generate(store_data: dict, stats: dict) -> None:
                 "ctc_max_lpa": r.get("ctc_max_lpa"),
                 "pay_main": pay_main,
                 "pay_sub": pay_sub,
+                "pay_est": pay_est,
                 "pay": str(salary),
                 "skills": [str(s) for s in (r.get("skills") or [])[:4]],
                 "posted": (r.get("posted_at") or "")[:10],
@@ -541,47 +557,77 @@ def generate(store_data: dict, stats: dict) -> None:
     position: relative;
     display: inline-block;
   }}
-  .pat-pop {{
-    position: absolute;
-    right: 0;
-    top: calc(100% + 6px);
-    width: 340px;
+  .modal-backdrop {{
+    position: fixed;
+    inset: 0;
+    background: rgba(6, 10, 18, 0.72);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    z-index: 80;
+  }}
+  .modal-backdrop.open {{ display: flex; }}
+  .admin-modal {{
+    width: 100%;
+    max-width: 400px;
     background: var(--surface);
     border: 1px solid var(--line-strong);
-    border-radius: 10px;
-    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
-    padding: 14px;
-    z-index: 45;
-    display: none;
+    border-radius: 12px;
+    box-shadow: 0 24px 48px rgba(0, 0, 0, 0.55);
+    padding: 18px 20px;
   }}
-  .pat-pop.open {{ display: block; }}
-  .pat-pop h3 {{
-    margin: 0 0 6px;
-    font-size: 13px;
+  .admin-modal-head {{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 8px;
+  }}
+  .admin-modal h3 {{
+    margin: 0;
+    font-size: 14px;
     font-weight: 600;
     color: var(--ink);
   }}
-  .pat-pop p {{
-    margin: 0 0 10px;
+  .admin-close {{
+    background: transparent;
+    border: none;
+    color: var(--stone);
+    font-size: 18px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 2px 6px;
+    border-radius: 6px;
+  }}
+  .admin-close:hover {{ background: var(--surface-hover); color: var(--ink); }}
+  .admin-modal p {{
+    margin: 0 0 12px;
     font-size: 12px;
     color: var(--stone);
-    line-height: 1.45;
+    line-height: 1.5;
   }}
-  .pat-pop input {{
+  .admin-modal input {{
     width: 100%;
     border: 1px solid var(--line-strong);
     border-radius: 7px;
-    padding: 7px 10px;
+    padding: 8px 10px;
     font-size: 12.5px;
     font-family: 'JetBrains Mono', monospace;
     color: var(--ink);
     background: var(--bg);
     margin-bottom: 10px;
   }}
-  .pat-pop input:focus {{
+  .admin-modal input:focus {{
     outline: none;
     border-color: var(--forest);
     background: var(--surface-muted);
+  }}
+  .admin-status {{
+    min-height: 18px;
+    margin-bottom: 10px;
+    font-size: 11.5px;
+    color: var(--stone);
   }}
   .pat-actions {{
     display: flex;
@@ -596,6 +642,21 @@ def generate(store_data: dict, stats: dict) -> None:
     font-weight: 500;
   }}
   .pat-link:hover {{ text-decoration: underline; }}
+  .footer-admin-btn {{
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--stone-light);
+    font-size: 11.5px;
+    font-family: inherit;
+    padding: 2px 7px;
+    border-radius: 5px;
+    cursor: pointer;
+  }}
+  .footer-admin-btn:hover {{
+    color: var(--stone);
+    border-color: var(--line-strong);
+    background: var(--surface);
+  }}
   .live-pill a {{
     color: #818CF8;
     text-decoration: none;
@@ -1200,6 +1261,38 @@ def generate(store_data: dict, stats: dict) -> None:
     color: var(--gold);
     border: 1px solid rgba(251, 191, 36, 0.28);
   }}
+  .badge-fn {{
+    font-size: 10.5px;
+    font-weight: 600;
+    padding: 1px 7px;
+    border-radius: 999px;
+    margin: 2px 4px 0 0;
+    display: inline-block;
+    vertical-align: middle;
+    border: 1px solid var(--line-strong);
+    background: var(--surface-muted);
+    color: #CBD5E1;
+  }}
+  .badge-fn.fn-product {{ background: rgba(99, 102, 241, 0.14); color: #A5B4FC; border-color: rgba(129, 140, 248, 0.3); }}
+  .badge-fn.fn-consulting {{ background: rgba(16, 185, 129, 0.12); color: #6EE7B7; border-color: rgba(52, 211, 153, 0.26); }}
+  .badge-fn.fn-finance {{ background: rgba(245, 158, 11, 0.13); color: #FCD34D; border-color: rgba(251, 191, 36, 0.28); }}
+  .badge-fn.fn-marketing {{ background: rgba(236, 72, 153, 0.13); color: #F9A8D4; border-color: rgba(244, 114, 182, 0.28); }}
+  .badge-fn.fn-operations {{ background: rgba(59, 130, 246, 0.13); color: #93C5FD; border-color: rgba(96, 165, 250, 0.28); }}
+  .badge-fn.fn-analytics {{ background: rgba(20, 184, 166, 0.13); color: #5EEAD4; border-color: rgba(45, 212, 191, 0.28); }}
+  .badge-fn.fn-general {{ background: var(--surface-muted); color: #CBD5E1; border-color: var(--line-strong); }}
+  .badge-est {{
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 9.5px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: 1px 5px;
+    margin-left: 5px;
+    border-radius: 4px;
+    vertical-align: middle;
+    background: rgba(148, 163, 184, 0.12);
+    color: var(--stone);
+    border: 1px solid var(--line-strong);
+  }}
   .hr-btn {{
     display: inline-flex;
     align-items: center;
@@ -1431,30 +1524,16 @@ def generate(store_data: dict, stats: dict) -> None:
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
       </span>
       <h1>India MBA Career Desk</h1>
-      <span class="live-pill" id="livePill" title="{escape(boards_total)} boards polled · {escape(fetch_pct)} fetch success · Strictly India-located MBA SIP &amp; FP roles">
+      <span class="live-pill" id="livePill" title="Last refreshed {escape(updated)} · Strictly India-located MBA SIP &amp; FP roles">
         <span class="live-dot" id="liveDot"></span><span id="liveText">Updated {escape(updated)}</span>
       </span>
     </div>
     <div class="mast-actions">
       <div class="top-search">
-        <input id="topQ" type="search" placeholder="Search company, role, domains..." autocomplete="off">
+        <input id="topQ" type="search" placeholder="Search company, role, function..." autocomplete="off">
         <span class="kbd-hint">⌘K</span>
       </div>
-      <div class="dropdown-wrap" id="updateWrap">
-        <button class="btn btn-primary" id="updateNowBtn" type="button" title="Trigger live GitHub Actions scrape (~8–10 min)">↻ Update Now</button>
-        <div class="pat-pop" id="patPop">
-          <h3>Trigger Live Refresh</h3>
-          <p>Enter a GitHub Fine-Grained PAT with <strong>Actions: Read &amp; write</strong> on <code>{escape(repo)}</code>. Saved only in your browser&rsquo;s <code>localStorage</code>.</p>
-          <input id="patInput" type="password" placeholder="github_pat_..." autocomplete="off">
-          <div class="pat-actions">
-            <a class="pat-link" href="https://github.com/{escape(repo)}/actions/workflows/update.yml" target="_blank" rel="noopener">Open Actions ↗</a>
-            <div style="display:flex;gap:6px;">
-              <button class="btn" id="patClearBtn" type="button" style="display:none">Clear PAT</button>
-              <button class="btn btn-primary" id="patRunBtn" type="button">Save &amp; Run</button>
-            </div>
-          </div>
-        </div>
-      </div>
+      <button class="btn" id="adminHeaderBtn" type="button" style="display:none" title="Admin refresh controls">⚙ Admin</button>
       <div class="dropdown-wrap" id="exportWrap">
         <button class="btn" id="exportToggle" type="button">⬇ Export ▾</button>
         <div class="menu-pop" id="exportMenu">
@@ -1478,7 +1557,7 @@ def generate(store_data: dict, stats: dict) -> None:
 
   <section class="ribbon" aria-label="Key metrics">
     <div class="rib-cell">
-      <div class="rib-top"><span class="rib-lbl">Total Live Roles</span></div>
+      <div class="rib-top"><span class="rib-lbl">Total Active Roles</span></div>
       <div class="rib-main">
         <span class="rib-val num" id="kpiTotalRoles">{len(roles_payload)}</span>
         <svg width="64" height="26" viewBox="0 0 64 26" fill="none" aria-hidden="true">
@@ -1486,7 +1565,7 @@ def generate(store_data: dict, stats: dict) -> None:
           <path d="M2 22 C12 20, 18 13, 28 16 C38 19, 46 8, 62 4 L62 25 L2 25 Z" fill="rgba(16,185,129,0.12)"/>
         </svg>
       </div>
-      <div class="rib-sub"><span class="rib-delta num">+{new_today} new</span><span>in latest sync</span></div>
+      <div class="rib-sub"><span id="kpiTrackBreakdown" class="num">{sip_total} SIP · {fp_total} FP</span></div>
     </div>
     <div class="rib-cell">
       <div class="rib-top"><span class="rib-lbl">SIP Roles</span></div>
@@ -1499,17 +1578,17 @@ def generate(store_data: dict, stats: dict) -> None:
       <div class="rib-sub"><span class="rib-pill-blue">Full-Time Placements</span></div>
     </div>
     <div class="rib-cell">
-      <div class="rib-top"><span class="rib-lbl">Hiring Companies</span></div>
+      <div class="rib-top"><span class="rib-lbl">Active Hiring Companies</span></div>
       <div class="rib-main">
         <span class="rib-val num" id="kpiCompanies">{len(companies)}</span>
         <div class="logo-stack" id="kpiLogoStack"></div>
       </div>
-      <div class="rib-sub">Active partners</div>
+      <div class="rib-sub"><span id="kpiDirectSub" class="num">{direct_count} direct career sites · {tier1_direct_count} Tier 1</span></div>
     </div>
     <div class="rib-cell">
-      <div class="rib-top"><span class="rib-lbl">Tier 1 ATS Direct</span></div>
-      <div class="rib-main"><span class="rib-val num" id="kpiTier1Direct">{tier1_direct_count}</span></div>
-      <div class="rib-sub"><span style="color:#FBBF24;">★</span><span>Top Priority</span></div>
+      <div class="rib-top"><span class="rib-lbl">Last Updated</span></div>
+      <div class="rib-main"><span class="rib-val num" id="kpiLastUpdated" style="font-size:21px;">{escape(updated)}</span></div>
+      <div class="rib-sub"><span class="mono">{escape(updated)}</span></div>
     </div>
   </section>
 
@@ -1524,6 +1603,10 @@ def generate(store_data: dict, stats: dict) -> None:
         <button class="tab" data-track="SIP" type="button">SIP</button>
         <button class="tab" data-track="FP" type="button">FP</button>
       </div>
+      <div class="ms-wrap" data-filter="fn" id="fnFilterWrap">
+        <button class="ms-btn" type="button">Function <span class="ms-cnt"></span> ▾</button>
+        <div class="ms-pop"></div>
+      </div>
     </div>
     <div class="outreach-meta">
       <span id="visibleCount" class="num"></span>
@@ -1533,7 +1616,7 @@ def generate(store_data: dict, stats: dict) -> None:
 
   <div class="cmd-bar">
     <div class="search-box">
-      <input id="q" type="search" placeholder="Search company, role, domain, city, or stipend…" autocomplete="off">
+      <input id="q" type="search" placeholder="Search company, role, function, city, or compensation…" autocomplete="off">
       <span class="kbd-hint">/</span>
     </div>
     <div class="filter-group" id="filterGroup">
@@ -1576,7 +1659,7 @@ def generate(store_data: dict, stats: dict) -> None:
             <th>Roles</th>
             <th>Domains</th>
             <th>City</th>
-            <th>Stipend / Benchmark</th>
+            <th>Compensation</th>
             <th>First Seen</th>
             <th>Links</th>
             <th>Outreach</th>
@@ -1598,7 +1681,7 @@ def generate(store_data: dict, stats: dict) -> None:
             <th>Domain</th>
             <th>Cycle</th>
             <th>City</th>
-            <th>Stipend / Benchmark</th>
+            <th>Compensation</th>
             <th>Posted</th>
             <th>Apply</th>
           </tr>
@@ -1610,18 +1693,37 @@ def generate(store_data: dict, stats: dict) -> None:
   </div>
 
   <footer>
-    <span>India MBA Career Desk · Updated every 6 hours · {escape(boards_total)} boards monitored ({escape(fetch_pct)} OK) · {new_today} new today</span>
-    <span>
+    <span>India MBA Career Desk · Strictly India-located SIP &amp; FP opportunities · <span id="footerRelUpdated">Updated {escape(updated)}</span></span>
+    <span style="display:flex;flex-wrap:wrap;align-items:center;gap:6px;">
       <a href="api/hiring_companies.json">Companies JSON</a> ·
       <a href="api/jobs.json">Jobs JSON</a> ·
       <a href="api/sip.json">SIP JSON</a> ·
       <a href="api/fp.json">FP JSON</a> ·
       <a href="feed.xml">RSS</a> ·
       <a href="https://github.com/{escape(repo)}" target="_blank" rel="noopener">GitHub</a> ·
-      <span>Hosted on Netlify</span>
+      <button class="footer-admin-btn" id="openAdminBtn" type="button" title="Admin refresh controls">⚙ Admin</button>
     </span>
   </footer>
 
+</div>
+
+<div class="modal-backdrop" id="adminModal" role="dialog" aria-modal="true" aria-labelledby="adminModalTitle">
+  <div class="admin-modal">
+    <div class="admin-modal-head">
+      <h3 id="adminModalTitle">⚙ Admin · Live Refresh</h3>
+      <button class="admin-close" id="adminCloseBtn" type="button" aria-label="Close modal">×</button>
+    </div>
+    <p>Enter a GitHub Fine-Grained PAT with <strong>Actions: Read &amp; write</strong> on <code>{escape(repo)}</code> to dispatch a live workflow refresh (~8–10 min). Stored only in your browser&rsquo;s <code>localStorage</code>.</p>
+    <input id="patInput" type="password" placeholder="github_pat_..." autocomplete="off">
+    <div class="admin-status" id="adminStatusText"></div>
+    <div class="pat-actions">
+      <a class="pat-link" href="https://github.com/{escape(repo)}/actions/workflows/update.yml" target="_blank" rel="noopener">Open Actions ↗</a>
+      <div style="display:flex;gap:6px;">
+        <button class="btn" id="patClearBtn" type="button" style="display:none">Clear PAT</button>
+        <button class="btn btn-primary" id="patRunBtn" type="button">↻ Trigger Refresh</button>
+      </div>
+    </div>
+  </div>
 </div>
 
 <script>
@@ -1629,7 +1731,10 @@ def generate(store_data: dict, stats: dict) -> None:
   var COMPANIES = {_safe_json(company_payload)};
   var ROLES = {_safe_json(roles_payload)};
   var REPO_SLUG = {_safe_json(repo)};
+  var UPDATED_ISO = {_safe_json(updated_iso)};
+  var UPDATED_FALLBACK = {_safe_json(updated)};
   var OPTIONS = {{
+    fn: {_safe_json(list(skills.MBA_FUNCTIONS))},
     domain: {_safe_json(domains)},
     city: {_safe_json(top_cities)},
     source: ['ATS Direct', 'Portal'],
@@ -1659,6 +1764,7 @@ def generate(store_data: dict, stats: dict) -> None:
     track: 'All',
     page: 1,
     q: '',
+    fn: [],
     domain: [],
     city: [],
     source: [],
@@ -1703,11 +1809,52 @@ def generate(store_data: dict, stats: dict) -> None:
     return '<span>' + esc(primary) + '</span>' + badge;
   }}
 
-  function renderPayCell(main, sub) {{
+  function renderPayCell(main, sub, isEst) {{
     if (!main && !sub) return '<span class="pay-sub">—</span>';
-    var out = '<div class="pay-main mono">' + esc(main || '—') + '</div>';
+    var estBadge = isEst ? ' <span class="badge badge-est" title="Benchmarked compensation estimate">Est.</span>' : '';
+    var out = '<div class="pay-main mono">' + esc(main || '—') + estBadge + '</div>';
     if (sub) out += '<div class="pay-sub mono">' + esc(sub) + '</div>';
     return out;
+  }}
+
+  function fnBadgeClass(fn) {{
+    var low = String(fn || '').toLowerCase();
+    if (low === 'product') return 'fn-product';
+    if (low === 'consulting') return 'fn-consulting';
+    if (low === 'finance') return 'fn-finance';
+    if (low === 'marketing') return 'fn-marketing';
+    if (low === 'operations') return 'fn-operations';
+    if (low === 'analytics') return 'fn-analytics';
+    return 'fn-general';
+  }}
+
+  function fnBadgeHtml(fn) {{
+    var label = fn || 'General Mgmt';
+    return '<span class="badge badge-fn ' + fnBadgeClass(label) + '">' + esc(label) + '</span>';
+  }}
+
+  function fmtRelativeTime(iso) {{
+    if (!iso) return UPDATED_FALLBACK;
+    var ms = new Date(iso).getTime();
+    if (!ms || isNaN(ms)) return UPDATED_FALLBACK;
+    var diffSec = Math.max(0, Math.floor((Date.now() - ms) / 1000));
+    if (diffSec < 60) return 'just now';
+    var diffMin = Math.floor(diffSec / 60);
+    if (diffMin < 60) return diffMin + 'm ago';
+    var diffHr = Math.floor(diffMin / 60);
+    if (diffHr < 48) return diffHr + 'h ago';
+    var diffDay = Math.floor(diffHr / 24);
+    return diffDay + 'd ago';
+  }}
+
+  function refreshTimestamps() {{
+    var rel = fmtRelativeTime(UPDATED_ISO);
+    var liveEl = document.getElementById('liveText');
+    if (liveEl) liveEl.textContent = 'Updated ' + rel;
+    var kpiEl = document.getElementById('kpiLastUpdated');
+    if (kpiEl) kpiEl.textContent = rel === 'just now' ? 'Just now' : rel;
+    var footEl = document.getElementById('footerRelUpdated');
+    if (footEl) footEl.textContent = 'Updated ' + rel;
   }}
 
   function buildFilterPopovers() {{
@@ -1740,10 +1887,11 @@ def generate(store_data: dict, stats: dict) -> None:
     if (state.q) {{
       chips.push({{ k: 'q', v: state.q, label: 'Search: "' + state.q + '"' }});
     }}
-    ['domain', 'city', 'source', 'cycle', 'status'].forEach(function (k) {{
+    ['fn', 'domain', 'city', 'source', 'cycle', 'status'].forEach(function (k) {{
       if (k === 'status' && state.tab !== 'companies') return;
+      var lblPrefix = k === 'fn' ? 'Function' : (k.charAt(0).toUpperCase() + k.slice(1));
       state[k].forEach(function (v) {{
-        chips.push({{ k: k, v: v, label: k.charAt(0).toUpperCase() + k.slice(1) + ': ' + v }});
+        chips.push({{ k: k, v: v, label: lblPrefix + ': ' + v }});
       }});
     }});
     if (!chips.length) {{
@@ -1777,15 +1925,22 @@ def generate(store_data: dict, stats: dict) -> None:
     return c.domains;
   }}
 
+  function companyFunctions(c) {{
+    if (state.track === 'SIP') return c.sip_functions || c.functions || ['General Mgmt'];
+    if (state.track === 'FP') return c.fp_functions || c.functions || ['General Mgmt'];
+    return c.functions || ['General Mgmt'];
+  }}
+
   function matchesCompany(c) {{
     if (!companyTracksMatch(c)) return false;
     if (state.source.length && state.source.indexOf(c.src_kind) === -1) return false;
+    if (!anyMatch(state.fn, companyFunctions(c))) return false;
     if (!anyMatch(state.domain, companyDomains(c))) return false;
     if (!anyMatch(state.city, c.city_tags)) return false;
     if (!anyMatch(state.cycle, c.cycles)) return false;
     if (state.status.length && state.status.indexOf(getStatus(c.key)) === -1) return false;
     if (state.q) {{
-      var hay = (c.company + ' ' + c.tracks + ' ' + c.top_roles + ' ' + c.source_type + ' ' + c.domains.join(' ') + ' ' + c.all_cities.join(' ') + ' ' + c.stipend).toLowerCase();
+      var hay = (c.company + ' ' + c.tracks + ' ' + c.top_roles + ' ' + c.source_type + ' ' + companyFunctions(c).join(' ') + ' ' + c.domains.join(' ') + ' ' + c.all_cities.join(' ') + ' ' + c.stipend).toLowerCase();
       if (hay.indexOf(state.q) === -1) return false;
     }}
     return true;
@@ -1794,11 +1949,12 @@ def generate(store_data: dict, stats: dict) -> None:
   function matchesRole(r) {{
     if (state.track !== 'All' && r.track !== state.track) return false;
     if (state.source.length && state.source.indexOf(r.src_kind) === -1) return false;
+    if (state.fn.length && state.fn.indexOf(r.fn) === -1) return false;
     if (state.domain.length && state.domain.indexOf(r.domain) === -1) return false;
     if (!anyMatch(state.city, r.city_tags)) return false;
     if (state.cycle.length && state.cycle.indexOf(r.cycle) === -1) return false;
     if (state.q) {{
-      var hay = (r.company + ' ' + r.track + ' ' + r.title + ' ' + r.domain + ' ' + r.location + ' ' + r.pay + ' ' + r.skills.join(' ') + ' ' + r.source_type).toLowerCase();
+      var hay = (r.company + ' ' + r.track + ' ' + r.title + ' ' + (r.fn || '') + ' ' + r.domain + ' ' + r.location + ' ' + r.pay + ' ' + r.skills.join(' ') + ' ' + r.source_type).toLowerCase();
       if (hay.indexOf(state.q) === -1) return false;
     }}
     return true;
@@ -1809,12 +1965,15 @@ def generate(store_data: dict, stats: dict) -> None:
     var trackCos = COMPANIES.filter(companyTracksMatch);
     var sipCnt = ROLES.filter(function (r) {{ return r.track === 'SIP'; }}).length;
     var fpCnt = ROLES.filter(function (r) {{ return r.track === 'FP'; }}).length;
-    var t1Cnt = trackCos.filter(function (c) {{ return c.src_kind === 'ATS Direct' && c.signal_tier === 1; }}).length;
+    var directCos = trackCos.filter(function (c) {{ return c.src_kind === 'ATS Direct'; }}).length;
     document.getElementById('kpiTotalRoles').textContent = trackRoles.length;
     document.getElementById('kpiSipRoles').textContent = state.track === 'FP' ? 0 : sipCnt;
     document.getElementById('kpiFpRoles').textContent = state.track === 'SIP' ? 0 : fpCnt;
     document.getElementById('kpiCompanies').textContent = trackCos.length;
-    document.getElementById('kpiTier1Direct').textContent = t1Cnt;
+    var tbEl = document.getElementById('kpiTrackBreakdown');
+    if (tbEl) tbEl.textContent = (state.track === 'FP' ? 0 : sipCnt) + ' SIP · ' + (state.track === 'SIP' ? 0 : fpCnt) + ' FP';
+    var directEl = document.getElementById('kpiDirectSub');
+    if (directEl) directEl.textContent = directCos + ' direct career sites';
     document.getElementById('tabCompaniesCnt').textContent = '(' + trackCos.length + ')';
     document.getElementById('tabRolesCnt').textContent = '(' + trackRoles.length + ')';
     var stackEl = document.getElementById('kpiLogoStack');
@@ -1902,6 +2061,10 @@ def generate(store_data: dict, stats: dict) -> None:
       var roleUrl = state.track === 'SIP' ? c.sip_url : (state.track === 'FP' ? c.fp_url : c.sample_url);
       var payM = state.track === 'SIP' ? c.sip_pay_main : (state.track === 'FP' ? c.fp_pay_main : c.pay_main);
       var payS = state.track === 'SIP' ? c.sip_pay_sub : (state.track === 'FP' ? c.fp_pay_sub : c.pay_sub);
+      var payEst = state.track === 'SIP' ? c.sip_pay_est : (state.track === 'FP' ? c.fp_pay_est : c.pay_est);
+      var fns = companyFunctions(c);
+      var fnPills = fns.slice(0, 2).map(fnBadgeHtml).join('');
+      if (fns.length > 2) fnPills += '<span class="badge badge-plus" title="' + esc(fns.join(', ')) + '">+' + (fns.length - 2) + '</span>';
       var roleLink = roleUrl ? '<a class="ext-icon" href="' + esc(roleUrl) + '" target="_blank" rel="noopener" title="Open career posting">↗</a>' : '';
       var hrLink = c.linkedin_hr_search_url ? '<a class="hr-btn" href="' + esc(c.linkedin_hr_search_url) + '" target="_blank" rel="noopener" title="Google X-Ray LinkedIn India HR search">Find HR ↗</a>' : '';
       var linksCell = '<div style="display:flex;align-items:center;gap:6px;">' + hrLink + roleLink + '</div>';
@@ -1917,12 +2080,12 @@ def generate(store_data: dict, stats: dict) -> None:
           '</div>' +
         '</div>';
       return '<tr' + rowCls + '>' +
-        '<td><div class="comp-cell">' + renderAvatar(c.mono, c.brand_domain, c.company, c.site_url) + '<div><div class="comp-name">' + esc(c.company) + '</div>' + trackBadgeHtml(c.tracks) + '</div></div></td>' +
+        '<td><div class="comp-cell">' + renderAvatar(c.mono, c.brand_domain, c.company, c.site_url) + '<div><div class="comp-name">' + esc(c.company) + '</div><div>' + trackBadgeHtml(c.tracks) + ' ' + fnPills + '</div></div></div></td>' +
         '<td><span class="badge ' + srcCls + '" title="' + esc(c.source_detail) + '">' + esc(c.source_type) + '</span></td>' +
         '<td class="num"><strong>' + roleCount + '</strong></td>' +
         '<td>' + domainHtml + '</td>' +
         '<td>' + renderCityCell(c.primary_city, c.all_cities) + '</td>' +
-        '<td>' + renderPayCell(payM, payS) + '</td>' +
+        '<td>' + renderPayCell(payM, payS, payEst) + '</td>' +
         '<td class="date-cell mono">' + esc(fmtDate(c.first_seen)) + '</td>' +
         '<td>' + linksCell + '</td>' +
         '<td>' + outreachHtml + '</td>' +
@@ -1952,11 +2115,11 @@ def generate(store_data: dict, stats: dict) -> None:
       var linkHtml = r.url ? '<a class="ext-icon" href="' + esc(r.url) + '" target="_blank" rel="noopener" title="Apply">↗</a>' : '—';
       return '<tr>' +
         '<td><div class="comp-cell">' + renderAvatar(r.mono, r.brand_domain, r.company, r.site_url) + '<div><div class="comp-name">' + esc(r.company) + '</div><span class="badge ' + srcCls + '">' + esc(r.source_type) + '</span></div></div></td>' +
-        '<td><strong>' + esc(r.title) + '</strong>' + trackBadgeHtml(r.track || 'SIP') + durHtml + (r.skills.length ? '<div class="comp-sub">' + esc(r.skills.join(' · ')) + '</div>' : '') + '</td>' +
+        '<td><strong>' + esc(r.title) + '</strong><div>' + trackBadgeHtml(r.track || 'SIP') + ' ' + fnBadgeHtml(r.fn) + durHtml + '</div>' + (r.skills.length ? '<div class="comp-sub">' + esc(r.skills.join(' · ')) + '</div>' : '') + '</td>' +
         '<td><span class="badge badge-domain">' + esc(r.domain) + '</span></td>' +
         '<td class="mono">' + esc(cyc) + '</td>' +
         '<td>' + renderCityCell(r.primary_city, r.all_cities) + '</td>' +
-        '<td>' + renderPayCell(r.pay_main, r.pay_sub) + '</td>' +
+        '<td>' + renderPayCell(r.pay_main, r.pay_sub, r.pay_est) + '</td>' +
         '<td class="date-cell mono">' + esc(fmtDate(r.posted)) + '</td>' +
         '<td>' + linkHtml + '</td>' +
       '</tr>';
@@ -1993,16 +2156,16 @@ def generate(store_data: dict, stats: dict) -> None:
     var suffix = state.track === 'All' ? '' : '-' + state.track.toLowerCase();
     if (state.tab === 'companies') {{
       var list = COMPANIES.filter(matchesCompany);
-      rows = [['Company', 'Tracks', 'SIP_Count', 'FP_Count', 'Signal_Tier', 'source_type', 'Source/ATS Detail', 'Active MBA Roles Count', 'Top_Roles', 'Domains', 'Cities', 'Stipend/Benchmark', 'Sample Role URL', 'Find_HR_URL', 'First Seen Date', 'Outreach Status']];
+      rows = [['Company', 'Tracks', 'Functions', 'SIP_Count', 'FP_Count', 'Signal_Tier', 'source_type', 'Source/ATS Detail', 'Active MBA Roles Count', 'Top_Roles', 'Domains', 'Cities', 'Compensation', 'Sample Role URL', 'Find_HR_URL', 'First Seen Date', 'Outreach Status']];
       list.forEach(function (c) {{
-        rows.push([c.company, c.tracks, c.sip_count, c.fp_count, c.signal_tier, c.source_type, c.source_detail, c.active_roles, c.top_roles, c.domains.join('; '), c.all_cities.join('; '), c.stipend, c.sample_url, c.linkedin_hr_search_url, c.first_seen, getStatus(c.key)]);
+        rows.push([c.company, c.tracks, companyFunctions(c).join('; '), c.sip_count, c.fp_count, c.signal_tier, c.source_type, c.source_detail, c.active_roles, c.top_roles, c.domains.join('; '), c.all_cities.join('; '), c.stipend, c.sample_url, c.linkedin_hr_search_url, c.first_seen, getStatus(c.key)]);
       }});
       filename = 'mba-career-hiring-companies' + suffix + '.csv';
     }} else {{
       var rlist = ROLES.filter(matchesRole);
-      rows = [['Company', 'Track', 'Source/ATS Type', 'Title', 'Duration', 'Domain', 'Cycle', 'Location', 'Stipend/Benchmark', 'CTC Min LPA', 'CTC Max LPA', 'Skills', 'Posted', 'URL']];
+      rows = [['Company', 'Track', 'Function', 'Source/ATS Type', 'Title', 'Duration', 'Domain', 'Cycle', 'Location', 'Compensation', 'CTC Min LPA', 'CTC Max LPA', 'Skills', 'Posted', 'URL']];
       rlist.forEach(function (r) {{
-        rows.push([r.company, r.track, r.source_type, r.title, r.duration, r.domain, r.cycle, r.location, r.pay, r.ctc_min_lpa == null ? '' : r.ctc_min_lpa, r.ctc_max_lpa == null ? '' : r.ctc_max_lpa, r.skills.join('; '), r.posted, r.url]);
+        rows.push([r.company, r.track, r.fn || 'General Mgmt', r.source_type, r.title, r.duration, r.domain, r.cycle, r.location, r.pay, r.ctc_min_lpa == null ? '' : r.ctc_min_lpa, r.ctc_max_lpa == null ? '' : r.ctc_max_lpa, r.skills.join('; '), r.posted, r.url]);
       }});
       filename = 'mba-career-roles' + suffix + '.csv';
     }}
@@ -2017,12 +2180,12 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
 
   function closeAllMenus() {{
-    document.querySelectorAll('.ms-pop.open, .menu-pop.open, .status-menu.open, .pat-pop.open').forEach(function (el) {{
+    document.querySelectorAll('.ms-pop.open, .menu-pop.open, .status-menu.open').forEach(function (el) {{
       el.classList.remove('open');
     }});
   }}
 
-  /* --- GitHub Actions Update Now (Option A: browser PAT in localStorage) --- */
+  /* --- Admin Live Refresh Modal (browser PAT in localStorage) --- */
   var PAT_KEY = 'mba_sip_gh_pat_v1';
   var pollTimer = null;
 
@@ -2037,8 +2200,12 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
 
   function setLiveStatus(html, isRunning) {{
-    document.getElementById('liveText').innerHTML = html;
-    document.getElementById('liveDot').className = 'live-dot' + (isRunning ? ' running' : '');
+    var liveEl = document.getElementById('liveText');
+    if (liveEl) liveEl.innerHTML = html;
+    var dotEl = document.getElementById('liveDot');
+    if (dotEl) dotEl.className = 'live-dot' + (isRunning ? ' running' : '');
+    var stEl = document.getElementById('adminStatusText');
+    if (stEl) stEl.innerHTML = html;
   }}
 
   function ghHeaders(pat) {{
@@ -2067,10 +2234,11 @@ def generate(store_data: dict, stats: dict) -> None:
           }}
           if (!run) return;
           var link = '<a href="' + esc(run.html_url) + '" target="_blank" rel="noopener">View run ↗</a>';
+          var runBtn = document.getElementById('patRunBtn');
           if (run.status === 'completed') {{
             clearInterval(pollTimer);
             pollTimer = null;
-            document.getElementById('updateNowBtn').disabled = false;
+            if (runBtn) runBtn.disabled = false;
             if (run.conclusion === 'success') {{
               setLiveStatus('Refresh complete · Netlify updating · <a href="javascript:location.reload()">Reload ↻</a>', false);
             }} else {{
@@ -2088,8 +2256,8 @@ def generate(store_data: dict, stats: dict) -> None:
   }}
 
   function triggerUpdate(pat) {{
-    var btn = document.getElementById('updateNowBtn');
-    btn.disabled = true;
+    var btn = document.getElementById('patRunBtn');
+    if (btn) btn.disabled = true;
     setLiveStatus('Dispatching workflow…', true);
     var runsUrl = 'https://api.github.com/repos/' + REPO_SLUG + '/actions/workflows/update.yml/runs?branch=main&per_page=1';
     var dispatchUrl = 'https://api.github.com/repos/' + REPO_SLUG + '/actions/workflows/update.yml/dispatches';
@@ -2108,55 +2276,85 @@ def generate(store_data: dict, stats: dict) -> None:
             setLiveStatus('Queued on GitHub Actions…', true);
             pollRun(pat, prevId, dispatchedMs);
           }} else if (resp.status === 401 || resp.status === 403) {{
-            btn.disabled = false;
+            if (btn) btn.disabled = false;
             setPat('');
-            setLiveStatus('Token rejected (' + resp.status + ') — click Update Now to re-enter PAT', false);
+            setLiveStatus('Token rejected (' + resp.status + ') — please re-enter PAT', false);
           }} else {{
-            btn.disabled = false;
+            if (btn) btn.disabled = false;
             setLiveStatus('Dispatch failed (HTTP ' + resp.status + ')', false);
           }}
         }});
       }})
       .catch(function () {{
-        btn.disabled = false;
+        if (btn) btn.disabled = false;
         setLiveStatus('Network error triggering workflow', false);
       }});
   }}
 
-  document.getElementById('updateNowBtn').addEventListener('click', function (e) {{
-    e.stopPropagation();
+  function openAdminModal() {{
+    closeAllMenus();
+    var modal = document.getElementById('adminModal');
+    if (!modal) return;
     var pat = getPat();
-    if (pat && !e.shiftKey) {{
-      closeAllMenus();
-      triggerUpdate(pat);
-      return;
+    var inp = document.getElementById('patInput');
+    var clr = document.getElementById('patClearBtn');
+    if (inp) inp.value = pat;
+    if (clr) clr.style.display = pat ? '' : 'none';
+    modal.classList.add('open');
+    if (inp) inp.focus();
+  }}
+
+  function closeAdminModal() {{
+    var modal = document.getElementById('adminModal');
+    if (modal) modal.classList.remove('open');
+  }}
+
+  (function initAdminControls() {{
+    var isAdminParam = false;
+    try {{
+      isAdminParam = new URLSearchParams(window.location.search).get('admin') === '1';
+    }} catch (e) {{ isAdminParam = false; }}
+    var hdrBtn = document.getElementById('adminHeaderBtn');
+    if (hdrBtn) {{
+      if (isAdminParam) hdrBtn.style.display = '';
+      hdrBtn.addEventListener('click', openAdminModal);
     }}
-    var pop = document.getElementById('patPop');
-    var wasOpen = pop.classList.contains('open');
-    closeAllMenus();
-    if (!wasOpen) {{
-      document.getElementById('patInput').value = pat;
-      document.getElementById('patClearBtn').style.display = pat ? '' : 'none';
-      pop.classList.add('open');
-      document.getElementById('patInput').focus();
+    var footBtn = document.getElementById('openAdminBtn');
+    if (footBtn) footBtn.addEventListener('click', openAdminModal);
+    var closeBtn = document.getElementById('adminCloseBtn');
+    if (closeBtn) closeBtn.addEventListener('click', closeAdminModal);
+    var modal = document.getElementById('adminModal');
+    if (modal) {{
+      modal.addEventListener('click', function (e) {{
+        if (e.target === modal) closeAdminModal();
+      }});
     }}
-  }});
-  document.getElementById('patPop').addEventListener('click', function (e) {{
-    e.stopPropagation();
-  }});
-  document.getElementById('patRunBtn').addEventListener('click', function () {{
-    var val = document.getElementById('patInput').value.trim();
-    if (!val) return;
-    setPat(val);
-    closeAllMenus();
-    triggerUpdate(val);
-  }});
-  document.getElementById('patClearBtn').addEventListener('click', function () {{
-    setPat('');
-    document.getElementById('patInput').value = '';
-    document.getElementById('patClearBtn').style.display = 'none';
-    closeAllMenus();
-  }});
+    var runBtn = document.getElementById('patRunBtn');
+    if (runBtn) {{
+      runBtn.addEventListener('click', function () {{
+        var inp = document.getElementById('patInput');
+        var val = (inp ? inp.value : '').trim() || getPat();
+        if (!val) {{
+          setLiveStatus('Please enter a GitHub PAT first.', false);
+          return;
+        }}
+        setPat(val);
+        var clr = document.getElementById('patClearBtn');
+        if (clr) clr.style.display = '';
+        triggerUpdate(val);
+      }});
+    }}
+    var clearBtn = document.getElementById('patClearBtn');
+    if (clearBtn) {{
+      clearBtn.addEventListener('click', function () {{
+        setPat('');
+        var inp = document.getElementById('patInput');
+        if (inp) inp.value = '';
+        clearBtn.style.display = 'none';
+        setLiveStatus('Saved PAT cleared.', false);
+      }});
+    }}
+  }})();
 
   function syncSearch(val, srcId) {{
     state.q = val.trim().toLowerCase();
@@ -2226,35 +2424,40 @@ def generate(store_data: dict, stats: dict) -> None:
     render();
   }});
 
-  document.getElementById('filterGroup').addEventListener('click', function (e) {{
-    var btn = e.target.closest('.ms-btn');
-    if (btn) {{
-      e.stopPropagation();
-      var pop = btn.parentElement.querySelector('.ms-pop');
-      var wasOpen = pop.classList.contains('open');
-      closeAllMenus();
-      if (!wasOpen) pop.classList.add('open');
-      return;
-    }}
-    if (e.target.closest('.ms-pop')) e.stopPropagation();
-  }});
-
-  document.getElementById('filterGroup').addEventListener('change', function (e) {{
-    var cb = e.target;
-    if (!cb || cb.type !== 'checkbox') return;
-    var k = cb.dataset.k;
-    var v = cb.value;
-    var arr = state[k];
-    var idx = arr.indexOf(v);
-    if (cb.checked && idx === -1) arr.push(v);
-    else if (!cb.checked && idx !== -1) arr.splice(idx, 1);
-    state.page = 1;
-    render();
+  ['fnFilterWrap', 'filterGroup'].forEach(function (cid) {{
+    var el = document.getElementById(cid);
+    if (!el) return;
+    el.addEventListener('click', function (e) {{
+      var btn = e.target.closest('.ms-btn');
+      if (btn) {{
+        e.stopPropagation();
+        var pop = btn.parentElement.querySelector('.ms-pop');
+        var wasOpen = pop.classList.contains('open');
+        closeAllMenus();
+        if (!wasOpen) pop.classList.add('open');
+        return;
+      }}
+      if (e.target.closest('.ms-pop')) e.stopPropagation();
+    }});
+    el.addEventListener('change', function (e) {{
+      var cb = e.target;
+      if (!cb || cb.type !== 'checkbox') return;
+      var k = cb.dataset.k;
+      var v = cb.value;
+      var arr = state[k];
+      if (!arr) return;
+      var idx = arr.indexOf(v);
+      if (cb.checked && idx === -1) arr.push(v);
+      else if (!cb.checked && idx !== -1) arr.splice(idx, 1);
+      state.page = 1;
+      render();
+    }});
   }});
 
   document.getElementById('activeChips').addEventListener('click', function (e) {{
     if (e.target.id === 'clearAllBtn') {{
       state.q = '';
+      state.fn = [];
       state.domain = [];
       state.city = [];
       state.source = [];
@@ -2312,12 +2515,14 @@ def generate(store_data: dict, stats: dict) -> None:
       if (target) target.focus();
     }} else if (e.key === 'Escape') {{
       closeAllMenus();
+      closeAdminModal();
       if (document.activeElement && (document.activeElement.id === 'q' || document.activeElement.id === 'topQ')) {{
         document.activeElement.blur();
       }}
     }}
   }});
 
+  refreshTimestamps();
   render();
 
   /* --- Seasonal Snowfall Overlay (Dec 21 – Jan 1, local visitor date) --- */
@@ -2332,6 +2537,7 @@ def generate(store_data: dict, stats: dict) -> None:
     var toggleBtn = document.getElementById('snowToggle');
     if (!canvas || !toggleBtn || !canvas.getContext) return;
     var ctx = canvas.getContext('2d');
+    if (!ctx) return;
     var SNOW_KEY = 'mba_career_snow_v1';
     var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 

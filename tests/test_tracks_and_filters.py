@@ -124,6 +124,27 @@ def test_pay_guard_and_sanitize_store() -> None:
     assert sample["j4"]["is_open"] is False
 
 
+def test_classify_function_and_dashboard_pay() -> None:
+    from intern_engine import dashboard
+
+    assert skills.classify_function("Associate Product Manager", "") == "Product"
+    assert skills.classify_function("Management Consultant - Strategy", "") == "Consulting"
+    assert skills.classify_function("Investment Banking Analyst", "") == "Finance"
+    assert skills.classify_function("Assistant Brand Manager", "") == "Marketing"
+    assert skills.classify_function("Product Marketing Intern", "") == "Marketing"
+    assert skills.classify_function("Supply Chain Operations Trainee", "") == "Operations"
+    assert skills.classify_function("Business Analyst", "") == "Analytics"
+    assert skills.classify_function("Management Trainee", "") == "General Mgmt"
+    assert skills.classify_function("HRBP Intern", "") == "General Mgmt"
+    assert skills.classify_function("Management Trainee", "Work closely on financial modeling and treasury") == "Finance"
+
+    main, sub, is_est = dashboard._split_pay_meta("~₹1.0L–1.5L/mo (CTC 28–40 LPA)")
+    assert main == "₹1.0L–1.5L/mo" and sub == "CTC 28–40 LPA" and is_est is True
+
+    main2, sub2, is_est2 = dashboard._split_pay_meta("₹80k/mo", is_est_hint=False)
+    assert main2 == "₹80k/mo" and sub2 == "" and is_est2 is False
+
+
 if __name__ == "__main__":
     test_classify_track_sip_and_fp()
     test_reject_senior_noise_ca_swe()
@@ -131,4 +152,5 @@ if __name__ == "__main__":
     test_pipeline_keep_matching_and_dedup()
     test_find_hr_url()
     test_pay_guard_and_sanitize_store()
+    test_classify_function_and_dashboard_pay()
     print("All unit tests passed!")

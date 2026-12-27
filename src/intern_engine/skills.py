@@ -336,3 +336,109 @@ def extract_batch(text: str | None) -> str | None:
     if m:
         return m.group(1)
     return None
+
+
+MBA_FUNCTIONS: tuple[str, ...] = (
+    "Product",
+    "Consulting",
+    "Finance",
+    "Marketing",
+    "Operations",
+    "Analytics",
+    "General Mgmt",
+)
+
+_FN_PRODUCT_MARKETING_RE = re.compile(r"\bproduct\s+marketing\b", re.I)
+_FN_HR_RE = re.compile(
+    r"\b(human\s+resources|hrbp|talent\s+acquisition|people\s+operations|"
+    r"employee\s+relations|learning\s*(?:&|and)\s*development|industrial\s+relations|"
+    r"recruitment|recruiting)\b|\bhr\b",
+    re.I,
+)
+_FN_RULES: tuple[tuple[str, re.Pattern[str]], ...] = (
+    (
+        "Consulting",
+        re.compile(
+            r"\b(consultant|consulting|advisory|corporate\s+strategy|business\s+strategy|"
+            r"strategy\s+(?:intern|analyst|associate|manager|lead)|transformation|"
+            r"management\s+consulting)\b",
+            re.I,
+        ),
+    ),
+    (
+        "Finance",
+        re.compile(
+            r"\b(finance|financial|investment\s+banking|private\s+equity|venture\s+capital|"
+            r"equity\s+research|wealth\s+management|asset\s+management|portfolio|"
+            r"fp&a|treasury|credit|underwriting|valuation|m&a|mergers|audit|tax|"
+            r"actuarial|capital\s+markets|investor\s+relations|fintech|banking)\b",
+            re.I,
+        ),
+    ),
+    (
+        "Product",
+        re.compile(
+            r"\b(product\s+(?:manager|management|owner|analyst|associate|intern|lead|strategy)|"
+            r"apm|associate\s+product)\b",
+            re.I,
+        ),
+    ),
+    (
+        "Analytics",
+        re.compile(
+            r"\b(analytics|data\s+scien\w*|data\s+analyst|business\s+analyst|"
+            r"business\s+intelligence|decision\s+scien\w*|insights?\s+analyst|"
+            r"quant\w*|econometric\w*|statistical\s+analyst)\b|\bbi\b",
+            re.I,
+        ),
+    ),
+    (
+        "Marketing",
+        re.compile(
+            r"\b(marketing|brand|category\s+(?:manager|executive|intern|lead)|"
+            r"merchandising|growth|sales|business\s+development|"
+            r"account\s+(?:manager|executive)|key\s+account|gtm|go-to-market|"
+            r"customer\s+success|partnerships|e-?commerce|pricing|crm|"
+            r"communications|public\s+relations|demand\s+generation)\b",
+            re.I,
+        ),
+    ),
+    (
+        "Operations",
+        re.compile(
+            r"\b(operations|supply\s+chain|logistics|procurement|sourcing|vendor|"
+            r"inventory|warehouse|fulfil?lment|manufacturing|production|"
+            r"demand\s+planning|s&op|process\s+(?:excellence|improvement)|six\s+sigma|"
+            r"program\s+manager)\b",
+            re.I,
+        ),
+    ),
+)
+
+
+def _match_function(text: str) -> str | None:
+    if not text:
+        return None
+    if _FN_PRODUCT_MARKETING_RE.search(text):
+        return "Marketing"
+    if _FN_HR_RE.search(text):
+        return "General Mgmt"
+    for label, pattern in _FN_RULES:
+        if pattern.search(text):
+            return label
+    return None
+
+
+def classify_function(title: str | None, description: str | None = "") -> str:
+    """Tag an MBA role into one of 7 core functions."""
+    t = (title or "").strip()
+    if t:
+        matched = _match_function(t)
+        if matched:
+            return matched
+    d = (description or "").strip()[:1500]
+    if d:
+        matched = _match_function(d)
+        if matched:
+            return matched
+    return "General Mgmt"
