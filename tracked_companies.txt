@@ -34,6 +34,7 @@ amadeus
 amazon
 amd
 amdocs
+american chase
 american express
 american-airlines
 american-express
@@ -42,6 +43,8 @@ analytics-quotient
 ancestry
 andela
 anduril
+angel one
+angelone
 anthropic
 anyscale
 aon
@@ -72,6 +75,7 @@ auriga
 aurora
 autodesk
 avalara
+avendus
 avito
 axis bank
 axis-bank
@@ -80,6 +84,7 @@ baidu
 bank of america
 bankofamerica-in
 barclays
+battery smart
 bcg
 bdo
 bending-spoons
@@ -145,6 +150,7 @@ clarity
 clear
 cleartrip
 clevertap
+clickpost
 cloudera
 cloudflare
 clutter
@@ -245,6 +251,7 @@ faire
 fallible
 fampay
 fanatics
+farmart
 fast
 fastenal
 fastenal india
@@ -291,8 +298,10 @@ glassdoor
 globalfoundries
 globallogic
 glovo
+gocomet
 godaddy
 gojek
+gokwik
 goldman sachs
 goldman-sachs
 google
@@ -311,6 +320,7 @@ gsn-games
 guidepoint
 guidewire
 gusto
+haber
 harness
 hashedin
 hbo
@@ -452,6 +462,7 @@ mphasis
 msci
 multiplier
 murex
+myhq
 mykaarma
 myntra
 nableit consultancy
@@ -531,6 +542,7 @@ philips
 phonepe
 pickrr
 pinterest
+piramal
 plaid
 playsimple
 pocket fm
@@ -569,6 +581,7 @@ rakuten
 rally-health
 ramp-2
 rapidfort
+rapido
 razorpay
 rbc
 redbus
@@ -740,6 +753,7 @@ virtusa
 visa
 vk
 vmware
+vyaparapp
 wabtec
 walmart
 walmart-labs
@@ -761,6 +775,7 @@ wish
 wissen
 wix
 workday
+workindia
 works-applications
 worldquant
 woven-by-toyota
