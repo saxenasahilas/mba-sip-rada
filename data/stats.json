@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T03:43:00Z",
-  "duration_seconds": 220.5,
-  "companies_total": 6214,
+  "generated_at": "2026-12-28T15:02:27Z",
+  "duration_seconds": 253.8,
+  "companies_total": 6238,
   "companies_by_source": {
-    "greenhouse": 1367,
+    "greenhouse": 1368,
     "lever": 513,
     "smartrecruiters": 907,
     "workable": 269,
@@ -12,9 +12,9 @@
     "workday": 1751,
     "oracle": 161,
     "rippling": 114,
-    "darwinbox": 13,
+    "darwinbox": 14,
     "amazon": 1,
-    "keka": 10,
+    "keka": 32,
     "bloomberg": 1,
     "bytedance": 1,
     "breezy": 11,
@@ -29,66 +29,72 @@
     "unstop": 20,
     "wellfound": 3
   },
-  "quarantined": 373,
-  "fetched_ok": 5810,
-  "fetch_errors": 31,
+  "quarantined": 297,
+  "fetched_ok": 5832,
+  "fetch_errors": 109,
   "errors_by_source": {
-    "ashby": 1,
-    "darwinbox": 12,
-    "linkedin": 17,
-    "workday": 1
+    "lever": 7,
+    "greenhouse": 21,
+    "darwinbox": 11,
+    "ashby": 12,
+    "rippling": 1,
+    "indeed": 14,
+    "instahyre": 1,
+    "linkedin": 21,
+    "naukri": 18,
+    "wellfound": 3
   },
-  "fetch_success_rate": 0.995,
-  "roles_matched": 92,
+  "fetch_success_rate": 0.982,
+  "roles_matched": 100,
   "roles_by_track": {
-    "FP": 59,
-    "SIP": 33
+    "FP": 64,
+    "SIP": 36
   },
-  "roles_cycle_inferred": 33,
+  "roles_cycle_inferred": 36,
   "dropped_no_year_in_title": 0,
   "dropped_offcycle_by_text": 0,
   "roles_by_source": {
     "amazon": 1,
+    "oracle": 2,
     "lever": 9,
     "greenhouse": 8,
     "ashby": 4,
-    "keka": 3,
-    "smartrecruiters": 7,
-    "workday": 9,
-    "oracle": 1,
+    "keka": 11,
+    "smartrecruiters": 8,
+    "workday": 8,
     "rippling": 1,
-    "unstop": 49
+    "unstop": 48
   },
   "roles_by_cycle": {
-    "Full-Time (2027)": 59,
-    "Summer 2027": 33
+    "Full-Time (2027)": 64,
+    "Summer 2027": 36
   },
   "roles_by_category": {
-    "Operations & Supply Chain": 5,
+    "Operations & Supply Chain": 6,
+    "Finance & Markets": 15,
     "HR & People": 11,
-    "Business Analytics": 12,
+    "Business Analytics": 14,
     "Sales & Growth": 6,
-    "Consulting & Strategy": 6,
+    "Consulting & Strategy": 9,
     "Product Management": 18,
     "Marketing & Brand": 11,
-    "Finance & Markets": 13,
     "General Management": 10
   },
   "roles_by_region": {
-    "India": 92
+    "India": 100
   },
-  "posted_date_coverage": 0.832,
-  "enriched_this_run": 14,
+  "posted_date_coverage": 0.843,
+  "enriched_this_run": 22,
   "enrichment_detail_fetches": 12,
   "purged_this_run": 0,
   "dates_repaired": 0,
   "links_checked": 60,
   "removed_dead_links": 0,
-  "new_this_run": 1,
-  "open_total": 304,
+  "new_this_run": 11,
+  "open_total": 312,
   "detection_latency": {
     "median_minutes": 4126.5,
-    "sample_size": 61,
+    "sample_size": 64,
     "window_days": 7
   }
 }
