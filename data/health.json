@@ -15,8 +15,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/6sense?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:abaka": {
-    "consecutive_failures": 11,
-    "last_attempt_at": "2026-12-24T22:29:44Z",
+    "consecutive_failures": 12,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/abaka?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:accelya": {
@@ -580,58 +580,63 @@
     "last_error": "ModuleNotFoundError: No module named 'patchright'"
   },
   "darwinbox:airtel": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for airtel.darwinbox.in"
   },
   "darwinbox:angelone": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for angelone.darwinbox.in"
   },
   "darwinbox:avendus": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for avendus.darwinbox.in"
   },
   "darwinbox:batterysmart": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for batterysmart.darwinbox.in"
   },
   "darwinbox:bigbasket": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for bigbasket.darwinbox.in"
   },
   "darwinbox:cars24": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for cars24.darwinbox.in"
   },
+  "darwinbox:curefit": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
+    "last_error": "RuntimeError: Darwinbox HTTP 403 for curefit.darwinbox.in"
+  },
   "darwinbox:delhivery": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for delhivery.darwinbox.in"
   },
   "darwinbox:licious": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for licious.darwinbox.in"
   },
   "darwinbox:piramal": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for piramal.darwinbox.in"
   },
-  "darwinbox:titan": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
-    "last_error": "RuntimeError: Darwinbox HTTP 403 for titan.darwinbox.in"
+  "darwinbox:rapido": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
+    "last_error": "RuntimeError: Darwinbox HTTP 403 for rapido.darwinbox.in"
   },
   "darwinbox:zepto": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for zepto.darwinbox.in"
   },
   "greenhouse:10xgenomics": {
@@ -1795,8 +1800,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/zushealth?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "linkedin:assistant+brand+manager": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:associate+consultant+mba": {
@@ -1805,48 +1810,48 @@
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:associate+product+manager": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:business+analyst+intern": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:business+analyst+mba": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:business+development+intern": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:consulting+intern": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:finance+intern": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:financial+analyst+mba": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:hr+management+trainee": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:human+resources+intern": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:management+trainee": {
@@ -1855,8 +1860,8 @@
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:management+trainee+mba": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:marketing+intern": {
@@ -1865,23 +1870,23 @@
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:mba+fresher": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:mba+intern": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:mba+leadership+program": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:mba+summer+intern": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:product+manager+intern": {
@@ -1890,13 +1895,13 @@
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:strategy+intern": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "linkedin:supply+chain+intern": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "RuntimeError: LinkedIn rate limited or returned 0 jobs on page 1"
   },
   "naukri:assistant-brand-manager": {
@@ -1989,11 +1994,6 @@
     "last_attempt_at": "2026-12-27T12:19:39Z",
     "last_error": "RuntimeError: Naukri rate limited or returned 0 jobs on page 1"
   },
-  "oracle:jpmc.fa.oraclecloud.com": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
-    "last_error": "HTTPStatusError: Redirect response '302 Moved Temporarily' for url 'https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.seconda"
-  },
   "recruitee:1x": {
     "consecutive_failures": 48,
     "last_attempt_at": "2026-12-26T20:46:29Z",
@@ -2034,31 +2034,6 @@
     "last_attempt_at": "2026-12-26T20:46:29Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.rippling.com/platform/api/ats/v1/board/sennos/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
   },
-  "smartrecruiters:BoschGroup": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
-    "last_error": "TimeoutError: >30s"
-  },
-  "smartrecruiters:TexasWaterDevelopmentBoardTWDB": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
-    "last_error": "TimeoutError: >30s"
-  },
-  "smartrecruiters:texas-instruments-engineering": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
-    "last_error": "TimeoutError: >30s"
-  },
-  "smartrecruiters:texasinstruments": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
-    "last_error": "TimeoutError: >30s"
-  },
-  "smartrecruiters:thales": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
-    "last_error": "TimeoutError: >30s"
-  },
   "uber:uber": {
     "consecutive_failures": 22,
     "last_attempt_at": "2026-12-26T20:46:29Z",
@@ -2079,9 +2054,9 @@
     "last_attempt_at": "2026-12-27T12:19:39Z",
     "last_error": "RuntimeError: Wellfound rate limited or returned 0 jobs"
   },
-  "workday:oumedicine": {
+  "workday:oregon": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-27T21:43:55Z",
+    "last_attempt_at": "2026-12-28T03:43:00Z",
     "last_error": "TimeoutError: >30s"
   }
 }
