@@ -19,19 +19,19 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/SIP%20Roles-190-124534?style=for-the-badge" alt="SIP Roles" />
-    <img src="https://img.shields.io/badge/FP%20Roles-125-1d4ed8?style=for-the-badge" alt="FP Roles" />
+    <img src="https://img.shields.io/badge/SIP%20Roles-192-124534?style=for-the-badge" alt="SIP Roles" />
+    <img src="https://img.shields.io/badge/FP%20Roles-132-1d4ed8?style=for-the-badge" alt="FP Roles" />
     <img src="https://img.shields.io/badge/Companies-6254-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 29, 2026 at 14:12 UTC</em></p>
+  <p><em>Last updated: Dec 29, 2026 at 22:58 UTC</em></p>
 </div>
 
 ---
 
 ## Summer Internships (SIP)
 
-### Summer 2027 (India) <kbd>182 open</kbd>
+### Summer 2027 (India) <kbd>184 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -40,7 +40,7 @@
 | | <sub>`Market Research`</sub> ||||||
 | **Paytm** | Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) <sup>~</sup> | `HR & People` · _ATS Direct_ | M.Tech/MS | Bengaluru, Karnataka | Dec 16, 2026 | [Apply ↗](https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02) |
 | | <sub>`Excel` `HR Analytics` `LLMs`</sub> ||||||
-| **Rubrik** | Product Management Intern <sup>~</sup> 🆕 | `Product Management` · _ATS Direct_ | MBA/PGDM | Bangalore | Dec 24, 2026 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024) |
+| **Rubrik** | Product Management Intern <sup>~</sup> | `Product Management` · _ATS Direct_ | MBA/PGDM | Bangalore | Dec 24, 2026 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024) |
 | | <sub>`GTM Strategy`</sub> ||||||
 | **Atlys** | Growth Intern <sup>~</sup> | `Sales & Growth` · _ATS Direct_ | B.Tech/BS | India | Dec 02, 2026 | [Apply ↗](https://jobs.ashbyhq.com/atlys/a9ce762e-1c68-4350-bd74-f3a3f536501d) |
 | **GoKwik** | Intern - Performance Marketing <sup>~</sup> | `Marketing & Brand` · _ATS Direct_ | **₹20k–25k/mo**<br>B.Tech/BS<br>0 - 1 Year | Gurugram, HR, India | Dec 21, 2026 | [Apply ↗](https://gokwik.keka.com/careers/jobdetails/174490) |
@@ -53,7 +53,6 @@
 | | <sub>`HR Analytics`</sub> ||||||
 | **Qad** | Apprentice - Finance Shared Services <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | M.Tech/MS<br>0-1 Yr | Mumbai, MH, India | Nov 17, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/qadinc/744000161996879) |
 | | <sub>`Excel` `Six Sigma`</sub> ||||||
-| **Assurant** | Internship for Global Sourcing Analytics <sup>~</sup> 🆕 | `Operations & Supply Chain` · _ATS Direct_ | — | India Virtual | Dec 29, 2026 | [Apply ↗](https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/India-Virtual/Internship-for-Global-Sourcing-Analytics_R-116547) |
 | **myHQ** | HR Intern <sup>~</sup> 🆕 | `HR & People` · _ATS Direct_ | B.Tech/BS<br>0-1 years | Gurugram, HR, India | Dec 28, 2026 | [Apply ↗](https://myhq.keka.com/careers/jobdetails/102055) |
 | | <sub>`talent  acquisition` `hr operations`</sub> ||||||
 | **Ixigo** | Product Analyst - Intern <sup>~</sup> 🆕 | `Business Analytics` · _ATS Direct_ | B.Tech/BS<br>2+ Yrs | Gurugram, HARYANA, India | Dec 28, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/ixigo/744000169097389) |
@@ -65,13 +64,15 @@
 | | <sub>`Excel`</sub> ||||||
 | **Vecmocon** | Program Management Intern <sup>~</sup> 🆕 | `Operations & Supply Chain` · _ATS Direct_ | **₹15k–25k/mo**<br>MBA/PGDM<br>0-1 | Noida, UP, India | Dec 18, 2026 | [Apply ↗](https://vecmocon.keka.com/careers/jobdetails/174737) |
 | | <sub>`BMS` `Project Managment` `Google Workspace` `Jira`</sub> ||||||
-| **Valeo** | HR Intern <sup>~</sup> | `HR & People` · _ATS Direct_ | — | Chennai | Dec 14, 2026 | [Apply ↗](https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283) |
 | **PUMA** | Intern Sports Marketing <sup>~</sup> | `Marketing & Brand` · _ATS Direct_ | B.Tech/BS | Local Office Bangalore | Dec 14, 2026 | [Apply ↗](https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Sports-Marketing_R44840) |
 | | <sub>`Excel` `SQL` `Power BI` `Tableau`</sub> ||||||
 | **Fynd** | Retail Tech Transformation Intern <sup>~</sup> 🆕 | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS<br>0 - 2 | Mumbai, MH, India | Dec 09, 2026 | [Apply ↗](https://fynd.keka.com/careers/jobdetails/149599) |
 | | <sub>`Excel`</sub> ||||||
 | **Span** | Intern - Finance <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | MBA/PGDM | Bengaluru | Dec 08, 2026 | [Apply ↗](https://jobs.ashbyhq.com/span/74c2553f-e6c1-4f6d-a6f0-6e4ccf703739) |
 | | <sub>`Excel`</sub> ||||||
+| **Schweitzer Engineering Laboratories** | Finance Intern <sup>~</sup> | `Finance & Markets` · _ATS Direct_ | — | India - Bengaluru | Nov 11, 2026 | [Apply ↗](https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598) |
+| | <sub>`Excel`</sub> ||||||
+| **Jade Global** | HR Intern <sup>~</sup> 🆕 | `HR & People` · _ATS Direct_ | — | Bengaluru, Karnataka | — | [Apply ↗](https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Bengaluru-Karnataka/HR-Intern_R-105369) |
 | **EY** | Summer intern - Business Consulting Risk - FS - CNS - RISK - FSRM - Mumbai <sup>~</sup> | `Consulting & Strategy` · _Portal_ | — | Mumbai, Maharashtra, India | Dec 16, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4502176583/) |
 | **EY** | Summer intern - Business Consulting Risk - TMT - CNS - RISK - PROCESS & CONTROLS - Mumbai <sup>~</sup> | `Consulting & Strategy` · _Portal_ | — | Mumbai, Maharashtra, India | Dec 16, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4502176586/) |
 | **Cushman & Wakefield** | EIC Intern - Strategic Consulting <sup>~</sup> | `Consulting & Strategy` · _Portal_ | — | Gurugram, Haryana, India | Nov 17, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4475586064/) |
@@ -225,6 +226,8 @@
 | **Emversity** | Finance Internship <sup>~</sup> `6-Mo / Immediate` | `Finance & Markets` · _Portal_ | **₹30,000/monthly**<br>MBA/PGDM | Bangalore | — | [Apply ↗](https://unstop.com/internships/finance-internship-emversity-1748648) |
 | | <sub>`Excel`</sub> ||||||
 | **Andromeda Sales & Distribution Pvt Ltd** | Finance Internship <sup>~</sup> | `Finance & Markets` · _Portal_ | **₹25,000/monthly**<br>B.Tech/BS | Mumbai | — | [Apply ↗](https://unstop.com/internships/finance-internship-andromeda-sales-distribution-pvt-ltd-1844855) |
+| **Airkrit India Pvt. Ltd.** | Human Resources Internship <sup>~</sup> | `HR & People` · _Portal_ | **₹25,000/monthly**<br>M.Tech/MS<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378) |
+| | <sub>`Excel` `HR Analytics`</sub> ||||||
 | **Native Tech Hub Software Solutions Private Limited** | Human Resources Internship <sup>~</sup> | `HR & People` · _Portal_ | **₹50,000/monthly**<br>B.Tech/BS | Guntakal Junction, Hyderabad | — | [Apply ↗](https://unstop.com/internships/human-resources-internship-native-tech-hub-software-solutions-private-limited-1891857) |
 | **Olcademy** | Business Analytics Internship <sup>~</sup> | `Business Analytics` · _Portal_ | B.Tech/BS | India | — | [Apply ↗](https://unstop.com/internships/business-analytics-internship-olcademy-241302) |
 | | <sub>`Six Sigma`</sub> ||||||
@@ -235,6 +238,8 @@
 | **Finance Matter LLP** | Finance Internship <sup>~</sup> | `Finance & Markets` · _Portal_ | **₹25,000/monthly** | Delhi | — | [Apply ↗](https://unstop.com/internships/finance-internship-finance-matter-llp-1715497) |
 | | <sub>`Excel`</sub> ||||||
 | **Northstar Academy** | Finance & Tax Internship <sup>~</sup> | `Finance & Markets` · _Portal_ | **₹25,000/monthly**<br>MBA/PGDM | Ahmedabad, Hyderabad, Mumbai | — | [Apply ↗](https://unstop.com/internships/finance-tax-internship-northstar-academy-1808717) |
+| **Arnifi India Technologies Private Limited** | General Management Internship <sup>~</sup> | `General Management` · _Portal_ | **₹25,000/monthly** | Bangalore | — | [Apply ↗](https://unstop.com/internships/general-management-internship-arnifi-india-technologies-private-limited-1769810) |
+| | <sub>`Excel`</sub> ||||||
 | **KrisAtWork** | Product Management Internship <sup>~</sup> | `Product Management` · _Portal_ | **₹50,000/monthly**<br>0-1 Yr | India | — | [Apply ↗](https://unstop.com/internships/product-management-internship-krisatwork-1662153) |
 | | <sub>`GTM Strategy` `A/B Testing` `LLMs`</sub> ||||||
 
@@ -272,9 +277,10 @@
 | | <sub>`Excel` `SQL` `Java`</sub> ||||||
 | **Haber** | Associate, Product Manager - Mt.Fuji | `Product Management` · _ATS Direct_ | 1 - 3 | Pune, MH, India | Dec 18, 2026 | [Apply ↗](https://haber.keka.com/careers/jobdetails/101006) |
 | | <sub>`Product Strategy` `LLMs`</sub> ||||||
-| **Wolters Kluwer** | Associate Consultant 🆕 | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | IND-Pune-Smartworks | Dec 17, 2026 | [Apply ↗](https://wk.wd3.myworkdayjobs.com/External/job/IND-Pune-Smartworks/Associate-Consultant_R0061727) |
 | **FactSet** | Associate Product Manager | `Product Management` · _ATS Direct_ | MBA/PGDM | Hyderabad, IND | Dec 16, 2026 | [Apply ↗](https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Associate-Product-Manager_R34058) |
 | | <sub>`Excel` `PowerPoint` `GTM Strategy` `Product Strategy`</sub> ||||||
+| **Levi Strauss & Co.** | Associate Product Manager - Sizing | `Product Management` · _ATS Direct_ | B.Tech/BS | R-0160403, GCC Office – ITC Green Cen… | Dec 15, 2026 | [Apply ↗](https://levistraussandco.wd5.myworkdayjobs.com/external/job/GCC-Office--ITC-Green-Center-Bengaluru-Karnataka-India/Associate-Product-Manager---Sizing_R-0160403-1) |
+| | <sub>`GTM Strategy` `Product Strategy` `A/B Testing` `Supply Chain`</sub> ||||||
 | **FactSet** | Associate Product Manager - APIs / MCP | `Product Management` · _ATS Direct_ | B.Tech/BS | Hyderabad, IND | Dec 14, 2026 | [Apply ↗](https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Associate-Product-Manager---APIs---MCP_R33547) |
 | | <sub>`Python` `Product Strategy`</sub> ||||||
 | **Sika** | Management Trainee- Marketing | `Marketing & Brand` · _ATS Direct_ | MBA/PGDM | Navi Mumbai, MH, India | Dec 11, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/SikaAG/744000166625269) |
@@ -299,12 +305,13 @@
 | **EVERSANA** | Associate Consultant-HTA | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Pune, MH, India (Remote) | Nov 13, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/EVERSANA1/744000161467394) |
 | | <sub>`Excel` `PowerPoint` `Market Research`</sub> ||||||
 | **Gallup** | Associate Consultant — Workplace Advisory | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Bangalore | Nov 04, 2026 | [Apply ↗](https://job-boards.greenhouse.io/gallup/jobs/4478974009) |
-| **Signify** | Financial Analyst (FP&A) | `Finance & Markets` · _ATS Direct_ | B.Tech/BS | Pune | Oct 30, 2026 | [Apply ↗](https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Financial-Analyst--FP-A-_366619-1) |
-| | <sub>`Supply Chain`</sub> ||||||
+| **Jade Global** | Salesforce Business Analyst - Service Cloud 🆕 | `Business Analytics` · _ATS Direct_ | — | Pune, Maharashtra | — | [Apply ↗](https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Pune-Maharashtra/Salesforce-Business-Analyst---Service-Cloud_R-106191) |
 | **Cloud SynApps** | Salesforce Business Analyst | `Business Analytics` · _ATS Direct_ | — | Indore, India | — | [Apply ↗](https://ats.rippling.com/cloud-synapps-inc/jobs/fcd88184-5e07-4054-8d11-debe4292b153) |
 | **Loreal** | Management Trainee - L'Oréal India | `General Management` · _Portal_ | **₹22.5 LPA**<br>MBA/PGDM | Mumbai | — | [Apply ↗](https://unstop.com/jobs/management-trainee-loreal-india-loreal-448419) |
 | | <sub>`Supply Chain`</sub> ||||||
 | **EY** | CBS (MBA) DM_Page Builder | `General Management` · _Portal_ | MBA/PGDM | Bengaluru | — | [Apply ↗](https://unstop.com/jobs/cbs-mba-dm-pagebuilder-ey-ernst-young-694250) |
+| **EY** | CBS-MBA-EA CoE-GDS-Associate | `General Management` · _Portal_ | MBA/PGDM | Bengaluru | — | [Apply ↗](https://unstop.com/jobs/cbs-mba-ea-coe-gds-associate-ey-ernst-young-983615) |
+| | <sub>`Excel` `PowerPoint`</sub> ||||||
 | **KPMG** | Manager - Business Analyst | `Business Analytics` · _Portal_ | — | Bengaluru, Karnataka, India | Dec 16, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4501132431/) |
 | **Genpact** | US Payroll - Management Trainee | `General Management` · _Portal_ | — | Gurugram, Haryana, India | Dec 19, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4504335494/) |
 | **Genpact** | Management Trainee-HRO Payroll & Benefits (US Payroll) | `General Management` · _Portal_ | — | Hyderabad, Telangana, India | Dec 17, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4503491249/) |
@@ -369,6 +376,8 @@
 | **Jabil** | Management Trainee- Talent Aquisition | `General Management` · _Portal_ | — | Ranjangaon, India | Nov 09, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4486394828/) |
 | **Improzo** | Associate Product Manager (APM) | `Product Management` · _Portal_ | — | Pune Division, Maharashtra, India | Nov 02, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4485468280/) |
 | **STARC Professional Learning (P) Ltd.** | HR & Operations Executive | `Operations & Supply Chain` · _Portal_ | — | Jaipur, Rajasthan, India | Oct 29, 2026 | [Apply ↗](https://www.linkedin.com/jobs/view/4483406086/) |
+| **TopGear Consultants** | Human Resources (HR) Fresher (MBA) 🆕 | `HR & People` · _Portal_ | MBA/PGDM<br>0-1 Yr | Mumbai | — | [Apply ↗](https://unstop.com/jobs/human-resources-hr-fresher-mba-topgear-consultants-381611) |
+| | <sub>`Supply Chain`</sub> ||||||
 | **Branch International Inc.** | Associate Product Manager | `Product Management` · _Portal_ | — | India | — | [Apply ↗](https://unstop.com/jobs/associate-product-manager-branch-international-inc-1097716) |
 | | <sub>`Product Strategy`</sub> ||||||
 | **Zeitgeist Retail Private Limited** | Associate Product Manager | `Product Management` · _Portal_ | MBA/PGDM<br>0-1 Yr | Bangalore | — | [Apply ↗](https://unstop.com/jobs/associate-product-manager-zeitgeist-retail-private-limited-1328555) |
@@ -386,7 +395,6 @@
 | **IndiaMART InterMESH Ltd** | Associate Product Manager | `Product Management` · _Portal_ | MBA/PGDM | Noida | — | [Apply ↗](https://unstop.com/jobs/associate-product-manager-indiamart-intermesh-ltd-1697210) |
 | **Intrepo** | Associate Product Manager | `Product Management` · _Portal_ | **₹8–10 LPA**<br>B.Tech/BS<br>0-1 Yr | Noida | — | [Apply ↗](https://unstop.com/jobs/associate-product-manager-intrepo-1839899) |
 | | <sub>`Excel` `SQL` `Product Strategy`</sub> ||||||
-| **Awign** | Associate-Operations | `Operations & Supply Chain` · _Portal_ | 0-1 Yr | Bangalore, Delhi | — | [Apply ↗](https://unstop.com/jobs/associate-operations-awign-1868139) |
 | **Product Academy** | Associate Product Manager | `Product Management` · _Portal_ | **₹7–20 LPA**<br>B.Tech/BS | Bangalore, Delhi, Gurgaon, Hyderabad | — | [Apply ↗](https://unstop.com/jobs/associate-product-manager-product-academy-459991) |
 | | <sub>`Product Strategy` `Digital Marketing`</sub> ||||||
 | **Niyo Solutions** | Associate Product Manager | `Product Management` · _Portal_ | MBA/PGDM<br>2+ Yrs | Bengaluru | — | [Apply ↗](https://unstop.com/jobs/associate-product-manager-niyo-solutions-928688) |
@@ -404,41 +412,51 @@
 | | <sub>`PowerPoint` `B2B Sales`</sub> ||||||
 | **Nippon Data Systems Ltd** | Management Trainee | `General Management` · _Portal_ | B.Tech/BS | Noida | — | [Apply ↗](https://unstop.com/jobs/management-trainee-nippon-data-systems-ltd-1634016) |
 | | <sub>`Excel` `Market Research` `Six Sigma`</sub> ||||||
+| **Rockworth Systems Furniture(India)Pvt.Ltd** | Sales Management Trainee | `Sales & Growth` · _Portal_ | — | Hyderabad | — | [Apply ↗](https://unstop.com/jobs/sales-management-trainee-rockworth-systems-furnitureindiapvtltd-1656468) |
+| **Kaleido Realty** | Management Trainee -  Sales | `Sales & Growth` · _Portal_ | — | Bangalore | — | [Apply ↗](https://unstop.com/jobs/management-trainee-sales-kaleido-realty-1693549) |
 | **YUTO PRINTING AND PACKING INDIA PVT ltd** | Management Trainee | `General Management` · _Portal_ | **₹50000–1 LPA**<br>0-1 Yr | Bangalore | — | [Apply ↗](https://unstop.com/jobs/management-trainee-yuto-printing-and-packing-india-pvt-ltd-1710767) |
 | | <sub>`Market Research`</sub> ||||||
 | **Kindle VC** | Management Trainee | `General Management` · _Portal_ | M.Tech/MS | India | — | [Apply ↗](https://unstop.com/jobs/management-trainee-kindle-vc-232287) |
 | | <sub>`Excel`</sub> ||||||
 | **CloudThat** | Management Trainee - Sales | `Sales & Growth` · _Portal_ | MBA/PGDM | Bangalore | — | [Apply ↗](https://unstop.com/jobs/management-trainee-sales-cloudthat-583408) |
+| **Indo Farm** | Management Trainee | `General Management` · _Portal_ | MBA/PGDM<br>0-1 Yr | Chandigarh | — | [Apply ↗](https://unstop.com/jobs/management-trainee-indo-farm-653012) |
+| **Wissend consultancy services Ltd** | Management Trainee | `General Management` · _Portal_ | MBA/PGDM | Chennai | — | [Apply ↗](https://unstop.com/jobs/management-trainee-wissend-consultancy-services-ltd-931833) |
+| | <sub>`Excel` `Supply Chain`</sub> ||||||
 | **Amity University** | Experience  Marketing Manager &    Fresher MBA | `Marketing & Brand` · _Portal_ | — | Haryana, Himachal Pradesh, Jharkhand,… | — | [Apply ↗](https://unstop.com/jobs/marketing-manager-amity-university-1074639) |
 | **MB Informatics Pvt Ltd** | Financial Analyst | `Finance & Markets` · _Portal_ | **₹18 LPA** | Gurgaon | — | [Apply ↗](https://unstop.com/jobs/financial-analyst-mb-informatics-pvt-ltd-1152019) |
+| **MBA Journals** | Management Trainee: Junior Research Analyst | `General Management` · _Portal_ | MBA/PGDM | Noida | — | [Apply ↗](https://unstop.com/jobs/management-trainee-junior-research-analyst-mba-journals-1565813) |
+| | <sub>`Market Research`</sub> ||||||
 | **FutureWorks Media Ltd.** | MBA Fresher | `General Management` · _Portal_ | MBA/PGDM<br>0-1 Yr | Mumbai | — | [Apply ↗](https://unstop.com/jobs/mba-fresher-futureworks-media-ltd-678566) |
 | | <sub>`Excel` `PowerPoint`</sub> ||||||
 | **Seamless Education & Services Pvt Ltd** | Faculty - MBA (Media and Entertainment) | `General Management` · _Portal_ | MBA/PGDM | Pune | — | [Apply ↗](https://unstop.com/jobs/faculty-mba-media-and-entertainment-seamless-education-services-pvt-ltd-770474) |
 | **Rudra Innovative Software** | MBA Fresher - Sales | `Sales & Growth` · _Portal_ | MBA/PGDM<br>0-1 Yr | Punjab | — | [Apply ↗](https://unstop.com/jobs/mba-fresher-sales-rudra-innovative-software-pltd-793925) |
 | **Zuge Electric Pvt Ltd** | Procurement & Supply Chain Analyst | `Operations & Supply Chain` · _Portal_ | M.Tech/MS | Mumbai | — | [Apply ↗](https://unstop.com/jobs/procurement-supply-chain-analyst-zuge-electric-pvt-ltd-1642738) |
 | | <sub>`Excel` `PowerPoint` `Market Research` `Supply Chain`</sub> ||||||
+| **Evenflow Brands** | Supply Chain Management - Sourcing | `Operations & Supply Chain` · _Portal_ | — | India | — | [Apply ↗](https://unstop.com/jobs/supply-chain-management-sourcing-evenflow-brands-226500) |
 
-_~ = the title doesn't state a year; bucketed here from its posting date (180 of 315)._
+_~ = the title doesn't state a year; bucketed here from its posting date (182 of 324)._
 
 <details>
-<summary><strong>Recently closed</strong> — 129 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 120 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
+| Awign | Associate-Operations | Full-Time (2027) | 2026-12-29 |
+| Assurant | Internship for Global Sourcing Analytics | Summer 2027 | 2026-12-29 |
+| Signify | Financial Analyst (FP&A) | Full-Time (2027) | 2026-12-29 |
+| Valeo | HR Intern | Summer 2027 | 2026-12-29 |
+| Wolters Kluwer | Associate Consultant | Full-Time (2027) | 2026-12-29 |
 | Rubrik | Product Management Intern | Summer 2027 | 2026-12-29 |
 | Bolt | Intern - Marketing (Creative & Ad Research) | Summer 2027 | 2026-12-29 |
 | Cred | business analyst – business finance, strategy, and ir | Full-Time (2027) | 2026-12-29 |
 | ZenoTalent | Data Analytics Internship | Summer 2027 | 2026-12-29 |
 | Acadia | AI-Forward Analytics Engineer Internship | Summer 2027 | 2026-12-29 |
-| Airkrit India Pvt. Ltd. | Human Resources Internship | Summer 2027 | 2026-12-29 |
-| Wissend consultancy services Ltd | Management Trainee | Full-Time (2027) | 2026-12-29 |
 | Hewlett Packard (HP) | Financial Analyst-India Controllership | Full-Time (2027) | 2026-12-29 |
 | PUMA | Intern - Strategy & Insights | Summer 2027 | 2026-12-29 |
 | Regal Rexnord | Supply Chain Analyst I | Full-Time (2027) | 2026-12-29 |
 | Weatherford | Financial Analyst Consolidation and Reporting | Full-Time (2027) | 2026-12-29 |
 | ERM | Management Trainee Finance | Full-Time (2027) | 2026-12-28 |
 | Light & Wonder | External Workforce Program Coordinator | Full-Time (2027) | 2026-12-28 |
-| Schweitzer Engineering Laboratories | Finance Intern | Summer 2027 | 2026-12-28 |
 | Omnepat Enterprises Pvt Ltd | Business Analyst | Full-Time (2027) | 2026-12-27 |
 | Medline | Associate Analyst Systems IT - Business Analyst | Full-Time (2027) | 2026-12-27 |
 | Medline | Business Analyst & Product Orchestration Specialist | Full-Time (2027) | 2026-12-27 |
@@ -447,8 +465,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (180 of
 | Morpheus | Consulting Analyst Internship – AI & Business Transformation | Summer 2027 | 2026-12-27 |
 | Rajmudra Group | Finance Transformation Internship | Summer 2027 | 2026-12-27 |
 | LearnCoz | Human Resources (HR) Internship | Summer 2027 | 2026-12-27 |
-| Rockworth Systems Furniture(India)Pvt.Ltd | Sales Management Trainee | Full-Time (2027) | 2026-12-27 |
-| Kaleido Realty | Management Trainee -  Sales | Full-Time (2027) | 2026-12-27 |
 | Livspace | Management Trainee - Livspace | Full-Time (2027) | 2026-12-27 |
 
 </details>
@@ -466,7 +482,7 @@ Internships posted per week, from each role's real published date. Redrawn autom
 
 ## How this stays current
 
-_Engine (last run): **6,247 companies** across **25 ATS platforms** · 98% fetch success · real posted dates on 84% of open roles · median detection lag 56.8h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
+_Engine (last run): **6,247 companies** across **25 ATS platforms** · 95% fetch success · real posted dates on 81% of open roles · median detection lag 56.8h. One async pass every 6 hours, with retry/backoff, per-host rate limits and a circuit breaker that quarantines dead endpoints._
 
 ## How it works
 

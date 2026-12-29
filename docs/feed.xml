@@ -4,7 +4,7 @@
   <link href="https://saxenasahilas.github.io/mba-sip-radar/feed.xml" rel="self"/>
   <link href="https://mba-sip-daily-update.netlify.app/" rel="alternate"/>
   <id>https://saxenasahilas.github.io/mba-sip-radar/</id>
-  <updated>2026-12-29T14:12:03Z</updated>
+  <updated>2026-12-29T22:58:19Z</updated>
   <author><name>MBA Career Radar India</name></author>
   <entry>
     <title>GoKwik — Assistant Program Manager</title>
@@ -12,12 +12,6 @@
     <id>keka:gokwik:175074</id>
     <updated>2026-12-29T14:12:03Z</updated>
     <summary>Gurugram, HR, India · Operations &amp; Supply Chain · Full-Time (2027)</summary>
-  </entry>  <entry>
-    <title>Assurant — Internship for Global Sourcing Analytics</title>
-    <link href="https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/India-Virtual/Internship-for-Global-Sourcing-Analytics_R-116547" rel="alternate"/>
-    <id>workday:assurant:/job/India-Virtual/Internship-for-Global-Sourcing-Analytics_R-116547</id>
-    <updated>2026-12-29T14:12:03Z</updated>
-    <summary>India Virtual · Operations &amp; Supply Chain · Summer 2027</summary>
   </entry>  <entry>
     <title>Beghou Consulting — Associate Consultant - Data Warehouse</title>
     <link href="https://jobs.lever.co/beghouconsulting/5469d13b-cb3b-4ed8-925d-1910f31a84ae" rel="alternate"/>
@@ -306,5 +300,11 @@
     <id>linkedin:4505979503</id>
     <updated>2026-12-26T20:46:29Z</updated>
     <summary>Gurugram, Haryana, India · Finance &amp; Markets · Summer 2027</summary>
+  </entry>  <entry>
+    <title>PUMA — Intern Performance Marketing - Marketplace</title>
+    <link href="https://puma.wd502.myworkdayjobs.com/jobs_at_puma/job/Local-Office-Bangalore/Intern-Performance-Marketing---Marketplace_R45004" rel="alternate"/>
+    <id>workday:puma:/job/Local-Office-Bangalore/Intern-Performance-Marketing---Marketplace_R45004</id>
+    <updated>2026-12-23T12:58:08Z</updated>
+    <summary>Local Office Bangalore · Marketing &amp; Brand · Summer 2027</summary>
   </entry>
 </feed>
