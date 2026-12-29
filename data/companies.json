@@ -25,6 +25,11 @@
     "ats": "lever"
   },
   {
+    "name": "1five",
+    "slug": "1five",
+    "ats": "ashby"
+  },
+  {
     "name": "1Kosmos",
     "slug": "1kosmos-in",
     "ats": "smartrecruiters"
@@ -1209,6 +1214,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "All Purpose",
+    "slug": "allpurpose",
+    "ats": "ashby"
+  },
+  {
     "name": "Allegiant Air",
     "slug": "allegiantair",
     "ats": "lever"
@@ -1503,6 +1513,11 @@
   {
     "name": "Altom Transport",
     "slug": "altom-transport",
+    "ats": "workable"
+  },
+  {
+    "name": "ALTREN AI",
+    "slug": "altrenai",
     "ats": "workable"
   },
   {
@@ -3914,6 +3929,11 @@
     "name": "Behaviour Interactive",
     "slug": "bhvr",
     "ats": "lever"
+  },
+  {
+    "name": "Beli",
+    "slug": "beli",
+    "ats": "ashby"
   },
   {
     "name": "Belk",
@@ -7539,6 +7559,11 @@
     "ats": "greenhouse"
   },
   {
+    "name": "Concept",
+    "slug": "concept",
+    "ats": "ashby"
+  },
+  {
     "name": "Concept Plus",
     "slug": "conceptplus",
     "ats": "rippling"
@@ -8430,6 +8455,11 @@
     "name": "Cyntexa",
     "slug": "cyntexa-engineering",
     "ats": "smartrecruiters"
+  },
+  {
+    "name": "Cypherpunk",
+    "slug": "cypherpunk",
+    "ats": "ashby"
   },
   {
     "name": "Cyrusone",
@@ -12552,7 +12582,7 @@
     "ats": "smartrecruiters"
   },
   {
-    "name": "fynd",
+    "name": "Fynd",
     "slug": "fynd",
     "ats": "keka"
   },
@@ -17883,6 +17913,11 @@
     "ats": "ashby"
   },
   {
+    "name": "Lendable",
+    "slug": "zable",
+    "ats": "ashby"
+  },
+  {
     "name": "Lendbuzz",
     "slug": "lendbuzz",
     "ats": "lever"
@@ -21599,6 +21634,11 @@
     "ats": "smartrecruiters"
   },
   {
+    "name": "Newtson Industries",
+    "slug": "newtson",
+    "ats": "ashby"
+  },
+  {
     "name": "NewYork-Presbyterian",
     "slug": "nyp",
     "ats": "workday",
@@ -23163,6 +23203,11 @@
     "ats": "workday",
     "wd": "wd5",
     "site": "OUHealthCareers"
+  },
+  {
+    "name": "Our National Conversation",
+    "slug": "OurNationalConversation",
+    "ats": "smartrecruiters"
   },
   {
     "name": "Oura",
@@ -31571,7 +31616,7 @@
     "ats": "greenhouse"
   },
   {
-    "name": "Tripjack",
+    "name": "TripJack",
     "slug": "tripjack",
     "ats": "keka"
   },
