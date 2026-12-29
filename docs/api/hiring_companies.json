@@ -129,26 +129,30 @@
     "signal_tier": 1,
     "tracks": "SIP + FP",
     "sip_count": 1,
-    "fp_count": 1,
-    "active_roles": 2,
-    "top_roles": "Intern - Performance Marketing; Manager - Retention Marketing",
+    "fp_count": 2,
+    "active_roles": 3,
+    "top_roles": "Assistant Program Manager; Intern - Performance Marketing; Manager - Retention Marketing",
     "domains": [
-      "Marketing & Brand"
+      "Marketing & Brand",
+      "Operations & Supply Chain"
     ],
     "sip_domains": [
       "Marketing & Brand"
     ],
     "fp_domains": [
-      "Marketing & Brand"
+      "Marketing & Brand",
+      "Operations & Supply Chain"
     ],
     "functions": [
-      "Marketing"
+      "Marketing",
+      "Operations"
     ],
     "sip_functions": [
       "Marketing"
     ],
     "fp_functions": [
-      "Marketing"
+      "Marketing",
+      "Operations"
     ],
     "cycles": [
       "Full-Time (2027)",
@@ -162,15 +166,15 @@
       "Gurugram, HR, India"
     ],
     "fp_cities": [
-      "Bangalore, KA, India",
-      "Gurugram, HR, India"
+      "Gurugram, HR, India",
+      "Bangalore, KA, India"
     ],
-    "stipend": "₹20k–25k/mo",
+    "stipend": "₹8–10.5 LPA",
     "sip_pay": "₹20k–25k/mo",
-    "fp_pay": "₹15–20 LPA",
-    "sample_url": "https://gokwik.keka.com/careers/jobdetails/174490",
+    "fp_pay": "₹8–10.5 LPA",
+    "sample_url": "https://gokwik.keka.com/careers/jobdetails/175074",
     "sip_url": "https://gokwik.keka.com/careers/jobdetails/174490",
-    "fp_url": "https://gokwik.keka.com/careers/jobdetails/163248",
+    "fp_url": "https://gokwik.keka.com/careers/jobdetails/175074",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22GoKwik%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22GoKwik%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-27"
@@ -229,6 +233,52 @@
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Vecmocon%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Vecmocon%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-28"
+  },
+  {
+    "company": "Avendus Capital",
+    "company_key": "avenduscapital",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (darwinbox)",
+    "is_direct": true,
+    "signal_tier": 1,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Avendus Capital – Human Resources – Intern",
+    "domains": [
+      "HR & People"
+    ],
+    "sip_domains": [
+      "HR & People"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "General Mgmt"
+    ],
+    "sip_functions": [
+      "General Mgmt"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Mumbai, Maharashtra, India"
+    ],
+    "sip_cities": [
+      "Mumbai, Maharashtra, India"
+    ],
+    "fp_cities": [],
+    "stipend": "~₹1.25L–1.6L/mo (CTC 26–36 LPA)",
+    "sip_pay": "~₹1.25L–1.6L/mo (CTC 26–36 LPA)",
+    "fp_pay": "",
+    "sample_url": "https://avendus.darwinbox.in/ms/candidate/careers/a6b0020d1a4ffe",
+    "sip_url": "https://avendus.darwinbox.in/ms/candidate/careers/a6b0020d1a4ffe",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Avendus+Capital%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Avendus+Capital%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-29"
   },
   {
     "company": "Mondelez International",
@@ -369,52 +419,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Cred",
-    "company_key": "cred",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (lever)",
-    "is_direct": true,
-    "signal_tier": 1,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "business analyst – business finance, strategy, and ir",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Consulting & Strategy"
-    ],
-    "functions": [
-      "Finance"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Finance"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "bengaluru"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "bengaluru"
-    ],
-    "stipend": "~₹75k–1.1L/mo (CTC 24–32 LPA)",
-    "sip_pay": "",
-    "fp_pay": "~₹75k–1.1L/mo (CTC 24–32 LPA)",
-    "sample_url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
-    "sip_url": "",
-    "fp_url": "https://jobs.lever.co/cred/3872db15-6c0d-4711-ad76-85bf935ded1f",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Cred%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Cred%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
     "company": "Rubrik",
     "company_key": "rubrik",
     "source_type": "Mixed",
@@ -444,19 +448,19 @@
       "Summer 2027"
     ],
     "cities": [
-      "Bengaluru, Karnataka, India",
-      "Bangalore"
+      "Bangalore",
+      "Bengaluru, Karnataka, India"
     ],
     "sip_cities": [
-      "Bengaluru, Karnataka, India",
-      "Bangalore"
+      "Bangalore",
+      "Bengaluru, Karnataka, India"
     ],
     "fp_cities": [],
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
-    "sip_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+    "sip_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rubrik%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rubrik%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
@@ -506,6 +510,56 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Atlys%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Atlys%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-05"
+  },
+  {
+    "company": "LabCorp",
+    "company_key": "labcorp",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 1,
+    "tracks": "SIP",
+    "sip_count": 2,
+    "fp_count": 0,
+    "active_roles": 2,
+    "top_roles": "Intern - Associate Data Analyst; Intern-SDS(Operations)",
+    "domains": [
+      "Business Analytics",
+      "Operations & Supply Chain"
+    ],
+    "sip_domains": [
+      "Business Analytics",
+      "Operations & Supply Chain"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "Operations",
+      "Analytics"
+    ],
+    "sip_functions": [
+      "Operations",
+      "Analytics"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bengaluru India"
+    ],
+    "sip_cities": [
+      "Bengaluru India"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244",
+    "sip_url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22LabCorp%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22LabCorp%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -623,6 +677,54 @@
     "first_seen": "2026-12-26"
   },
   {
+    "company": "Beghou Consulting",
+    "company_key": "beghouconsulting",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (lever)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 3,
+    "active_roles": 3,
+    "top_roles": "Associate Consultant - Data Warehouse; Associate Consultant - MDM  -504; Associate Consultant - MDM - 484",
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Consulting & Strategy"
+    ],
+    "functions": [
+      "Consulting"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Consulting"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "Hyderabad",
+      "Pune"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "Hyderabad",
+      "Pune"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://jobs.lever.co/beghouconsulting/5469d13b-cb3b-4ed8-925d-1910f31a84ae",
+    "sip_url": "",
+    "fp_url": "https://jobs.lever.co/beghouconsulting/5469d13b-cb3b-4ed8-925d-1910f31a84ae",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Beghou+Consulting%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Beghou+Consulting%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
+  },
+  {
     "company": "PUMA",
     "company_key": "puma",
     "source_type": "Mixed",
@@ -630,10 +732,10 @@
     "is_direct": true,
     "signal_tier": 2,
     "tracks": "SIP",
-    "sip_count": 4,
+    "sip_count": 3,
     "fp_count": 0,
-    "active_roles": 4,
-    "top_roles": "Intern Performance Marketing - Marketplace; Intern - Strategy & Insights; Intern Sports Marketing",
+    "active_roles": 3,
+    "top_roles": "Intern Performance Marketing - Marketplace; Intern Sports Marketing; Intern - Strategy & Insights",
     "domains": [
       "Consulting & Strategy",
       "Marketing & Brand"
@@ -673,52 +775,6 @@
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22PUMA%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22PUMA%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-19"
-  },
-  {
-    "company": "Beghou Consulting",
-    "company_key": "beghouconsulting",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (lever)",
-    "is_direct": true,
-    "signal_tier": 2,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 2,
-    "active_roles": 2,
-    "top_roles": "Associate Consultant - MDM  -504; Associate Consultant - MDM - 484",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Consulting & Strategy"
-    ],
-    "functions": [
-      "Consulting"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Consulting"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Pune"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Pune"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://jobs.lever.co/beghouconsulting/48ac5dd0-87b2-4a4d-b9e0-347dd6b615d0",
-    "sip_url": "",
-    "fp_url": "https://jobs.lever.co/beghouconsulting/48ac5dd0-87b2-4a4d-b9e0-347dd6b615d0",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Beghou+Consulting%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Beghou+Consulting%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
   },
   {
     "company": "FactSet",
@@ -963,50 +1019,50 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Bolt",
-    "company_key": "bolt",
+    "company": "Assurant",
+    "company_key": "assurant",
     "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (keka)",
+    "source_detail": "ATS Direct (workday)",
     "is_direct": true,
     "signal_tier": 2,
     "tracks": "SIP",
     "sip_count": 1,
     "fp_count": 0,
     "active_roles": 1,
-    "top_roles": "Intern - Marketing (Creative & Ad Research)",
+    "top_roles": "Internship for Global Sourcing Analytics",
     "domains": [
-      "Marketing & Brand"
+      "Operations & Supply Chain"
     ],
     "sip_domains": [
-      "Marketing & Brand"
+      "Operations & Supply Chain"
     ],
     "fp_domains": [],
     "functions": [
-      "Marketing"
+      "Analytics"
     ],
     "sip_functions": [
-      "Marketing"
+      "Analytics"
     ],
     "fp_functions": [],
     "cycles": [
       "Summer 2027"
     ],
     "cities": [
-      "Bengaluru, KA, India"
+      "India Virtual"
     ],
     "sip_cities": [
-      "Bengaluru, KA, India"
+      "India Virtual"
     ],
     "fp_cities": [],
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://bolt.keka.com/careers/jobdetails/173879",
-    "sip_url": "https://bolt.keka.com/careers/jobdetails/173879",
+    "sample_url": "https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/India-Virtual/Internship-for-Global-Sourcing-Analytics_R-116547",
+    "sip_url": "https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/India-Virtual/Internship-for-Global-Sourcing-Analytics_R-116547",
     "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Bolt%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Bolt%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-28"
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Assurant%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Assurant%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-29"
   },
   {
     "company": "Cloud SynApps",
@@ -1147,7 +1203,7 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "fynd",
+    "company": "Fynd",
     "company_key": "fynd",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (keka)",
@@ -1188,8 +1244,8 @@
     "sample_url": "https://fynd.keka.com/careers/jobdetails/149599",
     "sip_url": "https://fynd.keka.com/careers/jobdetails/149599",
     "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22fynd%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22fynd%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Fynd%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Fynd%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-28"
   },
   {
@@ -1236,52 +1292,6 @@
     "fp_url": "https://job-boards.greenhouse.io/gallup/jobs/4478974009",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Gallup%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Gallup%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Hewlett Packard (HP)",
-    "company_key": "hewlettpackard",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "signal_tier": 2,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Financial Analyst-India Controllership",
-    "domains": [
-      "Finance & Markets"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Finance & Markets"
-    ],
-    "functions": [
-      "Finance"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Finance"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Financial-Analyst-India-Controllership_3171688-1",
-    "sip_url": "",
-    "fp_url": "https://hp.wd5.myworkdayjobs.com/ExternalCareerSite/job/Bengaluru-Karnataka-India/Financial-Analyst-India-Controllership_3171688-1",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Hewlett+Packard%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Hewlett+Packard%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -1469,8 +1479,8 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Regal Rexnord",
-    "company_key": "regalrexnord",
+    "company": "Signify",
+    "company_key": "signify",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
@@ -1479,40 +1489,40 @@
     "sip_count": 0,
     "fp_count": 1,
     "active_roles": 1,
-    "top_roles": "Supply Chain Analyst I",
+    "top_roles": "Financial Analyst (FP&A)",
     "domains": [
-      "Operations & Supply Chain"
+      "Finance & Markets"
     ],
     "sip_domains": [],
     "fp_domains": [
-      "Operations & Supply Chain"
+      "Finance & Markets"
     ],
     "functions": [
-      "Operations"
+      "Finance"
     ],
     "sip_functions": [],
     "fp_functions": [
-      "Operations"
+      "Finance"
     ],
     "cycles": [
       "Full-Time (2027)"
     ],
     "cities": [
-      "Hyderabad, Telangana, India"
+      "Pune"
     ],
     "sip_cities": [],
     "fp_cities": [
-      "Hyderabad, Telangana, India"
+      "Pune"
     ],
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Hyderabad-Telangana-India/Supply-Chain-Analyst-I_R26_04639",
+    "sample_url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Financial-Analyst--FP-A-_366619-1",
     "sip_url": "",
-    "fp_url": "https://regalrexnord.wd1.myworkdayjobs.com/careers/job/Hyderabad-Telangana-India/Supply-Chain-Analyst-I_R26_04639",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Regal+Rexnord%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Regal+Rexnord%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-29"
+    "fp_url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Financial-Analyst--FP-A-_366619-1",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Signify%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Signify%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
   },
   {
     "company": "Span",
@@ -1607,7 +1617,7 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Tripjack",
+    "company": "TripJack",
     "company_key": "tripjack",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (keka)",
@@ -1648,8 +1658,100 @@
     "sample_url": "https://tripjack.keka.com/careers/jobdetails/59858",
     "sip_url": "",
     "fp_url": "https://tripjack.keka.com/careers/jobdetails/59858",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Tripjack%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Tripjack%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22TripJack%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22TripJack%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-28"
+  },
+  {
+    "company": "Valeo",
+    "company_key": "valeo",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "HR Intern",
+    "domains": [
+      "HR & People"
+    ],
+    "sip_domains": [
+      "HR & People"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "General Mgmt"
+    ],
+    "sip_functions": [
+      "General Mgmt"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Chennai"
+    ],
+    "sip_cities": [
+      "Chennai"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
+    "sip_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Valeo%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Valeo%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "company": "Wolters Kluwer",
+    "company_key": "wolterskluwer",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Associate Consultant",
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Consulting & Strategy"
+    ],
+    "functions": [
+      "Consulting"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Consulting"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "IND-Pune-Smartworks"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "IND-Pune-Smartworks"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://wk.wd3.myworkdayjobs.com/External/job/IND-Pune-Smartworks/Associate-Consultant_R0061727",
+    "sip_url": "",
+    "fp_url": "https://wk.wd3.myworkdayjobs.com/External/job/IND-Pune-Smartworks/Associate-Consultant_R0061727",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Wolters+Kluwer%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Wolters+Kluwer%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-28"
   },
   {
@@ -3252,52 +3354,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Acadia",
-    "company_key": "acadia",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "AI-Forward Analytics Engineer Internship",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [
-      "Business Analytics"
-    ],
-    "fp_domains": [],
-    "functions": [
-      "Analytics"
-    ],
-    "sip_functions": [
-      "Analytics"
-    ],
-    "fp_functions": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "sip_cities": [
-      "India"
-    ],
-    "fp_cities": [],
-    "stipend": "₹30,000/monthly",
-    "sip_pay": "₹30,000/monthly",
-    "fp_pay": "",
-    "sample_url": "https://unstop.com/internships/ai-forward-analytics-engineer-internship-acadia-1899278",
-    "sip_url": "https://unstop.com/internships/ai-forward-analytics-engineer-internship-acadia-1899278",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Acadia%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Acadia%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-29"
-  },
-  {
     "company": "Aibigo Institute",
     "company_key": "aibigoinstitute",
     "source_type": "Portal",
@@ -3341,52 +3397,6 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Aibigo+Institute%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Aibigo+Institute%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Airkrit India Pvt. Ltd.",
-    "company_key": "airkrit",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Human Resources Internship",
-    "domains": [
-      "HR & People"
-    ],
-    "sip_domains": [
-      "HR & People"
-    ],
-    "fp_domains": [],
-    "functions": [
-      "General Mgmt"
-    ],
-    "sip_functions": [
-      "General Mgmt"
-    ],
-    "fp_functions": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "sip_cities": [
-      "India"
-    ],
-    "fp_cities": [],
-    "stipend": "₹25,000/monthly",
-    "sip_pay": "₹25,000/monthly",
-    "fp_pay": "",
-    "sample_url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378",
-    "sip_url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Airkrit%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Airkrit%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -3847,6 +3857,52 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Armstrong+Fluid+Technology%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Armstrong+Fluid+Technology%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "company": "Awign",
+    "company_key": "awign",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Associate-Operations",
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Operations & Supply Chain"
+    ],
+    "functions": [
+      "Operations"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Operations"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "Bangalore, Delhi"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "Bangalore, Delhi"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://unstop.com/jobs/associate-operations-awign-1868139",
+    "sip_url": "",
+    "fp_url": "https://unstop.com/jobs/associate-operations-awign-1868139",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Awign%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Awign%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -12084,52 +12140,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Wissend consultancy services Ltd",
-    "company_key": "wissendconsultancy",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Management Trainee",
-    "domains": [
-      "General Management"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "General Management"
-    ],
-    "functions": [
-      "Product"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Product"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Chennai"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Chennai"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://unstop.com/jobs/management-trainee-wissend-consultancy-services-ltd-931833",
-    "sip_url": "",
-    "fp_url": "https://unstop.com/jobs/management-trainee-wissend-consultancy-services-ltd-931833",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Wissend+consultancy+services%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Wissend+consultancy+services%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
     "company": "YAL",
     "company_key": "yal",
     "source_type": "Portal",
@@ -12265,52 +12275,6 @@
     "fp_url": "https://unstop.com/jobs/associate-product-manager-zeitgeist-retail-private-limited-1328555",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Zeitgeist+Retail%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Zeitgeist+Retail%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "ZenoTalent",
-    "company_key": "zenotalent",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Data Analytics Internship",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [
-      "Business Analytics"
-    ],
-    "fp_domains": [],
-    "functions": [
-      "Analytics"
-    ],
-    "sip_functions": [
-      "Analytics"
-    ],
-    "fp_functions": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "sip_cities": [
-      "India"
-    ],
-    "fp_cities": [],
-    "stipend": "₹35,000/monthly",
-    "sip_pay": "₹35,000/monthly",
-    "fp_pay": "",
-    "sample_url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914",
-    "sip_url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1870914",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22ZenoTalent%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22ZenoTalent%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
