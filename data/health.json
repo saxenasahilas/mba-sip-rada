@@ -575,18 +575,23 @@
     "last_error": "ImportError: cannot import name 'DynamicFetcher' from 'scrapling.fetchers' (/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/scrapling/fetchers/__init__.py)"
   },
   "darwinbox:airtel": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-29T22:58:19Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-30T04:00:49Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for airtel.darwinbox.in"
   },
   "darwinbox:angelone": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-29T22:58:19Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-30T04:00:49Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for angelone.darwinbox.in"
   },
-  "darwinbox:batterysmart": {
+  "darwinbox:avendus": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-29T22:58:19Z",
+    "last_attempt_at": "2026-12-30T04:00:49Z",
+    "last_error": "RuntimeError: Darwinbox HTTP 403 for avendus.darwinbox.in"
+  },
+  "darwinbox:batterysmart": {
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-30T04:00:49Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for batterysmart.darwinbox.in"
   },
   "darwinbox:bigbasket": {
@@ -599,34 +604,29 @@
     "last_attempt_at": "2026-12-29T14:12:03Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for cars24.darwinbox.in"
   },
-  "darwinbox:curefit": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-29T22:58:19Z",
-    "last_error": "RuntimeError: Darwinbox HTTP 403 for curefit.darwinbox.in"
-  },
   "darwinbox:delhivery": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-29T22:58:19Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-30T04:00:49Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for delhivery.darwinbox.in"
   },
   "darwinbox:licious": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-29T22:58:19Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-30T04:00:49Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for licious.darwinbox.in"
   },
   "darwinbox:piramal": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-29T22:58:19Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-30T04:00:49Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for piramal.darwinbox.in"
   },
   "darwinbox:rapido": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-29T14:12:03Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-30T04:00:49Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for rapido.darwinbox.in"
   },
   "darwinbox:seclore": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-29T22:58:19Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-30T04:00:49Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for seclore.darwinbox.in"
   },
   "darwinbox:titan": {
@@ -635,8 +635,8 @@
     "last_error": "RuntimeError: Darwinbox HTTP 403 for titan.darwinbox.in"
   },
   "darwinbox:zepto": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-29T22:58:19Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2026-12-30T04:00:49Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for zepto.darwinbox.in"
   },
   "greenhouse:10xgenomics": {
@@ -2028,6 +2028,11 @@
     "consecutive_failures": 30,
     "last_attempt_at": "2026-12-29T22:58:19Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.rippling.com/platform/api/ats/v1/board/sennos/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
+  },
+  "smartrecruiters:BoschGroup": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-30T04:00:49Z",
+    "last_error": "TimeoutError: >30s"
   },
   "uber:uber": {
     "consecutive_failures": 23,

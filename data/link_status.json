@@ -1,4 +1,10 @@
 {
+  "darwinbox:avendus:a6b0020d1a4ffe": {
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 403,
+    "strikes": 0,
+    "url": "https://avendus.darwinbox.in/ms/candidate/careers/a6b0020d1a4ffe"
+  },
   "linkedin:4434694030": {
     "checked_at": "2026-12-29T22:58:19Z",
     "status": 429,
@@ -30,7 +36,7 @@
     "url": "https://www.linkedin.com/jobs/view/4475129281/"
   },
   "linkedin:4475586064": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4475586064/"
@@ -60,14 +66,14 @@
     "url": "https://www.linkedin.com/jobs/view/4477871718/"
   },
   "linkedin:4479685915": {
-    "checked_at": "2026-12-28T15:02:26Z",
-    "status": 429,
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4479685915/"
   },
   "linkedin:4482930575": {
-    "checked_at": "2026-12-28T15:02:26Z",
-    "status": 429,
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4482930575/"
   },
@@ -108,7 +114,7 @@
     "url": "https://www.linkedin.com/jobs/view/4485468280/"
   },
   "linkedin:4485682758": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4485682758/"
@@ -126,7 +132,7 @@
     "url": "https://www.linkedin.com/jobs/view/4487090180/"
   },
   "linkedin:4487267144": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4487267144/"
@@ -138,7 +144,7 @@
     "url": "https://www.linkedin.com/jobs/view/4488428803/"
   },
   "linkedin:4488939341": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4488939341/"
@@ -150,19 +156,19 @@
     "url": "https://www.linkedin.com/jobs/view/4490535897/"
   },
   "linkedin:4490826518": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4490826518/"
   },
   "linkedin:4491076025": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4491076025/"
   },
   "linkedin:4491307726": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4491307726/"
@@ -174,13 +180,13 @@
     "url": "https://www.linkedin.com/jobs/view/4491771688/"
   },
   "linkedin:4491806637": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4491806637/"
   },
   "linkedin:4491831948": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4491831948/"
@@ -192,49 +198,49 @@
     "url": "https://www.linkedin.com/jobs/view/4491914795/"
   },
   "linkedin:4492536872": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4492536872/"
   },
   "linkedin:4492571779": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4492571779/"
   },
   "linkedin:4492592193": {
-    "checked_at": "2026-12-28T15:02:26Z",
-    "status": 429,
-    "strikes": 1,
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 404,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4492592193/"
   },
   "linkedin:4492598075": {
-    "checked_at": "2026-12-28T15:02:26Z",
-    "status": 429,
-    "strikes": 1,
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 404,
+    "strikes": 2,
     "url": "https://www.linkedin.com/jobs/view/4492598075/"
   },
   "linkedin:4492696453": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4492696453/"
   },
   "linkedin:4492900207": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4492900207/"
   },
   "linkedin:4493387819": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4493387819/"
   },
   "linkedin:4493400664": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4493400664/"
@@ -246,37 +252,37 @@
     "url": "https://www.linkedin.com/jobs/view/4493426328/"
   },
   "linkedin:4493600236": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4493600236/"
   },
   "linkedin:4493934988": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4493934988/"
   },
   "linkedin:4493953503": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4493953503/"
   },
   "linkedin:4494114608": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4494114608/"
   },
   "linkedin:4494455317": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4494455317/"
   },
   "linkedin:4494456273": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4494456273/"
@@ -294,7 +300,7 @@
     "url": "https://www.linkedin.com/jobs/view/4494651582/"
   },
   "linkedin:4494773768": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4494773768/"
@@ -324,13 +330,13 @@
     "url": "https://www.linkedin.com/jobs/view/4494874206/"
   },
   "linkedin:4494900168": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4494900168/"
   },
   "linkedin:4495212930": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4495212930/"
@@ -348,7 +354,7 @@
     "url": "https://www.linkedin.com/jobs/view/4495476800/"
   },
   "linkedin:4495555620": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4495555620/"
@@ -426,7 +432,7 @@
     "url": "https://www.linkedin.com/jobs/view/4495809335/"
   },
   "linkedin:4495880563": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4495880563/"
@@ -1032,26 +1038,26 @@
     "url": "https://www.linkedin.com/jobs/view/4504201064/"
   },
   "linkedin:4504252803": {
-    "checked_at": "2026-12-28T15:02:26Z",
-    "status": 200,
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4504252803/"
   },
   "linkedin:4504260191": {
-    "checked_at": "2026-12-28T15:02:26Z",
-    "status": 200,
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4504260191/"
   },
   "linkedin:4504283172": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4504283172/"
   },
   "linkedin:4504298317": {
-    "checked_at": "2026-12-28T15:02:26Z",
-    "status": 200,
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4504298317/"
   },
@@ -1098,14 +1104,14 @@
     "url": "https://www.linkedin.com/jobs/view/4504653591/"
   },
   "linkedin:4504708225": {
-    "checked_at": "2026-12-28T15:02:26Z",
-    "status": 200,
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4504708225/"
   },
   "linkedin:4504713068": {
-    "checked_at": "2026-12-28T15:02:26Z",
-    "status": 404,
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4504713068/"
   },
@@ -1116,8 +1122,8 @@
     "url": "https://www.linkedin.com/jobs/view/4504979016/"
   },
   "linkedin:4504997319": {
-    "checked_at": "2026-12-28T15:02:26Z",
-    "status": 404,
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 429,
     "strikes": 1,
     "url": "https://www.linkedin.com/jobs/view/4504997319/"
   },
@@ -1146,43 +1152,43 @@
     "url": "https://www.linkedin.com/jobs/view/4505210650/"
   },
   "linkedin:4505236750": {
-    "checked_at": "2026-12-28T15:02:26Z",
-    "status": 429,
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 200,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4505236750/"
   },
   "linkedin:4505282838": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4505282838/"
   },
   "linkedin:4505282844": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4505282844/"
   },
   "linkedin:4505283985": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4505283985/"
   },
   "linkedin:4505285727": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4505285727/"
   },
   "linkedin:4505289601": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4505289601/"
   },
   "linkedin:4505289723": {
-    "checked_at": "2026-12-28T15:02:26Z",
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 429,
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4505289723/"
@@ -1271,34 +1277,94 @@
     "strikes": 0,
     "url": "https://www.linkedin.com/jobs/view/4506601675/"
   },
-  "unstop:jobs:associate-product-manager:1868139": {
-    "checked_at": "2026-12-29T22:58:19Z",
+  "unstop:jobs:management-trainee:1656468": {
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://unstop.com/jobs/associate-operations-awign-1868139"
+    "url": "https://unstop.com/jobs/sales-management-trainee-rockworth-systems-furnitureindiapvtltd-1656468"
   },
-  "workday:assurant:/job/India-Virtual/Internship-for-Global-Sourcing-Analytics_R-116547": {
-    "checked_at": "2026-12-29T22:58:19Z",
+  "unstop:jobs:management-trainee:1693549": {
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/India-Virtual/Internship-for-Global-Sourcing-Analytics_R-116547"
+    "url": "https://unstop.com/jobs/management-trainee-sales-kaleido-realty-1693549"
   },
-  "workday:lighting:/job/Pune/Financial-Analyst--FP-A-_366619-1": {
-    "checked_at": "2026-12-29T22:58:19Z",
+  "unstop:jobs:management-trainee:653012": {
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://lighting.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Financial-Analyst--FP-A-_366619-1"
+    "url": "https://unstop.com/jobs/management-trainee-indo-farm-653012"
   },
-  "workday:valeo:/job/Chennai/HR-Intern_REQ2026084283": {
-    "checked_at": "2026-12-29T22:58:19Z",
+  "unstop:jobs:management-trainee:931833": {
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283"
+    "url": "https://unstop.com/jobs/management-trainee-wissend-consultancy-services-ltd-931833"
   },
-  "workday:wk:/job/IND-Pune-Smartworks/Associate-Consultant_R0061727": {
-    "checked_at": "2026-12-29T22:58:19Z",
+  "unstop:jobs:mba:1565813": {
+    "checked_at": "2026-12-30T04:00:49Z",
     "status": 200,
     "strikes": 0,
-    "url": "https://wk.wd3.myworkdayjobs.com/External/job/IND-Pune-Smartworks/Associate-Consultant_R0061727"
+    "url": "https://unstop.com/jobs/management-trainee-junior-research-analyst-mba-journals-1565813"
+  },
+  "unstop:jobs:mba:381611": {
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://unstop.com/jobs/human-resources-hr-fresher-mba-topgear-consultants-381611"
+  },
+  "unstop:jobs:mba:983615": {
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://unstop.com/jobs/cbs-mba-ea-coe-gds-associate-ey-ernst-young-983615"
+  },
+  "unstop:jobs:supply-chain:226500": {
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://unstop.com/jobs/supply-chain-management-sourcing-evenflow-brands-226500"
+  },
+  "unstop:management:1769810": {
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://unstop.com/internships/general-management-internship-arnifi-india-technologies-private-limited-1769810"
+  },
+  "workday:jadeglobal:/job/Bengaluru-Karnataka/HR-Intern_R-105369": {
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Bengaluru-Karnataka/HR-Intern_R-105369"
+  },
+  "workday:jadeglobal:/job/Pune-Maharashtra/Salesforce-Business-Analyst---Service-Cloud_R-106191": {
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Pune-Maharashtra/Salesforce-Business-Analyst---Service-Cloud_R-106191"
+  },
+  "workday:labcorp:/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244": {
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244"
+  },
+  "workday:labcorp:/job/Bengaluru-India/Intern-SDS-Operations-_2638092": {
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Bengaluru-India/Intern-SDS-Operations-_2638092"
+  },
+  "workday:levistraussandco:/job/GCC-Office--ITC-Green-Center-Bengaluru-Karnataka-India/Associate-Product-Manager---Sizing_R-0160403-1": {
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://levistraussandco.wd5.myworkdayjobs.com/external/job/GCC-Office--ITC-Green-Center-Bengaluru-Karnataka-India/Associate-Product-Manager---Sizing_R-0160403-1"
+  },
+  "workday:selinc:/job/India---Bengaluru/Finance-Intern_2026-24598": {
+    "checked_at": "2026-12-30T04:00:49Z",
+    "status": 200,
+    "strikes": 0,
+    "url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598"
   }
 }
