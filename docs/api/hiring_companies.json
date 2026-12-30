@@ -565,6 +565,54 @@
     "first_seen": "2026-12-05"
   },
   {
+    "company": "Beghou Consulting",
+    "company_key": "beghouconsulting",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (lever)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 4,
+    "active_roles": 4,
+    "top_roles": "Associate Consultant - Data Warehouse (579); Associate Consultant - Data Warehouse; Associate Consultant - MDM  -504",
+    "domains": [
+      "Consulting & Strategy"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Consulting & Strategy"
+    ],
+    "functions": [
+      "Consulting"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Consulting"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "Pune",
+      "Hyderabad"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "Pune",
+      "Hyderabad"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://jobs.lever.co/beghouconsulting/8d1d6300-5ffe-46ac-8e5d-0f0707ea41e0",
+    "sip_url": "",
+    "fp_url": "https://jobs.lever.co/beghouconsulting/8d1d6300-5ffe-46ac-8e5d-0f0707ea41e0",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Beghou+Consulting%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Beghou+Consulting%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
+  },
+  {
     "company": "Capco",
     "company_key": "capco",
     "source_type": "ATS Direct",
@@ -624,54 +672,6 @@
     "fp_url": "https://job-boards.greenhouse.io/capco/jobs/8497530",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Capco%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Capco%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Beghou Consulting",
-    "company_key": "beghouconsulting",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (lever)",
-    "is_direct": true,
-    "signal_tier": 2,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 3,
-    "active_roles": 3,
-    "top_roles": "Associate Consultant - Data Warehouse; Associate Consultant - MDM  -504; Associate Consultant - MDM - 484",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Consulting & Strategy"
-    ],
-    "functions": [
-      "Consulting"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Consulting"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Hyderabad",
-      "Pune"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Hyderabad",
-      "Pune"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://jobs.lever.co/beghouconsulting/5469d13b-cb3b-4ed8-925d-1910f31a84ae",
-    "sip_url": "",
-    "fp_url": "https://jobs.lever.co/beghouconsulting/5469d13b-cb3b-4ed8-925d-1910f31a84ae",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Beghou+Consulting%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Beghou+Consulting%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -818,6 +818,52 @@
     "fp_url": "https://haber.keka.com/careers/jobdetails/101006",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Haber%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Haber%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "company": "OakNorth",
+    "company_key": "oaknorth",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (ashby)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "SIP",
+    "sip_count": 2,
+    "fp_count": 0,
+    "active_roles": 2,
+    "top_roles": "Intern - Internal Audit; Intern - Finance (Regulatory Reporting)",
+    "domains": [
+      "Finance & Markets"
+    ],
+    "sip_domains": [
+      "Finance & Markets"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "Finance"
+    ],
+    "sip_functions": [
+      "Finance"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Gurugram"
+    ],
+    "sip_cities": [
+      "Gurugram"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://jobs.ashbyhq.com/oaknorth/64a7c670-d84d-49c8-88ec-f3ec8189c188",
+    "sip_url": "https://jobs.ashbyhq.com/oaknorth/64a7c670-d84d-49c8-88ec-f3ec8189c188",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22OakNorth%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22OakNorth%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -969,52 +1015,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Cloud SynApps",
-    "company_key": "cloudsynapps",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (rippling)",
-    "is_direct": true,
-    "signal_tier": 2,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Salesforce Business Analyst",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Business Analytics"
-    ],
-    "functions": [
-      "Analytics"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Analytics"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Indore, India"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Indore, India"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://ats.rippling.com/cloud-synapps-inc/jobs/fcd88184-5e07-4054-8d11-debe4292b153",
-    "sip_url": "",
-    "fp_url": "https://ats.rippling.com/cloud-synapps-inc/jobs/fcd88184-5e07-4054-8d11-debe4292b153",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Cloud+SynApps%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Cloud+SynApps%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
     "company": "Egis Group",
     "company_key": "egis",
     "source_type": "ATS Direct",
@@ -1059,6 +1059,52 @@
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Egis+Group%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Egis+Group%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
+  },
+  {
+    "company": "Emerson Electric",
+    "company_key": "emersonelectric",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (oracle)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Business Analyst",
+    "domains": [
+      "Business Analytics"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Business Analytics"
+    ],
+    "functions": [
+      "Analytics"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Analytics"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "CHENNAI, TAMIL NADU, India"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "CHENNAI, TAMIL NADU, India"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015021",
+    "sip_url": "",
+    "fp_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26015021",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Emerson+Electric%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Emerson+Electric%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-30"
   },
   {
     "company": "EVERSANA",
@@ -1291,8 +1337,8 @@
     "first_seen": "2026-12-27"
   },
   {
-    "company": "Maersk",
-    "company_key": "maersk",
+    "company": "Mdtkangaroo",
+    "company_key": "mdtkangaroo",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
@@ -1301,7 +1347,7 @@
     "sip_count": 0,
     "fp_count": 1,
     "active_roles": 1,
-    "top_roles": "Business Analyst, FNA",
+    "top_roles": "Prinipal IT Business Analyst - PLM (Teamcenter)",
     "domains": [
       "Business Analytics"
     ],
@@ -1320,20 +1366,20 @@
       "Full-Time (2027)"
     ],
     "cities": [
-      "India, Pune, 411014"
+      "Pune, Maharashtra, India"
     ],
     "sip_cities": [],
     "fp_cities": [
-      "India, Pune, 411014"
+      "Pune, Maharashtra, India"
     ],
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://maersk.wd3.myworkdayjobs.com/maersk_careers/job/India-Pune-411014/Business-Analyst--FNA_R205261",
+    "sample_url": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/Pune-Maharashtra-India/Prinipal-IT-Business-Analyst---PLM--Teamcenter-_R-802823",
     "sip_url": "",
-    "fp_url": "https://maersk.wd3.myworkdayjobs.com/maersk_careers/job/India-Pune-411014/Business-Analyst--FNA_R205261",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Maersk%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Maersk%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "fp_url": "https://mdtkangaroo.wd108.myworkdayjobs.com/MiniMedCareers/job/Pune-Maharashtra-India/Prinipal-IT-Business-Analyst---PLM--Teamcenter-_R-802823",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Mdtkangaroo%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Mdtkangaroo%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-30"
   },
   {
@@ -1383,17 +1429,17 @@
     "first_seen": "2026-12-28"
   },
   {
-    "company": "OakNorth",
-    "company_key": "oaknorth",
+    "company": "Rolls-Royce",
+    "company_key": "rollsroyce",
     "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (ashby)",
+    "source_detail": "ATS Direct (workday)",
     "is_direct": true,
     "signal_tier": 2,
     "tracks": "SIP",
     "sip_count": 1,
     "fp_count": 0,
     "active_roles": 1,
-    "top_roles": "Intern - Finance (Regulatory Reporting)",
+    "top_roles": "Intern- Finance",
     "domains": [
       "Finance & Markets"
     ],
@@ -1412,21 +1458,67 @@
       "Summer 2027"
     ],
     "cities": [
-      "Gurugram"
+      "Pune"
     ],
     "sip_cities": [
-      "Gurugram"
+      "Pune"
     ],
     "fp_cities": [],
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://jobs.ashbyhq.com/oaknorth/036e2938-9cb2-4955-8cec-01189421e988",
-    "sip_url": "https://jobs.ashbyhq.com/oaknorth/036e2938-9cb2-4955-8cec-01189421e988",
+    "sample_url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Finance_JR6165503-1",
+    "sip_url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Finance_JR6165503-1",
     "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22OakNorth%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22OakNorth%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rolls-Royce%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rolls-Royce%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-30"
+  },
+  {
+    "company": "Sophos",
+    "company_key": "sophos",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (ashby)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Marketing Manager-Enterprise",
+    "domains": [
+      "Marketing & Brand"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Marketing & Brand"
+    ],
+    "functions": [
+      "Marketing"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Marketing"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "India"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "India"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://jobs.ashbyhq.com/sophos/1552ba68-9c93-450c-91d7-6a415cfbcc8b",
+    "sip_url": "",
+    "fp_url": "https://jobs.ashbyhq.com/sophos/1552ba68-9c93-450c-91d7-6a415cfbcc8b",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Sophos%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Sophos%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-30"
   },
   {
     "company": "Span",
@@ -1955,52 +2047,6 @@
     "fp_url": "https://unstop.com/jobs/business-analyst-mba-cisco-242905",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Cisco%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Cisco%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Flipkart Internet Pvt. Ltd.",
-    "company_key": "flipkartinternet",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 2,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Supply Chain  Certification Program",
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Operations & Supply Chain"
-    ],
-    "functions": [
-      "Operations"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Operations"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Delhi"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Delhi"
-    ],
-    "stipend": "~₹1.0L–1.4L/mo (CTC 25–34 LPA)",
-    "sip_pay": "",
-    "fp_pay": "~₹1.0L–1.4L/mo (CTC 25–34 LPA)",
-    "sample_url": "https://unstop.com/jobs/regional-business-finance-executive-flipkart-internet-pvt-ltd-874355",
-    "sip_url": "",
-    "fp_url": "https://unstop.com/jobs/regional-business-finance-executive-flipkart-internet-pvt-ltd-874355",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Flipkart+Internet%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Flipkart+Internet%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -6888,52 +6934,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "HiLITE Group",
-    "company_key": "hilite",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Corporate Management Trainee",
-    "domains": [
-      "General Management"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "General Management"
-    ],
-    "functions": [
-      "General Mgmt"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "General Mgmt"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Kozhikode, Kerala, India"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Kozhikode, Kerala, India"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4495809335/",
-    "sip_url": "",
-    "fp_url": "https://www.linkedin.com/jobs/view/4495809335/",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22HiLITE+Group%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22HiLITE+Group%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Hyperhunt",
     "company_key": "hyperhunt",
     "source_type": "Portal",
@@ -7713,52 +7713,6 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22KrisAtWork%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22KrisAtWork%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "KYC Hub",
-    "company_key": "kychub",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Product Management Intern",
-    "domains": [
-      "Product Management"
-    ],
-    "sip_domains": [
-      "Product Management"
-    ],
-    "fp_domains": [],
-    "functions": [
-      "Product"
-    ],
-    "sip_functions": [
-      "Product"
-    ],
-    "fp_functions": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "sip_cities": [
-      "India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4494865266/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4494865266/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22KYC+Hub%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22KYC+Hub%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-05"
   },
   {
