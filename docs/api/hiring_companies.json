@@ -402,19 +402,19 @@
       "Summer 2027"
     ],
     "cities": [
-      "Bengaluru, Karnataka, India",
-      "Bangalore"
+      "Bangalore",
+      "Bengaluru, Karnataka, India"
     ],
     "sip_cities": [
-      "Bengaluru, Karnataka, India",
-      "Bangalore"
+      "Bangalore",
+      "Bengaluru, Karnataka, India"
     ],
     "fp_cities": [],
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
-    "sip_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+    "sip_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rubrik%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rubrik%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
@@ -464,56 +464,6 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Atlys%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Atlys%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-05"
-  },
-  {
-    "company": "LabCorp",
-    "company_key": "labcorp",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "signal_tier": 1,
-    "tracks": "SIP",
-    "sip_count": 2,
-    "fp_count": 0,
-    "active_roles": 2,
-    "top_roles": "Intern - Associate Data Analyst; Intern-SDS(Operations)",
-    "domains": [
-      "Business Analytics",
-      "Operations & Supply Chain"
-    ],
-    "sip_domains": [
-      "Business Analytics",
-      "Operations & Supply Chain"
-    ],
-    "fp_domains": [],
-    "functions": [
-      "Operations",
-      "Analytics"
-    ],
-    "sip_functions": [
-      "Operations",
-      "Analytics"
-    ],
-    "fp_functions": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru India"
-    ],
-    "sip_cities": [
-      "Bengaluru India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244",
-    "sip_url": "https://labcorp.wd1.myworkdayjobs.com/external/job/Bengaluru-India/Intern---Associate-Data-Analyst_2638244",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22LabCorp%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22LabCorp%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-05"
   },
   {
@@ -1019,52 +969,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Assurant",
-    "company_key": "assurant",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "signal_tier": 2,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Internship for Global Sourcing Analytics",
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "sip_domains": [
-      "Operations & Supply Chain"
-    ],
-    "fp_domains": [],
-    "functions": [
-      "Analytics"
-    ],
-    "sip_functions": [
-      "Analytics"
-    ],
-    "fp_functions": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India Virtual"
-    ],
-    "sip_cities": [
-      "India Virtual"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/India-Virtual/Internship-for-Global-Sourcing-Analytics_R-116547",
-    "sip_url": "https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/India-Virtual/Internship-for-Global-Sourcing-Analytics_R-116547",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Assurant%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Assurant%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-29"
-  },
-  {
     "company": "Egis Group",
     "company_key": "egis",
     "source_type": "ATS Direct",
@@ -1295,52 +1199,6 @@
     "first_seen": "2026-12-29"
   },
   {
-    "company": "Levi Strauss & Co.",
-    "company_key": "levistrauss",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "signal_tier": 2,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Associate Product Manager - Sizing",
-    "domains": [
-      "Product Management"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Product Management"
-    ],
-    "functions": [
-      "Product"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Product"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "R-0160403, GCC Office – ITC Green Center, Bengaluru, Karnataka, India, Bengaluru, India"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "R-0160403, GCC Office – ITC Green Center, Bengaluru, Karnataka, India, Bengaluru, India"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://levistraussandco.wd5.myworkdayjobs.com/external/job/GCC-Office--ITC-Green-Center-Bengaluru-Karnataka-India/Associate-Product-Manager---Sizing_R-0160403-1",
-    "sip_url": "",
-    "fp_url": "https://levistraussandco.wd5.myworkdayjobs.com/external/job/GCC-Office--ITC-Green-Center-Bengaluru-Karnataka-India/Associate-Product-Manager---Sizing_R-0160403-1",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Levi+Strauss+%26%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Levi+Strauss+%26%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
     "company": "Lexsi Labs",
     "company_key": "lexsilabs",
     "source_type": "ATS Direct",
@@ -1385,6 +1243,52 @@
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Lexsi+Labs%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Lexsi+Labs%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-27"
+  },
+  {
+    "company": "Maersk",
+    "company_key": "maersk",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Business Analyst, FNA",
+    "domains": [
+      "Business Analytics"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Business Analytics"
+    ],
+    "functions": [
+      "Analytics"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Analytics"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "India, Pune, 411014"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "India, Pune, 411014"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://maersk.wd3.myworkdayjobs.com/maersk_careers/job/India-Pune-411014/Business-Analyst--FNA_R205261",
+    "sip_url": "",
+    "fp_url": "https://maersk.wd3.myworkdayjobs.com/maersk_careers/job/India-Pune-411014/Business-Analyst--FNA_R205261",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Maersk%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Maersk%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-30"
   },
   {
     "company": "Mdtkangaroo",
@@ -1477,6 +1381,52 @@
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22myHQ%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22myHQ%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-28"
+  },
+  {
+    "company": "NielsenIQ",
+    "company_key": "nielseniq",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (smartrecruiters)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Sales Business Analyst",
+    "domains": [
+      "Sales & Growth"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Sales & Growth"
+    ],
+    "functions": [
+      "Analytics"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Analytics"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "Pune, MH, India"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "Pune, MH, India"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169542729",
+    "sip_url": "",
+    "fp_url": "https://jobs.smartrecruiters.com/NielsenIQ/744000169542729",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22NielsenIQ%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22NielsenIQ%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-31"
   },
   {
     "company": "Sophos",
@@ -1753,52 +1703,6 @@
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Woolpert%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Woolpert%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Zeiss",
-    "company_key": "zeiss",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "signal_tier": 2,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Business Analyst",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Business Analytics"
-    ],
-    "functions": [
-      "Analytics"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Analytics"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Bangalore"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Bangalore"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Bangalore/Business-Analyst_JR_1055710",
-    "sip_url": "",
-    "fp_url": "https://zeissgroup.wd3.myworkdayjobs.com/External/job/Bangalore/Business-Analyst_JR_1055710",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Zeiss%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Zeiss%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-31"
   },
   {
     "company": "EY",
@@ -7303,52 +7207,6 @@
     "fp_url": "https://unstop.com/jobs/associate-product-manager-indiamart-intermesh-ltd-1697210",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22IndiaMART+InterMESH%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22IndiaMART+InterMESH%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Indo Farm",
-    "company_key": "indofarm",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Management Trainee",
-    "domains": [
-      "General Management"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "General Management"
-    ],
-    "functions": [
-      "Marketing"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Marketing"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Chandigarh"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Chandigarh"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://unstop.com/jobs/management-trainee-indo-farm-653012",
-    "sip_url": "",
-    "fp_url": "https://unstop.com/jobs/management-trainee-indo-farm-653012",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Indo+Farm%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Indo+Farm%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {

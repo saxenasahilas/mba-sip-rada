@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T13:39:53Z",
-  "duration_seconds": 240.7,
+  "generated_at": "2026-12-31T22:58:07Z",
+  "duration_seconds": 208.9,
   "companies_total": 6253,
   "companies_by_source": {
     "greenhouse": 1369,
@@ -29,63 +29,63 @@
     "unstop": 20,
     "wellfound": 3
   },
-  "quarantined": 393,
-  "fetched_ok": 5845,
-  "fetch_errors": 15,
+  "quarantined": 397,
+  "fetched_ok": 5847,
+  "fetch_errors": 9,
   "errors_by_source": {
-    "greenhouse": 9,
-    "darwinbox": 6
+    "greenhouse": 2,
+    "darwinbox": 6,
+    "ashby": 1
   },
-  "fetch_success_rate": 0.997,
-  "roles_matched": 105,
+  "fetch_success_rate": 0.998,
+  "roles_matched": 100,
   "roles_by_track": {
-    "SIP": 36,
-    "FP": 69
+    "FP": 68,
+    "SIP": 32
   },
-  "roles_cycle_inferred": 34,
+  "roles_cycle_inferred": 32,
   "dropped_no_year_in_title": 0,
   "dropped_offcycle_by_text": 0,
   "roles_by_source": {
-    "darwinbox": 1,
     "amazon": 1,
     "lever": 10,
     "greenhouse": 8,
     "ashby": 6,
     "keka": 11,
-    "workday": 12,
-    "smartrecruiters": 7,
-    "unstop": 49
+    "smartrecruiters": 8,
+    "workday": 8,
+    "unstop": 48
   },
   "roles_by_cycle": {
-    "Summer 2027": 36,
-    "Full-Time (2027)": 69
+    "Full-Time (2027)": 68,
+    "Summer 2027": 32
   },
   "roles_by_category": {
-    "HR & People": 12,
-    "Operations & Supply Chain": 8,
-    "Business Analytics": 15,
-    "Sales & Growth": 7,
-    "Product Management": 20,
+    "Operations & Supply Chain": 6,
+    "HR & People": 11,
+    "Business Analytics": 14,
+    "Sales & Growth": 8,
+    "Product Management": 19,
     "Marketing & Brand": 10,
     "Finance & Markets": 13,
     "Consulting & Strategy": 8,
-    "General Management": 12
+    "General Management": 11
   },
   "roles_by_region": {
-    "India": 105
+    "India": 100
   },
-  "posted_date_coverage": 0.84,
+  "posted_date_coverage": 0.841,
   "enriched_this_run": 9,
   "enrichment_detail_fetches": 8,
   "purged_this_run": 0,
   "dates_repaired": 0,
   "links_checked": 60,
-  "removed_dead_links": 1,
-  "new_this_run": 2,
-  "open_total": 312,
+  "removed_dead_links": 0,
+  "new_this_run": 1,
+  "open_total": 308,
   "detection_latency": {
     "median_minutes": 1246.5,
-    "sample_size": 34,
+    "sample_size": 35,
     "window_days": 7
   }
 }
