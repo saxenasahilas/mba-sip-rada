@@ -575,24 +575,9 @@
     "last_error": "ImportError: cannot import name 'DynamicFetcher' from 'scrapling.fetchers' (/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/scrapling/fetchers/__init__.py)"
   },
   "darwinbox:airtel": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-30T23:58:11Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for airtel.darwinbox.in"
-  },
-  "darwinbox:angelone": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-30T23:58:11Z",
-    "last_error": "RuntimeError: Darwinbox HTTP 403 for angelone.darwinbox.in"
-  },
-  "darwinbox:avendus": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-30T23:58:11Z",
-    "last_error": "RuntimeError: Darwinbox HTTP 403 for avendus.darwinbox.in"
-  },
-  "darwinbox:batterysmart": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-30T23:58:11Z",
-    "last_error": "RuntimeError: Darwinbox HTTP 403 for batterysmart.darwinbox.in"
   },
   "darwinbox:bigbasket": {
     "consecutive_failures": 5,
@@ -605,23 +590,23 @@
     "last_error": "RuntimeError: Darwinbox HTTP 403 for cars24.darwinbox.in"
   },
   "darwinbox:curefit": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-31T04:06:54Z",
+    "consecutive_failures": 4,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for curefit.darwinbox.in"
   },
   "darwinbox:delhivery": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-30T23:58:11Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for delhivery.darwinbox.in"
   },
   "darwinbox:licious": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-31T04:06:54Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for licious.darwinbox.in"
   },
   "darwinbox:piramal": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-31T04:06:54Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for piramal.darwinbox.in"
   },
   "darwinbox:rapido": {
@@ -630,19 +615,14 @@
     "last_error": "RuntimeError: Darwinbox HTTP 403 for rapido.darwinbox.in"
   },
   "darwinbox:seclore": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-31T04:06:54Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for seclore.darwinbox.in"
   },
   "darwinbox:titan": {
     "consecutive_failures": 5,
     "last_attempt_at": "2026-12-31T04:06:54Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for titan.darwinbox.in"
-  },
-  "darwinbox:zepto": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-30T23:58:11Z",
-    "last_error": "RuntimeError: Darwinbox HTTP 403 for zepto.darwinbox.in"
   },
   "greenhouse:10xgenomics": {
     "consecutive_failures": 43,
@@ -668,6 +648,11 @@
     "consecutive_failures": 6,
     "last_attempt_at": "2026-12-30T23:58:11Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/adelphirealworld/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
+  },
+  "greenhouse:affirmedrxpbc": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
+    "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/affirmedrxpbc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   "greenhouse:alma": {
     "consecutive_failures": 49,
@@ -899,6 +884,11 @@
     "last_attempt_at": "2026-12-29T22:58:19Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/forerunner/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/"
   },
+  "greenhouse:fschumacherco": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
+    "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/fschumacherco/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
+  },
   "greenhouse:galileofinancialtechnologies": {
     "consecutive_failures": 49,
     "last_attempt_at": "2026-12-29T22:58:19Z",
@@ -988,6 +978,36 @@
     "consecutive_failures": 32,
     "last_attempt_at": "2026-12-29T22:58:19Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/instabase/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
+  },
+  "greenhouse:instacart": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/instacart/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
+  },
+  "greenhouse:instawork": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/instawork/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/"
+  },
+  "greenhouse:instead": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/instead/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/St"
+  },
+  "greenhouse:insurify": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/insurify/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
+  },
+  "greenhouse:integrainterns": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/integrainterns/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/"
+  },
+  "greenhouse:integratedbiosciencesinc": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
+    "last_error": "HTTPStatusError: Client error '429 Too Many Requests' for url 'https://boards-api.greenhouse.io/v1/boards/integratedbiosciencesinc/jobs'\nFor more information check: https://developer.mozilla.org/en-US"
   },
   "greenhouse:interwellhealth": {
     "consecutive_failures": 6,
@@ -1225,8 +1245,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/transcarent/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "greenhouse:tribalscale": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2026-12-31T04:06:54Z",
+    "consecutive_failures": 4,
+    "last_attempt_at": "2026-12-31T13:39:53Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/tribalscale/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "greenhouse:uber": {
@@ -1543,11 +1563,6 @@
     "consecutive_failures": 49,
     "last_attempt_at": "2026-12-29T22:58:19Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/flipkart?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
-  },
-  "lever:foth": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-31T04:06:54Z",
-    "last_error": "TimeoutError: >30s"
   },
   "lever:gravie": {
     "consecutive_failures": 6,
@@ -2063,10 +2078,5 @@
     "consecutive_failures": 7,
     "last_attempt_at": "2026-12-30T23:58:11Z",
     "last_error": "RuntimeError: Wellfound rate limited or returned 0 jobs"
-  },
-  "workday:richardson": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-31T04:06:54Z",
-    "last_error": "TimeoutError: >30s"
   }
 }

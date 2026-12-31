@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T04:06:54Z",
-  "duration_seconds": 245.8,
-  "companies_total": 6248,
+  "generated_at": "2026-12-31T13:39:53Z",
+  "duration_seconds": 240.7,
+  "companies_total": 6253,
   "companies_by_source": {
-    "greenhouse": 1368,
+    "greenhouse": 1369,
     "lever": 513,
-    "ashby": 1016,
+    "ashby": 1017,
     "smartrecruiters": 908,
     "workable": 270,
     "recruitee": 2,
-    "workday": 1751,
+    "workday": 1754,
     "oracle": 161,
     "rippling": 114,
     "darwinbox": 14,
@@ -29,65 +29,63 @@
     "unstop": 20,
     "wellfound": 3
   },
-  "quarantined": 395,
-  "fetched_ok": 5842,
-  "fetch_errors": 11,
+  "quarantined": 393,
+  "fetched_ok": 5845,
+  "fetch_errors": 15,
   "errors_by_source": {
-    "ashby": 1,
-    "darwinbox": 7,
-    "lever": 1,
-    "workday": 1,
-    "greenhouse": 1
+    "greenhouse": 9,
+    "darwinbox": 6
   },
-  "fetch_success_rate": 0.998,
-  "roles_matched": 98,
+  "fetch_success_rate": 0.997,
+  "roles_matched": 105,
   "roles_by_track": {
-    "FP": 64,
-    "SIP": 34
+    "SIP": 36,
+    "FP": 69
   },
   "roles_cycle_inferred": 34,
   "dropped_no_year_in_title": 0,
   "dropped_offcycle_by_text": 0,
   "roles_by_source": {
+    "darwinbox": 1,
     "amazon": 1,
     "lever": 10,
     "greenhouse": 8,
     "ashby": 6,
     "keka": 11,
-    "smartrecruiters": 8,
-    "workday": 6,
-    "unstop": 48
+    "workday": 12,
+    "smartrecruiters": 7,
+    "unstop": 49
   },
   "roles_by_cycle": {
-    "Full-Time (2027)": 64,
-    "Summer 2027": 34
+    "Summer 2027": 36,
+    "Full-Time (2027)": 69
   },
   "roles_by_category": {
-    "Operations & Supply Chain": 6,
-    "HR & People": 11,
-    "Business Analytics": 13,
+    "HR & People": 12,
+    "Operations & Supply Chain": 8,
+    "Business Analytics": 15,
     "Sales & Growth": 7,
-    "Product Management": 18,
-    "Marketing & Brand": 11,
+    "Product Management": 20,
+    "Marketing & Brand": 10,
     "Finance & Markets": 13,
     "Consulting & Strategy": 8,
-    "General Management": 11
+    "General Management": 12
   },
   "roles_by_region": {
-    "India": 98
+    "India": 105
   },
-  "posted_date_coverage": 0.844,
-  "enriched_this_run": 7,
-  "enrichment_detail_fetches": 6,
+  "posted_date_coverage": 0.84,
+  "enriched_this_run": 9,
+  "enrichment_detail_fetches": 8,
   "purged_this_run": 0,
   "dates_repaired": 0,
   "links_checked": 60,
-  "removed_dead_links": 0,
-  "new_this_run": 0,
-  "open_total": 307,
+  "removed_dead_links": 1,
+  "new_this_run": 2,
+  "open_total": 312,
   "detection_latency": {
     "median_minutes": 1246.5,
-    "sample_size": 33,
+    "sample_size": 34,
     "window_days": 7
   }
 }
