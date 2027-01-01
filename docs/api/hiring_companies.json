@@ -327,6 +327,98 @@
     "first_seen": "2026-12-27"
   },
   {
+    "company": "Gartner",
+    "company_key": "gartner",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 1,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Assoc Svcs Business Analyst- Content Review",
+    "domains": [
+      "Business Analytics"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Business Analytics"
+    ],
+    "functions": [
+      "Analytics"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Analytics"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "Gurgaon"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "Gurgaon"
+    ],
+    "stipend": "~₹75k–1.0L/mo (CTC 18–25 LPA)",
+    "sip_pay": "",
+    "fp_pay": "~₹75k–1.0L/mo (CTC 18–25 LPA)",
+    "sample_url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Gurgaon/Assoc-Svcs-Business-Analyst--Content-Review_115804",
+    "sip_url": "",
+    "fp_url": "https://gartner.wd5.myworkdayjobs.com/EXT/job/Gurgaon/Assoc-Svcs-Business-Analyst--Content-Review_115804",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Gartner%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Gartner%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "company": "Visa",
+    "company_key": "visa",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 1,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Financial Analyst(Revenue/Contract Accounting experience is a must with CA/CPA/ICWA or equivalent)",
+    "domains": [
+      "Finance & Markets"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Finance & Markets"
+    ],
+    "functions": [
+      "Finance"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Finance"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "IN - Bengaluru, India"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "IN - Bengaluru, India"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Financial-Analyst_REF090735W-1",
+    "sip_url": "",
+    "fp_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Financial-Analyst_REF090735W-1",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Visa%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Visa%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2027-01-01"
+  },
+  {
     "company": "Meesho",
     "company_key": "meesho",
     "source_type": "ATS Direct",
@@ -373,6 +465,56 @@
     "first_seen": "2026-12-26"
   },
   {
+    "company": "Guidewire",
+    "company_key": "guidewire",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 1,
+    "tracks": "SIP",
+    "sip_count": 2,
+    "fp_count": 0,
+    "active_roles": 2,
+    "top_roles": "Marketplace and Technology Alliance Operations Intern; Talent Branding Intern",
+    "domains": [
+      "HR & People",
+      "Operations & Supply Chain"
+    ],
+    "sip_domains": [
+      "HR & People",
+      "Operations & Supply Chain"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "Operations",
+      "General Mgmt"
+    ],
+    "sip_functions": [
+      "Operations",
+      "General Mgmt"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bangalore"
+    ],
+    "sip_cities": [
+      "India - Bangalore"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
+    "sip_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Guidewire%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Guidewire%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-05"
+  },
+  {
     "company": "Rubrik",
     "company_key": "rubrik",
     "source_type": "Mixed",
@@ -402,19 +544,19 @@
       "Summer 2027"
     ],
     "cities": [
-      "Bangalore",
-      "Bengaluru, Karnataka, India"
+      "Bengaluru, Karnataka, India",
+      "Bangalore"
     ],
     "sip_cities": [
-      "Bangalore",
-      "Bengaluru, Karnataka, India"
+      "Bengaluru, Karnataka, India",
+      "Bangalore"
     ],
     "fp_cities": [],
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
-    "sip_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+    "sip_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rubrik%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rubrik%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
@@ -1153,52 +1295,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Jade Global",
-    "company_key": "jade",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "signal_tier": 2,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Salesforce Business Analyst - Service Cloud",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Business Analytics"
-    ],
-    "functions": [
-      "Analytics"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Analytics"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Pune, Maharashtra"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Pune, Maharashtra"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Pune-Maharashtra/Salesforce-Business-Analyst---Service-Cloud_R-106191",
-    "sip_url": "",
-    "fp_url": "https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Pune-Maharashtra/Salesforce-Business-Analyst---Service-Cloud_R-106191",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Jade+Global%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Jade+Global%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-29"
-  },
-  {
     "company": "Lexsi Labs",
     "company_key": "lexsilabs",
     "source_type": "ATS Direct",
@@ -1245,8 +1341,8 @@
     "first_seen": "2026-12-27"
   },
   {
-    "company": "Maersk",
-    "company_key": "maersk",
+    "company": "Light & Wonder",
+    "company_key": "lightwonder",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
@@ -1255,40 +1351,40 @@
     "sip_count": 0,
     "fp_count": 1,
     "active_roles": 1,
-    "top_roles": "Business Analyst, FNA",
+    "top_roles": "External Workforce Program Coordinator",
     "domains": [
-      "Business Analytics"
+      "HR & People"
     ],
     "sip_domains": [],
     "fp_domains": [
-      "Business Analytics"
+      "HR & People"
     ],
     "functions": [
-      "Analytics"
+      "General Mgmt"
     ],
     "sip_functions": [],
     "fp_functions": [
-      "Analytics"
+      "General Mgmt"
     ],
     "cycles": [
       "Full-Time (2027)"
     ],
     "cities": [
-      "India, Pune, 411014"
+      "Bangalore, India"
     ],
     "sip_cities": [],
     "fp_cities": [
-      "India, Pune, 411014"
+      "Bangalore, India"
     ],
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://maersk.wd3.myworkdayjobs.com/maersk_careers/job/India-Pune-411014/Business-Analyst--FNA_R205261",
+    "sample_url": "https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Bangalore-India/External-Workforce-Program-Coordinator_R322603",
     "sip_url": "",
-    "fp_url": "https://maersk.wd3.myworkdayjobs.com/maersk_careers/job/India-Pune-411014/Business-Analyst--FNA_R205261",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Maersk%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Maersk%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-30"
+    "fp_url": "https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Bangalore-India/External-Workforce-Program-Coordinator_R322603",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Light+%26+Wonder%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Light+%26+Wonder%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-28"
   },
   {
     "company": "Mdtkangaroo",
@@ -1657,6 +1753,52 @@
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22TripJack%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22TripJack%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-28"
+  },
+  {
+    "company": "Unisys",
+    "company_key": "unisys",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Business Analyst",
+    "domains": [
+      "Business Analytics"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Business Analytics"
+    ],
+    "functions": [
+      "Analytics"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Analytics"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "Bangalore, KA, India"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "Bangalore, KA, India"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://unisys.wd5.myworkdayjobs.com/External/job/Bangalore-KA-India/Business-Analyst_REQ577132",
+    "sip_url": "",
+    "fp_url": "https://unisys.wd5.myworkdayjobs.com/External/job/Bangalore-KA-India/Business-Analyst_REQ577132",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Unisys%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Unisys%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
   },
   {
     "company": "Woolpert",

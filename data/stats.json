@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T22:58:07Z",
-  "duration_seconds": 208.9,
+  "generated_at": "2027-01-01T04:24:06Z",
+  "duration_seconds": 241.6,
   "companies_total": 6253,
   "companies_by_source": {
     "greenhouse": 1369,
@@ -29,63 +29,64 @@
     "unstop": 20,
     "wellfound": 3
   },
-  "quarantined": 397,
-  "fetched_ok": 5847,
-  "fetch_errors": 9,
+  "quarantined": 391,
+  "fetched_ok": 5848,
+  "fetch_errors": 14,
   "errors_by_source": {
-    "greenhouse": 2,
-    "darwinbox": 6,
-    "ashby": 1
+    "greenhouse": 5,
+    "darwinbox": 5,
+    "ashby": 3,
+    "workday": 1
   },
   "fetch_success_rate": 0.998,
-  "roles_matched": 100,
+  "roles_matched": 104,
   "roles_by_track": {
-    "FP": 68,
-    "SIP": 32
+    "FP": 70,
+    "SIP": 34
   },
-  "roles_cycle_inferred": 32,
+  "roles_cycle_inferred": 34,
   "dropped_no_year_in_title": 0,
   "dropped_offcycle_by_text": 0,
   "roles_by_source": {
     "amazon": 1,
+    "workday": 12,
     "lever": 10,
     "greenhouse": 8,
     "ashby": 6,
     "keka": 11,
     "smartrecruiters": 8,
-    "workday": 8,
     "unstop": 48
   },
   "roles_by_cycle": {
-    "Full-Time (2027)": 68,
-    "Summer 2027": 32
+    "Full-Time (2027)": 70,
+    "Summer 2027": 34
   },
   "roles_by_category": {
-    "Operations & Supply Chain": 6,
-    "HR & People": 11,
+    "Operations & Supply Chain": 7,
+    "Finance & Markets": 14,
+    "HR & People": 13,
     "Business Analytics": 14,
     "Sales & Growth": 8,
     "Product Management": 19,
     "Marketing & Brand": 10,
-    "Finance & Markets": 13,
     "Consulting & Strategy": 8,
     "General Management": 11
   },
   "roles_by_region": {
-    "India": 100
+    "India": 104
   },
-  "posted_date_coverage": 0.841,
-  "enriched_this_run": 9,
-  "enrichment_detail_fetches": 8,
+  "posted_date_coverage": 0.843,
+  "enriched_this_run": 8,
+  "enrichment_detail_fetches": 7,
   "purged_this_run": 0,
   "dates_repaired": 0,
   "links_checked": 60,
   "removed_dead_links": 0,
   "new_this_run": 1,
-  "open_total": 308,
+  "open_total": 312,
   "detection_latency": {
     "median_minutes": 1246.5,
-    "sample_size": 35,
+    "sample_size": 33,
     "window_days": 7
   }
 }

@@ -19,19 +19,19 @@
     </a>
   </p>
   <p>
-    <img src="https://img.shields.io/badge/SIP%20Roles-181-124534?style=for-the-badge" alt="SIP Roles" />
-    <img src="https://img.shields.io/badge/FP%20Roles-127-1d4ed8?style=for-the-badge" alt="FP Roles" />
+    <img src="https://img.shields.io/badge/SIP%20Roles-183-124534?style=for-the-badge" alt="SIP Roles" />
+    <img src="https://img.shields.io/badge/FP%20Roles-129-1d4ed8?style=for-the-badge" alt="FP Roles" />
     <img src="https://img.shields.io/badge/Companies-6260-22c55e?style=for-the-badge" alt="Companies" />
     <img src="https://img.shields.io/badge/Updates-Every_6h-3fb950?style=for-the-badge" alt="Updates" />
   </p>
-  <p><em>Last updated: Dec 31, 2026 at 22:58 UTC</em></p>
+  <p><em>Last updated: Jan 01, 2027 at 04:24 UTC</em></p>
 </div>
 
 ---
 
 ## Summer Internships (SIP)
 
-### Summer 2027 (India) <kbd>174 open</kbd>
+### Summer 2027 (India) <kbd>176 open</kbd>
 
 | 🏢 Company | 💼 Role | 🏷️ Category | 💰 Pay & Specs | 📍 Location | 📅 Posted | 🔗 Apply |
 |---|---|---|---|---|---|:---:|
@@ -40,8 +40,12 @@
 | | <sub>`Market Research`</sub> ||||||
 | **Paytm** | Intern - Talent Acquisition - Remote (Malayalam/ Tamil/ Kannada/ Telugu - fluent) <sup>~</sup> | `HR & People` · _ATS Direct_ | M.Tech/MS | Bengaluru, Karnataka | Dec 16, 2026 | [Apply ↗](https://jobs.lever.co/paytm/572e7bf8-6a5b-4393-b550-f66fa409fb02) |
 | | <sub>`Excel` `HR Analytics` `LLMs`</sub> ||||||
-| **Rubrik** | Product Management Intern <sup>~</sup> | `Product Management` · _ATS Direct_ | MBA/PGDM | Bangalore | Dec 24, 2026 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024) |
-| | <sub>`GTM Strategy`</sub> ||||||
+| **Guidewire** | Marketplace and Technology Alliance Operations Intern <sup>~</sup> | `Operations & Supply Chain` · _ATS Direct_ | B.Tech/BS | India - Bangalore | Dec 23, 2026 | [Apply ↗](https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569) |
+| | <sub>`B2B Sales`</sub> ||||||
+| **Guidewire** | Talent Branding Intern <sup>~</sup> | `HR & People` · _ATS Direct_ | MBA/PGDM | India - Bangalore | Dec 02, 2026 | [Apply ↗](https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Talent-Attraction-Intern_JR_15361) |
+| | <sub>`Digital Marketing`</sub> ||||||
+| **Rubrik** | Product Management Intern <sup>~</sup> | `Product Management` · _ATS Direct_ | MBA/PGDM | Bangalore | Nov 04, 2026 | [Apply ↗](https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283) |
+| | <sub>`GTM Strategy` `Product Strategy`</sub> ||||||
 | **Atlys** | Growth Intern <sup>~</sup> | `Sales & Growth` · _ATS Direct_ | B.Tech/BS | India | Dec 02, 2026 | [Apply ↗](https://jobs.ashbyhq.com/atlys/a9ce762e-1c68-4350-bd74-f3a3f536501d) |
 | **GoKwik** | Intern - Performance Marketing <sup>~</sup> | `Marketing & Brand` · _ATS Direct_ | **₹20k–25k/mo**<br>B.Tech/BS<br>0 - 1 Year | Gurugram, HR, India | Dec 21, 2026 | [Apply ↗](https://gokwik.keka.com/careers/jobdetails/174490) |
 | | <sub>`Excel` `Digital Marketing`</sub> ||||||
@@ -242,8 +246,11 @@
 |---|---|---|---|---|---|:---:|
 | **Mondelez International** | MDS Order Fulfillment Business Analyst | `Operations & Supply Chain` · _ATS Direct_ | B.Tech/BS | India | Nov 27, 2026 | [Apply ↗](https://wd3.myworkdaysite.com/recruiting/mdlz/External/job/Mumbai-India/MDS-Order-Fulfillment-Business-Analyst_R-179977) |
 | | <sub>`Excel` `Product Strategy`</sub> ||||||
+| **Gartner** | Assoc Svcs Business Analyst- Content Review | `Business Analytics` · _ATS Direct_ | B.Tech/BS | Gurgaon | Nov 20, 2026 | [Apply ↗](https://gartner.wd5.myworkdayjobs.com/EXT/job/Gurgaon/Assoc-Svcs-Business-Analyst--Content-Review_115804) |
+| | <sub>`Excel` `PowerPoint` `Python`</sub> ||||||
 | **Amazon** | Production Planning Analyst, Supply Chain | `Operations & Supply Chain` · _ATS Direct_ | MBA/PGDM<br>2+ Yrs | Bengaluru, Karnataka, India | Nov 05, 2026 | [Apply ↗](https://www.amazon.jobs/en/jobs/10597468/production-planning-analyst-supply-chain) |
 | | <sub>`Excel` `Supply Chain` `Six Sigma`</sub> ||||||
+| **Visa** | Financial Analyst(Revenue/Contract Accounting experience is a must with CA/CPA/ICWA or equivalent) 🆕 | `Finance & Markets` · _ATS Direct_ | — | IN - Bengaluru, India | Dec 09, 2026 | [Apply ↗](https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Financial-Analyst_REF090735W-1) |
 | **Meesho** | Assistant Manager HR : HRBP | `HR & People` · _ATS Direct_ | B.Tech/BS | Bangalore, Karnataka | Nov 12, 2026 | [Apply ↗](https://jobs.lever.co/meesho/3ee032da-ddff-4eb3-8bf6-14818b935920) |
 | | <sub>`Excel` `HR Analytics`</sub> ||||||
 | **Paytm** | Business Analyst \| Bangalore \| Paytm Money | `Business Analytics` · _ATS Direct_ | B.Tech/BS | Bangalore, Karnataka | Dec 10, 2026 | [Apply ↗](https://jobs.lever.co/paytm/f860267a-efbe-4b99-917c-68131e65b562) |
@@ -269,8 +276,6 @@
 | **Capco** | Business Analyst-STP | `Business Analytics` · _ATS Direct_ | B.Tech/BS | India - Bengaluru; India - Chennai ;… | Dec 21, 2026 | [Apply ↗](https://job-boards.greenhouse.io/capco/jobs/8497530) |
 | **Signzy** | Associate Business Analyst | `Business Analytics` · _ATS Direct_ | 0-1 | Bangalore, KA, India | Dec 20, 2026 | [Apply ↗](https://signzy.keka.com/careers/jobdetails/79418) |
 | | <sub>`Excel` `SQL` `Java`</sub> ||||||
-| **Maersk** | Business Analyst, FNA 🆕 | `Business Analytics` · _ATS Direct_ | B.Tech/BS | India, Pune, 411014 | Dec 19, 2026 | [Apply ↗](https://maersk.wd3.myworkdayjobs.com/maersk_careers/job/India-Pune-411014/Business-Analyst--FNA_R205261) |
-| | <sub>`Excel` `PowerPoint`</sub> ||||||
 | **Haber** | Associate, Product Manager - Mt.Fuji | `Product Management` · _ATS Direct_ | 1 - 3 | Pune, MH, India | Dec 18, 2026 | [Apply ↗](https://haber.keka.com/careers/jobdetails/101006) |
 | | <sub>`Product Strategy` `LLMs`</sub> ||||||
 | **FactSet** | Associate Product Manager | `Product Management` · _ATS Direct_ | MBA/PGDM | Hyderabad, IND | Dec 16, 2026 | [Apply ↗](https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Associate-Product-Manager_R34058) |
@@ -294,10 +299,11 @@
 | | <sub>`HR Analytics`</sub> ||||||
 | **Egis Group** | IT Operations Executive | `Operations & Supply Chain` · _ATS Direct_ | B.Tech/BS | Bengaluru, KA, India | Nov 17, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/EgisGroup/744000161998289) |
 | | <sub>`Supply Chain` `AWS` `Azure`</sub> ||||||
+| **Unisys** | Business Analyst | `Business Analytics` · _ATS Direct_ | B.Tech/BS | Bangalore, KA, India | Nov 15, 2026 | [Apply ↗](https://unisys.wd5.myworkdayjobs.com/External/job/Bangalore-KA-India/Business-Analyst_REQ577132) |
 | **EVERSANA** | Associate Consultant-HTA | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Pune, MH, India (Remote) | Nov 13, 2026 | [Apply ↗](https://jobs.smartrecruiters.com/EVERSANA1/744000161467394) |
 | | <sub>`Excel` `PowerPoint` `Market Research`</sub> ||||||
 | **Gallup** | Associate Consultant — Workplace Advisory | `Consulting & Strategy` · _ATS Direct_ | B.Tech/BS | Bangalore | Nov 04, 2026 | [Apply ↗](https://job-boards.greenhouse.io/gallup/jobs/4478974009) |
-| **Jade Global** | Salesforce Business Analyst - Service Cloud 🆕 | `Business Analytics` · _ATS Direct_ | — | Pune, Maharashtra | — | [Apply ↗](https://jadeglobal.wd5.myworkdayjobs.com/jade_careers/job/Pune-Maharashtra/Salesforce-Business-Analyst---Service-Cloud_R-106191) |
+| **Light & Wonder** | External Workforce Program Coordinator | `HR & People` · _ATS Direct_ | — | Bangalore, India | — | [Apply ↗](https://lnw.wd5.myworkdayjobs.com/lightwonderexternalcareers/job/Bangalore-India/External-Workforce-Program-Coordinator_R322603) |
 | **Loreal** | Management Trainee - L'Oréal India | `General Management` · _Portal_ | **₹22.5 LPA**<br>MBA/PGDM | Mumbai | — | [Apply ↗](https://unstop.com/jobs/management-trainee-loreal-india-loreal-448419) |
 | | <sub>`Supply Chain`</sub> ||||||
 | **EY** | CBS (MBA) DM_Page Builder | `General Management` · _Portal_ | MBA/PGDM | Bengaluru | — | [Apply ↗](https://unstop.com/jobs/cbs-mba-dm-pagebuilder-ey-ernst-young-694250) |
@@ -413,14 +419,16 @@
 | **Zuge Electric Pvt Ltd** | Procurement & Supply Chain Analyst | `Operations & Supply Chain` · _Portal_ | M.Tech/MS | Mumbai | — | [Apply ↗](https://unstop.com/jobs/procurement-supply-chain-analyst-zuge-electric-pvt-ltd-1642738) |
 | | <sub>`Excel` `PowerPoint` `Market Research` `Supply Chain`</sub> ||||||
 
-_~ = the title doesn't state a year; bucketed here from its posting date (174 of 308)._
+_~ = the title doesn't state a year; bucketed here from its posting date (176 of 312)._
 
 <details>
-<summary><strong>Recently closed</strong> — 135 roles taken down in the last 14 days</summary>
+<summary><strong>Recently closed</strong> — 129 roles taken down in the last 14 days</summary>
 
 | Company | Role | Cycle | Closed |
 |---|---|---|---|
-| Rubrik | Product Management Intern | Summer 2027 | 2026-12-31 |
+| Rubrik | Product Management Intern | Summer 2027 | 2027-01-01 |
+| Jade Global | Salesforce Business Analyst - Service Cloud | Full-Time (2027) | 2027-01-01 |
+| Maersk | Business Analyst, FNA | Full-Time (2027) | 2027-01-01 |
 | Indo Farm | Management Trainee | Full-Time (2027) | 2026-12-31 |
 | Assurant | Internship for Global Sourcing Analytics | Summer 2027 | 2026-12-31 |
 | LabCorp | Intern - Associate Data Analyst | Summer 2027 | 2026-12-31 |
@@ -443,8 +451,6 @@ _~ = the title doesn't state a year; bucketed here from its posting date (174 of
 | Zaggle | Founder's Office Intern | Summer 2027 | 2026-12-30 |
 | Zaggle | Inside Sales & Partnerships Intern (UAE Market) | Summer 2027 | 2026-12-30 |
 | Rockworth Systems Furniture(India)Pvt.Ltd | Sales Management Trainee | Full-Time (2027) | 2026-12-30 |
-| Kaleido Realty | Management Trainee -  Sales | Full-Time (2027) | 2026-12-30 |
-| MBA Journals | Management Trainee: Junior Research Analyst | Full-Time (2027) | 2026-12-30 |
 
 </details>
 

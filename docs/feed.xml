@@ -4,7 +4,7 @@
   <link href="https://saxenasahilas.github.io/mba-sip-radar/feed.xml" rel="self"/>
   <link href="https://mba-sip-daily-update.netlify.app/" rel="alternate"/>
   <id>https://saxenasahilas.github.io/mba-sip-radar/</id>
-  <updated>2026-12-31T22:58:07Z</updated>
+  <updated>2027-01-01T04:24:07Z</updated>
   <author><name>MBA Career Radar India</name></author>
   <entry>
     <title>NielsenIQ — Sales Business Analyst</title>
@@ -187,12 +187,6 @@
     <updated>2026-12-26T20:46:29Z</updated>
     <summary>Hyderabad, Telangana, India · Consulting &amp; Strategy · Summer 2027</summary>
   </entry>  <entry>
-    <title>Rubrik — Product Management Intern</title>
-    <link href="https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024" rel="alternate"/>
-    <id>greenhouse:rubrik:8506024</id>
-    <updated>2026-12-27T21:43:55Z</updated>
-    <summary>Bangalore · Product Management · Summer 2027</summary>
-  </entry>  <entry>
     <title>OakNorth — Intern - Finance (Regulatory Reporting)</title>
     <link href="https://jobs.ashbyhq.com/oaknorth/036e2938-9cb2-4955-8cec-01189421e988" rel="alternate"/>
     <id>ashby:oaknorth:036e2938-9cb2-4955-8cec-01189421e988</id>
@@ -306,5 +300,11 @@
     <id>linkedin:4505498425</id>
     <updated>2026-12-26T20:46:29Z</updated>
     <summary>Bengaluru, Karnataka, India · Sales &amp; Growth · Summer 2027</summary>
+  </entry>  <entry>
+    <title>TraviYo — Business Development (Sales) Internship in Noida</title>
+    <link href="https://www.linkedin.com/jobs/view/4505608000/" rel="alternate"/>
+    <id>linkedin:4505608000</id>
+    <updated>2026-12-26T20:46:29Z</updated>
+    <summary>Noida, Uttar Pradesh, India · Sales &amp; Growth · Summer 2027</summary>
   </entry>
 </feed>

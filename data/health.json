@@ -95,8 +95,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/browserbase?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-"
   },
   "ashby:c898d712-c4ab-4157-954a-5df226a781e2": {
-    "consecutive_failures": 7,
-    "last_attempt_at": "2026-12-29T01:24:18Z",
+    "consecutive_failures": 8,
+    "last_attempt_at": "2027-01-01T04:24:06Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/c898d712-c4ab-4157-954a-5df226a781e2?includeCompensation=true'\nFor more information check: https://"
   },
   "ashby:candidate": {
@@ -140,8 +140,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/corvus-robotics?includeCompensation=true'\nFor more information check: https://developer.mozilla.org"
   },
   "ashby:cursor": {
-    "consecutive_failures": 7,
-    "last_attempt_at": "2026-12-29T01:24:18Z",
+    "consecutive_failures": 8,
+    "last_attempt_at": "2027-01-01T04:24:06Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/cursor?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:deel": {
@@ -290,8 +290,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/kikoff?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:kirin": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-31T22:58:07Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2027-01-01T04:24:06Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/kirin?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:klarity-ai": {
@@ -585,24 +585,19 @@
     "last_error": "RuntimeError: Darwinbox HTTP 403 for airtel.darwinbox.in"
   },
   "darwinbox:angelone": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-31T22:58:07Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2027-01-01T04:24:06Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for angelone.darwinbox.in"
   },
   "darwinbox:avendus": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-31T22:58:07Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2027-01-01T04:24:06Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for avendus.darwinbox.in"
   },
   "darwinbox:batterysmart": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-31T22:58:07Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2027-01-01T04:24:06Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for batterysmart.darwinbox.in"
-  },
-  "darwinbox:bigbasket": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-31T04:06:54Z",
-    "last_error": "RuntimeError: Darwinbox HTTP 403 for bigbasket.darwinbox.in"
   },
   "darwinbox:cars24": {
     "consecutive_failures": 6,
@@ -610,8 +605,8 @@
     "last_error": "RuntimeError: Darwinbox HTTP 403 for cars24.darwinbox.in"
   },
   "darwinbox:curefit": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-31T13:39:53Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2027-01-01T04:24:06Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for curefit.darwinbox.in"
   },
   "darwinbox:delhivery": {
@@ -634,15 +629,10 @@
     "last_attempt_at": "2026-12-31T04:06:54Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for rapido.darwinbox.in"
   },
-  "darwinbox:titan": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-31T04:06:54Z",
-    "last_error": "RuntimeError: Darwinbox HTTP 403 for titan.darwinbox.in"
-  },
-  "darwinbox:zepto": {
+  "darwinbox:seclore": {
     "consecutive_failures": 1,
-    "last_attempt_at": "2026-12-31T22:58:07Z",
-    "last_error": "RuntimeError: Darwinbox HTTP 403 for zepto.darwinbox.in"
+    "last_attempt_at": "2027-01-01T04:24:06Z",
+    "last_error": "RuntimeError: Darwinbox HTTP 403 for seclore.darwinbox.in"
   },
   "greenhouse:10xgenomics": {
     "consecutive_failures": 43,
@@ -670,8 +660,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/adelphirealworld/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "greenhouse:affirmedrxpbc": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-31T22:58:07Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2027-01-01T04:24:06Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/affirmedrxpbc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   "greenhouse:alma": {
@@ -905,8 +895,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/forerunner/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/"
   },
   "greenhouse:fschumacherco": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2026-12-31T22:58:07Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2027-01-01T04:24:06Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/fschumacherco/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   "greenhouse:galileofinancialtechnologies": {
@@ -985,8 +975,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/iherb/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:im": {
-    "consecutive_failures": 7,
-    "last_attempt_at": "2026-12-29T01:24:18Z",
+    "consecutive_failures": 8,
+    "last_attempt_at": "2027-01-01T04:24:06Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/im/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:innovaccer": {
@@ -1235,8 +1225,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/transcarent/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "greenhouse:tribalscale": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-31T13:39:53Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2027-01-01T04:24:06Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/tribalscale/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "greenhouse:uber": {
@@ -1250,8 +1240,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/udaan/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:udemy": {
-    "consecutive_failures": 7,
-    "last_attempt_at": "2026-12-29T01:24:18Z",
+    "consecutive_failures": 8,
+    "last_attempt_at": "2027-01-01T04:24:06Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/udemy/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404"
   },
   "greenhouse:underdogfantasy": {
@@ -2068,5 +2058,10 @@
     "consecutive_failures": 7,
     "last_attempt_at": "2026-12-30T23:58:11Z",
     "last_error": "RuntimeError: Wellfound rate limited or returned 0 jobs"
+  },
+  "workday:vrtx": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2027-01-01T04:24:06Z",
+    "last_error": "TimeoutError: >30s"
   }
 }
