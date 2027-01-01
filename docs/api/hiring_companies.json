@@ -327,6 +327,52 @@
     "first_seen": "2026-12-27"
   },
   {
+    "company": "Visa",
+    "company_key": "visa",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 1,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Financial Analyst(Revenue/Contract Accounting experience is a must with CA/CPA/ICWA or equivalent)",
+    "domains": [
+      "Finance & Markets"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Finance & Markets"
+    ],
+    "functions": [
+      "Finance"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Finance"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "IN - Bengaluru, India"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "IN - Bengaluru, India"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Financial-Analyst_REF090735W-1",
+    "sip_url": "",
+    "fp_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Financial-Analyst_REF090735W-1",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Visa%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Visa%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2027-01-01"
+  },
+  {
     "company": "Meesho",
     "company_key": "meesho",
     "source_type": "ATS Direct",
@@ -402,19 +448,19 @@
       "Summer 2027"
     ],
     "cities": [
-      "Bangalore",
-      "Bengaluru, Karnataka, India"
+      "Bengaluru, Karnataka, India",
+      "Bangalore"
     ],
     "sip_cities": [
-      "Bangalore",
-      "Bengaluru, Karnataka, India"
+      "Bengaluru, Karnataka, India",
+      "Bangalore"
     ],
     "fp_cities": [],
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
-    "sip_url": "https://www.rubrik.com/company/careers/departments/job.8506024?gh_jid=8506024",
+    "sample_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
+    "sip_url": "https://www.rubrik.com/company/careers/departments/job.8345283?gh_jid=8345283",
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rubrik%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rubrik%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
@@ -969,52 +1015,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Assurant",
-    "company_key": "assurant",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "signal_tier": 2,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Internship for Global Sourcing Analytics",
-    "domains": [
-      "Operations & Supply Chain"
-    ],
-    "sip_domains": [
-      "Operations & Supply Chain"
-    ],
-    "fp_domains": [],
-    "functions": [
-      "Analytics"
-    ],
-    "sip_functions": [
-      "Analytics"
-    ],
-    "fp_functions": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India Virtual"
-    ],
-    "sip_cities": [
-      "India Virtual"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/India-Virtual/Internship-for-Global-Sourcing-Analytics_R-116547",
-    "sip_url": "https://assurant.wd1.myworkdayjobs.com/External_Limited_Posting/job/India-Virtual/Internship-for-Global-Sourcing-Analytics_R-116547",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Assurant%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Assurant%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-29"
-  },
-  {
     "company": "Egis Group",
     "company_key": "egis",
     "source_type": "ATS Direct",
@@ -1381,6 +1381,52 @@
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22NielsenIQ%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22NielsenIQ%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-31"
+  },
+  {
+    "company": "Schweitzer Engineering Laboratories",
+    "company_key": "schweitzerengineeringlaboratories",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Finance Intern",
+    "domains": [
+      "Finance & Markets"
+    ],
+    "sip_domains": [
+      "Finance & Markets"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "Finance"
+    ],
+    "sip_functions": [
+      "Finance"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bengaluru"
+    ],
+    "sip_cities": [
+      "India - Bengaluru"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
+    "sip_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Schweitzer+Engineering+Laboratories%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Schweitzer+Engineering+Laboratories%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-05"
   },
   {
     "company": "Sophos",
@@ -3806,52 +3852,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "BiteSpeed",
-    "company_key": "bitespeed",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Founder's Office Intern",
-    "domains": [
-      "Consulting & Strategy"
-    ],
-    "sip_domains": [
-      "Consulting & Strategy"
-    ],
-    "fp_domains": [],
-    "functions": [
-      "General Mgmt"
-    ],
-    "sip_functions": [
-      "General Mgmt"
-    ],
-    "fp_functions": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "sip_cities": [
-      "Bengaluru, Karnataka, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4492571779/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4492571779/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22BiteSpeed%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22BiteSpeed%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Blyft Fashion",
     "company_key": "blyftfashion",
     "source_type": "Portal",
@@ -5600,52 +5600,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Emversity",
-    "company_key": "emversity",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Finance Internship",
-    "domains": [
-      "Finance & Markets"
-    ],
-    "sip_domains": [
-      "Finance & Markets"
-    ],
-    "fp_domains": [],
-    "functions": [
-      "Finance"
-    ],
-    "sip_functions": [
-      "Finance"
-    ],
-    "fp_functions": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Bangalore"
-    ],
-    "sip_cities": [
-      "Bangalore"
-    ],
-    "fp_cities": [],
-    "stipend": "₹30,000/monthly",
-    "sip_pay": "₹30,000/monthly",
-    "fp_pay": "",
-    "sample_url": "https://unstop.com/internships/finance-internship-emversity-1748648",
-    "sip_url": "https://unstop.com/internships/finance-internship-emversity-1748648",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Emversity%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Emversity%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
     "company": "Enculture",
     "company_key": "enculture",
     "source_type": "Portal",
@@ -7348,52 +7302,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "Intas Pharmaceuticals",
-    "company_key": "intaspharmaceuticals",
-    "source_type": "Portal",
-    "source_detail": "Portal (linkedin)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Internship (Business Analytics & Reporting)",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [
-      "Business Analytics"
-    ],
-    "fp_domains": [],
-    "functions": [
-      "Analytics"
-    ],
-    "sip_functions": [
-      "Analytics"
-    ],
-    "fp_functions": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "Ahmedabad, Gujarat, India"
-    ],
-    "sip_cities": [
-      "Ahmedabad, Gujarat, India"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://www.linkedin.com/jobs/view/4492536872/",
-    "sip_url": "https://www.linkedin.com/jobs/view/4492536872/",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Intas+Pharmaceuticals%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Intas+Pharmaceuticals%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "IntelleQAcademy",
     "company_key": "intelleqacademy",
     "source_type": "Portal",
@@ -7667,52 +7575,6 @@
     "fp_url": "https://www.linkedin.com/jobs/view/4505292384/",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22JobSPhere%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22JobSPhere%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Kaleido Realty",
-    "company_key": "kaleidorealty",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Management Trainee -  Sales",
-    "domains": [
-      "Sales & Growth"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Sales & Growth"
-    ],
-    "functions": [
-      "Marketing"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Marketing"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Bangalore"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Bangalore"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://unstop.com/jobs/management-trainee-sales-kaleido-realty-1693549",
-    "sip_url": "",
-    "fp_url": "https://unstop.com/jobs/management-trainee-sales-kaleido-realty-1693549",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Kaleido+Realty%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Kaleido+Realty%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -9553,52 +9415,6 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Requin+Solutions%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Requin+Solutions%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Rockworth Systems Furniture(India)Pvt.Ltd",
-    "company_key": "rockworthfurniture",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Sales Management Trainee",
-    "domains": [
-      "Sales & Growth"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Sales & Growth"
-    ],
-    "functions": [
-      "Marketing"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Marketing"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Hyderabad"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Hyderabad"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://unstop.com/jobs/sales-management-trainee-rockworth-systems-furnitureindiapvtltd-1656468",
-    "sip_url": "",
-    "fp_url": "https://unstop.com/jobs/sales-management-trainee-rockworth-systems-furnitureindiapvtltd-1656468",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rockworth+Systems+Furniture%28+%29%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rockworth+Systems+Furniture%28+%29%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
