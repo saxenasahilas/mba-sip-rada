@@ -290,8 +290,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/kikoff?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:kirin": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2027-01-01T04:24:06Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/kirin?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:klarity-ai": {
@@ -580,24 +580,29 @@
     "last_error": "ImportError: cannot import name 'DynamicFetcher' from 'scrapling.fetchers' (/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/scrapling/fetchers/__init__.py)"
   },
   "darwinbox:airtel": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-31T13:39:53Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for airtel.darwinbox.in"
   },
   "darwinbox:angelone": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2027-01-01T04:24:06Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for angelone.darwinbox.in"
   },
   "darwinbox:avendus": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2027-01-01T04:24:06Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for avendus.darwinbox.in"
   },
   "darwinbox:batterysmart": {
-    "consecutive_failures": 2,
-    "last_attempt_at": "2027-01-01T04:24:06Z",
+    "consecutive_failures": 3,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for batterysmart.darwinbox.in"
+  },
+  "darwinbox:bigbasket": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
+    "last_error": "RuntimeError: Darwinbox HTTP 403 for bigbasket.darwinbox.in"
   },
   "darwinbox:cars24": {
     "consecutive_failures": 6,
@@ -610,18 +615,18 @@
     "last_error": "RuntimeError: Darwinbox HTTP 403 for curefit.darwinbox.in"
   },
   "darwinbox:delhivery": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2026-12-31T13:39:53Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for delhivery.darwinbox.in"
   },
   "darwinbox:licious": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-31T22:58:07Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for licious.darwinbox.in"
   },
   "darwinbox:piramal": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2026-12-31T22:58:07Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for piramal.darwinbox.in"
   },
   "darwinbox:rapido": {
@@ -630,9 +635,19 @@
     "last_error": "RuntimeError: Darwinbox HTTP 403 for rapido.darwinbox.in"
   },
   "darwinbox:seclore": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2027-01-01T04:24:06Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for seclore.darwinbox.in"
+  },
+  "darwinbox:titan": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
+    "last_error": "RuntimeError: Darwinbox HTTP 403 for titan.darwinbox.in"
+  },
+  "darwinbox:zepto": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
+    "last_error": "RuntimeError: Darwinbox HTTP 403 for zepto.darwinbox.in"
   },
   "greenhouse:10xgenomics": {
     "consecutive_failures": 43,
@@ -660,8 +675,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/adelphirealworld/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/S"
   },
   "greenhouse:affirmedrxpbc": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2027-01-01T04:24:06Z",
+    "consecutive_failures": 4,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/affirmedrxpbc/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   "greenhouse:alma": {
@@ -895,8 +910,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/forerunner/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/"
   },
   "greenhouse:fschumacherco": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2027-01-01T04:24:06Z",
+    "consecutive_failures": 4,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/fschumacherco/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
   },
   "greenhouse:galileofinancialtechnologies": {
@@ -1684,6 +1699,11 @@
     "last_attempt_at": "2026-12-29T22:58:19Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.lever.co/v0/postings/researchinnovations?mode=json'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Sta"
   },
+  "lever:robust-ai": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2027-01-01T14:07:22Z",
+    "last_error": "TimeoutError: >30s"
+  },
   "lever:sanctuary": {
     "consecutive_failures": 43,
     "last_attempt_at": "2026-12-29T22:58:19Z",
@@ -2058,10 +2078,5 @@
     "consecutive_failures": 7,
     "last_attempt_at": "2026-12-30T23:58:11Z",
     "last_error": "RuntimeError: Wellfound rate limited or returned 0 jobs"
-  },
-  "workday:vrtx": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2027-01-01T04:24:06Z",
-    "last_error": "TimeoutError: >30s"
   }
 }
