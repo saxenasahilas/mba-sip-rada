@@ -290,8 +290,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/kikoff?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/do"
   },
   "ashby:kirin": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2027-01-01T23:03:33Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2027-01-02T12:48:24Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://api.ashbyhq.com/posting-api/job-board/kirin?includeCompensation=true'\nFor more information check: https://developer.mozilla.org/en-US/doc"
   },
   "ashby:klarity-ai": {
@@ -585,23 +585,18 @@
     "last_error": "RuntimeError: Darwinbox HTTP 403 for airtel.darwinbox.in"
   },
   "darwinbox:angelone": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2027-01-01T23:03:33Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2027-01-02T12:48:24Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for angelone.darwinbox.in"
   },
-  "darwinbox:avendus": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2027-01-02T03:57:49Z",
-    "last_error": "RuntimeError: Darwinbox HTTP 403 for avendus.darwinbox.in"
-  },
   "darwinbox:batterysmart": {
-    "consecutive_failures": 4,
-    "last_attempt_at": "2027-01-01T23:03:33Z",
+    "consecutive_failures": 5,
+    "last_attempt_at": "2027-01-02T12:48:24Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for batterysmart.darwinbox.in"
   },
   "darwinbox:bigbasket": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2027-01-02T03:57:49Z",
+    "consecutive_failures": 4,
+    "last_attempt_at": "2027-01-02T12:48:24Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for bigbasket.darwinbox.in"
   },
   "darwinbox:cars24": {
@@ -610,8 +605,8 @@
     "last_error": "RuntimeError: Darwinbox HTTP 403 for cars24.darwinbox.in"
   },
   "darwinbox:curefit": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2027-01-01T04:24:06Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2027-01-02T12:48:24Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for curefit.darwinbox.in"
   },
   "darwinbox:delhivery": {
@@ -630,23 +625,23 @@
     "last_error": "RuntimeError: Darwinbox HTTP 403 for piramal.darwinbox.in"
   },
   "darwinbox:rapido": {
-    "consecutive_failures": 6,
-    "last_attempt_at": "2026-12-31T04:06:54Z",
+    "consecutive_failures": 7,
+    "last_attempt_at": "2027-01-02T12:48:24Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for rapido.darwinbox.in"
   },
   "darwinbox:seclore": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2027-01-01T23:03:33Z",
+    "consecutive_failures": 4,
+    "last_attempt_at": "2027-01-02T12:48:24Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for seclore.darwinbox.in"
   },
   "darwinbox:titan": {
-    "consecutive_failures": 3,
-    "last_attempt_at": "2027-01-02T03:57:49Z",
+    "consecutive_failures": 4,
+    "last_attempt_at": "2027-01-02T12:48:24Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for titan.darwinbox.in"
   },
   "darwinbox:zepto": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2027-01-02T03:57:49Z",
+    "consecutive_failures": 2,
+    "last_attempt_at": "2027-01-02T12:48:24Z",
     "last_error": "RuntimeError: Darwinbox HTTP 403 for zepto.darwinbox.in"
   },
   "greenhouse:10xgenomics": {
@@ -898,6 +893,11 @@
     "consecutive_failures": 50,
     "last_attempt_at": "2027-01-01T23:03:33Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/dustyrobotics/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Stat"
+  },
+  "greenhouse:enterpret": {
+    "consecutive_failures": 1,
+    "last_attempt_at": "2027-01-02T12:48:24Z",
+    "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/enterpret/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/4"
   },
   "greenhouse:fireworksai": {
     "consecutive_failures": 49,
@@ -1240,8 +1240,8 @@
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/transcarent/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "greenhouse:tribalscale": {
-    "consecutive_failures": 5,
-    "last_attempt_at": "2027-01-01T04:24:06Z",
+    "consecutive_failures": 6,
+    "last_attempt_at": "2027-01-02T12:48:24Z",
     "last_error": "HTTPStatusError: Client error '404 Not Found' for url 'https://boards-api.greenhouse.io/v1/boards/tribalscale/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status"
   },
   "greenhouse:uber": {
@@ -2073,15 +2073,5 @@
     "consecutive_failures": 7,
     "last_attempt_at": "2026-12-30T23:58:11Z",
     "last_error": "RuntimeError: Wellfound rate limited or returned 0 jobs"
-  },
-  "workday:hcmportal": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2027-01-02T03:57:49Z",
-    "last_error": "TimeoutError: >30s"
-  },
-  "workday:ryder": {
-    "consecutive_failures": 1,
-    "last_attempt_at": "2027-01-02T03:57:49Z",
-    "last_error": "TimeoutError: >30s"
   }
 }

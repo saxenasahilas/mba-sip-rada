@@ -373,102 +373,6 @@
     "first_seen": "2026-12-26"
   },
   {
-    "company": "GE Aerospace",
-    "company_key": "geaerospace",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "signal_tier": 1,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Sales Intern",
-    "domains": [
-      "Sales & Growth"
-    ],
-    "sip_domains": [
-      "Sales & Growth"
-    ],
-    "fp_domains": [],
-    "functions": [
-      "Marketing"
-    ],
-    "sip_functions": [
-      "Marketing"
-    ],
-    "fp_functions": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "New Delhi"
-    ],
-    "sip_cities": [
-      "New Delhi"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1",
-    "sip_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22GE+Aerospace%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22GE+Aerospace%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Guidewire",
-    "company_key": "guidewire",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "signal_tier": 1,
-    "tracks": "SIP",
-    "sip_count": 2,
-    "fp_count": 0,
-    "active_roles": 2,
-    "top_roles": "Marketplace and Technology Alliance Operations Intern; Talent Branding Intern",
-    "domains": [
-      "HR & People",
-      "Operations & Supply Chain"
-    ],
-    "sip_domains": [
-      "HR & People",
-      "Operations & Supply Chain"
-    ],
-    "fp_domains": [],
-    "functions": [
-      "Operations",
-      "General Mgmt"
-    ],
-    "sip_functions": [
-      "Operations",
-      "General Mgmt"
-    ],
-    "fp_functions": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India - Bangalore"
-    ],
-    "sip_cities": [
-      "India - Bangalore"
-    ],
-    "fp_cities": [],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
-    "sip_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Guidewire%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Guidewire%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-05"
-  },
-  {
     "company": "Rubrik",
     "company_key": "rubrik",
     "source_type": "Mixed",
@@ -1387,52 +1291,6 @@
     "first_seen": "2026-12-30"
   },
   {
-    "company": "Medline",
-    "company_key": "medline",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "signal_tier": 2,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Associate Analyst Systems IT - Business Analyst",
-    "domains": [
-      "Business Analytics"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Business Analytics"
-    ],
-    "functions": [
-      "Analytics"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Analytics"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Pune"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Pune"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://medline.wd5.myworkdayjobs.com/Medline/job/Pune/Associate-Analyst-Systems-IT---Business-Analyst_R2625427-1",
-    "sip_url": "",
-    "fp_url": "https://medline.wd5.myworkdayjobs.com/Medline/job/Pune/Associate-Analyst-Systems-IT---Business-Analyst_R2625427-1",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Medline%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Medline%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
     "company": "Member Solutions",
     "company_key": "member",
     "source_type": "ATS Direct",
@@ -1847,50 +1705,50 @@
     "first_seen": "2026-12-28"
   },
   {
-    "company": "Valeo",
-    "company_key": "valeo",
+    "company": "Wolters Kluwer",
+    "company_key": "wolterskluwer",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
     "signal_tier": 2,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
     "active_roles": 1,
-    "top_roles": "HR Intern",
+    "top_roles": "Associate Consultant",
     "domains": [
-      "HR & People"
+      "Consulting & Strategy"
     ],
-    "sip_domains": [
-      "HR & People"
+    "sip_domains": [],
+    "fp_domains": [
+      "Consulting & Strategy"
     ],
-    "fp_domains": [],
     "functions": [
-      "General Mgmt"
+      "Consulting"
     ],
-    "sip_functions": [
-      "General Mgmt"
+    "sip_functions": [],
+    "fp_functions": [
+      "Consulting"
     ],
-    "fp_functions": [],
     "cycles": [
-      "Summer 2027"
+      "Full-Time (2027)"
     ],
     "cities": [
-      "Chennai"
+      "IND-Pune-Smartworks"
     ],
-    "sip_cities": [
-      "Chennai"
+    "sip_cities": [],
+    "fp_cities": [
+      "IND-Pune-Smartworks"
     ],
-    "fp_cities": [],
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
-    "sip_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Valeo%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Valeo%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
+    "sample_url": "https://wk.wd3.myworkdayjobs.com/External/job/IND-Pune-Smartworks/Associate-Consultant_R0061727",
+    "sip_url": "",
+    "fp_url": "https://wk.wd3.myworkdayjobs.com/External/job/IND-Pune-Smartworks/Associate-Consultant_R0061727",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Wolters+Kluwer%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Wolters+Kluwer%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-28"
   },
   {
     "company": "Woolpert",
@@ -3485,6 +3343,52 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Aibigo+Institute%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Aibigo+Institute%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "company": "Airkrit India Pvt. Ltd.",
+    "company_key": "airkrit",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Human Resources Internship",
+    "domains": [
+      "HR & People"
+    ],
+    "sip_domains": [
+      "HR & People"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "General Mgmt"
+    ],
+    "sip_functions": [
+      "General Mgmt"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "sip_cities": [
+      "India"
+    ],
+    "fp_cities": [],
+    "stipend": "₹25,000/monthly",
+    "sip_pay": "₹25,000/monthly",
+    "fp_pay": "",
+    "sample_url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378",
+    "sip_url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Airkrit%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Airkrit%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -7122,52 +7026,6 @@
     "first_seen": "2026-12-05"
   },
   {
-    "company": "Hr executive",
-    "company_key": "hrexecutive",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Business Development Executive",
-    "domains": [
-      "Sales & Growth"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Sales & Growth"
-    ],
-    "functions": [
-      "Marketing"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Marketing"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Bangalore"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Bangalore"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://unstop.com/jobs/business-development-executive-hr-executive-1884228",
-    "sip_url": "",
-    "fp_url": "https://unstop.com/jobs/business-development-executive-hr-executive-1884228",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Hr+executive%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Hr+executive%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-30"
-  },
-  {
     "company": "Hyperhunt",
     "company_key": "hyperhunt",
     "source_type": "Portal",
@@ -7812,6 +7670,52 @@
     "first_seen": "2026-12-26"
   },
   {
+    "company": "Kaleido Realty",
+    "company_key": "kaleidorealty",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Management Trainee -  Sales",
+    "domains": [
+      "Sales & Growth"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Sales & Growth"
+    ],
+    "functions": [
+      "Marketing"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Marketing"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "Bangalore"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "Bangalore"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://unstop.com/jobs/management-trainee-sales-kaleido-realty-1693549",
+    "sip_url": "",
+    "fp_url": "https://unstop.com/jobs/management-trainee-sales-kaleido-realty-1693549",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Kaleido+Realty%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Kaleido+Realty%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
+  },
+  {
     "company": "Kindle VC",
     "company_key": "kindlevc",
     "source_type": "Portal",
@@ -7994,52 +7898,6 @@
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Lumenci%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Lumenci%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-05"
-  },
-  {
-    "company": "Marcamor Consulting",
-    "company_key": "marcamorconsulting",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Brand Manager",
-    "domains": [
-      "Marketing & Brand"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Marketing & Brand"
-    ],
-    "functions": [
-      "Marketing"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Marketing"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "Hyderabad"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "Hyderabad"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://unstop.com/jobs/brand-manager-marcamor-consulting-1840477",
-    "sip_url": "",
-    "fp_url": "https://unstop.com/jobs/brand-manager-marcamor-consulting-1840477",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Marcamor+Consulting%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Marcamor+Consulting%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
   },
   {
     "company": "MB Informatics Pvt Ltd",
@@ -9649,6 +9507,52 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Requin+Solutions%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Requin+Solutions%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "company": "Rockworth Systems Furniture(India)Pvt.Ltd",
+    "company_key": "rockworthfurniture",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Sales Management Trainee",
+    "domains": [
+      "Sales & Growth"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Sales & Growth"
+    ],
+    "functions": [
+      "Marketing"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Marketing"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "Hyderabad"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "Hyderabad"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://unstop.com/jobs/sales-management-trainee-rockworth-systems-furnitureindiapvtltd-1656468",
+    "sip_url": "",
+    "fp_url": "https://unstop.com/jobs/sales-management-trainee-rockworth-systems-furnitureindiapvtltd-1656468",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rockworth+Systems+Furniture%28+%29%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rockworth+Systems+Furniture%28+%29%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -12180,6 +12084,52 @@
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Zeitgeist+Retail%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Zeitgeist+Retail%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
+  },
+  {
+    "company": "ZenoTalent",
+    "company_key": "zenotalent",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Data Analytics Internship",
+    "domains": [
+      "Business Analytics"
+    ],
+    "sip_domains": [
+      "Business Analytics"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "Analytics"
+    ],
+    "sip_functions": [
+      "Analytics"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India"
+    ],
+    "sip_cities": [
+      "India"
+    ],
+    "fp_cities": [],
+    "stipend": "₹35,000/monthly",
+    "sip_pay": "₹35,000/monthly",
+    "fp_pay": "",
+    "sample_url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1910591",
+    "sip_url": "https://unstop.com/internships/data-analytics-internship-zenotalent-1910591",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22ZenoTalent%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22ZenoTalent%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2027-01-02"
   },
   {
     "company": "Zetheta Algorithms Private Limited",
