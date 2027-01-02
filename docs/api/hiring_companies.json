@@ -327,52 +327,6 @@
     "first_seen": "2026-12-27"
   },
   {
-    "company": "Visa",
-    "company_key": "visa",
-    "source_type": "ATS Direct",
-    "source_detail": "ATS Direct (workday)",
-    "is_direct": true,
-    "signal_tier": 1,
-    "tracks": "FP",
-    "sip_count": 0,
-    "fp_count": 1,
-    "active_roles": 1,
-    "top_roles": "Financial Analyst(Revenue/Contract Accounting experience is a must with CA/CPA/ICWA or equivalent)",
-    "domains": [
-      "Finance & Markets"
-    ],
-    "sip_domains": [],
-    "fp_domains": [
-      "Finance & Markets"
-    ],
-    "functions": [
-      "Finance"
-    ],
-    "sip_functions": [],
-    "fp_functions": [
-      "Finance"
-    ],
-    "cycles": [
-      "Full-Time (2027)"
-    ],
-    "cities": [
-      "IN - Bengaluru, India"
-    ],
-    "sip_cities": [],
-    "fp_cities": [
-      "IN - Bengaluru, India"
-    ],
-    "stipend": "",
-    "sip_pay": "",
-    "fp_pay": "",
-    "sample_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Financial-Analyst_REF090735W-1",
-    "sip_url": "",
-    "fp_url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Financial-Analyst_REF090735W-1",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Visa%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Visa%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2027-01-01"
-  },
-  {
     "company": "Meesho",
     "company_key": "meesho",
     "source_type": "ATS Direct",
@@ -417,6 +371,102 @@
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Meesho%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Meesho%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
+  },
+  {
+    "company": "GE Aerospace",
+    "company_key": "geaerospace",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 1,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Sales Intern",
+    "domains": [
+      "Sales & Growth"
+    ],
+    "sip_domains": [
+      "Sales & Growth"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "Marketing"
+    ],
+    "sip_functions": [
+      "Marketing"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "New Delhi"
+    ],
+    "sip_cities": [
+      "New Delhi"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1",
+    "sip_url": "https://geaerospace.wd5.myworkdayjobs.com/ge_externalsite/job/New-Delhi/Sales-Intern_R5044956-1",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22GE+Aerospace%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22GE+Aerospace%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "company": "Guidewire",
+    "company_key": "guidewire",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 1,
+    "tracks": "SIP",
+    "sip_count": 2,
+    "fp_count": 0,
+    "active_roles": 2,
+    "top_roles": "Marketplace and Technology Alliance Operations Intern; Talent Branding Intern",
+    "domains": [
+      "HR & People",
+      "Operations & Supply Chain"
+    ],
+    "sip_domains": [
+      "HR & People",
+      "Operations & Supply Chain"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "Operations",
+      "General Mgmt"
+    ],
+    "sip_functions": [
+      "Operations",
+      "General Mgmt"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India - Bangalore"
+    ],
+    "sip_cities": [
+      "India - Bangalore"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
+    "sip_url": "https://guidewire.wd5.myworkdayjobs.com/external/job/India---Bangalore/Marketplace-and-Technology-Alliance-Operations-Intern_JR_15569",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Guidewire%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Guidewire%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-05"
   },
   {
     "company": "Rubrik",
@@ -1199,6 +1249,52 @@
     "first_seen": "2026-12-26"
   },
   {
+    "company": "Hewlett Packard Enterprise",
+    "company_key": "hewlettpackardenterprise",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Financial Analyst Controllership",
+    "domains": [
+      "Finance & Markets"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Finance & Markets"
+    ],
+    "functions": [
+      "Finance"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Finance"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "Bengaluru, Karnātaka, India"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "Bengaluru, Karnātaka, India"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Financial-Analyst-Controllership_1215261-2",
+    "sip_url": "",
+    "fp_url": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Bengaluru-Karntaka-India/Financial-Analyst-Controllership_1215261-2",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Hewlett+Packard+Enterprise%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Hewlett+Packard+Enterprise%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2027-01-02"
+  },
+  {
     "company": "Lexsi Labs",
     "company_key": "lexsilabs",
     "source_type": "ATS Direct",
@@ -1289,6 +1385,98 @@
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Mdtkangaroo%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Mdtkangaroo%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-30"
+  },
+  {
+    "company": "Medline",
+    "company_key": "medline",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "FP",
+    "sip_count": 0,
+    "fp_count": 1,
+    "active_roles": 1,
+    "top_roles": "Associate Analyst Systems IT - Business Analyst",
+    "domains": [
+      "Business Analytics"
+    ],
+    "sip_domains": [],
+    "fp_domains": [
+      "Business Analytics"
+    ],
+    "functions": [
+      "Analytics"
+    ],
+    "sip_functions": [],
+    "fp_functions": [
+      "Analytics"
+    ],
+    "cycles": [
+      "Full-Time (2027)"
+    ],
+    "cities": [
+      "Pune"
+    ],
+    "sip_cities": [],
+    "fp_cities": [
+      "Pune"
+    ],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://medline.wd5.myworkdayjobs.com/Medline/job/Pune/Associate-Analyst-Systems-IT---Business-Analyst_R2625427-1",
+    "sip_url": "",
+    "fp_url": "https://medline.wd5.myworkdayjobs.com/Medline/job/Pune/Associate-Analyst-Systems-IT---Business-Analyst_R2625427-1",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Medline%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Medline%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "company": "Member Solutions",
+    "company_key": "member",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Security Operations Intern",
+    "domains": [
+      "Operations & Supply Chain"
+    ],
+    "sip_domains": [
+      "Operations & Supply Chain"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "Operations"
+    ],
+    "sip_functions": [
+      "Operations"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "India (Jonas Collections and Recovery Inc)"
+    ],
+    "sip_cities": [
+      "India (Jonas Collections and Recovery Inc)"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/India-Jonas-Collections-and-Recovery-Inc/Security-Operations-Intern_R47658",
+    "sip_url": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareUSA/job/India-Jonas-Collections-and-Recovery-Inc/Security-Operations-Intern_R47658",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Member+Solutions%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Member+Solutions%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2027-01-02"
   },
   {
     "company": "myHQ",
@@ -1383,8 +1571,8 @@
     "first_seen": "2026-12-31"
   },
   {
-    "company": "Schweitzer Engineering Laboratories",
-    "company_key": "schweitzerengineeringlaboratories",
+    "company": "Rolls-Royce",
+    "company_key": "rollsroyce",
     "source_type": "ATS Direct",
     "source_detail": "ATS Direct (workday)",
     "is_direct": true,
@@ -1393,7 +1581,7 @@
     "sip_count": 1,
     "fp_count": 0,
     "active_roles": 1,
-    "top_roles": "Finance Intern",
+    "top_roles": "Intern- Finance",
     "domains": [
       "Finance & Markets"
     ],
@@ -1412,21 +1600,21 @@
       "Summer 2027"
     ],
     "cities": [
-      "India - Bengaluru"
+      "Pune"
     ],
     "sip_cities": [
-      "India - Bengaluru"
+      "Pune"
     ],
     "fp_cities": [],
     "stipend": "",
     "sip_pay": "",
     "fp_pay": "",
-    "sample_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
-    "sip_url": "https://selinc.wd1.myworkdayjobs.com/SEL/job/India---Bengaluru/Finance-Intern_2026-24598",
+    "sample_url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Finance_JR6165503-1",
+    "sip_url": "https://rollsroyce.wd3.myworkdayjobs.com/Intern_Graduate/job/Pune/Intern--Finance_JR6165503-1",
     "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Schweitzer+Engineering+Laboratories%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Schweitzer+Engineering+Laboratories%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-05"
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rolls-Royce%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Rolls-Royce%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-30"
   },
   {
     "company": "Sophos",
@@ -1657,6 +1845,52 @@
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22TripJack%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22TripJack%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-28"
+  },
+  {
+    "company": "Valeo",
+    "company_key": "valeo",
+    "source_type": "ATS Direct",
+    "source_detail": "ATS Direct (workday)",
+    "is_direct": true,
+    "signal_tier": 2,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "HR Intern",
+    "domains": [
+      "HR & People"
+    ],
+    "sip_domains": [
+      "HR & People"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "General Mgmt"
+    ],
+    "sip_functions": [
+      "General Mgmt"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Chennai"
+    ],
+    "sip_cities": [
+      "Chennai"
+    ],
+    "fp_cities": [],
+    "stipend": "",
+    "sip_pay": "",
+    "fp_pay": "",
+    "sample_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
+    "sip_url": "https://valeo.wd3.myworkdayjobs.com/valeo_jobs/job/Chennai/HR-Intern_REQ2026084283",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Valeo%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Valeo%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
   },
   {
     "company": "Woolpert",
@@ -3251,52 +3485,6 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Aibigo+Institute%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Aibigo+Institute%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "first_seen": "2026-12-26"
-  },
-  {
-    "company": "Airkrit India Pvt. Ltd.",
-    "company_key": "airkrit",
-    "source_type": "Portal",
-    "source_detail": "Portal (unstop)",
-    "is_direct": false,
-    "signal_tier": 3,
-    "tracks": "SIP",
-    "sip_count": 1,
-    "fp_count": 0,
-    "active_roles": 1,
-    "top_roles": "Human Resources Internship",
-    "domains": [
-      "HR & People"
-    ],
-    "sip_domains": [
-      "HR & People"
-    ],
-    "fp_domains": [],
-    "functions": [
-      "General Mgmt"
-    ],
-    "sip_functions": [
-      "General Mgmt"
-    ],
-    "fp_functions": [],
-    "cycles": [
-      "Summer 2027"
-    ],
-    "cities": [
-      "India"
-    ],
-    "sip_cities": [
-      "India"
-    ],
-    "fp_cities": [],
-    "stipend": "₹25,000/monthly",
-    "sip_pay": "₹25,000/monthly",
-    "fp_pay": "",
-    "sample_url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378",
-    "sip_url": "https://unstop.com/internships/human-resources-internship-airkrit-india-pvt-ltd-1843378",
-    "fp_url": "",
-    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Airkrit%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
-    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Airkrit%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
@@ -5597,6 +5785,52 @@
     "fp_url": "",
     "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22EMO.energy%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22EMO.energy%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "first_seen": "2026-12-26"
+  },
+  {
+    "company": "Emversity",
+    "company_key": "emversity",
+    "source_type": "Portal",
+    "source_detail": "Portal (unstop)",
+    "is_direct": false,
+    "signal_tier": 3,
+    "tracks": "SIP",
+    "sip_count": 1,
+    "fp_count": 0,
+    "active_roles": 1,
+    "top_roles": "Finance Internship",
+    "domains": [
+      "Finance & Markets"
+    ],
+    "sip_domains": [
+      "Finance & Markets"
+    ],
+    "fp_domains": [],
+    "functions": [
+      "Finance"
+    ],
+    "sip_functions": [
+      "Finance"
+    ],
+    "fp_functions": [],
+    "cycles": [
+      "Summer 2027"
+    ],
+    "cities": [
+      "Bangalore"
+    ],
+    "sip_cities": [
+      "Bangalore"
+    ],
+    "fp_cities": [],
+    "stipend": "₹30,000/monthly",
+    "sip_pay": "₹30,000/monthly",
+    "fp_pay": "",
+    "sample_url": "https://unstop.com/internships/finance-internship-emversity-1748648",
+    "sip_url": "https://unstop.com/internships/finance-internship-emversity-1748648",
+    "fp_url": "",
+    "linkedin_hr_search_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Emversity%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
+    "find_hr_url": "https://www.google.com/search?q=site%3Alinkedin.com%2Fin+%22Emversity%22+%28%22Campus%22+OR+%22University+Recruiting%22+OR+%22Talent+Acquisition%22+OR+%22HRBP%22%29+India",
     "first_seen": "2026-12-26"
   },
   {
